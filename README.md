@@ -16,6 +16,11 @@
 - Lịch Claude "Nhật ký → GitHub" chạy **3 ngày/lần lúc 22:00**. Không có gì mới thì bỏ qua.
 - Kết quả lần chạy gần nhất: `_log_day.txt` (không đẩy lên GitHub).
 
+## Gộp 2 nguồn trong cùng kho
+- **Claude Code (máy anh)**: ghi `1_NhatKy_CaNhan_AI.md`, `2_NhatKy_CongViec.md`, `HoSoDuAn/` ở thư mục gốc.
+- **Claude.ai (chat)**: ghi vào thư mục `chat/` cùng 2 tên file đó, không sửa file ở thư mục gốc → hai bên không đè nhau.
+- Trước khi đẩy, máy luôn kéo bản mới nhất về (`git pull --rebase`) nên phần của claude.ai được giữ.
+
 ## Muốn Claude ghi
 - **"ghi nhật ký"** → Claude ghi phiên hiện tại vào cả 2 luồng.
 - **"tổng kết tuần"** → Claude đọc luồng 2, tóm tắt kế hoạch / kết quả / việc trễ.
