@@ -1,0 +1,6 @@
+STYLE LOCK: keep the exact Pixar-style 3D cartoon look of the first frame in every frame: big expressive eyes, thick eyebrows, rounded soft faces, smooth stylized skin. The characters must never turn realistic, live-action or photographic.
+Use the uploaded image as the FIRST FRAME. Keep both characters exactly as in this frame for the whole video: same faces, hair and clothing (Nam's red patterned sweater and brown scarf, Ba Tu's brown ao ba ba, black-and-white checkered scarf and brown sandals); same colors, only the night light changes. No other people. Stylized 3D animation, vertical 9:16, dark blue night, warm lantern glow. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).
+Nam sleeps, mumbling softly in his sleep: "Bố mẹ ơi…"
+Ba Tu strokes his hair, looks toward the gate and whispers: "Ngủ đi cháu, bà canh cho."
+Only the character who is speaking moves their lips; everyone else keeps their mouth closed while listening.
+Natural lip-sync in Vietnamese, northern accent. Nam: young boy's sleepy voice. Ba Tu: gentle elderly woman's whisper. Ambient: crickets, wind, a distant dog. No music, no subtitles, no text.

@@ -13,9 +13,12 @@
 
 ## Gửi lên GitHub hằng ngày
 - `DayLenGitHub.bat`: gom thay đổi → commit → đẩy lên kho riêng tư trên GitHub.
-- Lịch Windows chạy file này **22:00 mỗi ngày** (tên lịch: `NhatKy_DayGitHub`). Không có gì mới thì bỏ qua.
+- Lịch Claude "Nhật ký → GitHub" chạy **3 ngày/lần lúc 22:00**. Không có gì mới thì bỏ qua.
 - Kết quả lần chạy gần nhất: `_log_day.txt` (không đẩy lên GitHub).
 
 ## Muốn Claude ghi
 - **"ghi nhật ký"** → Claude ghi phiên hiện tại vào cả 2 luồng.
 - **"tổng kết tuần"** → Claude đọc luồng 2, tóm tắt kế hoạch / kết quả / việc trễ.
+
+## Gói hồ sơ dự án (`HoSoDuAn\`)
+Mỗi lần đẩy, `_congcu/gom_hoso.sh` chép lại toàn bộ tài liệu chữ của các dự án (CLAUDE.md, kịch bản, prompt, quy trình, mã bot/web, bộ nhớ Claude). Không chép ảnh, video, log; file nào nghi có token/khoá bị loại khỏi gói.

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xưởng Video AI</title>
+<style>
+:root { --nen:#f6f5f2; --the:#fff; --vien:#e2ded6; --chu:#211e1a; --mo:#6b6459; --nhan:#b4541f; --dat:#1f7a4d; --cho:#b07d12; --lai:#b3261e; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--nen); color:var(--chu); font:16px/1.5 "Segoe UI",system-ui,sans-serif; }
+header { position:sticky; top:0; background:var(--the); border-bottom:1px solid var(--vien); padding:12px 16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; z-index:5; }
+h1 { font-size:18px; margin:0 8px 0 0; }
+select, button { font:inherit; border-radius:8px; border:1px solid var(--vien); background:var(--the); color:var(--chu); padding:8px 12px; cursor:pointer; }
+button.chinh { background:var(--nhan); border-color:var(--nhan); color:#fff; }
+button.to { padding:12px 18px; font-size:17px; }
+button:disabled { opacity:.5; cursor:default; }
+main { padding:16px; max-width:1200px; margin:0 auto; }
+#tomTat { color:var(--mo); margin-right:auto; }
+.luoi { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
+.the { background:var(--the); border:1px solid var(--vien); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:8px; }
+.the h3 { margin:0; font-size:15px; }
+.the .canh { color:var(--mo); font-size:13px; min-height:38px; }
+.anh { width:100%; aspect-ratio:9/16; max-height:260px; object-fit:cover; border-radius:8px; background:#eceae5; border:1px solid var(--vien); }
+.trong { display:flex; align-items:center; justify-content:center; color:var(--mo); font-size:13px; }
+.chip { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; border:1px solid var(--vien); }
+.c-dat { color:var(--dat); border-color:var(--dat); } .c-cho { color:var(--cho); border-color:var(--cho); } .c-lai { color:var(--lai); border-color:var(--lai); }
+.hang { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.hang button { padding:6px 10px; font-size:14px; }
+dialog { border:1px solid var(--vien); border-radius:12px; padding:0; max-width:820px; width:94%; background:var(--the); color:var(--chu); }
+dialog::backdrop { background:rgba(0,0,0,.4); }
+.than { padding:16px; max-height:74vh; overflow:auto; display:flex; flex-direction:column; gap:12px; }
+.chan { padding:12px 16px; border-top:1px solid var(--vien); display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+pre { white-space:pre-wrap; word-break:break-word; background:var(--nen); border:1px solid var(--vien); border-radius:8px; padding:10px; margin:0 0 6px; font:14px/1.5 ui-monospace,Consolas,monospace; max-height:220px; overflow:auto; }
+.tc { display:flex; gap:8px; flex-wrap:wrap; }
+.tc figure { margin:0; text-align:center; font-size:11px; color:var(--mo); width:92px; }
+.tc img { width:92px; height:164px; object-fit:cover; border-radius:6px; border:1px solid var(--vien); display:block; }
+#bao { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#211e1a; color:#fff; padding:10px 16px; border-radius:8px; max-width:90%; display:none; z-index:30; white-space:pre-wrap; }
+.ghep { background:var(--the); border:1px solid var(--vien); border-radius:12px; padding:12px; margin-top:18px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+video { width:100%; max-width:320px; border-radius:8px; margin-top:10px; }
+.tha { border:2px dashed var(--nhan); border-radius:10px; padding:18px; text-align:center; color:var(--mo); background:#fdf7f3; }
+.tha.dang { background:#fae6d8; }
+.buoc { background:var(--nen); border-left:4px solid var(--nhan); padding:8px 12px; border-radius:0 8px 8px 0; }
+.buoc b { color:var(--nhan); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Xưởng Video AI</h1>
+  <select id="chonPhim"></select>
+  <button class="chinh" id="nutNhanh">▶ Dán nhanh</button>
+  <span id="tomTat"></span>
+  <button id="lamMoi">Làm mới</button>
+</header>
+<main>
+  <div class="luoi" id="luoi"></div>
+  <div class="ghep">
+    <strong>Ghép phần:</strong>
+    <select id="chonPhan"></select>
+    <button class="chinh" id="nutGhep">Ghép</button>
+    <span id="ketQuaGhep"></span>
+    <div id="khungVideo" style="width:100%"></div>
+  </div>
+</main>
+
+<dialog id="hop">
+  <div class="than" id="thanHop"></div>
+  <div class="chan"><button id="dongHop">Đóng</button></div>
+</dialog>
+
+<dialog id="nhanh">
+  <div class="than" id="thanNhanh"></div>
+  <div class="chan">
+    <button id="truocNhanh">◀ Clip trước</button>
+    <button class="chinh" id="sauNhanh">Clip tiếp theo ▶</button>
+    <span id="viTri" style="color:var(--mo)"></span>
+    <button id="dongNhanh" style="margin-left:auto">Đóng</button>
+  </div>
+</dialog>
+
+<div id="bao"></div>
+<script>
+let DL = { dsPhim: [], phim: null };
+let dangLam = null;
+const kho = {};
+const $ = (s) => document.querySelector(s);
+const thoat = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (x) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[x]));
+const bao = (t) => { const b = $("#bao"); b.textContent = t; b.style.display = "block"; clearTimeout(b.t); b.t = setTimeout(() => { b.style.display = "none"; }, 7000); };
+const urlTep = (p) => { const i = String(p).indexOf("/XuongPhim/"); return i < 0 ? null : "/tep?d=" + encodeURIComponent(p.slice(i + 11)); };
+const urlTrong = (duoi) => "/tep?d=" + encodeURIComponent(DL.phim.ma + "/" + duoi);
+const nho = (u) => String(u).replace("/tep?", "/nho?");
+const nhanTT = { dat: ["đạt", "c-dat"], cho: ["chờ duyệt", "c-cho"], lam_lai: ["làm lại", "c-lai"] };
+const hai = (so) => String(so).padStart(2, "0");
+const timClip = (so) => DL.phim.clips.find((c) => Number(c.ma_clip) === Number(so));
+
+async function api(duong, tuyChon) {
+  try {
+    const r = await fetch(duong, tuyChon);
+    const kq = await r.json();
+    if (!kq.ok && kq.message) bao(kq.message);
+    return kq;
+  } catch (e) {
+    bao("Không gọi được máy chủ. Cửa sổ đen còn mở không?");
+    return { ok: false };
+  }
+}
+
+async function tai(ma) {
+  const kq = await api("/api/dulieu?ma=" + encodeURIComponent(ma || "-"));
+  if (kq.ok) { DL = kq; ve(); if ($("#nhanh").open) veNhanh(); }
+}
+
+function ve() {
+  $("#chonPhim").innerHTML = DL.dsPhim.length
+    ? DL.dsPhim.map((m) => "<option" + (DL.phim && m === DL.phim.ma ? " selected" : "") + ">" + thoat(m) + "</option>").join("")
+    : "<option>(chưa có phim)</option>";
+  const luoi = $("#luoi");
+  $("#nutNhanh").disabled = !DL.phim;
+  if (!DL.phim) {
+    luoi.innerHTML = "<p>Chưa có phim nào trong XuongPhim. Tạo bằng bot Telegram: /phimmoi TenPhim</p>";
+    $("#tomTat").textContent = "";
+    return;
+  }
+  const c = DL.phim.clips;
+  $("#tomTat").textContent = (DL.phim.ten || DL.phim.ma) + " · ảnh đạt " + c.filter((x) => x.ttAnh === "dat").length + "/" + c.length
+    + " · video đạt " + c.filter((x) => x.ttVideo === "dat").length + "/" + c.length;
+  $("#chonPhan").innerHTML = DL.phim.phan.map((p) => "<option value=" + p + ">Phần " + p + "</option>").join("");
+  luoi.innerHTML = c.map(theClip).join("");
+}
+
+function chip(co, tt, ten) {
+  const n = nhanTT[tt];
+  if (n) return "<span class=\"chip " + n[1] + "\">" + ten + ": " + n[0] + "</span>";
+  return "<span class=\"chip\">" + ten + ": " + (co ? "chờ duyệt" : "chưa có") + "</span>";
+}
+
+function nut(viec, so, loai, chuaChu, chinh) {
+  return "<button data-viec=" + viec + " data-so=" + so + " data-loai=" + loai + (chinh ? " class=chinh" : "") + ">" + chuaChu + "</button>";
+}
+
+function theClip(d) {
+  const so = Number(d.ma_clip);
+  const anh = d.coAnh
+    ? "<img class=anh loading=lazy src=\"" + nho(urlTrong("anh/K" + d.ma_clip + ".png")) + "&t=" + Date.now() + "\" alt>"
+    : "<div class=\"anh trong\">chưa có ảnh K" + d.ma_clip + "</div>";
+  const ds = [nut("nhanh", so, "-", "▶ Làm clip này", true), nut("prompt", so, "-", "Prompt"), nut("tai", so, "anh", "Tải ảnh")];
+  if (d.coAnh) ds.push(nut("tai", so, "video", "Tải video"));
+  if (d.coAnh && d.ttAnh !== "dat") ds.push(nut("d", so, "anh", "Duyệt ảnh"), nut("l", so, "anh", "Làm lại ảnh"));
+  if (d.coVideo && d.ttVideo !== "dat") ds.push(nut("d", so, "video", "Duyệt video"), nut("l", so, "video", "Làm lại video"));
+  if (d.coVideo) ds.push(nut("xem", so, "video", "Xem video"));
+  return "<div class=the><h3>Clip " + d.ma_clip + " · Phần " + d.phan + (d.dia_diem ? " · " + thoat(d.dia_diem) : "") + "</h3>"
+    + anh + "<div class=canh>" + thoat(d.mo_ta_canh) + "</div>"
+    + "<div class=hang>" + chip(d.coAnh, d.ttAnh, "Ảnh") + chip(d.coVideo, d.ttVideo, "Video") + "</div>"
+    + "<div class=hang>" + ds.join("") + "</div></div>";
+}
+
+function moHop(noiDung) { $("#thanHop").innerHTML = noiDung; $("#hop").showModal(); }
+
+// ---- Lay prompt, nho lai de khong goi lai nhieu lan ----
+async function layPrompt(so) {
+  if (kho[so]) return kho[so];
+  const kq = await api("/api/prompt?ma=" + encodeURIComponent(DL.phim.ma) + "&so=" + so);
+  if (!kq.ok) return null;
+  const chus = [];
+  const hinh = [];
+  for (const t of kq.tin || []) {
+    if (t.loai === "chu") chus.push(t.text);
+    else if (t.duongDan) { const u = urlTep(t.duongDan); if (u) hinh.push({ u: u, c: (t.caption || "").replace("Tham chiếu: ", "") }); }
+  }
+  const sau = (dau) => { const i = chus.findIndex((t) => t.indexOf(dau) === 0); return i >= 0 && chus[i + 1] ? chus[i + 1] : ""; };
+  kho[so] = { anh: sau("PROMPT ẢNH"), video: sau("PROMPT VIDEO"), hinh: hinh, ghiChu: chus[0] || "" };
+  return kho[so];
+}
+
+function buocCua(d) {
+  if (!d.coAnh) return "anh";
+  if (d.ttAnh !== "dat") return "duyetAnh";
+  if (!d.coVideo) return "video";
+  if (d.ttVideo !== "dat") return "duyetVideo";
+  return "xong";
+}
+
+async function chep(chu, ten) {
+  try { await navigator.clipboard.writeText(chu); bao("Đã chép " + ten + ". Sang ChatGPT hoặc Gemini bấm Ctrl+V."); return true; }
+  catch (e) { bao("Máy không cho chép tự động. Anh bôi đen đoạn prompt rồi Ctrl+C."); return false; }
+}
+
+// ---- Che do dan nhanh ----
+async function moNhanh(so) {
+  if (!DL.phim) return;
+  const ds = DL.phim.clips;
+  if (so == null) { const t = ds.find((c) => buocCua(c) !== "xong"); so = t ? Number(t.ma_clip) : Number(ds[0].ma_clip); }
+  dangLam = Number(so);
+  if (!$("#nhanh").open) $("#nhanh").showModal();
+  $("#thanNhanh").innerHTML = "<p>Đang soạn prompt clip " + dangLam + "...</p>";
+  await layPrompt(dangLam);
+  veNhanh(true);
+}
+
+function veNhanh(tuChep) {
+  const d = timClip(dangLam);
+  if (!d) return;
+  const p = kho[dangLam] || { hinh: [] };
+  const b = buocCua(d);
+  const i = DL.phim.clips.findIndex((c) => Number(c.ma_clip) === dangLam);
+  $("#viTri").textContent = "Clip " + d.ma_clip + " (" + (i + 1) + "/" + DL.phim.clips.length + ")";
+  let h = "<h2 style=margin:0>Clip " + d.ma_clip + " · Phần " + d.phan + (d.dia_diem ? " · " + thoat(d.dia_diem) : "") + "</h2>";
+  if (d.mo_ta_canh) h += "<div style=color:var(--mo)>" + thoat(d.mo_ta_canh) + "</div>";
+
+  if (b === "anh") {
+    h += "<div class=buoc><b>Bước 1 — tạo ảnh K" + d.ma_clip + " trên ChatGPT.</b> Prompt đã chép sẵn, anh chỉ cần Ctrl+V.</div>"
+      + khungTha("anh", "Làm xong thì kéo ảnh thả vào đây, hoặc bấm Ctrl+V để dán ảnh");
+    if (p.hinh.length) h += "<div><b>Đính kèm " + p.hinh.length + " ảnh này vào ChatGPT:</b><div class=tc>"
+      + p.hinh.map((x) => "<figure><a href=\"" + x.u + "\" download><img src=\"" + nho(x.u) + "\"></a><figcaption>" + thoat(x.c) + "</figcaption></figure>").join("") + "</div></div>";
+    h += "<div><pre>" + thoat(p.anh || "(clip này không có mô tả cảnh nên không có prompt ảnh)") + "</pre>"
+      + "<button class=chinh data-chep=anh>Chép lại prompt ảnh</button></div>";
+  } else if (b === "duyetAnh") {
+    h += "<div class=buoc><b>Bước 2 — xem ảnh K" + d.ma_clip + ".</b> So với khung chuẩn rồi bấm Duyệt hoặc Làm lại.</div>"
+      + "<img src=\"" + urlTrong("anh/K" + d.ma_clip + ".png") + "&t=" + Date.now() + "\" style=max-width:280px;border-radius:8px>"
+      + "<div class=hang><button class=chinh data-viec=d data-so=" + dangLam + " data-loai=anh>Duyệt ảnh</button>"
+      + "<button data-viec=l data-so=" + dangLam + " data-loai=anh>Làm lại ảnh</button></div>"
+      + khungTha("anh", "Làm lại xong thì thả ảnh mới vào đây");
+  } else if (b === "video") {
+    h += "<div class=buoc><b>Bước 3 — tạo video trên Gemini.</b> Tải ảnh K" + d.ma_clip + " lên Gemini, prompt đã chép sẵn.</div>"
+      + khungTha("video", "Làm xong thì kéo video Gemini thả vào đây")
+      + "<div class=hang><img src=\"" + nho(urlTrong("anh/K" + d.ma_clip + ".png")) + "&t=" + Date.now() + "\" style=max-width:120px;border-radius:8px>"
+      + "<a href=\"" + urlTrong("anh/K" + d.ma_clip + ".png") + "\" download>Tải ảnh K" + d.ma_clip + " về máy</a></div>"
+      + "<div><pre>" + thoat(p.video) + "</pre><button class=chinh data-chep=video>Chép lại prompt video</button></div>";
+  } else if (b === "duyetVideo") {
+    h += "<div class=buoc><b>Bước 4 — xem video clip " + d.ma_clip + ".</b></div>"
+      + "<video controls src=\"" + urlTrong("video/clip" + d.ma_clip + ".mp4") + "\" style=max-width:280px></video>"
+      + "<div class=hang><button class=chinh data-viec=d data-so=" + dangLam + " data-loai=video>Duyệt video</button>"
+      + "<button data-viec=l data-so=" + dangLam + " data-loai=video>Làm lại video</button></div>"
+      + khungTha("video", "Làm lại xong thì thả video mới vào đây");
+  } else {
+    h += "<div class=buoc><b>Clip này xong rồi.</b> Bấm \"Clip tiếp theo\" để làm clip sau.</div>"
+      + "<img src=\"" + urlTrong("anh/K" + d.ma_clip + ".png") + "&t=" + Date.now() + "\" style=max-width:180px;border-radius:8px>";
+  }
+  $("#thanNhanh").innerHTML = h;
+  if (tuChep) { if (b === "anh" && p.anh) chep(p.anh, "prompt ảnh"); else if (b === "video" && p.video) chep(p.video, "prompt video"); }
+}
+
+function khungTha(loai, chu) {
+  return "<div class=tha data-tha=" + loai + ">" + chu + "<br><button data-viec=tai data-so=" + dangLam + " data-loai=" + loai + " style=margin-top:8px>Chọn file từ máy</button></div>";
+}
+
+function clipKe(buoc) {
+  const ds = DL.phim.clips;
+  let i = ds.findIndex((c) => Number(c.ma_clip) === dangLam);
+  i = Math.min(Math.max(i + buoc, 0), ds.length - 1);
+  moNhanh(Number(ds[i].ma_clip));
+}
+
+// ---- Tai file len ----
+async function taiLen(so, loai, f) {
+  if (!f) return;
+  bao("Đang tải " + (f.name || "file") + " lên...");
+  const kq = await api("/api/nhan?ma=" + encodeURIComponent(DL.phim.ma) + "&loai=" + loai + "&so=" + so, { method: "POST", body: f });
+  if (!kq.ok) return;
+  const chu = (kq.tin || []).filter((t) => t.text).map((t) => t.text).join("\n\n");
+  bao(chu.split("\n").slice(0, 3).join("\n"));
+  await tai(DL.phim.ma);
+  if ($("#nhanh").open && Number(so) === dangLam) veNhanh();
+  else {
+    const hinh = (kq.tin || []).filter((t) => t.duongDan).map((t) => ({ u: urlTep(t.duongDan), c: t.caption })).filter((t) => t.u);
+    moHop("<h2 style=margin:0>Clip " + so + "</h2>"
+      + hinh.map((t) => "<div><b>" + thoat(t.c) + "</b><br><img src=\"" + t.u + "\" style=max-width:100%></div>").join("")
+      + "<pre>" + thoat(chu) + "</pre>");
+  }
+}
+
+function chonTep(so, loai) {
+  const inp = document.createElement("input");
+  inp.type = "file";
+  inp.accept = loai === "anh" ? "image/*" : "video/*";
+  inp.onchange = () => taiLen(so, loai, inp.files[0]);
+  inp.click();
+}
+
+async function duyet(so, loai, viec) {
+  const kq = await api("/api/duyet?viec=" + viec + "&ma=" + encodeURIComponent(DL.phim.ma) + "&loai=" + loai + "&so=" + so, { method: "POST" });
+  if (!kq.ok) return;
+  bao((kq.tin || []).map((t) => t.text).join("\n"));
+  delete kho[so];
+  await tai(DL.phim.ma);
+  if ($("#nhanh").open && Number(so) === dangLam) {
+    const d = timClip(dangLam);
+    if (viec === "d" && buocCua(d) === "xong") clipKe(1); else moNhanh(dangLam);
+  }
+}
+
+// ---- Bat su kien ----
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.chep) { const p = kho[dangLam]; if (p) chep(p[b.dataset.chep], "prompt " + (b.dataset.chep === "anh" ? "ảnh" : "video")); return; }
+  if (b.dataset.chepO !== undefined) {
+    const t = document.getElementById("k" + b.dataset.chepO).textContent;
+    chep(t, "prompt").then(() => { b.textContent = "Đã chép"; setTimeout(() => { b.textContent = "Sao chép"; }, 2000); });
+    return;
+  }
+  const viec = b.dataset.viec;
+  if (!viec) return;
+  const so = Number(b.dataset.so);
+  const loai = b.dataset.loai;
+  if (viec === "nhanh") moNhanh(so);
+  else if (viec === "prompt") moPrompt(so);
+  else if (viec === "tai") chonTep(so, loai);
+  else if (viec === "xem") moHop("<h2 style=margin:0>Clip " + so + "</h2><video controls autoplay src=\"" + urlTrong("video/clip" + hai(so) + ".mp4") + "\" style=max-width:100%></video>");
+  else if (viec === "d" || viec === "l") duyet(so, loai, viec);
+});
+
+async function moPrompt(so) {
+  const p = await layPrompt(so);
+  if (!p) return;
+  const khoi = [["PROMPT ẢNH (dán vào ChatGPT)", p.anh], ["PROMPT VIDEO (dán vào Gemini)", p.video]].filter((x) => x[1]);
+  moHop("<h2 style=margin:0>Clip " + so + "</h2>"
+    + (p.hinh.length ? "<div><b>Ảnh cần đính kèm:</b><div class=tc>" + p.hinh.map((x) => "<figure><a href=\"" + x.u + "\" download><img src=\"" + nho(x.u) + "\"></a><figcaption>" + thoat(x.c) + "</figcaption></figure>").join("") + "</div></div>" : "")
+    + khoi.map((x, i) => "<div><b>" + x[0] + "</b><pre id=k" + i + ">" + thoat(x[1]) + "</pre><button data-chep-o=" + i + ">Sao chép</button></div>").join(""));
+}
+
+// Dan anh bang Ctrl+V khi dang mo che do dan nhanh
+document.addEventListener("paste", (e) => {
+  if (!$("#nhanh").open || dangLam == null) return;
+  const it = [...(e.clipboardData ? e.clipboardData.items : [])].find((x) => x.type.indexOf("image/") === 0);
+  if (!it) return;
+  e.preventDefault();
+  taiLen(dangLam, "anh", it.getAsFile());
+});
+
+// Keo tha file vao khung
+document.addEventListener("dragover", (e) => { const k = e.target.closest(".tha"); if (k) { e.preventDefault(); k.classList.add("dang"); } });
+document.addEventListener("dragleave", (e) => { const k = e.target.closest(".tha"); if (k) k.classList.remove("dang"); });
+document.addEventListener("drop", (e) => {
+  const k = e.target.closest(".tha");
+  if (!k) return;
+  e.preventDefault();
+  k.classList.remove("dang");
+  const f = e.dataTransfer.files[0];
+  if (f) taiLen(dangLam, k.dataset.tha, f);
+});
+
+$("#nutNhanh").onclick = () => moNhanh(null);
+$("#truocNhanh").onclick = () => clipKe(-1);
+$("#sauNhanh").onclick = () => clipKe(1);
+$("#dongNhanh").onclick = () => $("#nhanh").close();
+$("#dongHop").onclick = () => $("#hop").close();
+$("#nutGhep").onclick = async () => {
+  const phan = $("#chonPhan").value;
+  $("#nutGhep").disabled = true;
+  $("#ketQuaGhep").textContent = "Đang ghép phần " + phan + ", chờ khoảng 1 phút...";
+  const kq = await api("/api/ghep?ma=" + encodeURIComponent(DL.phim.ma) + "&phan=" + phan, { method: "POST" });
+  $("#nutGhep").disabled = false;
+  if (!kq.ok) { $("#ketQuaGhep").textContent = kq.message || "Ghép lỗi."; return; }
+  $("#ketQuaGhep").textContent = kq.tenFile + " · " + kq.sizeMB + " MB · " + kq.thoiLuong + " giây"
+    + (kq.chuaDuyet && kq.chuaDuyet.length ? " · chưa duyệt clip: " + kq.chuaDuyet.join(", ") : "");
+  const u = urlTep(kq.file);
+  $("#khungVideo").innerHTML = u ? "<video controls src=\"" + u + "\"></video><div><a href=\"" + u + "\" download>Tải file về máy</a></div>" : "";
+};
+$("#chonPhim").onchange = async (e) => {
+  for (const k in kho) delete kho[k];
+  await api("/api/phim?ma=" + encodeURIComponent(e.target.value), { method: "POST" });
+  tai(e.target.value);
+};
+$("#lamMoi").onclick = () => { for (const k in kho) delete kho[k]; tai(DL.phim && DL.phim.ma); };
+tai();
+</script>
+</body>
+</html>

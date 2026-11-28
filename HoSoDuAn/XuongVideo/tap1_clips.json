@@ -1,0 +1,37 @@
+{
+  "tap": "Chuyen Tet Que Nha - Tap 1",
+  "thuMucVideo": "Video_Tap1",
+  "thuMucAnh": "Anh_chuan",
+  "clips": {
+    "26": {
+      "phan": 5,
+      "anh": "K26.png",
+      "prompt": "Use the uploaded image as the FIRST FRAME. Keep both characters exactly as in this frame for the whole video: same faces, hair and clothing (Nam's red patterned sweater and brown scarf, Ba Tu's brown ao ba ba, black-and-white checkered scarf and brown sandals); same colors, only the night light changes. No other people. Stylized 3D animation, vertical 9:16, dark blue night, warm lantern glow. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).\nNam sleeps, mumbling softly in his sleep: \"Bố mẹ ơi…\"\nBa Tu strokes his hair, looks toward the gate and whispers: \"Ngủ đi cháu, bà canh cho.\"\nNatural lip-sync in Vietnamese, northern accent. Nam: young boy's sleepy voice. Ba Tu: gentle elderly woman's whisper. Ambient: crickets, wind, a distant dog. No music, no subtitles, no text."
+    },
+    "27": {
+      "phan": 5,
+      "anh": "K27.png",
+      "prompt": "Use the uploaded image as the FIRST FRAME. Keep Ba Tu and Nam exactly as in this frame: same faces, hair and clothing (Ba Tu's brown ao ba ba, black-and-white checkered scarf, brown sandals; Nam's red patterned sweater, brown scarf, cream blanket with red flowers). The gate, wall, lantern, peach tree and flower pots never change. Stylized 3D animation, vertical 9:16, night, golden motorbike headlight. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).\nThe motorbike rides slowly along the village road and stops just outside the open gate; the headlight shines into the yard. The engine stops. Father and Mother take off their helmets and smile toward the porch. The motorbike stays outside the gate.\nBa Tu gently shakes Nam's shoulder, her voice trembling with joy: \"Nam ơi… ai về kìa.\"\nNam rubs his eyes, sees them, and his face lights up: \"Bố! Mẹ!\"\nNatural lip-sync in Vietnamese, northern accent. Nam: young boy's voice, sleepy then excited. Ba Tu: gentle elderly woman's voice. Ambient: motorbike engine approaching then switching off, crickets. No music, no subtitles, no text."
+    },
+    "28": {
+      "phan": 5,
+      "anh": "K28.png",
+      "prompt": "Use the uploaded image as the FIRST FRAME. Keep all four characters exactly as in this frame for the whole video: same faces, hair and clothing (Mother: beige-brown puffer jacket, cream turtleneck, dark red scarf; Father: moss-green windbreaker, grey sweater; Nam: red patterned sweater, brown scarf; Ba Tu: brown ao ba ba, black-and-white checkered scarf, brown sandals). No outfit changes, no other people. Stylized 3D animation, vertical 9:16, warm lantern light. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).\nMother hugs Nam tightly, voice breaking with joy: \"Bố mẹ về rồi đây con!\"\nNam pulls back and proudly holds up the lopsided banh chung: \"Bánh con tự gói đấy!\"\nFather laughs and ruffles his hair: \"Con trai bố giỏi quá!\"\nNatural lip-sync in Vietnamese, northern accent. Nam: young boy's voice. Mother: warm young woman's voice. Father: calm, warm man's voice. No music, no subtitles, no text."
+    },
+    "29": {
+      "phan": 5,
+      "anh": "K29.png",
+      "prompt": "Use the uploaded image as the FIRST FRAME. Keep all four characters exactly as in this frame for the whole video: same faces, hair and clothing. No outfit changes, no other people. Stylized 3D animation, vertical 9:16, colorful fireworks lighting the night sky. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).\nFireworks burst. Nam turns to Ba Tu, folds his arms and bows politely: \"Cháu chúc bà sống lâu trăm tuổi!\"\nBa Tu laughs and pulls him close: \"Thế thì năm nào nhà mình cũng có Tết.\"\nMother and Father smile and hug them both.\nNatural lip-sync in Vietnamese, northern accent. Nam: young boy's voice. Ba Tu: gentle elderly woman's voice. Ambient: fireworks popping, distant cheers. No music, no subtitles, no text."
+    },
+    "30": {
+      "phan": 5,
+      "anh": "K30.png",
+      "prompt": "Use the uploaded image as the FIRST FRAME. Keep all four characters exactly as in this frame for the whole video: same faces, hair and clothing. No outfit changes, no other people. Stylized 3D animation, vertical 9:16, warm indoor light. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic). The altar behind stays unchanged.\nMother looks at the red string, eyes glistening: \"Ngày xưa bà cũng buộc lạt đỏ cho bánh của mẹ…\"\nNam beams: \"Sau này con lớn, con cũng buộc lạt đỏ cho bánh của con con!\"\nEveryone laughs warmly; Ba Tu nods, deeply moved.\nNatural lip-sync in Vietnamese, northern accent. Nam: young boy's voice. Mother: warm young woman's voice. No music, no subtitles, no text."
+    },
+    "31": {
+      "phan": 5,
+      "anh": "K31.png",
+      "prompt": "Use the uploaded image as the FIRST FRAME. Keep both characters exactly as in this frame for the whole video: same faces, hair and clothing; same colors, only the oil-lamp light changes. The letter's writing is never readable. No other people. Stylized 3D animation, vertical 9:16, dim warm oil-lamp light, deep shadows. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic). The altar behind stays unchanged.\nBa Tu reads the old letter, smiles, lays it down, lifts the faded red strings from the tin box and whispers to herself: \"Mẹ ơi, năm nay con buộc được cho cả ba đứa rồi.\"\nFrom the doorway Nam asks softly: \"Bà ơi… cái hộp gì thế?\"\nBa Tu turns, smiles mysteriously, and closes the lid: \"Chuyện dài lắm. Mai bà kể.\" The lamp flickers; slow fade to black.\nNatural lip-sync in Vietnamese, northern accent. Nam: young boy's voice, curious. Ba Tu: gentle elderly woman's voice, soft. Ambient: wind, a clock ticking. No music, no subtitles, no text."
+    }
+  }
+}

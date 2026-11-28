@@ -1,0 +1,9 @@
+- [Anh Trương](user-anh-truong.md) — Vietnamese, CLI beginner, never ask for tokens in chat
+- [No extra cost](feedback-no-extra-cost.md) — free local options only, flag anything paid
+- [n8n Xưởng Video](project-n8n-xuong-video.md) — portable Node 22 setup, slow first start, cleanup pending
+- [Token: anh tự dán](feedback-token-self-entry.md) — never enter the bot token, never import:credentials on real n8n
+- [Tự cải thiện](feedback-tu-cai-thien.md) — log lessons after each review, update bot, draft skill snippets
+- [Video research role](feedback-video-research-role.md) — Code tab owns video research/analysis (skill watch); claude.ai project just gets reports
+- [Nhật Ký AI](project-nhat-ky-ai.md) — VX-5 TikTok channel, character Mi (muse.ai), deadline 30/11/2026, separate "em Huy" gold project
+- [Google Flow](project-google-flow.md) — created 28/11/2026, personal channel only
+- [Nhật ký 2 luồng](project-nhat-ky-2-luong.md) — Pictures\NhatKy, personal-AI + work logs, daily push to private GitHub

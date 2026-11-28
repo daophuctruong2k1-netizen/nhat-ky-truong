@@ -1,0 +1,71 @@
+# HỒ SƠ DỰ ÁN RÚT GỌN – CHUYỆN TẾT QUÊ NHÀ
+Cập nhật: 06/11/2026. Bản rút gọn của hồ sơ gốc 11 mục, kèm các quyết định đã có đến nay.
+
+## 1. DỰ ÁN
+- Series hoạt hình 3D về Tết ở làng quê Bắc Bộ: tình thân, phong tục, ký ức tuổi thơ.
+- Khán giả: gia đình Việt Nam, trẻ em, người yêu Tết truyền thống.
+- Phong cách: 3D có chiều sâu, ánh sáng điện ảnh. Nhân vật dễ thương nhưng không trẻ con. Màu đỏ, vàng, nâu gỗ, xanh lá.
+- Bắt buộc: nhân vật nói chuyện thật, khẩu hình khớp lời thoại tiếng Việt, ánh mắt đúng người đang nói, biểu cảm, cử chỉ, phản ứng của người nghe. Không chấp nhận ảnh tĩnh chỉ phóng to, thu nhỏ.
+
+## 2. NHÂN VẬT (giữ nguyên tuyệt đối theo ảnh tham chiếu)
+- BÀ TƯ: khoảng 70 tuổi, cao khoảng 1m55, gầy, lưng thẳng. Tóc muối tiêu búi thấp sau gáy. Áo bà ba nâu đậm, hàng cúc giữa ngực. Khăn rằn caro đen trắng có tua, thả trước ngực. Quần đen ống rộng. Dép quai nâu. Hiền hậu, dí dỏm, nói chậm, giọng ấm.
+- BÉ NAM: 8 tuổi, cao khoảng 1m25, đỉnh đầu ngang vai bà. Tóc nâu rất đậm gần như đen, bồng, mái lòa xòa trước trán. Áo len đỏ đô có dải hoa văn màu kem ngang ngực. Khăn len nâu có tua. Quần xám than ống rộng. Giày thể thao trắng. Hồn nhiên, tò mò, nghịch, hay hỏi.
+- Ảnh chuẩn: hồ sơ Bà Tư và hồ sơ Bé Nam (toàn thân, 4 góc mặt, 6 biểu cảm). Ảnh hai bà cháu ở sân chỉ dùng làm tham chiếu bối cảnh vì trang phục bị lệch.
+- Không đổi tuổi, màu áo, tóc, đặc điểm nhận dạng. Không tạo nhân vật khác có ngoại hình gần giống. Mọi prompt phải kèm ảnh chuẩn và dán nguyên văn đoạn mô tả cố định ở mục 6.
+
+## 3. BỐI CẢNH
+Nhà mái ngói làng Bắc Bộ, sân gạch đỏ, cây đào trước sân, hàng rào, vườn quê, bếp củi, nồi bánh chưng lớn, lá dong, gạo nếp, đỗ xanh, thịt lợn. Ánh sáng vàng ấm. Thời điểm: chiều cuối năm, đêm canh bánh, rạng sáng.
+
+## 4. TẬP 1: NỒI BÁNH CHƯNG CỦA BÀ (2 phút 30 giây, 7 cảnh) – kịch bản đã viết, chờ chốt
+Mạch chuyện: Nam muốn tự gói một chiếc bánh của riêng mình. Bánh méo, Nam sợ luộc lên sẽ bung, bà buộc cho nó một sợi lạt đỏ. Đêm canh nồi, bà kể Tết xưa: mẹ bà từng buộc lạt đỏ cho chiếc bánh méo đầu tiên của bà. Sáng ra bánh của Nam không bung. Hai bà cháu ăn chính chiếc bánh ấy, Nam hứa sau này cũng buộc lạt đỏ cho bánh của con mình.
+1. Tết đang về (0:00–0:20, chiều 28 Tết)
+2. Chuẩn bị nguyên liệu (0:20–0:45)
+3. Học gói bánh chưng (0:45–1:10)
+4. Đêm canh nồi bánh (1:10–1:35)
+5. Ký ức Tết xưa (1:35–1:58, hồi tưởng chỉ quay bàn tay và bóng người, không lộ mặt)
+6. Bánh chưng chín (1:58–2:15, rạng sáng 29 Tết)
+7. Hương vị Tết quê nhà (2:15–2:30)
+- Tổng 31 câu thoại cần khớp môi (Nam 17, Bà Tư 14) và 4 câu lời kể không cần khớp môi.
+- Mỗi câu thoại là một shot riêng của người nói, dài 2–5 giây.
+- Lời thoại giọng Bắc, tự nhiên như bà và cháu nói chuyện thật, không văn chương.
+
+## 5. CÔNG CỤ VÀ CHI PHÍ
+- Đang có: ChatGPT (đạo diễn tổng thể), Claude Pro (kịch bản, storyboard, prompt, kiểm tra nhất quán), Gemini (ảnh, video nếu tài khoản hỗ trợ), CapCut Pro trên Windows (dựng phim, âm thanh, phụ đề, tạo AI).
+- Ngân sách thêm: 0 đồng/tháng. Không đề xuất mua hay đăng ký thêm công cụ.
+- CapCut: khoảng 800 credit, phải kiểm tra lại trước mỗi lần dùng. Tạo video AI (Seedance 2.5) 10 giây ≈ 370 credit. Cảnh đối thoại AI: một câu thoại dài khoảng 4 giây ước tính 30 credit (giá gốc 34), kiểm ngày 06/11/2026. Cả tập 31 câu, mỗi câu tạo một lần ≈ 930 credit, vượt số đang có.
+- CapCut có giọng tiếng Việt: "giọng bé", "Cô Gái Dịu Dàng", "Thanh niên Tự Tin", "HoaiMy", "Nàng Tươi Tắn", "Chàng Trai Ấm Áp". Chưa thấy giọng bà cụ. Có nút "Hoặc thêm âm thanh" để tải giọng thu âm thật, và thẻ "Phản ứng" để tạo cảnh nhân vật nghe và phản ứng.
+- Quy tắc: báo chi phí ước tính trước mỗi lần tạo; thử ngắn, ít credit trước; không tự đề xuất nhiều phiên bản thử; không dùng phương án tốn hàng trăm credit khi chưa kiểm chứng chất lượng.
+- Chưa kiểm chứng: chất lượng giọng tiếng Việt và khẩu hình khi tạo thật, có giữ được ngoại hình nhân vật không.
+
+## 6. ĐOẠN MÔ TẢ CỐ ĐỊNH (dán nguyên văn vào mọi prompt, không viết lại)
+BA TU — keep exactly as in the reference image, do not change her face, age, hair or clothing.
+Vietnamese grandmother, about 70 years old, slim, about 155 cm tall, straight back.
+Warm, kind face with many soft wrinkles and faint age spots on the cheeks; eyes narrow into crescents when she smiles.
+Salt-and-pepper grey hair combed back into a low round bun at the nape, a few loose strands at the temples.
+Plain dark-brown long-sleeved ao ba ba blouse with a row of small buttons down the front, hip length.
+Black-and-white checkered khan ran scarf with fringed ends, draped over the neck, both ends hanging straight down the front to hip level.
+Loose black wide-leg trousers to the ankle. Brown strap sandals.
+
+NAM — keep exactly as in the reference image, do not change his face, age, hair or clothing.
+Vietnamese boy, 8 years old, small and lively, about 125 cm tall; the top of his head reaches Ba Tu's shoulder.
+Round face, big bright dark-brown eyes, thick dark eyebrows, rosy cheeks.
+Thick, fluffy, slightly wavy very dark brown hair, almost black, with a messy fringe over the forehead.
+Deep red knitted sweater with a cream geometric Fair Isle pattern band across the chest, ribbed cuffs and hem.
+Brown knitted scarf with fringed ends, wrapped once around the neck, both ends hanging in front.
+Loose charcoal-grey trousers to the ankle. White lace-up sneakers.
+
+STYLE — high-quality stylized 3D animation, semi-realistic proportions, cinematic lighting, warm Tet colors (red, gold, wood brown, leaf green). Only the characters described above appear; do not add any other person.
+
+## 7. CÁCH LÀM VIỆC
+- Làm từng bước. Chỉ sang bước tiếp theo khi anh Trương xác nhận.
+- Hướng dẫn cụ thể cho người mới: mở công cụ nào, bấm nút nào, nhập gì vào ô nào. Khi cần thì xin ảnh chụp màn hình để kiểm tra trước.
+- Chọn một phương án tốt nhất kèm lý do ngắn, không đưa quá nhiều lựa chọn.
+- Không tự ý thay đổi điều đã thống nhất. Cảm xúc câu chuyện và sự nhất quán của nhân vật là ưu tiên số một.
+- Nói rõ công cụ nào làm được phần nào. Hoạt ảnh làm bằng code chỉ là đồ họa, không phải footage hoạt hình 3D.
+
+## 8. TIẾN ĐỘ
+- Bước 1 – Phân tích nhân vật: xong.
+- Bước 2 – Kịch bản tập 1: đã viết, chờ chốt.
+- Đã chốt: lấy hai hồ sơ ảnh làm chuẩn; giữ khăn rằn, áo bà ba (trang phục Nam Bộ) trong bối cảnh Bắc Bộ.
+- Bộ 24 ảnh chuẩn đã cắt sạch chữ, nằm ở C:\Users\Admin\Pictures\Anh_chuan trên máy anh Trương.
+- Tiếp theo: Bước 3 storyboard cảnh mở đầu → Bước 4 đoạn thoại thử 10–15 giây trên CapCut → Bước 5 prompt cho từng nhân vật → Bước 6 phương án tiết kiệm credit nhất.

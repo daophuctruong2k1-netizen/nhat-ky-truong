@@ -1,0 +1,34 @@
+LỆNH MUSE.AI — VIDEO "SKILL VÀ MCP LÀ GÌ" (nối tiếp sau video "Bắt đầu học AI")
+Nhân vật: Mi — trang phục chuẩn series "hành trình" (váy quấn eo cam đất)
+
+=== LƯU Ý CHUNG (áp dụng mọi clip) ===
+Coi toàn bộ 8 clip là CÙNG MỘT LẦN QUAY LIÊN TỤC bị cắt thành nhiều đoạn, không phải tạo riêng rồi ghép. Đính kèm lại đúng ảnh tham chiếu Mi (khuôn mặt, da mặt sạch không nốt ruồi) cho TỪNG clip. Trang phục: váy quấn eo (wrap dress) màu cam đất, cổ chữ V, ôm nhẹ eo — giữ đúng từ Clip 1 đến Clip 8, đính kèm lại ảnh trang phục mỗi clip. Bối cảnh: không gian làm việc cá nhân ấm cúng — bàn gỗ, kệ sách, cửa sổ lấy ánh sáng tự nhiên — giữ nguyên xuyên suốt. Ánh sáng: lấy độ sáng Clip 1 làm chuẩn, tông sáng tươi trẻ trung, các clip sau chỉnh khớp Clip 1, không để tối/ngược sáng dù di chuyển gần cửa sổ.
+GIỌNG: nữ MIỀN BẮC CHUẨN, không lẫn giọng vùng miền khác, không đổi dù một đoạn ngắn, giữ nguyên 1 giọng xuyên suốt 8 clip.
+BIỂU CẢM: tươi tắn, thân thiện, tự nhiên, có sức sống, mắt sáng — KHÔNG đờ đẫn/căng cứng/vô cảm, nhưng cũng KHÔNG cười toe toét/cười to/cười liên tục nhiều khung hình. Sinh động chủ yếu qua CỬ CHỈ TAY (mở lòng bàn tay, chỉ nhẹ, đếm số khi liệt kê) + ánh mắt luôn nhìn thẳng camera, gật đầu nhấn từ khóa.
+Giữ nhịp nói ĐỀU, ỔN ĐỊNH, không cố nói chậm để chờ hết giờ, không nói nhanh gấp gáp. Nói trọn vẹn hết câu trước khi clip kết thúc, không cắt cảnh khi đang nói dở.
+Camera: gimbal cầm tay, chuyển động mượt theo nhân vật, không giật.
+CHỐNG LẶP TRONG CLIP: không lặp từ/cụm từ trong cùng 1 clip. CHỐNG LẶP KHI NỐI CẢNH: mỗi clip mở đầu bằng nội dung mới.
+
+=== CLIP 1 (Hook, 11s) ===
+"Chào mọi người! Nghe nhiều người nhắc Skill với MCP mà không biết là gì? Hôm nay mình giải thích cho dễ hiểu!"
+
+=== CLIP 2 (Vấn đề, 13s) ===
+"ChatGPT hay Claude bình thường chỉ trả lời theo câu mình hỏi. Nhưng muốn AI làm đúng một việc, lặp lại đúng quy trình, thì cần thêm hai thứ này."
+
+=== CLIP 3 (Skill là gì, 14s, cử chỉ: 1 ngón tay) ===
+"Skill giống như một bộ hướng dẫn việc cài sẵn cho AI — dạy nó quy trình làm đúng một việc cụ thể, để lần sau mình không cần giải thích lại từ đầu."
+
+=== CLIP 4 (Ví dụ Skill, 14s) ===
+"Ví dụ mình có thể tạo Skill để AI tự làm slide đúng mẫu công ty, viết email đúng văn phong riêng, hay xử lý file Excel theo đúng chuẩn mình muốn."
+
+=== CLIP 5 (MCP là gì, 13s, cử chỉ: 2 ngón tay) ===
+"Còn MCP là cầu nối để AI gọi được các công cụ bên ngoài, như Gmail, Google Drive hay các trang web, thay vì chỉ ngồi trả lời chữ suông."
+
+=== CLIP 6 (Ví dụ MCP, 13s) ===
+"Nhờ có MCP, AI có thể tự đọc được Google Sheet, tự gửi được email, tự tra được lịch — vì nó được kết nối thẳng tới đúng phần mềm đó."
+
+=== CLIP 7 (Phân biệt, 14s) ===
+"Nói ngắn gọn: Skill dạy AI biết làm việc gì, còn MCP cho AI công cụ để làm việc đó. Có đủ cả hai thì AI mới thật sự làm việc thay mình được."
+
+=== CLIP 8 (Kết, 10s) ===
+"Nắm được Skill và MCP là coi như mình đã bước vào AI nâng cao rồi đó. Theo dõi mình để học tiếp nhé."

@@ -1,0 +1,291 @@
+# MASTER PROMPT – VIDEO HUẤN LUYỆN AI AGENT | NHÂN VẬT MI (BẢN GỘP ĐẦY ĐỦ)
+
+## 1. YÊU CẦU TỔNG THỂ
+
+Tạo video TikTok dọc tỷ lệ 9:16, chất lượng hình ảnh cao nhất mà Muse hỗ trợ, phong cách điện ảnh hiện đại, chân thực, sang trọng và chuyên nghiệp.
+
+Toàn bộ video là MỘT HÀNH TRÌNH LIÊN TỤC của Mi tại cùng một trường đua siêu xe: lái xe drift → xuống xe → đi bộ qua các khu vực của trường đua (pit lane, gara, khu quan sát kỹ thuật) vừa đi vừa giải thích nội dung AI Agent → quay lại vị trí xe để kết thúc. Không đứng cố định một chỗ, không có clip nào tách rời thành "studio" riêng biệt.
+
+**Yêu cầu quan trọng:**
+- Giữ nguyên 100% danh tính nhân vật Mi theo ảnh tham chiếu.
+- Không thay đổi khuôn mặt, mắt, mũi, miệng, kiểu tóc, màu tóc, màu da và lúm đồng tiền.
+- Không tự ý tạo ra nhân vật nữ khác.
+- Giữ nhất quán giọng nói, ngoại hình và phong cách biểu cảm trong cả 9 clip.
+- Không tự ý thay đổi, thêm hoặc lược bỏ lời thoại.
+- Không lặp lại lời thoại, không nói nhầm, không tự thêm câu.
+- Khẩu hình phải khớp chính xác với lời thoại tiếng Việt.
+- Không chèn phụ đề, chữ chạy hoặc watermark nếu chưa được yêu cầu.
+
+## 2. KHÓA NHÂN VẬT MI
+
+Dùng ĐÚNG 2 ảnh chân dung mới nhất (1 ảnh cận mặt chính diện, 1 ảnh toàn thân ngồi trong văn phòng) làm ảnh tham chiếu nhận diện BẮT BUỘC, đính kèm lại cả 2 ảnh này cho mọi clip — đây là bản cập nhật thay cho mô tả khuôn mặt cũ, mọi clip phải khớp đúng khuôn mặt trong 2 ảnh này.
+
+Mi là phụ nữ Việt Nam khoảng 24-26 tuổi, theo đúng 2 ảnh tham chiếu:
+- Khuôn mặt trái xoan thon gọn, đường nét thanh tú, tự nhiên.
+- Da sáng mịn, tông da trắng hồng tự nhiên (không ngăm).
+- Mắt hai mí, to tròn, ánh mắt sáng, biểu cảm ấm áp, thân thiện.
+- Lông mày lá liễu tự nhiên, không quá đậm.
+- Tóc dài màu nâu hạt dẻ (nâu ánh hạt dẻ, không phải nâu đậm), uốn sóng nhẹ tự nhiên, rẽ ngôi giữa, dài qua ngực.
+- Môi hồng tự nhiên, nụ cười tươi, rạng rỡ, lộ răng đều khi cười.
+- KHÔNG có nốt ruồi trên mặt — da mặt sạch, không vẽ thêm bất kỳ nốt ruồi, tàn nhang nào.
+- Có lúm đồng tiền nhẹ khi cười (nếu ảnh tham chiếu thể hiện rõ).
+- Vẻ ngoài nữ tính, tự tin, hiện đại, gần gũi và cuốn hút.
+
+**Tuyệt đối không:**
+- Thay đổi khuôn mặt giữa các clip.
+- Làm mặt biến dạng khi nói hoặc quay góc nghiêng.
+- Thay đổi độ dài và màu tóc.
+- Làm da bóng nhựa hoặc giống búp bê.
+- Tự ý thay đổi độ tuổi nhân vật.
+- Tự thêm nốt ruồi, tàn nhang, sẹo hoặc bất kỳ chi tiết da nào khác ngoài danh sách trên.
+
+**Bắt buộc với mọi clip:** Đính kèm lại đúng CẢ 2 ảnh chân dung tham chiếu mới (mục trên) khi tạo từng clip (không chỉ clip đầu) — không để muse tự suy diễn lại gương mặt mới dựa trên clip trước. Nếu một clip ra mặt không khớp ảnh tham chiếu (sai dáng mặt, sai mắt/mũi/miệng, lệch tông da, sai màu tóc), phải tạo lại clip đó với ảnh tham chiếu đính kèm rõ ràng, không dùng bản lệch.
+
+## 3. KHÓA TRANG PHỤC
+
+Sử dụng mẫu váy đen đã chốt làm tham chiếu trang phục.
+
+Mi mặc:
+- Váy đen ôm sát cơ thể, chất liệu vải cao cấp.
+- Thiết kế tay dài.
+- Hai bên eo có chi tiết cut-out tinh tế, gợi cảm.
+- Dáng váy ngắn ôm vừa vặn.
+- Giày cao gót đen thanh lịch.
+- Trang sức bạc nhỏ, tinh tế.
+
+Phong cách tổng thể: sexy, sang trọng, hiện đại nhưng vẫn thanh lịch.
+
+Giữ nguyên mẫu váy trong các clip, không tự ý đổi sang áo vest, áo sơ mi hoặc trang phục khác.
+
+## 4. KHÓA GIỌNG NÓI (CỐ ĐỊNH — ĐỘC LẬP VỚI ẢNH THAM CHIẾU MẶT)
+
+Giọng là một lớp khóa RIÊNG, ngang hàng với khóa khuôn mặt — không suy ra giọng từ ảnh tham chiếu, mà phải giữ cố định theo đúng mô tả dưới đây ở toàn bộ 9 clip, kể cả khi đổi góc máy, đổi khu vực trường đua (xe ↔ pit lane ↔ gara ↔ khu kỹ thuật) hoặc đổi sắc thái biểu cảm:
+
+- Giọng nữ miền Bắc Việt Nam chuẩn — không lẫn giọng vùng miền khác, không bị lai giọng dù chỉ một từ hay một đoạn ngắn.
+- Âm sắc, cao độ (pitch) và tốc độ nói giữ NGUYÊN một mức xuyên suốt 9 clip — không được tự ý trầm/cao hơn, nhanh/chậm hơn giữa các clip, kể cả khi vừa đi vừa nói.
+- Âm sắc trẻ trung, rõ ràng, tự nhiên; phát âm chuẩn, không nuốt chữ.
+- Tốc độ nói vừa phải, có nhấn nhá; phong thái tự tin như một chuyên gia đang hướng dẫn.
+- Không đọc đều đều như máy móc, không tự thêm lời dẫn ngoài nội dung được cung cấp.
+- Giọng clip sau phải nghe như cùng một người vừa nói câu trước đó khi đang di chuyển liên tục — không reset giọng mới mỗi clip.
+
+Biểu cảm:
+- Ánh mắt linh hoạt, có giao tiếp với camera.
+- Nụ cười nhẹ, thân thiện.
+- Có cử chỉ tay tự nhiên khi giải thích.
+- Không cười quá rộng liên tục.
+- Không diễn xuất cường điệu.
+
+---
+
+# 5. KỊCH BẢN CHI TIẾT 9 CLIP (theo hành trình liên tục tại trường đua)
+
+## CLIP 1 – HOOK MỞ ĐẦU: MI DRIFT SIÊU XE MCLAREN 720S
+
+**Thời lượng: 10 giây. Không có lời thoại.**
+
+### Khóa mẫu xe
+Sử dụng duy nhất mẫu xe McLaren 720S màu cam ánh kim.
+- Đúng thiết kế McLaren 720S.
+- Thân xe màu cam ánh kim.
+- Hai cửa Dihedral mở dựng lên trên, kiểu cửa cánh chim đặc trưng.
+- Không biến đổi thành mẫu McLaren khác, không đổi kiểu dáng/màu sơn/đèn/mâm xe giữa các góc quay.
+
+### Diễn biến cảnh quay
+**0–2 giây:** McLaren 720S màu cam ánh kim lao nhanh vào đường đua chuyên nghiệp. Camera góc thấp phía trước, cảm giác tốc độ và sức mạnh.
+**2–5 giây:** Mi trực tiếp cầm lái, xe drift mạnh qua khúc cua, bánh sau trượt ngang, khói lốp bốc lên. Camera bám sát thân xe.
+**5–8 giây:** Xe tiếp tục drift qua khúc cua rộng, camera chuyển sang góc ngang và góc thấp phía sau. Cảm giác điện ảnh, mạnh mẽ.
+**8–10 giây:** Xe dừng tại khu vực pit lane an toàn, khói lốp còn bay nhẹ. Hai cửa cánh chim mở lên. Mi tháo dây an toàn, bước xuống từ ghế lái, đứng cạnh xe, chỉnh nhẹ váy và vuốt tóc, đóng cửa xe (hoặc để cửa ở trạng thái phù hợp), sau đó BẮT ĐẦU ĐI BỘ dọc pit lane, mắt hướng dần về camera. Camera chuyển từ toàn cảnh sang trung cảnh (medium shot) bám theo Mi — đủ gần để thấy rõ mặt, không để toàn cảnh làm mờ khuôn mặt.
+
+Cỡ cảnh: toàn cảnh (0–8s, lúc xe chạy) → trung cảnh (8–10s, lúc Mi bước xuống và đi bộ). Từ giây thứ 8 trở đi, khuôn mặt Mi phải rõ và khớp đúng ảnh tham chiếu — đây là đoạn hay bị lệch mặt nhất nên cần đính kèm ảnh tham chiếu rõ cho đúng đoạn này.
+
+Kết thúc Clip 1: Mi đang bước đi trên pit lane, mặt đã khớp ảnh tham chiếu, mắt bắt đầu hướng về camera (chưa nói).
+
+### Âm thanh
+Tiếng động cơ, tiếng lốp ma sát, nhạc nền cinematic mạnh mẽ. Không lời thoại, không phụ đề/chữ trên màn hình.
+
+**Yêu cầu:** Mi phải thực sự ngồi ghế lái và là người bước xuống xe. Không để nhân vật khác lái/xuống xe thay Mi.
+
+**Khóa nhân vật riêng cho Clip 1 (bắt buộc):** Khuôn mặt và ngoại hình Mi trong toàn bộ Clip 1 — kể cả lúc ngồi lái, lúc drift (nếu thấy mặt qua kính xe) và lúc bước xuống — phải đúng 100% với 2 ảnh tham chiếu ở Mục 2 (khuôn mặt, màu tóc, kiểu tóc, tông da, vóc dáng). Đính kèm cả 2 ảnh tham chiếu khi tạo clip này. Đây là clip hay bị lệch nhân vật nhất nên cần soi kỹ nhất khi duyệt — nếu mặt ở đoạn drift hoặc lúc bước xuống không khớp ảnh tham chiếu, phải tạo lại, không dùng bản lệch.
+
+---
+
+## CLIP 2 – HOOK GIỚI THIỆU
+
+**Bối cảnh:** Nối tiếp đúng chuyển động cuối Clip 1 — khung đầu Clip 2 PHẢI giống hệt khung cuối Clip 1 (cùng vị trí, cùng tư thế bước, cùng hướng mặt) để không bị giật/nhảy cảnh. Mi VẪN ĐANG ĐI trên cùng pit lane, camera tiếp tục tracking theo cô ở cỡ trung cảnh (medium shot) — không chuyển sang toàn cảnh khiến mặt bị nhỏ/mờ.
+
+**Bắt buộc:** Mi QUAY MẶT NHÌN THẲNG VÀO CAMERA xuyên suốt lúc nói (không nhìn đi hướng khác, không cúi mặt), khuôn mặt phải khớp đúng ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt cho clip này.
+
+**Lời thoại giữ nguyên:**
+"Muốn AI Agent làm đúng ý mình? Nó cũng cần được đào tạo y như một nhân viên mới vậy!"
+
+Biểu cảm: Tự tin, thu hút, nhấn mạnh ở cụm từ "đào tạo y như một nhân viên mới".
+
+Cuối clip: Mi kết thúc câu thoại, tiếp tục bước về phía khu vực gara siêu xe gần đó, camera chếch dần sang góc ngang — chuyển động mượt, không cắt đột ngột.
+
+---
+
+## CLIP 3 – GIẢI THÍCH VẤN ĐỀ
+
+**Bối cảnh:** Nối tiếp Clip 2 — Mi tiếp tục bước vào khu vực gara (không xuất hiện đột ngột ở vị trí khác), giảm tốc độ tự nhiên, có thể dùng cử chỉ tay minh họa khi nói.
+
+Cỡ cảnh: trung cảnh (medium shot) xuyên suốt, mặt rõ, khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Cứ hình dung AI Agent như một nhân viên mới của mình. Muốn nhân viên làm đúng ý, mình phải có quy trình và kiến thức đào tạo rõ ràng — Agent cũng y như vậy."
+
+Biểu cảm: Giải thích gần gũi, dễ hiểu.
+
+Cuối clip: Mi vừa giải thích vừa di chuyển ra khỏi gara, camera đi theo từ bên cạnh rồi chuyển dần sang phía sau.
+
+---
+
+## CLIP 4 – YẾU TỐ THỨ NHẤT: TRI THỨC
+
+**Bối cảnh:** Nối tiếp Clip 3 — Mi đi theo lối đi bộ an toàn đến khu vực quan sát đường đua, tiếp tục chuyển động rồi mới dừng lại để giải thích, một tay đưa nhẹ lên nhấn mạnh.
+
+Cỡ cảnh: trung cảnh (medium shot), mặt rõ, khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Yếu tố đầu tiên là tri thức. Phải đào tạo cho Agent hiểu rõ công việc, quy trình, thông tin cần thiết thì nó mới làm đúng được."
+
+Biểu cảm: Nghiêm túc vừa phải, nhấn mạnh từ "tri thức".
+
+Cuối clip: Mi tiếp tục di chuyển dọc khu vực quan sát về phía khu kỹ thuật, camera giữ tốc độ ổn định theo hướng đi.
+
+---
+
+## CLIP 5 – YẾU TỐ THỨ HAI: CÔNG CỤ
+
+**Bối cảnh:** Nối tiếp Clip 4 — Mi tiếp tục bước vào khu vực kỹ thuật, vừa đi vừa bắt đầu giải thích, dùng cử chỉ tay mô phỏng việc chọn công cụ khác nhau.
+
+Cỡ cảnh: trung cảnh (medium shot), mặt rõ, khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Yếu tố thứ hai là công cụ. Ví dụ đăng bài lên nhóm dùng một công cụ, đăng trang cá nhân dùng công cụ khác, đăng lên Page lại cần công cụ riêng — Agent phải biết gọi đúng công cụ cho đúng việc."
+
+Biểu cảm: Năng động, nhấn mạnh "đúng công cụ cho đúng việc".
+
+Cuối clip: Mi đi ra khỏi khu kỹ thuật theo lối đi bộ của trường đua, camera tracking mượt từ phía trước, giữ Mi ở trung tâm khung hình.
+
+---
+
+## CLIP 6 – YẾU TỐ THỨ BA: SKILL
+
+**Bối cảnh:** Nối tiếp Clip 5 — Mi đi đến khu vực pit lane, chậm bước và tiếp tục giải thích, ánh mắt tự tin, một tay minh họa từng kỹ năng.
+
+Cỡ cảnh: trung cảnh (medium shot), mặt rõ, khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Yếu tố thứ ba là skill — tức là kỹ năng cụ thể để thực hiện công việc, như kỹ năng viết bài, kỹ năng đăng bài sao cho đúng chuẩn."
+
+Biểu cảm: Thân thiện, dễ hiểu, nhấn mạnh từ "skill".
+
+Cuối clip: Mi tiếp tục đi dọc pit lane về phía khu vực quan sát kỹ thuật, camera quay ngang kết hợp tiến nhẹ.
+
+---
+
+## CLIP 7 – YẾU TỐ THỨ TƯ: TIÊU CHÍ KIỂM TRA
+
+**Bối cảnh:** Nối tiếp Clip 6 — Mi tiếp tục hành trình đến khu vực quan sát kỹ thuật, dừng lại tự nhiên để giải thích, nét mặt nghiêm túc hơn.
+
+Cỡ cảnh: trung cảnh đến cận cảnh (medium → close-up) ở câu nhấn mạnh, mặt rõ, khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Yếu tố cuối cùng, cũng là quan trọng nhất: tiêu chí kiểm tra kết quả. Vì AI đôi khi báo cáo rất thuyết phục nhưng thực tế lại không đúng."
+
+Biểu cảm: Nhấn mạnh "quan trọng nhất" và "thực tế lại không đúng".
+
+Cuối clip: Mi tiếp tục di chuyển về phía gara mở nhìn ra đường đua, camera đi theo từ phía sau rồi chuyển chếch phía trước.
+
+---
+
+## CLIP 8 – VÍ DỤ THỰC TẾ
+
+**Bối cảnh:** Nối tiếp Clip 7 — Mi bước vào khu vực gara, tiếp tục nói, không đổi vị trí đột ngột. Có thể kết hợp hình ảnh minh họa giao diện đăng bài Facebook phía sau nếu công cụ hỗ trợ.
+
+Cỡ cảnh: cận cảnh (close-up) để thấy rõ biểu cảm bất ngờ, mặt khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Từng có trường hợp Agent báo đăng bài Facebook thành công, nhưng kiểm tra lại thì bài chẳng hề được đăng. Không có tiêu chí kiểm tra chặt, mình sẽ tin nhầm kết quả sai."
+
+Biểu cảm: Nghiêm túc, hơi bất ngờ khi kể ví dụ.
+
+Cuối clip: Mi bước ra khỏi gara, tiếp tục đi về phía pit lane, camera tracking rồi từ từ mở rộng khung hình để thấy McLaren đang đỗ.
+
+---
+
+## CLIP 9 – TỔNG KẾT VÀ KÊU GỌI THEO DÕI
+
+**Bối cảnh:** Nối tiếp Clip 8 — Mi tiếp tục bước đến gần McLaren, dừng lại ở vị trí đẹp, quay về phía camera, mỉm cười nhẹ, có thể đưa bốn ngón tay minh họa bốn yếu tố.
+
+Cỡ cảnh: trung cảnh có McLaren phía sau, mặt rõ, khớp ảnh tham chiếu — đính kèm lại ảnh tham chiếu mặt.
+
+**Lời thoại giữ nguyên:**
+"Nhớ bốn yếu tố này: tri thức, công cụ, skill và tiêu chí kiểm tra — đủ để huấn luyện một AI Agent làm việc hiệu quả. Theo dõi mình để học thêm những bài tiếp theo nhé."
+
+Biểu cảm: Tươi sáng, tự tin, gần gũi, kết thúc bằng nụ cười nhẹ.
+
+Kết thúc video: Mi đứng tự tin cạnh McLaren 720S, phía sau là đường đua chuyên nghiệp.
+
+---
+
+# 6. QUY TẮC MỘT CẢNH QUAY DUY NHẤT TRONG MỖI CLIP
+
+Mỗi clip chỉ là MỘT CẢNH QUAY LIÊN TỤC (one continuous shot) — không chia một clip thành nhiều cảnh nhỏ, không cắt dựng giữa chừng, không đổi góc máy/địa điểm bằng cách cắt cảnh, không dùng montage/flash cut/chuyển cảnh đột ngột.
+
+Trong một cảnh quay liên tục đó, Mi vẫn được đi bộ, dừng lại, quay người, bước xuống xe, dùng cử chỉ tay — camera đi theo bằng gimbal tracking (tiến/lùi/chếch hai bên), miễn chuyển động tự nhiên, không cắt. Hành động diễn ra tuần tự, có nguyên nhân – kết quả rõ ràng.
+
+# 7. QUY TẮC NỐI CẢNH (ÁP DỤNG CHO MỌI CẶP CLIP LIÊN TIẾP)
+
+Mỗi clip được tạo riêng nhưng toàn bộ video phải có cảm giác một hành trình liên tục quay bằng cùng một máy quay — cuối clip trước phải là điểm bắt đầu chính xác của clip sau. Cuối clip trước và đầu clip sau phải thống nhất về: (1) vị trí đứng/di chuyển của Mi, (2) hướng mặt và hướng cơ thể, (3) tư thế bước chân/tay — không để clip trước bước chân phải, clip sau nhảy sang tư thế hoàn toàn khác, (4) hướng và tốc độ di chuyển, (5) khoảng cách giữa Mi và camera, (6) nhịp camera, (7) vị trí McLaren 720S và các vật thể xung quanh, (8) ánh sáng/thời tiết/màu sắc/bối cảnh trường đua. Ưu tiên nối bằng chuyển động liên tục thật, không dùng hiệu ứng chuyển cảnh để che giấu việc đổi vị trí.
+
+### Quy tắc khung hình cuối và đầu (bắt buộc)
+
+- Khung hình cuối cùng của clip trước PHẢI được dùng làm ảnh tham chiếu cho khung hình đầu tiên của clip tiếp theo (đính kèm khung hình cuối đó khi tạo clip sau).
+- Clip tiếp theo bắt đầu đúng tại thời điểm hành động của clip trước đang tiếp diễn — không bắt đầu lại từ đầu hay nhảy cóc.
+- Giữ nguyên vị trí, tư thế, hướng mặt, hướng cơ thể, bước chân, cử chỉ tay và hướng di chuyển của Mi giữa khung cuối – khung đầu.
+- Giữ nguyên vị trí các vật thể, xe McLaren, gara, đường đua và các chi tiết hậu cảnh.
+- Không tự tạo lại bố cục hoặc đổi vị trí nhân vật khi bắt đầu clip mới.
+
+Ưu tiên: camera tracking, follow shot (phía sau/chếch bên cạnh), match cut, chuyển góc mềm mại, whip pan nhẹ chỉ khi thực sự cần đổi khu vực.
+
+**Không được:**
+- Cắt cảnh đột ngột khi Mi đang bước đi.
+- Đổi vị trí Mi (trái → phải) mà không có chuyển động trung gian.
+- Để Mi đang nói ở vị trí này rồi lập tức xuất hiện ở địa điểm khác.
+- Đổi trang phục, khuôn mặt, kiểu tóc hoặc giọng nói khi chuyển cảnh.
+- Làm chuyển động cơ thể khựng, giật hoặc méo hình.
+
+# 8. KHÓA CAMERA VÀ CHẤT LƯỢNG CHUYỂN ĐỘNG
+
+- Chuyển động camera gimbal mượt mà, không rung lắc mạnh, không đổi tiêu cự/zoom đột ngột.
+- Không đổi góc máy liên tục vô lý.
+- Tốc độ đi bộ tự nhiên, ổn định.
+- Cử chỉ tay và biểu cảm khớp với lời thoại.
+- Mi có tương tác tự nhiên với không gian trường đua; hậu cảnh thay đổi từ từ theo hướng di chuyển.
+- 9 clip phải tạo cảm giác thuộc cùng một cú máy điện ảnh liên tục, dù được dựng thành nhiều clip riêng.
+
+### Khóa góc quay chuyên nghiệp (áp dụng mọi clip)
+
+- Tỷ lệ khung hình 9:16, bố cục theo quy tắc 1/3 (rule of thirds) — nhân vật không bị căn giữa cứng nhắc, chừa khoảng nhìn hợp lý theo hướng di chuyển/ hướng mặt.
+- Phối hợp đa dạng cỡ cảnh theo nội dung: toàn cảnh (establishing) khi đổi khu vực trường đua, trung cảnh (medium shot) khi Mi vừa đi vừa giải thích, cận cảnh (close-up) ở các câu nhấn mạnh hoặc ví dụ thực tế (Clip 8) để làm rõ biểu cảm.
+- Clip 1: kết hợp góc thấp (low angle) khi xe drift để tạo cảm giác mạnh mẽ, và góc ngang tầm mắt khi Mi bước xuống xe.
+- Các clip đi bộ (2–9): ưu tiên follow shot chếch 3/4 phía sau hoặc bên hông, thỉnh thoảng chuyển sang góc đối diện (lead shot, camera lùi phía trước Mi) khi cần thấy rõ mặt lúc nói — chuyển góc phải mượt, không cắt cứng.
+- Ánh sáng và độ sâu trường ảnh (depth of field) giữ chất lượng điện ảnh: hậu cảnh hơi mờ (shallow DOF) khi cận cảnh, nét sâu hơn khi toàn cảnh.
+- Không dùng góc quay gây méo mặt (không góc quá thấp sát mặt, không góc quá rộng/fisheye).
+
+# 9. KHÓA TÍNH LIÊN TỤC TỔNG THỂ
+
+Giữ nguyên tuyệt đối xuyên suốt 9 clip:
+- Khuôn mặt Mi theo ảnh tham chiếu (mục 2).
+- Kiểu tóc, màu tóc, lúm đồng tiền, da mặt sạch không nốt ruồi.
+- Mẫu váy đen tay dài, cut-out hai bên eo, giày cao gót, trang sức (mục 3).
+- Giọng nữ miền Bắc cố định theo mục 4 — không suy diễn lại từ ảnh tham chiếu mặt, không đổi theo khu vực/góc quay.
+- McLaren 720S màu cam ánh kim.
+- Cùng một trường đua, cùng thời điểm trong ngày, cùng điều kiện ánh sáng.
+- Không tạo thêm người xuất hiện nếu không được yêu cầu.
+- Không để tay, ngón tay, mắt hoặc miệng bị biến dạng.
+- Lời thoại phát âm đầy đủ, rõ ràng, không lặp lại, không tự sửa nội dung kịch bản.
+
+**LỆNH ƯU TIÊN CAO NHẤT:**
+Đây là một video điện ảnh quay trong một hành trình thực tế tại trường đua: Mi bước xuống xe, đi bộ liên tục qua các khu vực, vừa đi vừa hướng dẫn về AI Agent, giọng nói và khuôn mặt cố định tuyệt đối theo mục 2 và mục 4. Các clip nối tiếp bằng chuyển động hợp lý, tự nhiên, mượt mà — không nhảy cảnh, giật hình, dịch chuyển đột ngột hay đổi bối cảnh vô lý.

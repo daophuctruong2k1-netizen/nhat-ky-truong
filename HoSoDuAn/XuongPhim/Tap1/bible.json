@@ -1,0 +1,74 @@
+{
+  "ma": "Tap1",
+  "ten": "Chuyện Tết Quê Nhà - Tập 1: Nồi bánh chưng của bà",
+  "phongCach": {
+    "chung": "Stylized 3D animation",
+    "khungHinh": "vertical 9:16",
+    "ngonNgu": "Vietnamese, northern accent"
+  },
+  "nhanVat": {
+    "Bà Tư": {
+      "tenPrompt": "Ba Tu",
+      "ngoaiHinh": "elderly Vietnamese woman",
+      "trangPhuc": "short hip-length brown ao ba ba, wide black trousers, black-and-white checkered scarf, brown strap sandals",
+      "giong": "gentle elderly woman's voice",
+      "anhHoSo": [
+        "BaTu_toanthan.png"
+      ]
+    },
+    "Bé Nam": {
+      "tenPrompt": "Nam",
+      "ngoaiHinh": "young Vietnamese boy",
+      "trangPhuc": "dark red sweater with cream pattern, brown scarf, grey trousers, white shoes (night scenes: cream blanket with red flowers)",
+      "giong": "young boy's voice",
+      "anhHoSo": [
+        "Nam_toanthan.png"
+      ]
+    },
+    "Mẹ Nam": {
+      "tenPrompt": "Mother",
+      "ngoaiHinh": "young Vietnamese woman",
+      "trangPhuc": "beige puffer jacket, red wool scarf, jeans, white shoes",
+      "giong": "warm young woman's voice",
+      "anhHoSo": [
+        "HoSo_MeNam.png"
+      ]
+    },
+    "Bố Nam": {
+      "tenPrompt": "Father",
+      "ngoaiHinh": "Vietnamese man with glasses",
+      "trangPhuc": "moss-green hooded windbreaker over a grey sweater, brown khaki trousers, grey shoes, black helmet",
+      "giong": "calm, warm man's voice",
+      "anhHoSo": [
+        "HoSo_BoNam.png"
+      ]
+    }
+  },
+  "diaDiem": {
+    "Sân": {
+      "moTa": "Vietnamese countryside yard: brown-tiled wooden house at the back, peach tree on the right, brick stove with a pot in the corner, two-leaf wooden gate in an orange-red brick wall. NO well. The village road exists only outside the gate.",
+      "anhSang": "as in the reference",
+      "amThanh": "crickets, light wind",
+      "anhThamChieu": [
+        "Boicanh_san_nha.png"
+      ]
+    },
+    "Bàn thờ": {
+      "moTa": "Old red wooden altar table with two plain panels and a small riser; memorial portrait of ONE elderly man in a dark carved wooden frame; blue-and-white porcelain incense bowl; two red candles on brass stands; yellow chrysanthemums on the left, peach branch on the right; five-fruit tray; regular square banh chung tied with bamboo strings; plain wooden wall, red brick floor.",
+      "anhSang": "warm indoor light",
+      "amThanh": "",
+      "anhThamChieu": [
+        "Ref_BanTho_K23.png"
+      ]
+    }
+  },
+  "vatDung": {
+    "bánh của Nam": "Nam's banh chung: small (two hands wide), lopsided, wrinkled leaves, red string with a small knot",
+    "bánh chưng": "regular banh chung: square, tied with bamboo strings"
+  },
+  "ghep": {
+    "xfade": 0.4,
+    "fade": 0.6,
+    "catLogo": "scale=822:1460,crop=720:1280:51:0"
+  }
+}

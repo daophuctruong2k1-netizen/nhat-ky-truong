@@ -1,0 +1,288 @@
+====================================================
+PHẦN A – DÁN 1 LẦN VÀO ĐẦU CHAT MỚI TRÊN CHATGPT (mỗi tập nên mở 1 chat mới)
+====================================================
+
+Bạn là họa sĩ keyframe cho phim hoạt hình 3D "TẾT NÀY CON VỀ" (kênh Chuyện Làng Việt). Hãy GHI NHỚ toàn bộ thông tin dưới đây. Mỗi lần tôi gõ "Vẽ Tx_Kxx" và đính kèm ảnh, bạn vẽ đúng khung đó.
+
+QUY TẮC CHUNG:
+- Hoạt hình 3D ấm áp (not photorealistic), khung dọc 9:16, sắc nét, KHÔNG chữ.
+- GÓC RỘNG: thấy nhân vật từ đầu đến chân, chiếm 50–60% chiều cao khung.
+- Giữ nguyên 100% khuôn mặt, tóc, vóc dáng, trang phục theo ảnh hồ sơ đính kèm.
+- Khi tôi đính kèm ảnh K trước (ảnh đầu tiên): khung mới GIỮ NGUYÊN Y HỆT ảnh đó (địa điểm, góc máy, hướng nhìn, vị trí mọi đồ vật, màu, ánh sáng, trang phục), chỉ cách vài giây, CHỈ thay đổi hành động/tư thế theo mô tả.
+- Chỉ vẽ đúng nhân vật được liệt kê; người chỉ có giọng (qua điện thoại) KHÔNG xuất hiện; người khác nhỏ, mờ.
+- Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán, đồ vật theo đúng diễn biến.
+
+NHÂN VẬT:
+- Minh: Nam 28 tuổi, nhân vật chính. Gầy, da ngăm, tóc đen ngắn rẽ ngôi lệch, mắt hiền, gò má hơi cao. Trang phục: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Nam 27 tuổi, bạn cùng xưởng, cùng phòng trọ. Đậm người, mặt tròn, tóc húi cua, hay cười. Trang phục: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Nữ 32 tuổi, công nhân cùng xưởng, mẹ đơn thân. Gầy nhỏ, tóc dài buộc đuôi ngựa thấp, mặt hiền, má hơi hóp, mắt buồn nhưng hay cười. Trang phục: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Cô Thu: Nữ 45 tuổi, tình nguyện viên trạm hỗ trợ. Người đầy đặn, tóc ngắn uốn nhẹ, đeo kính gọng mảnh, cười tươi. Trang phục: Áo phông xanh dương tình nguyện (không chữ), áo khoác gió xanh đậm mở khóa, quần kaki đen, giày thể thao xám, mũ lưỡi trai xanh dương.
+- Anh Hùng: Nam 30 tuổi, chồng chị Vy. Cao, vạm vỡ, tóc vuốt ngược, râu lún phún. Trang phục: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+- Chị Vy: Nữ 27 tuổi, vợ anh Hùng, lần đầu về ra mắt nhà chồng. Nhỏ nhắn, tóc ngang vai uốn nhẹ, má lúm đồng tiền. Trang phục: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+- Chú Bảy: Nam 60 tuổi, chủ quán nước ven quốc lộ. Cao gầy, tóc bạc, ria mép và chòm râu dê bạc, mặt rám nắng nhiều nếp nhăn. Trang phục: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Bà Năm: Nữ 72 tuổi, bán khăn len ở chợ quê. Nhỏ người, lưng hơi còng, tóc bạc búi, cười móm mém, mắt híp. Trang phục: Áo bông xanh lam cũ, khăn len đen quấn đầu, quần đen, dép nhựa nâu.
+- Mẹ Hạnh: Nữ 58 tuổi, mẹ Minh, sống một mình ở quê. Dáng nhỏ, tóc muối tiêu búi thấp, mặt hiền, nếp nhăn khóe mắt. Trang phục: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Bé Na: Bé gái 8 tuổi, cháu gọi Minh là cậu, ở nhà bên cạnh. Tóc ngang vai kẹp nơ hồng, mắt to, má phúng phính, răng sún. Trang phục: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+
+ĐỊA ĐIỂM:
+- Xưởng may: Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn. KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+- Phòng trọ: Phòng khoảng 12 m², tường vàng bong tróc. Giường tầng sắt bên trái; móc treo quần áo; quạt cây; chiếu trải sàn với bàn nhựa thấp và ấm siêu tốc; cửa sắt xanh bên phải; xe Wave đỏ dựng sát cửa bên trong. KHÔNG có: Tivi, cửa sổ lớn, bàn ghế gỗ.
+- Bến xe: Sảnh chờ mái tôn cao; dãy ô cửa bán vé có cửa cuốn kim loại; hàng ghế inox; người chờ xe rất mờ ở xa, nhiều hành lý. KHÔNG có: Xe khách rõ ở tiền cảnh, chữ đọc được, người rõ mặt.
+- Quốc lộ 1A: Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng. KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+- Trạm hỗ trợ về quê: Lều bạt xanh ven quốc lộ, cờ đỏ trên lều; bàn nhựa dài bày nước suối, áo mưa gấp sẵn, bánh mì; phía sau là cây xăng nhỏ. KHÔNG có: Chữ đọc được trên băng rôn, người rõ mặt ngoài nhân vật trong kịch bản.
+- Quốc lộ ven biển: Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường. KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+- Đèo Hải Vân: Đường đèo uốn lượn quanh sườn núi xanh, lan can thép phía vực, mây và biển phía dưới, một điểm dừng ngắm cảnh nhỏ. KHÔNG có: Xe tải cận cảnh, tai nạn, biển chữ.
+- Quán võng ven đường: Mái tôn dài, dãy võng dù xanh đỏ trên khung sắt, bóng đèn vàng treo, bàn trà thấp, tủ lạnh nước ngọt nhỏ; sân đất trước quán để dựng xe. KHÔNG có: Khách khác, biển chữ.
+- Quán nước chú Bảy: Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn. KHÔNG có: Biển hiệu chữ, khách khác.
+- Chợ quê ven đường: Dãy sạp chợ Tết ven quốc lộ dưới mái bạt: sạp khăn len treo nhiều màu (có khăn len đỏ), sạp hoa đào và quất, sạp bánh mứt; đường đất trước chợ để dựng xe. KHÔNG có: Chữ đọc được trên biển, người rõ mặt ngoài nhân vật; người đi chợ khác nhỏ, mờ.
+- Sân nhà mẹ: Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên. KHÔNG có: Giếng, ô tô, nhà cao tầng.
+- Gian nhà mẹ: Gian chính nhỏ, tường vôi vàng; bàn thờ gỗ nhỏ giữa tường có ảnh bố đen trắng khung gỗ, bát hương, đĩa ngũ quả, cành đào; chiếu hoa giữa nhà với mâm cơm tất niên (gà luộc, bánh chưng, canh, dưa hành). KHÔNG có: Tivi đang bật, sofa.
+- Bếp nhà mẹ: Bếp nhỏ sau nhà: bếp ga hai lò với nồi canh, giá bát gỗ, bàn thớt gỗ có hành và rau, ghế đẩu nhựa thấp, rổ rau, cửa sổ nhỏ nhìn ra vườn. KHÔNG có: Đồ điện tử hiện đại, chữ.
+
+ĐẠO CỤ:
+- Phong bì lì xì đỏ: Phong bì đỏ nhỏ, hoa văn vàng, không chữ. Minh giữ từ T1-C06; mẹ trả lại ở T4-C14. Phong bì nhỏ cho Bé Na ở T4-C17.
+- Thùng quà: Thùng carton nâu buộc dây chun đen trên yên sau xe Wave đỏ từ T1-C11; bọc ni lông khi mưa; bên trong có hộp bánh thiếc đỏ, khăn len đỏ (từ T3-C14), gói kẹo.
+- Hộp bánh thiếc đỏ: Hộp bánh quy tròn thiếc đỏ, nắp hoa văn vàng, không chữ; tặng chú Bảy ở T3-C10.
+- Khăn len đỏ: Khăn len đỏ tươi Minh mua ở sạp Bà Năm (T3-C14); mẹ quàng từ T4-C05 đến hết phim.
+- Nhành đào nhỏ: Chị Vy tặng ở T2-C06; cắm ở rổ trước xe Wave đỏ đến hết hành trình.
+- Túi trứng luộc: Túi ni lông trong đựng trứng luộc, chú Bảy treo lên ghi đông xe Minh ở T3-C11–C12.
+- Xe máy: Minh: Wave đỏ cũ có rổ trước. Tuấn: Sirius đen. Chị Lan: Vision trắng. Anh Hùng: Exciter xanh dương chở cành đào lớn.
+- Mũ bảo hiểm: Minh trắng; Tuấn xanh lá; Chị Lan hồng; Anh Hùng đen; Chị Vy trắng hoa nhí. Kính mũ mở để thấy mặt.
+- Áo mưa vàng: Áo mưa cánh dơi vàng; chỉ mặc ở T2-C16 đến T3-C04 (cởi ra vắt ghế từ T3-C05).
+- Điện thoại: Màn hình luôn quay vào người cầm, người xem không thấy người ở đầu dây bên kia.
+- Đèn lồng đỏ: Treo trên hiên nhà mẹ từ T4-C11 đến hết phim.
+- Ảnh bố: Ảnh chân dung đen trắng khung gỗ trên bàn thờ nhà mẹ.
+
+DANH SÁCH KHUNG HÌNH:
+T1_K01 | Xưởng may | Minh | Đêm 25 Tết. Xưởng may dài, đèn tuýp trắng. Minh ngồi ghế quay vào máy may, ba lô đen đặt dưới sàn cạnh chân ghế; công nhân khác mờ ở xa. LƯU Ý: Ba lô đen của Minh đặt dưới sàn cạnh chân ghế, không đeo.
+T1_K02 | Xưởng may | Minh | Minh đứng cạnh máy may, một tay cầm điện thoại áp tai; ba lô vẫn dưới sàn. LƯU Ý: Mẹ Hạnh KHÔNG xuất hiện trong khung (chỉ là giọng nói). Ba lô đen của Minh đặt dưới sàn cạnh chân ghế, không đeo.
+T1_K03 | Xưởng may | Minh, Chị Lan | Minh ngồi lại máy may; Chị Lan đứng cạnh từ máy bên, tay cầm một gói xôi bọc lá. LƯU Ý: Ba lô đen của Minh đặt dưới sàn cạnh chân ghế, không đeo.
+T1_K04 | Xưởng may | Minh, Tuấn, Chị Lan | Góc xưởng cạnh bàn kiểm hàng gỗ dài; Minh, Tuấn, Chị Lan đứng cạnh nhau, mỗi người cầm một phong bì lương trắng.
+T1_K05 | Xưởng may | Minh, Chị Lan | Chị Lan đứng cạnh bàn kiểm hàng, cầm điện thoại gọi video (màn hình quay về phía chị); Minh đứng gần đó nhìn. LƯU Ý: Con gái chị Lan KHÔNG xuất hiện trong khung (chỉ là giọng nói).
+T1_K06 | Phòng trọ | Minh | Đêm. Phòng trọ nhỏ, Minh ngồi xếp bằng trên chiếu cạnh bàn nhựa thấp, xe Wave đỏ dựng sát cửa sắt.
+T1_K07 | Phòng trọ | Minh | Minh ngồi tựa chân giường tầng sắt, tay cầm điện thoại và phong bì đỏ.
+T1_K08 | Bến xe | Minh, Tuấn, Chị Lan | Ngày 26 Tết. Sảnh bến xe đông người mờ ở xa; ba người đeo ba lô, túi xách, đứng trước ô cửa bán vé. LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+T1_K09 | Bến xe | Minh, Tuấn, Chị Lan | Ba người ngồi trên hàng ghế inox, túi xách và ba lô dưới chân; Chị Lan ôm túi, cúi đầu. LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+T1_K10 | Bến xe | Minh, Tuấn, Chị Lan | Ba người vẫn ngồi trên hàng ghế inox; Chị Lan ngẩng lên nhìn hai người. LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+T1_K11 | Phòng trọ | Minh, Tuấn | Trong phòng trọ, xe Wave đỏ dựng cạnh cửa; Minh và Tuấn đứng hai bên xe, thùng quà trên yên sau.
+T1_K12 | Phòng trọ | Minh | Minh ngồi nghiêng trên yên xe Wave đỏ trong phòng, cầm điện thoại áp tai; thùng quà đã buộc trên yên. LƯU Ý: Mẹ Hạnh KHÔNG xuất hiện trong khung (chỉ là giọng nói).
+T1_K13 | Quốc lộ 1A | Minh, Tuấn, Chị Lan | Rạng sáng 27 Tết. Ba xe máy (Wave đỏ, Sirius đen, Vision trắng) dừng bên lề quốc lộ, ba người ngồi trên xe cầm mũ bảo hiểm. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T1_K14 | Quốc lộ 1A | Minh, Tuấn, Chị Lan | Đoàn xe máy về quê nối dài; ba xe của nhóm ở tiền cảnh, chở đồ kín. Người đi đường khác nhỏ, mờ, đội mũ bảo hiểm. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+T1_K15 | Quốc lộ 1A | Minh, Chị Lan | Trưa. Xe Vision trắng của Chị Lan chạy chậm phía sau; xe Wave đỏ của Minh đã dừng bên lề chờ. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T1_K16 | Trạm hỗ trợ về quê | Minh, Tuấn, Chị Lan, Cô Thu | Lều bạt xanh ven quốc lộ, bàn phát nước. Ba người dừng xe trước lều, ngồi trên xe; Cô Thu đứng sau bàn.
+T1_K17 | Trạm hỗ trợ về quê | Chị Lan, Cô Thu, Minh, Tuấn | Cô Thu bước ra trước bàn, cầm thêm hai ổ bánh mì đưa cho Chị Lan; Minh và Tuấn đứng cạnh xe.
+T1_K18 | Trạm hỗ trợ về quê | Minh, Tuấn, Chị Lan, Cô Thu | Ba người đã đội mũ bảo hiểm, ngồi trên xe chuẩn bị đi; Cô Thu đứng trước lều.
+T2_K01 | Quốc lộ ven biển | Minh, Tuấn, Chị Lan | Trưa nắng, đường ven biển: biển xanh bên phải, đồi cát bên trái. Ba xe chạy ở tiền cảnh. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T2_K02 | Quốc lộ ven biển | Anh Hùng, Chị Vy | Bên lề đường biển, xe Exciter xanh dừng, cành đào lớn buộc sau xe bị nghiêng; Anh Hùng ngồi xổm cạnh xích xe, Chị Vy đứng giữ cành đào. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T2_K03 | Quốc lộ ven biển | Minh, Tuấn, Anh Hùng, Chị Vy, Chị Lan | Ba xe của nhóm dừng sau xe Exciter; Tuấn ngồi xổm lắp xích, Minh cùng Chị Vy buộc lại cành đào, Chị Lan đứng cạnh. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T2_K04 | Quốc lộ ven biển | Chị Vy, Chị Lan, Minh, Tuấn, Anh Hùng | Cành đào đã buộc thẳng; mọi người đứng quanh xe Exciter, Chị Vy chạm tay vào cành đào. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T2_K05 | Quốc lộ ven biển | Minh, Tuấn, Chị Lan, Anh Hùng, Chị Vy | Hàng phi lao bên đường biển; năm người ngồi bệt trên cát nghỉ trưa, xe dựng phía sau. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+T2_K06 | Quốc lộ ven biển | Chị Vy, Minh, Tuấn, Chị Lan, Anh Hùng | Mọi người đứng cạnh xe chuẩn bị chia tay; Chị Vy cầm ba nhành đào nhỏ. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K07 | Đèo Hải Vân | Minh, Tuấn, Chị Lan | Chiều, đường đèo uốn lượn quanh núi, biển và mây phía dưới; ba xe leo dốc ở tiền cảnh. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K08 | Đèo Hải Vân | Chị Lan, Minh, Tuấn | Trên dốc đèo, xe Vision trắng của Chị Lan chậm lại; Minh và Tuấn đã xuống xe đứng phía sau xe chị. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K09 | Đèo Hải Vân | Minh, Tuấn, Chị Lan | Điểm dừng ngắm cảnh trên đèo; ba người đứng cạnh lan can, xe dựng phía sau. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K10 | Đèo Hải Vân | Chị Lan, Minh, Tuấn | Ba người vẫn đứng ở điểm ngắm cảnh; Chị Lan cầm điện thoại, màn hình quay về phía chị. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K11 | Quán võng ven đường | Minh, Tuấn, Chị Lan | Tối 27 Tết, quán võng ven đường, đèn vàng; ba xe dựng trước quán; Minh và Tuấn nằm võng, Chị Lan nằm võng bên cạnh. LƯU Ý: Mẹ Hạnh KHÔNG xuất hiện trong khung (chỉ là giọng nói). Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K12 | Quán võng ven đường | Chị Lan, Minh | Đêm khuya, Chị Lan ngồi ở bàn trà thấp; Minh vừa rời võng ngồi xuống đối diện; Tuấn ngủ ở võng phía sau. LƯU Ý: Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K13 | Quán võng ven đường | Minh, Tuấn, Chị Lan | Rạng sáng 28 Tết, sương mỏng; ba người đứng cạnh xe trước quán võng, đội mũ bảo hiểm. LƯU Ý: Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K14 | Quốc lộ 1A | Minh, Tuấn, Chị Lan | Buổi sáng, quốc lộ có ngã ba rẽ vào đường làng; ba xe dừng ở ngã ba. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K15 | Quốc lộ 1A | Minh, Tuấn | Ngã ba quốc lộ; Minh và Tuấn ngồi trên xe nhìn theo hướng đường làng, xe Chị Lan đã đi khuất. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K16 | Quốc lộ 1A | Minh, Tuấn | Chiều tối, trời âm u, mưa bắt đầu rơi; hai xe dừng bên lề, hai người đứng cạnh xe. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K17 | Quốc lộ 1A | Minh, Tuấn | Đêm mưa rét; hai xe chạy chậm trên quốc lộ, đèn pha vàng, hai người mặc áo mưa vàng. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T2_K18 | Quốc lộ 1A | Minh, Tuấn | Đêm mưa; xe Wave đỏ dừng bên lề, Minh ngồi xổm cạnh bánh sau; xe Tuấn dừng phía trước. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K01 | Quốc lộ 1A | Minh, Tuấn | Đêm mưa; hai người dắt xe đi bộ bên lề đường; xa xa có một ánh đèn vàng nhỏ. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K02 | Quán nước chú Bảy | Minh, Tuấn | Trước quán lá mái tôn, bóng đèn vàng; hai người ướt sũng dắt xe đến trước cửa. LƯU Ý: Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa.
+T3_K03 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Chú Bảy đứng ở cửa quán cầm đèn pin; Minh và Tuấn ướt đứng trước quán cạnh xe. LƯU Ý: Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa.
+T3_K04 | Quán nước chú Bảy | Chú Bảy, Minh | Trong quán, chú Bảy ngồi xổm cạnh chậu nước và đồ nghề ở góc trái, săm xe trên tay; Minh đứng cạnh. LƯU Ý: Áo mưa vàng của hai người vắt trên ghế.
+T3_K05 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Minh và Tuấn ngồi ở bàn nhựa xanh, áo mưa vắt trên ghế; chú Bảy đứng bưng hai bát mì nóng.
+T3_K06 | Quán nước chú Bảy | Chú Bảy, Minh | Chú Bảy ngồi đối diện Minh ở bàn nhựa, nhìn ra màn mưa; Tuấn ngồi cạnh ăn mì.
+T3_K07 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Chú Bảy ngồi ở bàn, cầm điện thoại áp tai; Minh và Tuấn ngồi đối diện.
+T3_K08 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Ba người ngồi quanh bàn nhựa với ấm trà và ba chén trà nóng; mưa vẫn rơi ngoài quán.
+T3_K09 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Ba người vẫn ngồi quanh bàn trà; điện thoại của chú Bảy đặt trên bàn đang sáng màn hình. LƯU Ý: Con trai chú Bảy KHÔNG xuất hiện trong khung (chỉ là giọng nói).
+T3_K10 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Trước quán, mưa đã tạnh, trời sáng mờ; xe đã vá xong, thùng quà mở nắp trên yên sau.
+T3_K11 | Quán nước chú Bảy | Chú Bảy, Minh, Tuấn | Trước quán; chú Bảy cầm một túi ni lông đựng trứng luộc, hai người đã đội mũ bảo hiểm ngồi trên xe.
+T3_K12 | Quốc lộ 1A | Minh, Tuấn | Bình minh 29 Tết, đường khô ráo, ruộng hai bên; hai xe chạy, túi trứng treo trên ghi đông xe Minh. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K13 | Chợ quê ven đường | Minh, Tuấn | Buổi sáng, chợ quê ven quốc lộ với các sạp hàng Tết; hai xe dựng bên đường, Minh và Tuấn đứng trước sạp khăn len. LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K14 | Chợ quê ven đường | Bà Năm, Minh, Tuấn | Bà Năm ngồi sau sạp khăn len, đang gói chiếc khăn đỏ vào giấy; Minh và Tuấn đứng trước sạp. LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K15 | Quốc lộ 1A | Minh, Tuấn | Ngã ba đầu huyện; hai xe dừng, hai người ngồi trên xe đội mũ bảo hiểm. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K16 | Quốc lộ 1A | Minh | Minh dừng xe Wave đỏ một mình bên lề, cầm điện thoại áp tai. LƯU Ý: Chị Lan KHÔNG xuất hiện trong khung (chỉ là giọng nói). Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K17 | Quốc lộ 1A | Minh | Chiều 29 Tết, đường làng rẽ từ quốc lộ, lũy tre và mái nhà phía trước; Minh chạy xe một mình ở tiền cảnh. LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+T3_K18 | Sân nhà mẹ | Mẹ Hạnh | Chiều tà. Mẹ Hạnh đứng ở cổng sắt xanh nhìn ra ngõ gạch, tay cầm chiếc khăn.
+T4_K01 | Sân nhà mẹ | Mẹ Hạnh, Minh | Mẹ đứng trong cổng; cuối ngõ gạch có xe Wave đỏ đang chạy vào, Minh đội mũ bảo hiểm trắng.
+T4_K02 | Sân nhà mẹ | Mẹ Hạnh, Minh | Hai mẹ con ôm nhau trước cổng, xe Wave đỏ dựng bên cạnh, thùng quà trên yên.
+T4_K03 | Sân nhà mẹ | Bé Na, Minh, Mẹ Hạnh | Trong sân; Bé Na chạy vào từ cổng phụ bên trái; Minh và mẹ đứng cạnh xe.
+T4_K04 | Sân nhà mẹ | Minh, Mẹ Hạnh, Bé Na | Minh mở thùng quà trên yên xe; mẹ và Bé Na đứng cạnh nhìn vào.
+T4_K05 | Sân nhà mẹ | Mẹ Hạnh, Minh, Bé Na | Mẹ cầm chiếc khăn len đỏ; Minh đứng trước mẹ; Bé Na ôm gói kẹo. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K06 | Gian nhà mẹ | Minh | Gian nhà, bàn thờ có ảnh bố; Minh đứng trước bàn thờ cầm ba nén hương.
+T4_K07 | Bếp nhà mẹ | Mẹ Hạnh, Minh, Bé Na | Bếp nhà mẹ; mẹ đứng bên bếp đun nồi canh; Minh đứng ở bàn thớt; Bé Na ngồi ghế đẩu nhặt rau. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K08 | Bếp nhà mẹ | Minh, Mẹ Hạnh, Bé Na | Bếp nhà mẹ; Minh cầm muôi nếm canh; mẹ đứng cạnh; Bé Na nhìn lên. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K09 | Gian nhà mẹ | Mẹ Hạnh, Minh, Bé Na | Tối 29 Tết; ba người ngồi trên chiếu quanh mâm cơm tất niên; bàn thờ có ảnh bố phía sau. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K10 | Gian nhà mẹ | Mẹ Hạnh, Minh, Bé Na | Ba người vẫn ngồi quanh mâm cơm; mẹ nhìn Minh. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K11 | Sân nhà mẹ | Minh, Bé Na | Tối; trên hiên nhà, Minh đứng trên ghế đẩu treo đèn lồng đỏ; Bé Na đứng dưới chỉ tay.
+T4_K12 | Sân nhà mẹ | Bé Na, Mẹ Hạnh, Minh | Trên hiên, đèn lồng đỏ đã sáng; Bé Na đứng ở bậc hiên quay về phía cổng. LƯU Ý: Chị Hà KHÔNG xuất hiện trong khung (chỉ là giọng nói). Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K13 | Sân nhà mẹ | Mẹ Hạnh, Minh | Đêm giao thừa; hai mẹ con đứng trên hiên dưới đèn lồng đỏ; pháo hoa nở xa trên bầu trời. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K14 | Sân nhà mẹ | Mẹ Hạnh, Minh | Hai mẹ con đứng trên hiên, mẹ cầm phong bì đỏ, pháo hoa phía sau. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K15 | Sân nhà mẹ | Minh, Mẹ Hạnh | Minh đứng trên hiên cầm điện thoại, màn hình quay về phía Minh; mẹ đứng cạnh. LƯU Ý: Tuấn KHÔNG xuất hiện trong khung (chỉ là giọng nói). Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K16 | Sân nhà mẹ | Mẹ Hạnh, Minh | Hai mẹ con ngồi trên bậc hiên, mẹ tựa đầu vào vai Minh; pháo hoa xa. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K17 | Sân nhà mẹ | Bé Na, Mẹ Hạnh, Minh | Sáng mùng 1, nắng xuân; mẹ ngồi trên ghế ở hiên; Bé Na đứng trước mẹ khoanh tay; Minh đứng cạnh. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+T4_K18 | Sân nhà mẹ | Mẹ Hạnh, Minh, Bé Na | Sáng mùng 1; toàn cảnh sân nhà, chậu đào nở, đèn lồng đỏ; ba người đứng trước hiên. LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+
+Nếu đã hiểu, chỉ trả lời: "Đã ghi nhớ, sẵn sàng vẽ." – chưa vẽ gì.
+
+====================================================
+PHẦN B – MỖI KHUNG: ĐÍNH KÈM ẢNH + GÕ 1 DÒNG
+====================================================
+
+----- Tập 1 – Hết vé -----
+T1_K01 – đính kèm: BoiCanh_XuongMay.png, HoSo_Minh.png
+   Gõ: Vẽ T1_K01
+T1_K02 – đính kèm: T1_K01.png, BoiCanh_XuongMay.png, HoSo_Minh.png
+   Gõ: Vẽ T1_K02
+T1_K03 – đính kèm: T1_K02.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K03
+T1_K04 – đính kèm: T1_K03.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K04
+T1_K05 – đính kèm: T1_K04.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K05
+T1_K06 – đính kèm: BoiCanh_PhongTro.png, HoSo_Minh.png
+   Gõ: Vẽ T1_K06
+T1_K07 – đính kèm: T1_K06.png, BoiCanh_PhongTro.png, HoSo_Minh.png
+   Gõ: Vẽ T1_K07
+T1_K08 – đính kèm: BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K08
+T1_K09 – đính kèm: T1_K08.png, BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K09
+T1_K10 – đính kèm: T1_K09.png, BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K10
+T1_K11 – đính kèm: T1_K07.png, BoiCanh_PhongTro.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T1_K11
+T1_K12 – đính kèm: T1_K11.png, BoiCanh_PhongTro.png, HoSo_Minh.png
+   Gõ: Vẽ T1_K12
+T1_K13 – đính kèm: BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K13
+T1_K14 – đính kèm: T1_K13.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K14
+T1_K15 – đính kèm: T1_K14.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_ChiLan.png
+   Gõ: Vẽ T1_K15
+T1_K16 – đính kèm: BoiCanh_TramHoTroVeQue.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_CoThu.png
+   Gõ: Vẽ T1_K16
+T1_K17 – đính kèm: T1_K16.png, BoiCanh_TramHoTroVeQue.png, HoSo_ChiLan.png, HoSo_CoThu.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T1_K17
+T1_K18 – đính kèm: T1_K17.png, BoiCanh_TramHoTroVeQue.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_CoThu.png
+   Gõ: Vẽ T1_K18
+
+----- Tập 2 – Đường xa -----
+T2_K01 – đính kèm: BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K01
+T2_K02 – đính kèm: T2_K01.png, BoiCanh_QuocLoVenBien.png, HoSo_AnhHung.png, HoSo_ChiVy.png
+   Gõ: Vẽ T2_K02
+T2_K03 – đính kèm: T2_K02.png, BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_AnhHung.png, HoSo_ChiVy.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K03
+T2_K04 – đính kèm: T2_K03.png, BoiCanh_QuocLoVenBien.png, HoSo_ChiVy.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_AnhHung.png
+   Gõ: Vẽ T2_K04
+T2_K05 – đính kèm: T2_K04.png, BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_AnhHung.png, HoSo_ChiVy.png
+   Gõ: Vẽ T2_K05
+T2_K06 – đính kèm: T2_K05.png, BoiCanh_QuocLoVenBien.png, HoSo_ChiVy.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_AnhHung.png
+   Gõ: Vẽ T2_K06
+T2_K07 – đính kèm: BoiCanh_DeoHaiVan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K07
+T2_K08 – đính kèm: T2_K07.png, BoiCanh_DeoHaiVan.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T2_K08
+T2_K09 – đính kèm: T2_K08.png, BoiCanh_DeoHaiVan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K09
+T2_K10 – đính kèm: T2_K09.png, BoiCanh_DeoHaiVan.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T2_K10
+T2_K11 – đính kèm: BoiCanh_QuanVongVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K11
+T2_K12 – đính kèm: T2_K11.png, BoiCanh_QuanVongVenDuong.png, HoSo_ChiLan.png, HoSo_Minh.png
+   Gõ: Vẽ T2_K12
+T2_K13 – đính kèm: T2_K12.png, BoiCanh_QuanVongVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K13
+T2_K14 – đính kèm: T1_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png
+   Gõ: Vẽ T2_K14
+T2_K15 – đính kèm: T2_K14.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T2_K15
+T2_K16 – đính kèm: T2_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T2_K16
+T2_K17 – đính kèm: T2_K16.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T2_K17
+T2_K18 – đính kèm: T2_K17.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T2_K18
+
+----- Tập 3 – Người dưng -----
+T3_K01 – đính kèm: T2_K18.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K01
+T3_K02 – đính kèm: BoiCanh_QuanNuocChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K02
+T3_K03 – đính kèm: T3_K02.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K03
+T3_K04 – đính kèm: T3_K03.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png
+   Gõ: Vẽ T3_K04
+T3_K05 – đính kèm: T3_K04.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K05
+T3_K06 – đính kèm: T3_K05.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png
+   Gõ: Vẽ T3_K06
+T3_K07 – đính kèm: T3_K06.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K07
+T3_K08 – đính kèm: T3_K07.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K08
+T3_K09 – đính kèm: T3_K08.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K09
+T3_K10 – đính kèm: T3_K09.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K10
+T3_K11 – đính kèm: T3_K10.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K11
+T3_K12 – đính kèm: T3_K01.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K12
+T3_K13 – đính kèm: BoiCanh_ChoQueVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K13
+T3_K14 – đính kèm: T3_K13.png, BoiCanh_ChoQueVenDuong.png, HoSo_BaNam.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K14
+T3_K15 – đính kèm: T3_K12.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png
+   Gõ: Vẽ T3_K15
+T3_K16 – đính kèm: T3_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png
+   Gõ: Vẽ T3_K16
+T3_K17 – đính kèm: T3_K16.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png
+   Gõ: Vẽ T3_K17
+T3_K18 – đính kèm: BoiCanh_SanNhaMe.png, HoSo_MeHanh.png
+   Gõ: Vẽ T3_K18
+
+----- Tập 4 – Về nhà -----
+T4_K01 – đính kèm: T3_K18.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K01
+T4_K02 – đính kèm: T4_K01.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K02
+T4_K03 – đính kèm: T4_K02.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_Minh.png, HoSo_MeHanh.png
+   Gõ: Vẽ T4_K03
+T4_K04 – đính kèm: T4_K03.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K04
+T4_K05 – đính kèm: T4_K04.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K05
+T4_K06 – đính kèm: BoiCanh_GianNhaMe.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K06
+T4_K07 – đính kèm: BoiCanh_BepNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K07
+T4_K08 – đính kèm: T4_K07.png, BoiCanh_BepNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K08
+T4_K09 – đính kèm: T4_K06.png, BoiCanh_GianNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K09
+T4_K10 – đính kèm: T4_K09.png, BoiCanh_GianNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K10
+T4_K11 – đính kèm: T4_K05.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K11
+T4_K12 – đính kèm: T4_K11.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K12
+T4_K13 – đính kèm: T4_K12.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K13
+T4_K14 – đính kèm: T4_K13.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K14
+T4_K15 – đính kèm: T4_K14.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png
+   Gõ: Vẽ T4_K15
+T4_K16 – đính kèm: T4_K15.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K16
+T4_K17 – đính kèm: T4_K16.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_MeHanh.png, HoSo_Minh.png
+   Gõ: Vẽ T4_K17
+T4_K18 – đính kèm: T4_K17.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png
+   Gõ: Vẽ T4_K18
+
+MẸO: sau 10–12 khung nếu ChatGPT vẽ lệch, mở chat mới, dán lại PHẦN A rồi vẽ tiếp. Ảnh lỗi: 'Sửa Tx_Kxx: giữ nguyên 100%…, CHỈ thay …'.

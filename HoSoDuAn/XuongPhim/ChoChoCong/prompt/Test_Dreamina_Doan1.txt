@@ -1,0 +1,86 @@
+TEST DREAMINA – PHIM "CHÚ CHÓ CHỜ CỔNG" – ĐOẠN ĐẦU (clip 1 + clip 2)
+Mục tiêu: anh tự làm thử, rồi chấm điểm theo bảng ở cuối file.
+Làm theo thứ tự 1 → 6. Mỗi bước: copy phần trong khung ===, dán vào Dreamina.
+
+---------------------------------------------------------------
+BƯỚC 1 – ẢNH HỒ SƠ CHÚ CHÓ VÀNG
+Vào: Tạo hình ảnh bằng AI → tỉ lệ 16:9 → dán prompt → Tạo
+Chọn ảnh đẹp nhất, tải về, đặt tên: HoSo_Vang.png
+===
+Character reference sheet of one small Vietnamese village dog named Vang, Pixar-style 3D animation, soft stylized fur, big expressive eyes. Short golden-yellow fur, cream-colored muzzle and chest, upright pointed ears, tail curled over the back, red fabric collar with a small round brass bell. Show the same dog in: full body front view, full body side view, full body back view, and three head close-ups with expressions: hopeful (ears up), sad (ears down), overjoyed (mouth open, tongue out). Plain light grey background, even studio lighting, consistent proportions in every view, no text, no labels.
+===
+
+---------------------------------------------------------------
+BƯỚC 2 – ẢNH HỒ SƠ BÀ
+Tỉ lệ 16:9. Tải về, đặt tên: HoSo_Ba.png
+===
+Character reference sheet of one Vietnamese grandmother, Pixar-style 3D animation, big expressive warm eyes, thick eyebrows, rounded soft face, gentle wrinkles. About 70 years old, small and slightly stooped, silver hair in a low bun. Fixed outfit: brown traditional ao ba ba blouse, dark red knitted vest over it, loose black trousers, brown plastic sandals. Show the same woman in: full body front view, full body side view, full body back view, and three face close-ups: tender smile, worried, tearful happy. Plain light grey background, even studio lighting, no text, no labels.
+===
+
+---------------------------------------------------------------
+BƯỚC 3 – ẢNH BỐI CẢNH TRỐNG: CỔNG NHÀ + ĐƯỜNG LÀNG (không người)
+Tỉ lệ 9:16. Tải về, đặt tên: BoiCanh_Cong.png
+===
+Empty background, no people, no animals. Pixar-style 3D animation, vertical 9:16, wide shot from the village road looking at the gate, camera at child eye height. An old red-brick gate of a Northern Vietnamese countryside house with a small curved tiled roof on top, two weathered wooden doors wide open, a low brick threshold in the middle. Through the gate: a small brick-paved yard and a tiled-roof house far behind. Left of the gate: a bamboo hedge. Right of the gate: a banana tree. In front: a narrow concrete village road running from the bottom of the frame to the left side and fading into the distance, rice fields far away. Late afternoon warm golden sunlight from the left, long soft shadows. NOT present: no people, no vehicles, no power poles, no signs, no text.
+===
+
+---------------------------------------------------------------
+BƯỚC 4 – ẢNH K1 (khung đầu clip 1)
+Tỉ lệ 9:16. Bấm dấu + đính kèm 3 ảnh theo thứ tự: BoiCanh_Cong, HoSo_Vang, HoSo_Ba
+Tải về, đặt tên: K01.png
+===
+Use image 1 as the exact background: same gate, same road, same bamboo on the left, same banana tree on the right, same golden late-afternoon light. Keep everything in image 1 unchanged.
+Add the dog from image 2 (exact same dog, red collar with brass bell) sitting upright in the middle of the gate threshold, body facing the camera, head turned to look toward the far end of the road on the left.
+Add the grandmother from image 3 (exact same face and outfit: brown ao ba ba, dark red knitted vest, black trousers, brown sandals) standing just behind the dog inside the gate frame, one hand resting on the brick gate pillar, looking down at the dog.
+Wide shot, both characters fully visible from head to toe, realistic proportions (the dog reaches about her knee), consistent shadows on the ground, vertical 9:16, Pixar-style 3D animation. No other people, no text.
+===
+
+---------------------------------------------------------------
+BƯỚC 5 – VIDEO CLIP 1 (10 giây) – đây là bước chính cần đánh giá
+Vào: Tạo video bằng AI → chọn Seedance 2.0 (hoặc 2.5) → 9:16 → 10 giây
+Ảnh khung đầu: K01.png. Ảnh tham chiếu thêm (nếu có ô): HoSo_Vang, HoSo_Ba
+Làm 2 bản để so:
+  5A – có thoại (để chấm giọng Việt)
+  5B – không thoại (để chấm hình; tiếng sẽ ghép riêng)
+
+Prompt 5A:
+===
+Use the first frame exactly. Pixar-style 3D animation, keep the dog and the grandmother exactly as in the first frame and the reference images for the whole clip: same faces, same fur, red collar with brass bell, same outfit. Static camera, locked-off wide shot, no zoom, no camera movement, no cuts. No other people.
+0-3s: the sound of a motorbike grows from far away. The dog's ears perk up, it stands and wags its tail hard, staring down the empty road.
+3-6s: the motorbike sound passes and fades; nobody comes. The dog's ears slowly drop and it sits back down.
+6-10s: the grandmother looks at the dog tenderly and says in Vietnamese, northern accent, warm slow elderly voice: "Vàng ơi, thằng Minh chưa về đâu con." Only the grandmother moves her lips; the dog never speaks.
+Ambient: distant motorbike, birds, light breeze in bamboo, small collar bell. No music, no subtitles, no text.
+===
+
+Prompt 5B: giống 5A nhưng thay đoạn 6-10s bằng:
+===
+6-10s: the grandmother looks at the dog tenderly and smiles with her mouth closed, gently shaking her head. No dialogue, no speech.
+===
+
+---------------------------------------------------------------
+BƯỚC 6 – VIDEO CLIP 2 (10 giây) – kiểm tra giữ nhân vật giữa 2 clip
+Ảnh khung đầu: chụp khung CUỐI của clip 1 đạt nhất (hoặc gửi clip cho em, em cắt khung cuối)
+===
+Use the first frame exactly. Pixar-style 3D animation, keep the dog and the grandmother exactly as in the first frame for the whole clip. Static camera, locked-off wide shot, no zoom, no camera movement, no cuts. No other people.
+The grandmother slowly crouches down beside the dog on the threshold and gently strokes its head and back. The dog leans into her hand a little but keeps looking down the road, tail sweeping the ground slowly. She sighs softly and smiles. No dialogue.
+Ambient: birds, breeze in bamboo, small collar bell, a soft sigh. No music, no subtitles, no text.
+===
+
+---------------------------------------------------------------
+THỬ PHONG CÁCH KHÁC (tuỳ chọn)
+Ở bước 1–4, thay cụm "Pixar-style 3D animation" bằng:
+  Đất sét:  "stop-motion claymation style, handmade clay texture, visible fingerprints, miniature set"
+  Ghibli:   "hand-painted 2D anime style, soft watercolor backgrounds, gentle line art"
+
+---------------------------------------------------------------
+BẢNG CHẤM ĐIỂM (mỗi mục 1–5 điểm, ghi lại rồi gửi em)
+1. Chú chó giống hồ sơ (màu lông, tai, vòng cổ đỏ, chuông)        : ___
+2. Bà giống hồ sơ (mặt, tóc, áo nâu, gile đỏ, dép)               : ___
+3. Bối cảnh giữ nguyên, không mọc thêm đồ / thêm người            : ___
+4. Máy quay đứng yên, không zoom, không cắt cảnh                  : ___
+5. Hành động đúng kịch bản (dựng tai → cụp tai → bà nói)          : ___
+6. Giọng Việt đúng dấu, tự nhiên (chỉ bản 5A)                     : ___
+7. Môi bà khớp lời, chó không mấp máy (chỉ bản 5A)                : ___
+8. Clip 2 nối với clip 1: nhân vật không đổi                      : ___
+9. Credit đã tốn cho 1 clip 10 giây                               : ___ credit
+Gửi em các file: HoSo_Vang, HoSo_Ba, BoiCanh_Cong, K01, clip 1 (5A, 5B), clip 2 → em duyệt kỹ từng khung.

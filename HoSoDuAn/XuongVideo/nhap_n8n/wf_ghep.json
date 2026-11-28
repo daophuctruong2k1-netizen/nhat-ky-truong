@@ -1,0 +1,247 @@
+{
+ "id": "XuongVideoGhep01",
+ "name": "Xưởng Video - 2. Ghép phần",
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "nodes": [
+  {
+   "id": "4e68e1baad6e206ce1bb876e68206768",
+   "name": "Nhận lệnh ghép",
+   "type": "n8n-nodes-base.executeWorkflowTrigger",
+   "typeVersion": 1.1,
+   "position": [
+    0,
+    300
+   ],
+   "parameters": {
+    "inputSource": "passthrough"
+   }
+  },
+  {
+   "id": "4368e1baa1792066666d706567000000",
+   "name": "Chạy ffmpeg",
+   "type": "n8n-nodes-base.executeCommand",
+   "typeVersion": 1,
+   "position": [
+    220,
+    300
+   ],
+   "parameters": {
+    "command": "=node \"C:/Users/Admin/Pictures/XuongVideo/xuong.js\" {{ $execution.id }} {{ $json.lenh }}"
+   }
+  },
+  {
+   "id": "4de1bb9f2066696c65206be1babf7420",
+   "name": "Mở file kết quả",
+   "type": "n8n-nodes-base.readWriteFile",
+   "typeVersion": 1.1,
+   "position": [
+    330,
+    300
+   ],
+   "parameters": {
+    "operation": "read",
+    "fileSelector": "=C:/Users/Admin/Pictures/XuongVideo/_kq/{{ $execution.id }}.json",
+    "options": {}
+   }
+  },
+  {
+   "id": "4769e1baa369206dc3a3206be1babf74",
+   "name": "Giải mã kết quả",
+   "type": "n8n-nodes-base.extractFromFile",
+   "typeVersion": 1.1,
+   "position": [
+    400,
+    300
+   ],
+   "parameters": {
+    "operation": "fromJson",
+    "binaryPropertyName": "data",
+    "options": {}
+   }
+  },
+  {
+   "id": "c490e1bb8d63206be1babf74207175e1",
+   "name": "Đọc kết quả",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    300
+   ],
+   "parameters": {
+    "jsCode": "const kq = $input.first().json.data;\nreturn [{ json: { ...kq, route: kq.ok ? 0 : 1 } }];"
+   }
+  },
+  {
+   "id": "5468c3a06e682063c3b46e673f000000",
+   "name": "Thành công?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    660,
+    300
+   ],
+   "parameters": {
+    "mode": "expression",
+    "numberOutputs": 2,
+    "output": "={{ $json.route }}"
+   }
+  },
+  {
+   "id": "c490e1bb8d6320766964656f20c491c3",
+   "name": "Đọc video đã ghép",
+   "type": "n8n-nodes-base.readWriteFile",
+   "typeVersion": 1.1,
+   "position": [
+    900,
+    200
+   ],
+   "parameters": {
+    "operation": "read",
+    "fileSelector": "={{ $json.file }}",
+    "options": {}
+   }
+  },
+  {
+   "id": "47e1bbad6920766964656f20647579e1",
+   "name": "Gửi video duyệt",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1120,
+    200
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendVideo",
+    "chatId": "={{ $('Nhận lệnh ghép').first().json.chatId }}",
+    "binaryData": true,
+    "binaryPropertyName": "data",
+    "additionalFields": {
+     "caption": "={{ $('Đọc kết quả').first().json.tenFile + ' - ' + $('Đọc kết quả').first().json.sizeMB + ' MB, ' + $('Đọc kết quả').first().json.thoiLuong + ' giây' + ($('Đọc kết quả').first().json.chuaDuyet.length ? '. Chưa duyệt clip: ' + $('Đọc kết quả').first().json.chuaDuyet.join(', ') : '') }}"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "42c3a16f206ce1bb9769000000000000",
+   "name": "Báo lỗi",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    900,
+    400
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "={{ $('Nhận lệnh ghép').first().json.chatId }}",
+    "text": "={{ String($json.message).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Nhận lệnh ghép": {
+   "main": [
+    [
+     {
+      "node": "Chạy ffmpeg",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Chạy ffmpeg": {
+   "main": [
+    [
+     {
+      "node": "Mở file kết quả",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mở file kết quả": {
+   "main": [
+    [
+     {
+      "node": "Giải mã kết quả",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Giải mã kết quả": {
+   "main": [
+    [
+     {
+      "node": "Đọc kết quả",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Đọc kết quả": {
+   "main": [
+    [
+     {
+      "node": "Thành công?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Thành công?": {
+   "main": [
+    [
+     {
+      "node": "Đọc video đã ghép",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Báo lỗi",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Đọc video đã ghép": {
+   "main": [
+    [
+     {
+      "node": "Gửi video duyệt",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

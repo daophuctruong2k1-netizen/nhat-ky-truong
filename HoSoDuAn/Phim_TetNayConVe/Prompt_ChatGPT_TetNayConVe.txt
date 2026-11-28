@@ -1,0 +1,1037 @@
+=== BƯỚC 1–2: HỒ SƠ NHÂN VẬT & BỐI CẢNH TRỐNG ===
+
+--- Hồ sơ nhân vật: Minh → lưu HoSo_Minh.png [Có ảnh: HoSo_Minh.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: MINH – Nam 28 tuổi, nhân vật chính. Gầy, da ngăm, tóc đen ngắn rẽ ngôi lệch, mắt hiền, gò má hơi cao.
+Trang phục cố định: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Tuấn → lưu HoSo_Tuan.png [Có ảnh: HoSo_Tuan.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: TUẤN – Nam 27 tuổi, bạn cùng xưởng, cùng phòng trọ. Đậm người, mặt tròn, tóc húi cua, hay cười.
+Trang phục cố định: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Chị Lan → lưu HoSo_ChiLan.png [MỚI – cần tạo HoSo_ChiLan.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: CHỊ LAN – Nữ 32 tuổi, công nhân cùng xưởng, mẹ đơn thân. Gầy nhỏ, tóc dài buộc đuôi ngựa thấp, mặt hiền, má hơi hóp, mắt buồn nhưng hay cười.
+Trang phục cố định: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Cô Thu → lưu HoSo_CoThu.png [MỚI – cần tạo HoSo_CoThu.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: CÔ THU – Nữ 45 tuổi, tình nguyện viên trạm hỗ trợ. Người đầy đặn, tóc ngắn uốn nhẹ, đeo kính gọng mảnh, cười tươi.
+Trang phục cố định: Áo phông xanh dương tình nguyện (không chữ), áo khoác gió xanh đậm mở khóa, quần kaki đen, giày thể thao xám, mũ lưỡi trai xanh dương.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Anh Hùng → lưu HoSo_AnhHung.png [MỚI – cần tạo HoSo_AnhHung.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: ANH HÙNG – Nam 30 tuổi, chồng chị Vy. Cao, vạm vỡ, tóc vuốt ngược, râu lún phún.
+Trang phục cố định: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Chị Vy → lưu HoSo_ChiVy.png [MỚI – cần tạo HoSo_ChiVy.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: CHỊ VY – Nữ 27 tuổi, vợ anh Hùng, lần đầu về ra mắt nhà chồng. Nhỏ nhắn, tóc ngang vai uốn nhẹ, má lúm đồng tiền.
+Trang phục cố định: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Chú Bảy → lưu HoSo_ChuBay.png [Có ảnh: HoSo_ChuBay.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: CHÚ BẢY – Nam 60 tuổi, chủ quán nước ven quốc lộ. Cao gầy, tóc bạc, ria mép và chòm râu dê bạc, mặt rám nắng nhiều nếp nhăn.
+Trang phục cố định: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Bà Năm → lưu HoSo_BaNam.png [MỚI – cần tạo HoSo_BaNam.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: BÀ NĂM – Nữ 72 tuổi, bán khăn len ở chợ quê. Nhỏ người, lưng hơi còng, tóc bạc búi, cười móm mém, mắt híp.
+Trang phục cố định: Áo bông xanh lam cũ, khăn len đen quấn đầu, quần đen, dép nhựa nâu.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Mẹ Hạnh → lưu HoSo_MeHanh.png [Có ảnh: HoSo_MeHanh.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: MẸ HẠNH – Nữ 58 tuổi, mẹ Minh, sống một mình ở quê. Dáng nhỏ, tóc muối tiêu búi thấp, mặt hiền, nếp nhăn khóe mắt.
+Trang phục cố định: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Hồ sơ nhân vật: Bé Na → lưu HoSo_BeNa.png [MỚI – cần tạo HoSo_BeNa.png] ---
+Tạo bảng tham chiếu nhân vật (character reference sheet) cho phim hoạt hình 3D, cùng phong cách với ảnh hồ sơ đính kèm (HoSo_Minh.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc, nền trơn sáng.
+Nhân vật: BÉ NA – Bé gái 8 tuổi, cháu gọi Minh là cậu, ở nhà bên cạnh. Tóc ngang vai kẹp nơ hồng, mắt to, má phúng phính, răng sún.
+Trang phục cố định: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+Thể hiện: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau, và 3 biểu cảm khuôn mặt (cười, xúc động, lo lắng).
+
+--- Bối cảnh trống: Xưởng may → lưu BoiCanh_XuongMay.png [Có ảnh: BoiCanh_XuongMay.png] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Xưởng may. Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn.
+TUYỆT ĐỐI KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+Ánh sáng: Đèn tuýp trắng lạnh, ban đêm.
+
+--- Bối cảnh trống: Phòng trọ → lưu BoiCanh_PhongTro.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Phòng trọ. Phòng khoảng 12 m², tường vàng bong tróc. Giường tầng sắt bên trái; móc treo quần áo; quạt cây; chiếu trải sàn với bàn nhựa thấp và ấm siêu tốc; cửa sắt xanh bên phải; xe Wave đỏ dựng sát cửa bên trong.
+TUYỆT ĐỐI KHÔNG có: Tivi, cửa sổ lớn, bàn ghế gỗ.
+Ánh sáng: Đèn tuýp trắng + đèn đường vàng hắt qua khe cửa.
+
+--- Bối cảnh trống: Bến xe → lưu BoiCanh_BenXe.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Bến xe. Sảnh chờ mái tôn cao; dãy ô cửa bán vé có cửa cuốn kim loại; hàng ghế inox; người chờ xe rất mờ ở xa, nhiều hành lý.
+TUYỆT ĐỐI KHÔNG có: Xe khách rõ ở tiền cảnh, chữ đọc được, người rõ mặt.
+Ánh sáng: Ban ngày, nắng hắt qua mái tôn.
+
+--- Bối cảnh trống: Quốc lộ 1A → lưu BoiCanh_QuocLo1a.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Quốc lộ 1A. Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.
+TUYỆT ĐỐI KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+Ánh sáng: trưa nắng.
+
+--- Bối cảnh trống: Trạm hỗ trợ về quê → lưu BoiCanh_TramHoTroVeQue.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Trạm hỗ trợ về quê. Lều bạt xanh ven quốc lộ, cờ đỏ trên lều; bàn nhựa dài bày nước suối, áo mưa gấp sẵn, bánh mì; phía sau là cây xăng nhỏ.
+TUYỆT ĐỐI KHÔNG có: Chữ đọc được trên băng rôn, người rõ mặt ngoài nhân vật trong kịch bản.
+Ánh sáng: Sáng, nắng nhẹ.
+
+--- Bối cảnh trống: Quốc lộ ven biển → lưu BoiCanh_QuocLoVenBien.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Quốc lộ ven biển. Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.
+TUYỆT ĐỐI KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+Ánh sáng: Trưa nắng gắt, trời xanh.
+
+--- Bối cảnh trống: Đèo Hải Vân → lưu BoiCanh_DeoHaiVan.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Đèo Hải Vân. Đường đèo uốn lượn quanh sườn núi xanh, lan can thép phía vực, mây và biển phía dưới, một điểm dừng ngắm cảnh nhỏ.
+TUYỆT ĐỐI KHÔNG có: Xe tải cận cảnh, tai nạn, biển chữ.
+Ánh sáng: Chiều, nắng xiên vàng qua mây.
+
+--- Bối cảnh trống: Quán võng ven đường → lưu BoiCanh_QuanVongVenDuong.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Quán võng ven đường. Mái tôn dài, dãy võng dù xanh đỏ trên khung sắt, bóng đèn vàng treo, bàn trà thấp, tủ lạnh nước ngọt nhỏ; sân đất trước quán để dựng xe.
+TUYỆT ĐỐI KHÔNG có: Khách khác, biển chữ.
+Ánh sáng: Đêm đèn vàng.
+
+--- Bối cảnh trống: Quán nước chú Bảy → lưu BoiCanh_QuanNuocChuBay.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Quán nước chú Bảy. Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.
+TUYỆT ĐỐI KHÔNG có: Biển hiệu chữ, khách khác.
+Ánh sáng: Đèn vàng ấm trong đêm mưa.
+
+--- Bối cảnh trống: Chợ quê ven đường → lưu BoiCanh_ChoQueVenDuong.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Chợ quê ven đường. Dãy sạp chợ Tết ven quốc lộ dưới mái bạt: sạp khăn len treo nhiều màu (có khăn len đỏ), sạp hoa đào và quất, sạp bánh mứt; đường đất trước chợ để dựng xe.
+TUYỆT ĐỐI KHÔNG có: Chữ đọc được trên biển, người rõ mặt ngoài nhân vật; người đi chợ khác nhỏ, mờ.
+Ánh sáng: Buổi sáng nắng xuân.
+
+--- Bối cảnh trống: Sân nhà mẹ → lưu BoiCanh_SanNhaMe.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Sân nhà mẹ. Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.
+TUYỆT ĐỐI KHÔNG có: Giếng, ô tô, nhà cao tầng.
+Ánh sáng: chiều tà vàng.
+
+--- Bối cảnh trống: Gian nhà mẹ → lưu BoiCanh_GianNhaMe.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Gian nhà mẹ. Gian chính nhỏ, tường vôi vàng; bàn thờ gỗ nhỏ giữa tường có ảnh bố đen trắng khung gỗ, bát hương, đĩa ngũ quả, cành đào; chiếu hoa giữa nhà với mâm cơm tất niên (gà luộc, bánh chưng, canh, dưa hành).
+TUYỆT ĐỐI KHÔNG có: Tivi đang bật, sofa.
+Ánh sáng: Đèn tuýp vàng ấm, buổi tối.
+
+--- Bối cảnh trống: Bếp nhà mẹ → lưu BoiCanh_BepNhaMe.png [Cần tạo] ---
+Tạo ảnh bối cảnh KHÔNG có người cho phim hoạt hình 3D, cùng phong cách với ảnh đính kèm (BoiCanh_XuongMay.png). Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ. Khung dọc 9:16, góc rộng, thấy toàn bộ không gian.
+Địa điểm: Bếp nhà mẹ. Bếp nhỏ sau nhà: bếp ga hai lò với nồi canh, giá bát gỗ, bàn thớt gỗ có hành và rau, ghế đẩu nhựa thấp, rổ rau, cửa sổ nhỏ nhìn ra vườn.
+TUYỆT ĐỐI KHÔNG có: Đồ điện tử hiện đại, chữ.
+Ánh sáng: Chiều muộn, đèn vàng + ánh hoàng hôn qua cửa sổ.
+
+
+=== TẬP 1 – HẾT VÉ ===
+
+--- T1_K01 | đính kèm: BoiCanh_XuongMay.png, HoSo_Minh.png ---
+Ảnh đính kèm: BoiCanh_XuongMay.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_XuongMay.png: giữ nguyên vị trí mọi đồ vật (Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn.).
+CẢNH: Đêm 25 Tết. Xưởng may dài, đèn tuýp trắng. Minh ngồi ghế quay vào máy may, ba lô đen đặt dưới sàn cạnh chân ghế; công nhân khác mờ ở xa.
+KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Ba lô đen của Minh đặt dưới sàn cạnh chân ghế, không đeo.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K02 | đính kèm: T1_K01.png, BoiCanh_XuongMay.png, HoSo_Minh.png ---
+Ảnh đính kèm: T1_K01.png, BoiCanh_XuongMay.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K01 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K01 vài giây.
+CHỈ THAY ĐỔI: Minh đứng cạnh máy may, một tay cầm điện thoại áp tai; ba lô vẫn dưới sàn.
+KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Mẹ Hạnh KHÔNG xuất hiện trong khung (chỉ là giọng nói). Ba lô đen của Minh đặt dưới sàn cạnh chân ghế, không đeo.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K03 | đính kèm: T1_K02.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K02.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K02 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K02 vài giây.
+CHỈ THAY ĐỔI: Minh ngồi lại máy may; Chị Lan đứng cạnh từ máy bên, tay cầm một gói xôi bọc lá.
+KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Ba lô đen của Minh đặt dưới sàn cạnh chân ghế, không đeo.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K04 | đính kèm: T1_K03.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K03.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K03 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K03 vài giây.
+CHỈ THAY ĐỔI: Góc xưởng cạnh bàn kiểm hàng gỗ dài; Minh, Tuấn, Chị Lan đứng cạnh nhau, mỗi người cầm một phong bì lương trắng.
+KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K05 | đính kèm: T1_K04.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K04.png, BoiCanh_XuongMay.png, HoSo_Minh.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K04 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà xưởng dài trần cao, mái tôn, khung thép. Hàng máy may công nghiệp xếp thẳng hai bên lối đi kẻ vạch vàng; đống vải hồng, xanh và thùng carton cạnh máy; đồng hồ tròn treo tường phải; bàn kiểm hàng gỗ dài bên phải có đèn bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K04 vài giây.
+CHỈ THAY ĐỔI: Chị Lan đứng cạnh bàn kiểm hàng, cầm điện thoại gọi video (màn hình quay về phía chị); Minh đứng gần đó nhìn.
+KHÔNG có: Cửa sổ ngoài trời, chữ hay băng rôn đọc được; công nhân khác chỉ mờ ở xa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Con gái chị Lan KHÔNG xuất hiện trong khung (chỉ là giọng nói).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K06 | đính kèm: BoiCanh_PhongTro.png, HoSo_Minh.png ---
+Ảnh đính kèm: BoiCanh_PhongTro.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_PhongTro.png: giữ nguyên vị trí mọi đồ vật (Phòng khoảng 12 m², tường vàng bong tróc. Giường tầng sắt bên trái; móc treo quần áo; quạt cây; chiếu trải sàn với bàn nhựa thấp và ấm siêu tốc; cửa sắt xanh bên phải; xe Wave đỏ dựng sát cửa bên trong.).
+CẢNH: Đêm. Phòng trọ nhỏ, Minh ngồi xếp bằng trên chiếu cạnh bàn nhựa thấp, xe Wave đỏ dựng sát cửa sắt.
+KHÔNG có: Tivi, cửa sổ lớn, bàn ghế gỗ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K07 | đính kèm: T1_K06.png, BoiCanh_PhongTro.png, HoSo_Minh.png ---
+Ảnh đính kèm: T1_K06.png, BoiCanh_PhongTro.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K06 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Phòng khoảng 12 m², tường vàng bong tróc. Giường tầng sắt bên trái; móc treo quần áo; quạt cây; chiếu trải sàn với bàn nhựa thấp và ấm siêu tốc; cửa sắt xanh bên phải; xe Wave đỏ dựng sát cửa bên trong.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K06 vài giây.
+CHỈ THAY ĐỔI: Minh ngồi tựa chân giường tầng sắt, tay cầm điện thoại và phong bì đỏ.
+KHÔNG có: Tivi, cửa sổ lớn, bàn ghế gỗ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K08 | đính kèm: BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_BenXe.png: giữ nguyên vị trí mọi đồ vật (Sảnh chờ mái tôn cao; dãy ô cửa bán vé có cửa cuốn kim loại; hàng ghế inox; người chờ xe rất mờ ở xa, nhiều hành lý.).
+CẢNH: Ngày 26 Tết. Sảnh bến xe đông người mờ ở xa; ba người đeo ba lô, túi xách, đứng trước ô cửa bán vé.
+KHÔNG có: Xe khách rõ ở tiền cảnh, chữ đọc được, người rõ mặt.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K09 | đính kèm: T1_K08.png, BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K08.png, BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K08 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Sảnh chờ mái tôn cao; dãy ô cửa bán vé có cửa cuốn kim loại; hàng ghế inox; người chờ xe rất mờ ở xa, nhiều hành lý.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K08 vài giây.
+CHỈ THAY ĐỔI: Ba người ngồi trên hàng ghế inox, túi xách và ba lô dưới chân; Chị Lan ôm túi, cúi đầu.
+KHÔNG có: Xe khách rõ ở tiền cảnh, chữ đọc được, người rõ mặt.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K10 | đính kèm: T1_K09.png, BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K09.png, BoiCanh_BenXe.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K09 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Sảnh chờ mái tôn cao; dãy ô cửa bán vé có cửa cuốn kim loại; hàng ghế inox; người chờ xe rất mờ ở xa, nhiều hành lý.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K09 vài giây.
+CHỈ THAY ĐỔI: Ba người vẫn ngồi trên hàng ghế inox; Chị Lan ngẩng lên nhìn hai người.
+KHÔNG có: Xe khách rõ ở tiền cảnh, chữ đọc được, người rõ mặt.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K11 | đính kèm: T1_K07.png, BoiCanh_PhongTro.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T1_K07.png, BoiCanh_PhongTro.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh Phòng trọ GIỐNG HỆT ảnh T1_K07 (ảnh đính kèm đầu tiên) và ảnh BoiCanh_PhongTro.png: giữ nguyên vị trí mọi đồ vật (Phòng khoảng 12 m², tường vàng bong tróc. Giường tầng sắt bên trái; móc treo quần áo; quạt cây; chiếu trải sàn với bàn nhựa thấp và ấm siêu tốc; cửa sắt xanh bên phải; xe Wave đỏ dựng sát cửa bên trong.). Chỉ đổi ánh sáng và nhân vật theo cảnh mới.
+CẢNH: Trong phòng trọ, xe Wave đỏ dựng cạnh cửa; Minh và Tuấn đứng hai bên xe, thùng quà trên yên sau.
+KHÔNG có: Tivi, cửa sổ lớn, bàn ghế gỗ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K12 | đính kèm: T1_K11.png, BoiCanh_PhongTro.png, HoSo_Minh.png ---
+Ảnh đính kèm: T1_K11.png, BoiCanh_PhongTro.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K11 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Phòng khoảng 12 m², tường vàng bong tróc. Giường tầng sắt bên trái; móc treo quần áo; quạt cây; chiếu trải sàn với bàn nhựa thấp và ấm siêu tốc; cửa sắt xanh bên phải; xe Wave đỏ dựng sát cửa bên trong.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K11 vài giây.
+CHỈ THAY ĐỔI: Minh ngồi nghiêng trên yên xe Wave đỏ trong phòng, cầm điện thoại áp tai; thùng quà đã buộc trên yên.
+KHÔNG có: Tivi, cửa sổ lớn, bàn ghế gỗ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Mẹ Hạnh KHÔNG xuất hiện trong khung (chỉ là giọng nói).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K13 | đính kèm: BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_QuocLo1a.png: giữ nguyên vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.).
+CẢNH: Rạng sáng 27 Tết. Ba xe máy (Wave đỏ, Sirius đen, Vision trắng) dừng bên lề quốc lộ, ba người ngồi trên xe cầm mũ bảo hiểm.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K14 | đính kèm: T1_K13.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K13.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K13 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K13 vài giây.
+CHỈ THAY ĐỔI: Đoàn xe máy về quê nối dài; ba xe của nhóm ở tiền cảnh, chở đồ kín. Người đi đường khác nhỏ, mờ, đội mũ bảo hiểm.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K15 | đính kèm: T1_K14.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K14.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K14 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K14 vài giây.
+CHỈ THAY ĐỔI: Trưa. Xe Vision trắng của Chị Lan chạy chậm phía sau; xe Wave đỏ của Minh đã dừng bên lề chờ.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K16 | đính kèm: BoiCanh_TramHoTroVeQue.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_CoThu.png ---
+Ảnh đính kèm: BoiCanh_TramHoTroVeQue.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_CoThu.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_TramHoTroVeQue.png: giữ nguyên vị trí mọi đồ vật (Lều bạt xanh ven quốc lộ, cờ đỏ trên lều; bàn nhựa dài bày nước suối, áo mưa gấp sẵn, bánh mì; phía sau là cây xăng nhỏ.).
+CẢNH: Lều bạt xanh ven quốc lộ, bàn phát nước. Ba người dừng xe trước lều, ngồi trên xe; Cô Thu đứng sau bàn.
+KHÔNG có: Chữ đọc được trên băng rôn, người rõ mặt ngoài nhân vật trong kịch bản.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Cô Thu: Áo phông xanh dương tình nguyện (không chữ), áo khoác gió xanh đậm mở khóa, quần kaki đen, giày thể thao xám, mũ lưỡi trai xanh dương.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K17 | đính kèm: T1_K16.png, BoiCanh_TramHoTroVeQue.png, HoSo_ChiLan.png, HoSo_CoThu.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T1_K16.png, BoiCanh_TramHoTroVeQue.png, HoSo_ChiLan.png, HoSo_CoThu.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K16 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Lều bạt xanh ven quốc lộ, cờ đỏ trên lều; bàn nhựa dài bày nước suối, áo mưa gấp sẵn, bánh mì; phía sau là cây xăng nhỏ.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K16 vài giây.
+CHỈ THAY ĐỔI: Cô Thu bước ra trước bàn, cầm thêm hai ổ bánh mì đưa cho Chị Lan; Minh và Tuấn đứng cạnh xe.
+KHÔNG có: Chữ đọc được trên băng rôn, người rõ mặt ngoài nhân vật trong kịch bản.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Cô Thu: Áo phông xanh dương tình nguyện (không chữ), áo khoác gió xanh đậm mở khóa, quần kaki đen, giày thể thao xám, mũ lưỡi trai xanh dương.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T1_K18 | đính kèm: T1_K17.png, BoiCanh_TramHoTroVeQue.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_CoThu.png ---
+Ảnh đính kèm: T1_K17.png, BoiCanh_TramHoTroVeQue.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_CoThu.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T1_K17 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Lều bạt xanh ven quốc lộ, cờ đỏ trên lều; bàn nhựa dài bày nước suối, áo mưa gấp sẵn, bánh mì; phía sau là cây xăng nhỏ.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T1_K17 vài giây.
+CHỈ THAY ĐỔI: Ba người đã đội mũ bảo hiểm, ngồi trên xe chuẩn bị đi; Cô Thu đứng trước lều.
+KHÔNG có: Chữ đọc được trên băng rôn, người rõ mặt ngoài nhân vật trong kịch bản.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Cô Thu: Áo phông xanh dương tình nguyện (không chữ), áo khoác gió xanh đậm mở khóa, quần kaki đen, giày thể thao xám, mũ lưỡi trai xanh dương.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+
+=== TẬP 2 – ĐƯỜNG XA ===
+
+--- T2_K01 | đính kèm: BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_QuocLoVenBien.png: giữ nguyên vị trí mọi đồ vật (Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.).
+CẢNH: Trưa nắng, đường ven biển: biển xanh bên phải, đồi cát bên trái. Ba xe chạy ở tiền cảnh.
+KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K02 | đính kèm: T2_K01.png, BoiCanh_QuocLoVenBien.png, HoSo_AnhHung.png, HoSo_ChiVy.png ---
+Ảnh đính kèm: T2_K01.png, BoiCanh_QuocLoVenBien.png, HoSo_AnhHung.png, HoSo_ChiVy.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K01 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K01 vài giây.
+CHỈ THAY ĐỔI: Bên lề đường biển, xe Exciter xanh dừng, cành đào lớn buộc sau xe bị nghiêng; Anh Hùng ngồi xổm cạnh xích xe, Chị Vy đứng giữ cành đào.
+KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Anh Hùng: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+- Chị Vy: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K03 | đính kèm: T2_K02.png, BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_AnhHung.png, HoSo_ChiVy.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T2_K02.png, BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_AnhHung.png, HoSo_ChiVy.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K02 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K02 vài giây.
+CHỈ THAY ĐỔI: Ba xe của nhóm dừng sau xe Exciter; Tuấn ngồi xổm lắp xích, Minh cùng Chị Vy buộc lại cành đào, Chị Lan đứng cạnh.
+KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Anh Hùng: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+- Chị Vy: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K04 | đính kèm: T2_K03.png, BoiCanh_QuocLoVenBien.png, HoSo_ChiVy.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_AnhHung.png ---
+Ảnh đính kèm: T2_K03.png, BoiCanh_QuocLoVenBien.png, HoSo_ChiVy.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_AnhHung.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K03 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K03 vài giây.
+CHỈ THAY ĐỔI: Cành đào đã buộc thẳng; mọi người đứng quanh xe Exciter, Chị Vy chạm tay vào cành đào.
+KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chị Vy: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Anh Hùng: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K05 | đính kèm: T2_K04.png, BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_AnhHung.png, HoSo_ChiVy.png ---
+Ảnh đính kèm: T2_K04.png, BoiCanh_QuocLoVenBien.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_AnhHung.png, HoSo_ChiVy.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K04 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K04 vài giây.
+CHỈ THAY ĐỔI: Hàng phi lao bên đường biển; năm người ngồi bệt trên cát nghỉ trưa, xe dựng phía sau.
+KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Anh Hùng: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+- Chị Vy: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K06 | đính kèm: T2_K05.png, BoiCanh_QuocLoVenBien.png, HoSo_ChiVy.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_AnhHung.png ---
+Ảnh đính kèm: T2_K05.png, BoiCanh_QuocLoVenBien.png, HoSo_ChiVy.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png, HoSo_AnhHung.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K05 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa ven biển miền Trung: biển xanh và sóng trắng bên phải, đồi cát và hàng phi lao bên trái, cột điện dọc đường.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K05 vài giây.
+CHỈ THAY ĐỔI: Mọi người đứng cạnh xe chuẩn bị chia tay; Chị Vy cầm ba nhành đào nhỏ.
+KHÔNG có: Tàu thuyền lớn cận cảnh, người tắm biển, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chị Vy: Áo phao dáng ngắn màu vàng mù tạt, khăn len kem, quần ống rộng nâu, giày trắng; mũ bảo hiểm trắng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Anh Hùng: Áo khoác da nâu, áo len đen, quần jean xanh, giày boot nâu; mũ bảo hiểm đen; xe Exciter xanh dương chở cành đào lớn.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K07 | đính kèm: BoiCanh_DeoHaiVan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: BoiCanh_DeoHaiVan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_DeoHaiVan.png: giữ nguyên vị trí mọi đồ vật (Đường đèo uốn lượn quanh sườn núi xanh, lan can thép phía vực, mây và biển phía dưới, một điểm dừng ngắm cảnh nhỏ.).
+CẢNH: Chiều, đường đèo uốn lượn quanh núi, biển và mây phía dưới; ba xe leo dốc ở tiền cảnh.
+KHÔNG có: Xe tải cận cảnh, tai nạn, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K08 | đính kèm: T2_K07.png, BoiCanh_DeoHaiVan.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K07.png, BoiCanh_DeoHaiVan.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K07 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường đèo uốn lượn quanh sườn núi xanh, lan can thép phía vực, mây và biển phía dưới, một điểm dừng ngắm cảnh nhỏ.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K07 vài giây.
+CHỈ THAY ĐỔI: Trên dốc đèo, xe Vision trắng của Chị Lan chậm lại; Minh và Tuấn đã xuống xe đứng phía sau xe chị.
+KHÔNG có: Xe tải cận cảnh, tai nạn, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K09 | đính kèm: T2_K08.png, BoiCanh_DeoHaiVan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T2_K08.png, BoiCanh_DeoHaiVan.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K08 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường đèo uốn lượn quanh sườn núi xanh, lan can thép phía vực, mây và biển phía dưới, một điểm dừng ngắm cảnh nhỏ.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K08 vài giây.
+CHỈ THAY ĐỔI: Điểm dừng ngắm cảnh trên đèo; ba người đứng cạnh lan can, xe dựng phía sau.
+KHÔNG có: Xe tải cận cảnh, tai nạn, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K10 | đính kèm: T2_K09.png, BoiCanh_DeoHaiVan.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K09.png, BoiCanh_DeoHaiVan.png, HoSo_ChiLan.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K09 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường đèo uốn lượn quanh sườn núi xanh, lan can thép phía vực, mây và biển phía dưới, một điểm dừng ngắm cảnh nhỏ.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K09 vài giây.
+CHỈ THAY ĐỔI: Ba người vẫn đứng ở điểm ngắm cảnh; Chị Lan cầm điện thoại, màn hình quay về phía chị.
+KHÔNG có: Xe tải cận cảnh, tai nạn, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K11 | đính kèm: BoiCanh_QuanVongVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: BoiCanh_QuanVongVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_QuanVongVenDuong.png: giữ nguyên vị trí mọi đồ vật (Mái tôn dài, dãy võng dù xanh đỏ trên khung sắt, bóng đèn vàng treo, bàn trà thấp, tủ lạnh nước ngọt nhỏ; sân đất trước quán để dựng xe.).
+CẢNH: Tối 27 Tết, quán võng ven đường, đèn vàng; ba xe dựng trước quán; Minh và Tuấn nằm võng, Chị Lan nằm võng bên cạnh.
+KHÔNG có: Khách khác, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Mẹ Hạnh KHÔNG xuất hiện trong khung (chỉ là giọng nói). Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K12 | đính kèm: T2_K11.png, BoiCanh_QuanVongVenDuong.png, HoSo_ChiLan.png, HoSo_Minh.png ---
+Ảnh đính kèm: T2_K11.png, BoiCanh_QuanVongVenDuong.png, HoSo_ChiLan.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K11 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Mái tôn dài, dãy võng dù xanh đỏ trên khung sắt, bóng đèn vàng treo, bàn trà thấp, tủ lạnh nước ngọt nhỏ; sân đất trước quán để dựng xe.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K11 vài giây.
+CHỈ THAY ĐỔI: Đêm khuya, Chị Lan ngồi ở bàn trà thấp; Minh vừa rời võng ngồi xuống đối diện; Tuấn ngủ ở võng phía sau.
+KHÔNG có: Khách khác, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K13 | đính kèm: T2_K12.png, BoiCanh_QuanVongVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T2_K12.png, BoiCanh_QuanVongVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K12 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Mái tôn dài, dãy võng dù xanh đỏ trên khung sắt, bóng đèn vàng treo, bàn trà thấp, tủ lạnh nước ngọt nhỏ; sân đất trước quán để dựng xe.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K12 vài giây.
+CHỈ THAY ĐỔI: Rạng sáng 28 Tết, sương mỏng; ba người đứng cạnh xe trước quán võng, đội mũ bảo hiểm.
+KHÔNG có: Khách khác, biển chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K14 | đính kèm: T1_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png ---
+Ảnh đính kèm: T1_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png, HoSo_ChiLan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh Quốc lộ 1A GIỐNG HỆT ảnh T1_K15 (ảnh đính kèm đầu tiên) và ảnh BoiCanh_QuocLo1a.png: giữ nguyên vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.). Chỉ đổi ánh sáng và nhân vật theo cảnh mới.
+CẢNH: Buổi sáng, quốc lộ có ngã ba rẽ vào đường làng; ba xe dừng ở ngã ba.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+- Chị Lan: Áo khoác chống nắng hồng nhạt có mũ, áo len trắng bên trong, quần jean đen, giày vải xám, túi xách vải nâu. Đi đường: mũ bảo hiểm hồng, xe Vision trắng.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K15 | đính kèm: T2_K14.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K14.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K14 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K14 vài giây.
+CHỈ THAY ĐỔI: Ngã ba quốc lộ; Minh và Tuấn ngồi trên xe nhìn theo hướng đường làng, xe Chị Lan đã đi khuất.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K16 | đính kèm: T2_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K15 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K15 vài giây.
+CHỈ THAY ĐỔI: Chiều tối, trời âm u, mưa bắt đầu rơi; hai xe dừng bên lề, hai người đứng cạnh xe.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K17 | đính kèm: T2_K16.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K16.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K16 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K16 vài giây.
+CHỈ THAY ĐỔI: Đêm mưa rét; hai xe chạy chậm trên quốc lộ, đèn pha vàng, hai người mặc áo mưa vàng.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T2_K18 | đính kèm: T2_K17.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K17.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K17 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K17 vài giây.
+CHỈ THAY ĐỔI: Đêm mưa; xe Wave đỏ dừng bên lề, Minh ngồi xổm cạnh bánh sau; xe Tuấn dừng phía trước.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+
+=== TẬP 3 – NGƯỜI DƯNG ===
+
+--- T3_K01 | đính kèm: T2_K18.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T2_K18.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T2_K18 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T2_K18 vài giây.
+CHỈ THAY ĐỔI: Đêm mưa; hai người dắt xe đi bộ bên lề đường; xa xa có một ánh đèn vàng nhỏ.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K02 | đính kèm: BoiCanh_QuanNuocChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: BoiCanh_QuanNuocChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_QuanNuocChuBay.png: giữ nguyên vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.).
+CẢNH: Trước quán lá mái tôn, bóng đèn vàng; hai người ướt sũng dắt xe đến trước cửa.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K03 | đính kèm: T3_K02.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K02.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K02 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K02 vài giây.
+CHỈ THAY ĐỔI: Chú Bảy đứng ở cửa quán cầm đèn pin; Minh và Tuấn ướt đứng trước quán cạnh xe.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Minh và Tuấn mặc thêm áo mưa vàng cánh dơi ngoài trang phục cố định; trời mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K04 | đính kèm: T3_K03.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png ---
+Ảnh đính kèm: T3_K03.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K03 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K03 vài giây.
+CHỈ THAY ĐỔI: Trong quán, chú Bảy ngồi xổm cạnh chậu nước và đồ nghề ở góc trái, săm xe trên tay; Minh đứng cạnh.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Áo mưa vàng của hai người vắt trên ghế.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K05 | đính kèm: T3_K04.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K04.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K04 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K04 vài giây.
+CHỈ THAY ĐỔI: Minh và Tuấn ngồi ở bàn nhựa xanh, áo mưa vắt trên ghế; chú Bảy đứng bưng hai bát mì nóng.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K06 | đính kèm: T3_K05.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png ---
+Ảnh đính kèm: T3_K05.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K05 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K05 vài giây.
+CHỈ THAY ĐỔI: Chú Bảy ngồi đối diện Minh ở bàn nhựa, nhìn ra màn mưa; Tuấn ngồi cạnh ăn mì.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K07 | đính kèm: T3_K06.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K06.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K06 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K06 vài giây.
+CHỈ THAY ĐỔI: Chú Bảy ngồi ở bàn, cầm điện thoại áp tai; Minh và Tuấn ngồi đối diện.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K08 | đính kèm: T3_K07.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K07.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K07 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K07 vài giây.
+CHỈ THAY ĐỔI: Ba người ngồi quanh bàn nhựa với ấm trà và ba chén trà nóng; mưa vẫn rơi ngoài quán.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K09 | đính kèm: T3_K08.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K08.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K08 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K08 vài giây.
+CHỈ THAY ĐỔI: Ba người vẫn ngồi quanh bàn trà; điện thoại của chú Bảy đặt trên bàn đang sáng màn hình.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Con trai chú Bảy KHÔNG xuất hiện trong khung (chỉ là giọng nói).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K10 | đính kèm: T3_K09.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K09.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K09 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K09 vài giây.
+CHỈ THAY ĐỔI: Trước quán, mưa đã tạnh, trời sáng mờ; xe đã vá xong, thùng quà mở nắp trên yên sau.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K11 | đính kèm: T3_K10.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K10.png, BoiCanh_QuanNuocChuBay.png, HoSo_ChuBay.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K10 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Quán lá ven quốc lộ, mái tôn, một bóng đèn vàng; 2 bàn nhựa xanh, ghế nhựa đỏ thấp; tủ kính nhỏ bày nước ngọt; góc trái có đồ nghề sửa xe và chậu nước vá săm; ấm trà trên bàn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K10 vài giây.
+CHỈ THAY ĐỔI: Trước quán; chú Bảy cầm một túi ni lông đựng trứng luộc, hai người đã đội mũ bảo hiểm ngồi trên xe.
+KHÔNG có: Biển hiệu chữ, khách khác.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Chú Bảy: Áo sơ mi caro nâu, áo khoác kaki xanh rêu, quần tây xám, dép tổ ong đen, mũ lưỡi trai cũ màu be.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K12 | đính kèm: T3_K01.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K01.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh Quốc lộ 1A GIỐNG HỆT ảnh T3_K01 (ảnh đính kèm đầu tiên) và ảnh BoiCanh_QuocLo1a.png: giữ nguyên vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.). Chỉ đổi ánh sáng và nhân vật theo cảnh mới.
+CẢNH: Bình minh 29 Tết, đường khô ráo, ruộng hai bên; hai xe chạy, túi trứng treo trên ghi đông xe Minh.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K13 | đính kèm: BoiCanh_ChoQueVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: BoiCanh_ChoQueVenDuong.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_ChoQueVenDuong.png: giữ nguyên vị trí mọi đồ vật (Dãy sạp chợ Tết ven quốc lộ dưới mái bạt: sạp khăn len treo nhiều màu (có khăn len đỏ), sạp hoa đào và quất, sạp bánh mứt; đường đất trước chợ để dựng xe.).
+CẢNH: Buổi sáng, chợ quê ven quốc lộ với các sạp hàng Tết; hai xe dựng bên đường, Minh và Tuấn đứng trước sạp khăn len.
+KHÔNG có: Chữ đọc được trên biển, người rõ mặt ngoài nhân vật; người đi chợ khác nhỏ, mờ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K14 | đính kèm: T3_K13.png, BoiCanh_ChoQueVenDuong.png, HoSo_BaNam.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K13.png, BoiCanh_ChoQueVenDuong.png, HoSo_BaNam.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K13 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Dãy sạp chợ Tết ven quốc lộ dưới mái bạt: sạp khăn len treo nhiều màu (có khăn len đỏ), sạp hoa đào và quất, sạp bánh mứt; đường đất trước chợ để dựng xe.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K13 vài giây.
+CHỈ THAY ĐỔI: Bà Năm ngồi sau sạp khăn len, đang gói chiếc khăn đỏ vào giấy; Minh và Tuấn đứng trước sạp.
+KHÔNG có: Chữ đọc được trên biển, người rõ mặt ngoài nhân vật; người đi chợ khác nhỏ, mờ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Bà Năm: Áo bông xanh lam cũ, khăn len đen quấn đầu, quần đen, dép nhựa nâu.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người khác (nếu có) nhỏ, mờ ở xa, không rõ mặt. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K15 | đính kèm: T3_K12.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png ---
+Ảnh đính kèm: T3_K12.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png, HoSo_Tuan.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh Quốc lộ 1A GIỐNG HỆT ảnh T3_K12 (ảnh đính kèm đầu tiên) và ảnh BoiCanh_QuocLo1a.png: giữ nguyên vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.). Chỉ đổi ánh sáng và nhân vật theo cảnh mới.
+CẢNH: Ngã ba đầu huyện; hai xe dừng, hai người ngồi trên xe đội mũ bảo hiểm.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Tuấn: Áo khoác dù đỏ đô, áo phông đen, quần kaki be, giày đen. Đi đường: mũ bảo hiểm xanh lá; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K16 | đính kèm: T3_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png ---
+Ảnh đính kèm: T3_K15.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K15 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K15 vài giây.
+CHỈ THAY ĐỔI: Minh dừng xe Wave đỏ một mình bên lề, cầm điện thoại áp tai.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Chị Lan KHÔNG xuất hiện trong khung (chỉ là giọng nói). Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K17 | đính kèm: T3_K16.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png ---
+Ảnh đính kèm: T3_K16.png, BoiCanh_QuocLo1a.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K16 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Đường nhựa hai làn, vạch kẻ trắng, hàng cột điện, ruộng lúa và hàng tre hai bên, một cây lớn ven lề, một ngã ba rẽ vào đường làng.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K16 vài giây.
+CHỈ THAY ĐỔI: Chiều 29 Tết, đường làng rẽ từ quốc lộ, lũy tre và mái nhà phía trước; Minh chạy xe một mình ở tiền cảnh.
+KHÔNG có: Xe tải lớn cận cảnh, tai nạn, biển chữ đọc được.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Người đang ngồi trên xe đội mũ bảo hiểm đúng màu, kính mũ mở thấy rõ mặt; người đứng dưới đất có thể cầm mũ. Nhành đào nhỏ cắm ở rổ trước xe Wave đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T3_K18 | đính kèm: BoiCanh_SanNhaMe.png, HoSo_MeHanh.png ---
+Ảnh đính kèm: BoiCanh_SanNhaMe.png, HoSo_MeHanh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_SanNhaMe.png: giữ nguyên vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.).
+CẢNH: Chiều tà. Mẹ Hạnh đứng ở cổng sắt xanh nhìn ra ngõ gạch, tay cầm chiếc khăn.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+
+=== TẬP 4 – VỀ NHÀ ===
+
+--- T4_K01 | đính kèm: T3_K18.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T3_K18.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T3_K18 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T3_K18 vài giây.
+CHỈ THAY ĐỔI: Mẹ đứng trong cổng; cuối ngõ gạch có xe Wave đỏ đang chạy vào, Minh đội mũ bảo hiểm trắng.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K02 | đính kèm: T4_K01.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T4_K01.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K01 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K01 vài giây.
+CHỈ THAY ĐỔI: Hai mẹ con ôm nhau trước cổng, xe Wave đỏ dựng bên cạnh, thùng quà trên yên.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K03 | đính kèm: T4_K02.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_Minh.png, HoSo_MeHanh.png ---
+Ảnh đính kèm: T4_K02.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_Minh.png, HoSo_MeHanh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K02 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K02 vài giây.
+CHỈ THAY ĐỔI: Trong sân; Bé Na chạy vào từ cổng phụ bên trái; Minh và mẹ đứng cạnh xe.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K04 | đính kèm: T4_K03.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K03.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K03 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K03 vài giây.
+CHỈ THAY ĐỔI: Minh mở thùng quà trên yên xe; mẹ và Bé Na đứng cạnh nhìn vào.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K05 | đính kèm: T4_K04.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K04.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K04 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K04 vài giây.
+CHỈ THAY ĐỔI: Mẹ cầm chiếc khăn len đỏ; Minh đứng trước mẹ; Bé Na ôm gói kẹo.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K06 | đính kèm: BoiCanh_GianNhaMe.png, HoSo_Minh.png ---
+Ảnh đính kèm: BoiCanh_GianNhaMe.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_GianNhaMe.png: giữ nguyên vị trí mọi đồ vật (Gian chính nhỏ, tường vôi vàng; bàn thờ gỗ nhỏ giữa tường có ảnh bố đen trắng khung gỗ, bát hương, đĩa ngũ quả, cành đào; chiếu hoa giữa nhà với mâm cơm tất niên (gà luộc, bánh chưng, canh, dưa hành).).
+CẢNH: Gian nhà, bàn thờ có ảnh bố; Minh đứng trước bàn thờ cầm ba nén hương.
+KHÔNG có: Tivi đang bật, sofa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K07 | đính kèm: BoiCanh_BepNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: BoiCanh_BepNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh lấy đúng theo ảnh BoiCanh_BepNhaMe.png: giữ nguyên vị trí mọi đồ vật (Bếp nhỏ sau nhà: bếp ga hai lò với nồi canh, giá bát gỗ, bàn thớt gỗ có hành và rau, ghế đẩu nhựa thấp, rổ rau, cửa sổ nhỏ nhìn ra vườn.).
+CẢNH: Bếp nhà mẹ; mẹ đứng bên bếp đun nồi canh; Minh đứng ở bàn thớt; Bé Na ngồi ghế đẩu nhặt rau.
+KHÔNG có: Đồ điện tử hiện đại, chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K08 | đính kèm: T4_K07.png, BoiCanh_BepNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K07.png, BoiCanh_BepNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K07 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Bếp nhỏ sau nhà: bếp ga hai lò với nồi canh, giá bát gỗ, bàn thớt gỗ có hành và rau, ghế đẩu nhựa thấp, rổ rau, cửa sổ nhỏ nhìn ra vườn.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K07 vài giây.
+CHỈ THAY ĐỔI: Bếp nhà mẹ; Minh cầm muôi nếm canh; mẹ đứng cạnh; Bé Na nhìn lên.
+KHÔNG có: Đồ điện tử hiện đại, chữ.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K09 | đính kèm: T4_K06.png, BoiCanh_GianNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K06.png, BoiCanh_GianNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh Gian nhà mẹ GIỐNG HỆT ảnh T4_K06 (ảnh đính kèm đầu tiên) và ảnh BoiCanh_GianNhaMe.png: giữ nguyên vị trí mọi đồ vật (Gian chính nhỏ, tường vôi vàng; bàn thờ gỗ nhỏ giữa tường có ảnh bố đen trắng khung gỗ, bát hương, đĩa ngũ quả, cành đào; chiếu hoa giữa nhà với mâm cơm tất niên (gà luộc, bánh chưng, canh, dưa hành).). Chỉ đổi ánh sáng và nhân vật theo cảnh mới.
+CẢNH: Tối 29 Tết; ba người ngồi trên chiếu quanh mâm cơm tất niên; bàn thờ có ảnh bố phía sau.
+KHÔNG có: Tivi đang bật, sofa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K10 | đính kèm: T4_K09.png, BoiCanh_GianNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K09.png, BoiCanh_GianNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K09 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Gian chính nhỏ, tường vôi vàng; bàn thờ gỗ nhỏ giữa tường có ảnh bố đen trắng khung gỗ, bát hương, đĩa ngũ quả, cành đào; chiếu hoa giữa nhà với mâm cơm tất niên (gà luộc, bánh chưng, canh, dưa hành).), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K09 vài giây.
+CHỈ THAY ĐỔI: Ba người vẫn ngồi quanh mâm cơm; mẹ nhìn Minh.
+KHÔNG có: Tivi đang bật, sofa.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K11 | đính kèm: T4_K05.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K05.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+Bối cảnh Sân nhà mẹ GIỐNG HỆT ảnh T4_K05 (ảnh đính kèm đầu tiên) và ảnh BoiCanh_SanNhaMe.png: giữ nguyên vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.). Chỉ đổi ánh sáng và nhân vật theo cảnh mới.
+CẢNH: Tối; trên hiên nhà, Minh đứng trên ghế đẩu treo đèn lồng đỏ; Bé Na đứng dưới chỉ tay.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K12 | đính kèm: T4_K11.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T4_K11.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K11 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K11 vài giây.
+CHỈ THAY ĐỔI: Trên hiên, đèn lồng đỏ đã sáng; Bé Na đứng ở bậc hiên quay về phía cổng.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Chị Hà KHÔNG xuất hiện trong khung (chỉ là giọng nói). Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K13 | đính kèm: T4_K12.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T4_K12.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K12 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K12 vài giây.
+CHỈ THAY ĐỔI: Đêm giao thừa; hai mẹ con đứng trên hiên dưới đèn lồng đỏ; pháo hoa nở xa trên bầu trời.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K14 | đính kèm: T4_K13.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T4_K13.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K13 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K13 vài giây.
+CHỈ THAY ĐỔI: Hai mẹ con đứng trên hiên, mẹ cầm phong bì đỏ, pháo hoa phía sau.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K15 | đính kèm: T4_K14.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png ---
+Ảnh đính kèm: T4_K14.png, BoiCanh_SanNhaMe.png, HoSo_Minh.png, HoSo_MeHanh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K14 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K14 vài giây.
+CHỈ THAY ĐỔI: Minh đứng trên hiên cầm điện thoại, màn hình quay về phía Minh; mẹ đứng cạnh.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+LƯU Ý: Tuấn KHÔNG xuất hiện trong khung (chỉ là giọng nói). Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K16 | đính kèm: T4_K15.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T4_K15.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K15 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K15 vài giây.
+CHỈ THAY ĐỔI: Hai mẹ con ngồi trên bậc hiên, mẹ tựa đầu vào vai Minh; pháo hoa xa.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K17 | đính kèm: T4_K16.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_MeHanh.png, HoSo_Minh.png ---
+Ảnh đính kèm: T4_K16.png, BoiCanh_SanNhaMe.png, HoSo_BeNa.png, HoSo_MeHanh.png, HoSo_Minh.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K16 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K16 vài giây.
+CHỈ THAY ĐỔI: Sáng mùng 1, nắng xuân; mẹ ngồi trên ghế ở hiên; Bé Na đứng trước mẹ khoanh tay; Minh đứng cạnh.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+
+--- T4_K18 | đính kèm: T4_K17.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png ---
+Ảnh đính kèm: T4_K17.png, BoiCanh_SanNhaMe.png, HoSo_MeHanh.png, HoSo_Minh.png, HoSo_BeNa.png.
+Giữ nguyên 100% khuôn mặt, kiểu tóc, vóc dáng và trang phục nhân vật theo ảnh hồ sơ. Khung dọc 9:16, sắc nét, không chữ.
+GIỮ NGUYÊN Y HỆT ẢNH T4_K17 (ảnh đính kèm đầu tiên): cùng địa điểm, cùng góc máy, cùng hướng nhìn, cùng vị trí mọi đồ vật (Nhà cấp 4 mái ngói đỏ, tường vôi vàng, hiên có hai cột; chậu đào nhỏ bên phải hiên; giàn bầu bên trái; sân gạch đỏ; cổng sắt thấp sơn xanh; ngõ gạch dẫn vào; cổng phụ nhỏ bên trái thông sang nhà bên.), cùng màu sắc, cùng ánh sáng, cùng khuôn mặt và trang phục nhân vật. Khung này chỉ cách T4_K17 vài giây.
+CHỈ THAY ĐỔI: Sáng mùng 1; toàn cảnh sân nhà, chậu đào nở, đèn lồng đỏ; ba người đứng trước hiên.
+KHÔNG có: Giếng, ô tô, nhà cao tầng.
+NHÂN VẬT (trang phục cố định), chỉ vẽ đúng những người này:
+- Mẹ Hạnh: Áo len cổ tròn tím mận (đỏ tía sẫm) ngoài áo sơ mi cổ bẻ nâu nhạt, quần lụa đen, dép tổ ong nâu. Từ T4-C05 trở đi: quàng thêm khăn len đỏ Minh tặng.
+- Minh: Áo khoác gió xanh navy có mũ trùm, áo phông xám bên trong, quần jean xanh đậm, giày thể thao trắng đã cũ, ba lô đen (khi làm việc hoặc ở trong nhà để ba lô dưới sàn). Đi đường: mũ bảo hiểm trắng; áo mưa vàng chỉ ở cảnh mưa.
+- Bé Na: Áo khoác len vàng chanh, váy yếm jean xanh, tất trắng, giày búp bê đỏ.
+LƯU Ý: Mẹ Hạnh đang quàng khăn len đỏ ở cổ (quà Minh tặng).
+GÓC QUAY RỘNG, thấy nhân vật từ đầu đến chân, nhân vật chiếm khoảng 50–60% chiều cao khung. Tỉ lệ thật, không vật lơ lửng, bóng đổ nhất quán. Phong cách hoạt hình 3D ấm áp, cùng phong cách kênh Chuyện Làng Việt (not photorealistic), không chữ.
+

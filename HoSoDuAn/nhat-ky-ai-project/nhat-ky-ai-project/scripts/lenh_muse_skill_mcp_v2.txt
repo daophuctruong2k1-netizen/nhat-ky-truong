@@ -1,0 +1,61 @@
+LỆNH MUSE.AI — VIDEO "SKILL VÀ MCP LÀ GÌ" (bản v3, tông điện ảnh, khoá cứng từng clip)
+Nhân vật: Mi — trang phục + bối cảnh RIÊNG cho video này (không dùng bộ cam đất)
+
+=== KHÓA CỐ ĐỊNH NHÂN VẬT, TRANG PHỤC, BỐI CẢNH (áp dụng TỪ GIÂY ĐẦU TIÊN của MỖI clip, không chỉ phần chung) ===
+Dùng chung 1 ảnh tham chiếu Mi + 1 ảnh trang phục + 1 ảnh bối cảnh cho mọi clip, đính kèm lại ĐÚNG 3 ảnh này ở MỖI lần tạo clip. Ngay khung hình đầu tiên của mỗi clip: Mi đã mặc đúng trang phục, đã ngồi đúng vị trí, bối cảnh đã đúng như ảnh tham chiếu — không được "vào" trang phục hay bối cảnh dần, không đổi ngang chừng.
+TUYỆT ĐỐI KHÔNG: đổi mặt, đổi trang phục/kiểu tóc so với ảnh tham chiếu, đổi bối cảnh, đổi tỉ lệ khung hình giữa các clip.
+
+Trang phục: Áo cổ lọ (turtleneck) lụa tối màu xanh than (navy), dáng ôm gọn, tối giản, KHÔNG hoạ tiết, KHÔNG cổ sâu/khoét hở — kín đáo, thanh lịch, hợp tông điện ảnh công nghệ. Giữ đúng từ clip đầu đến clip cuối.
+
+Bối cảnh: Studio công nghệ TƯƠNG LAI, TÔNG SÁNG — tường và nội thất trắng/bạc nhẵn bóng, ánh sáng trắng/xanh dương rất nhạt chiếu đều khắp phòng (không tối, không đổ bóng gắt), cảm giác sạch sẽ, hiện đại, cao cấp kiểu phòng lab công nghệ. Bên cạnh Mi là một màn hình kính trong suốt hiển thị các icon công cụ (Gmail, Drive, Excel) nối với nhau bằng đường sáng xanh dương/trắng nhạt (không dùng tông tím/neon đậm nữa). Mặt Mi được ánh sáng trắng tự nhiên chiếu đều, rõ nét, đúng tông và hình dáng như ảnh tham chiếu. Áo navy tạo tương phản nổi bật giữa không gian sáng màu. Giữ nguyên bối cảnh này xuyên suốt toàn bộ clip (chỉ trạng thái icon trên màn hình được phép đổi giữa Clip 1 và Clip 2 theo đúng mô tả).
+
+Camera: gimbal cầm tay, chuyển động mượt rất nhẹ (không giật, không lia mạnh), một góc trung cảnh ổn định.
+Giọng: nữ miền Bắc chuẩn, nhẹ nhàng có năng lượng, tốc độ vừa phải — MỘT giọng duy nhất xuyên suốt tất cả clip, ghi rõ đặc điểm giọng trong lệnh của MỖI clip.
+Biểu cảm: tươi tắn, tự nhiên, mắt sáng, sinh động qua cử chỉ tay + ánh mắt — không đờ đẫn, không cười to liên tục.
+Coi toàn bộ các clip là CÙNG MỘT LẦN QUAY LIÊN TỤC bị cắt thành nhiều đoạn. Đầu/cuối mỗi clip (trừ Clip 1, Clip 2) giữ tư thế trung tính nhìn thẳng camera để dễ ghép nối.
+Nhịp nói: viết thoại ngắn vừa đủ thời lượng xin, không nhồi dài — muse render ngắn hơn ~25% so với yêu cầu.
+Chống lặp: không lặp từ/cụm từ trong cùng 1 clip, mỗi clip mở đầu bằng nội dung mới.
+
+=== CLIP 1 — VẤN ĐỀ, KHÔNG THOẠI (0:00–0:07) ===
+Hành động: Mi ngồi tại đúng bàn làm việc công nghệ, mắt nhìn màn hình bên cạnh đang hiện các icon công cụ (Gmail, Drive, Excel...) RỜI RẠC, nhấp nháy LỘN XỘN, KHÔNG có đường nối với nhau, vị trí icon lộn xộn như đang trôi nổi vô trật tự. Biểu cảm Mi hơi nhíu mày, ánh mắt băn khoăn/suy nghĩ như đang loay hoay không biết sắp xếp thế nào. Không nói, chỉ âm thanh môi trường/nhạc nền nhẹ hơi căng thẳng. Giữ nguyên trang phục/bối cảnh/khuôn mặt đúng ảnh tham chiếu, mặt sáng tự nhiên không bị ánh sáng màu che.
+
+=== CLIP 2 — GIẢI PHÁP, KHÔNG THOẠI (0:07–0:14) ===
+Hành động: Nối tiếp ngay sau Clip 1. Đột ngột các icon công cụ trên màn hình BẬT SÁNG MẠNH HƠN và TỰ NỐI VÀO NHAU thành sơ đồ gọn gàng, kèm một flash ánh sáng nhẹ + tiếng "tinh" — đúng lúc đó Mi hơi giật mình chú ý, ánh mắt sắc lên, hết băn khoăn, rồi QUAY ĐẦU NHANH, DỨT KHOÁT sang nhìn thẳng camera ngay trong khoảng 2 giây cuối clip (không quay từ từ), biểu cảm chuyển sang tự tin/thân thiện. Ánh sáng màu vẫn chỉ ở màn hình/hậu cảnh, không đổ lên mặt.
+
+=== CLIP 3 — HOOK (0:14–0:25) ===
+Biểu cảm & hành động: Mi đã quay hẳn sang nhìn thẳng camera, mỉm cười thân thiện, tay mở nhẹ.
+Thoại: "Chào mọi người! Nghe nhiều người nhắc Skill với MCP mà không biết là gì? Hôm nay mình giải thích cho dễ hiểu!"
+
+=== CLIP 4 — VẤN ĐỀ (NÓI) (0:25–0:38) ===
+Biểu cảm & hành động: Mi hơi nghiêng đầu, ánh mắt chăm chú giải thích.
+Thoại: "ChatGPT hay Claude bình thường chỉ trả lời theo câu mình hỏi. Nhưng muốn AI làm đúng một việc, lặp lại đúng quy trình, thì cần thêm hai thứ này."
+
+=== CLIP 5 — SKILL LÀ GÌ (0:38–0:52, cử chỉ: giơ 1 ngón tay) ===
+Biểu cảm & hành động: Mi giơ một ngón tay trỏ lên khi nói "Skill", ánh mắt khẳng định.
+Thoại: "Skill giống như một bộ hướng dẫn việc cài sẵn cho AI — dạy nó quy trình làm đúng một việc cụ thể, để lần sau mình không cần giải thích lại từ đầu."
+
+=== CLIP 6 — VÍ DỤ SKILL (0:52–1:06) ===
+Biểu cảm & hành động: Mi đếm nhẹ bằng ngón tay khi liệt kê ví dụ.
+Thoại: "Ví dụ mình có thể tạo Skill để AI tự làm slide đúng mẫu công ty, viết email đúng văn phong riêng, hay xử lý file Excel theo đúng chuẩn mình muốn."
+
+=== CLIP 7 — MCP LÀ GÌ (1:06–1:19, cử chỉ: giơ 2 ngón tay) ===
+Biểu cảm & hành động: Mi giơ hai ngón tay khi nói "MCP", ánh mắt khẳng định.
+Thoại: "Còn MCP là cầu nối để AI gọi được các công cụ bên ngoài, như Gmail, Google Drive hay các trang web, thay vì chỉ ngồi trả lời chữ suông."
+
+=== CLIP 8 — VÍ DỤ MCP (1:19–1:32) ===
+Biểu cảm & hành động: Mi chỉ nhẹ về phía màn hình công nghệ bên cạnh (nơi hiện icon công cụ đã nối gọn gàng).
+Thoại: "Nhờ có MCP, AI có thể tự đọc được Google Sheet, tự gửi được email, tự tra được lịch — vì nó được kết nối thẳng tới đúng phần mềm đó."
+
+=== CLIP 9 — PHÂN BIỆT (1:32–1:46) ===
+Biểu cảm & hành động: Mi mở hai lòng bàn tay, so sánh hai bên, ánh mắt tự tin tổng kết.
+Thoại: "Nói ngắn gọn: Skill dạy AI biết làm việc gì, còn MCP cho AI công cụ để làm việc đó. Có đủ cả hai thì AI mới thật sự làm việc thay mình được."
+
+=== CLIP 10 — KẾT + CTA (1:46–1:56) ===
+Biểu cảm & hành động: Mi mỉm cười nhẹ, gật đầu, tay mời gọi nhẹ về phía camera.
+Thoại: "Nắm được Skill và MCP là coi như mình đã bước vào AI nâng cao rồi đó. Theo dõi mình để học tiếp nhé."
+
+=== THÔNG SỐ XUẤT ===
+Tỷ lệ 9:16, độ phân giải cao nhất hỗ trợ, không hiệu ứng chuyển cảnh đột ngột giữa các clip (chuyển mượt theo gimbal). Giọng nói + khớp khẩu hình tạo trực tiếp trong muse.
+
+=== TỰ CHẤM ĐIỂM ===
+Sau khi tạo xong mỗi clip, tự chấm /10: độ giống mặt, giọng, trang phục, bối cảnh, camera, khẩu hình — báo điểm trước khi xác nhận hoàn tất.

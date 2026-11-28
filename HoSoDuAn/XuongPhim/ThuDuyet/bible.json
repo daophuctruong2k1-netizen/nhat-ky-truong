@@ -1,0 +1,36 @@
+{
+  "ma": "ThuDuyet",
+  "ten": "Tên phim",
+  "phongCach": {
+    "chung": "Stylized 3D animation",
+    "khungHinh": "vertical 9:16",
+    "ngonNgu": "Vietnamese, northern accent"
+  },
+  "nhanVat": {
+    "Nhân vật A": {
+      "tenPrompt": "Character A",
+      "ngoaiHinh": "Mô tả mặt, tóc, tuổi, vóc dáng (nên viết tiếng Anh)",
+      "trangPhuc": "Trang phục cố định, không đổi suốt phim",
+      "giong": "young woman's warm voice",
+      "anhHoSo": [
+        "HoSo_NhanVatA.png"
+      ]
+    }
+  },
+  "diaDiem": {
+    "Sân nhà": {
+      "moTa": "Mô tả bối cảnh bắt buộc giữ nguyên: vật gì ở đâu, cái gì KHÔNG có",
+      "anhSang": "warm daylight",
+      "amThanh": "birds, light wind",
+      "anhThamChieu": [
+        "Boicanh_san.png"
+      ]
+    }
+  },
+  "vatDung": {},
+  "ghep": {
+    "xfade": 0.4,
+    "fade": 0.6,
+    "catLogo": "scale=822:1460,crop=720:1280:51:0"
+  }
+}

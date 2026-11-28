@@ -1,0 +1,649 @@
+{
+ "id": "XuongVideoBot001",
+ "name": "Xưởng Video - 1. Bot Telegram",
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "nodes": [
+  {
+   "id": "54656c656772616d204c6f6e6720506f",
+   "name": "Telegram Long Poll",
+   "type": "CUSTOM.telegramLongPoll",
+   "typeVersion": 1,
+   "position": [
+    0,
+    300
+   ],
+   "parameters": {},
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "5068c3a26e206c6fe1baa16900000000",
+   "name": "Phân loại",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    300
+   ],
+   "parameters": {
+    "jsCode": "const u = $input.first().json;\nconst s = $getWorkflowStaticData('global');\nconst ra = (route, chatId, extra) => [{ json: { route, chatId, ...extra } }];\nconst MA = /^[A-Za-z0-9_]{1,30}$/;\nconst SO = /^\\d{1,4}$/;\nconst HD = 'Lệnh dùng được:\\n/phimmoi Tap2 - tạo phim mới\\n/dsphim - danh sách phim\\n/phim Tap2 - chọn phim đang làm\\n/prompt 27 - prompt ảnh, prompt video, ảnh tham chiếu\\n/clip 27 - ảnh K và prompt video\\n/tiendo - bảng tiến độ\\n/ghep 5 - ghép Phần 5\\n\\nGửi ảnh với chú thích K27, gửi video với chú thích clip27. Bot kiểm tra rồi hiện nút Duyệt / Làm lại.';\n\nif (u.callback_query) {\n  const q = u.callback_query;\n  if (!s.chuBot || !q.from || q.from.id !== s.chuBot || !q.message) return [];\n  const m = String(q.data || '').match(/^([dl])\\|([A-Za-z0-9_]{1,30})\\|(anh|video)\\|(\\d{1,4})$/);\n  if (!m) return [];\n  return ra(4, q.message.chat.id, { queryId: q.id, lenh: 'duyet ' + m[1] + ' ' + m[2] + ' ' + m[3] + ' ' + m[4] });\n}\n\nconst msg = u.message;\nif (!msg || !msg.chat || msg.chat.type !== 'private') return [];\nconst chatId = msg.chat.id;\nif (!s.chuBot) {\n  s.chuBot = chatId;\n  return ra(0, chatId, { reply: 'Đã khoá bot cho riêng anh. Người khác nhắn sẽ không được trả lời.\\n\\n' + HD });\n}\nif (s.chuBot !== chatId) return [];\n\nconst doc = msg.document;\nconst video = msg.video || (doc && /^video\\//.test(doc.mime_type || '') ? doc : null);\nconst anh = msg.photo ? msg.photo[msg.photo.length - 1] : (doc && /^image\\//.test(doc.mime_type || '') ? doc : null);\nconst tep = video || anh;\nif (tep) {\n  if ((tep.file_size || 0) > 20 * 1048576) return ra(0, chatId, { reply: 'File quá 20 MB, bot không tải về được. Anh chép thẳng vào thư mục của phim nhé.' });\n  const cap = (msg.caption || '').trim().split(/\\s+/).filter(Boolean);\n  const cuoi = cap.join(' ').match(/(\\d{1,4})\\s*$/);\n  const dau = cap.length > 1 && !/^(k|clip)\\d*$/i.test(cap[0]) && MA.test(cap[0]) ? cap[0] : '-';\n  return ra(2, chatId, { fileId: tep.file_id, lenh: 'nhan ' + dau + ' ' + (video ? 'video' : 'anh') + ' ' + (cuoi ? cuoi[1] : '-') });\n}\n\nconst t = (msg.text || '').trim().split(/\\s+/);\nconst lenh = t[0].toLowerCase().replace(/@\\w+$/, '');\nconst a = t.slice(1);\nconst haiThamSo = (ten) => {\n  if (a.length === 1 && SO.test(a[0])) return ten + ' - ' + a[0];\n  if (a.length === 2 && MA.test(a[0]) && SO.test(a[1])) return ten + ' ' + a[0] + ' ' + a[1];\n  return null;\n};\n\nif (lenh === '/phimmoi' && a.length === 1 && MA.test(a[0])) return ra(1, chatId, { lenh: 'phimmoi ' + a[0] });\nif (lenh === '/phim' && a.length === 1 && MA.test(a[0])) return ra(1, chatId, { lenh: 'phim ' + a[0] });\nif (lenh === '/dsphim') return ra(1, chatId, { lenh: 'dsphim' });\nif (lenh === '/tiendo' && a.length <= 1 && (!a[0] || MA.test(a[0]))) return ra(1, chatId, { lenh: 'tiendo ' + (a[0] || '-') });\nif (lenh === '/prompt' || lenh === '/clip') {\n  const l = haiThamSo(lenh.slice(1));\n  if (l) return ra(1, chatId, { lenh: l });\n}\nif (lenh === '/ghep') {\n  const l = haiThamSo('ghep');\n  if (l) return ra(3, chatId, { lenh: l, reply: 'Đang ghép, anh chờ khoảng 1-2 phút.' });\n}\nreturn ra(0, chatId, { reply: HD });"
+   }
+  },
+  {
+   "id": "52e1babd206e68c3a16e680000000000",
+   "name": "Rẽ nhánh",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    440,
+    300
+   ],
+   "parameters": {
+    "mode": "expression",
+    "numberOutputs": 5,
+    "output": "={{ $json.route }}"
+   }
+  },
+  {
+   "id": "5472e1baa3206ce1bb9d690000000000",
+   "name": "Trả lời",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    680,
+    0
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "={{ $json.chatId }}",
+    "text": "={{ String($json.reply).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "c490c3b36e67206ec3ba740000000000",
+   "name": "Đóng nút",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    680,
+    720
+   ],
+   "parameters": {
+    "resource": "callback",
+    "operation": "answerQuery",
+    "queryId": "={{ $('Phân loại').first().json.queryId }}",
+    "additionalFields": {}
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "4368e1baa179206ce1bb876e68000000",
+   "name": "Chạy lệnh",
+   "type": "n8n-nodes-base.executeCommand",
+   "typeVersion": 1,
+   "position": [
+    900,
+    180
+   ],
+   "parameters": {
+    "command": "=node \"C:/Users/Admin/Pictures/XuongVideo/xuong.js\" {{ $execution.id }} {{ $('Phân loại').first().json.lenh }}"
+   }
+  },
+  {
+   "id": "54e1baa3692066696c65000000000000",
+   "name": "Tải file",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    680,
+    360
+   ],
+   "parameters": {
+    "resource": "file",
+    "operation": "get",
+    "fileId": "={{ $('Phân loại').first().json.fileId }}",
+    "download": true,
+    "additionalFields": {}
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "4cc6b0752074e1baa16d000000000000",
+   "name": "Lưu tạm",
+   "type": "n8n-nodes-base.readWriteFile",
+   "typeVersion": 1.1,
+   "position": [
+    900,
+    360
+   ],
+   "parameters": {
+    "operation": "write",
+    "fileName": "=C:/Users/Admin/Pictures/XuongVideo/_tam/{{ $execution.id }}.bin",
+    "dataPropertyName": "data",
+    "options": {}
+   }
+  },
+  {
+   "id": "58e1bbad206cc3bd2066696c65000000",
+   "name": "Xử lý file",
+   "type": "n8n-nodes-base.executeCommand",
+   "typeVersion": 1,
+   "position": [
+    1120,
+    360
+   ],
+   "parameters": {
+    "command": "=node \"C:/Users/Admin/Pictures/XuongVideo/xuong.js\" {{ $execution.id }} {{ $('Phân loại').first().json.lenh }} \"C:/Users/Admin/Pictures/XuongVideo/_tam/{{ $execution.id }}.bin\""
+   }
+  },
+  {
+   "id": "4de1bb9f206be1babf74207175e1baa3",
+   "name": "Mở kết quả",
+   "type": "n8n-nodes-base.readWriteFile",
+   "typeVersion": 1.1,
+   "position": [
+    1340,
+    260
+   ],
+   "parameters": {
+    "operation": "read",
+    "fileSelector": "=C:/Users/Admin/Pictures/XuongVideo/_kq/{{ $execution.id }}.json",
+    "options": {}
+   }
+  },
+  {
+   "id": "4769e1baa369206dc3a3000000000000",
+   "name": "Giải mã",
+   "type": "n8n-nodes-base.extractFromFile",
+   "typeVersion": 1.1,
+   "position": [
+    1560,
+    260
+   ],
+   "parameters": {
+    "operation": "fromJson",
+    "binaryPropertyName": "data",
+    "options": {}
+   }
+  },
+  {
+   "id": "54c3a163682074696e00000000000000",
+   "name": "Tách tin",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1780,
+    260
+   ],
+   "parameters": {
+    "jsCode": "const kq = $input.first().json.data;\nconst chatId = $('Phân loại').first().json.chatId;\nconst R = { tep: 0, anh: 1, chu: 2, nut: 3 };\nreturn (kq.tin || []).map((t) => ({ json: { ...t, chatId, route: R[t.loai] } }));"
+   }
+  },
+  {
+   "id": "4c6fe1baa1692074696e000000000000",
+   "name": "Loại tin",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    2000,
+    260
+   ],
+   "parameters": {
+    "mode": "expression",
+    "numberOutputs": 4,
+    "output": "={{ $json.route }}"
+   }
+  },
+  {
+   "id": "c490e1bb8d632074e1bb877000000000",
+   "name": "Đọc tệp",
+   "type": "n8n-nodes-base.readWriteFile",
+   "typeVersion": 1.1,
+   "position": [
+    2240,
+    40
+   ],
+   "parameters": {
+    "operation": "read",
+    "fileSelector": "={{ $json.duongDan }}",
+    "options": {}
+   }
+  },
+  {
+   "id": "47e1bbad692074e1bb87700000000000",
+   "name": "Gửi tệp",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    2460,
+    40
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendDocument",
+    "chatId": "={{ $('Tách tin').item.json.chatId }}",
+    "binaryData": true,
+    "binaryPropertyName": "data",
+    "additionalFields": {
+     "caption": "={{ $('Tách tin').item.json.caption }}"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "c490e1bb8d6320e1baa36e682078656d",
+   "name": "Đọc ảnh xem",
+   "type": "n8n-nodes-base.readWriteFile",
+   "typeVersion": 1.1,
+   "position": [
+    2240,
+    200
+   ],
+   "parameters": {
+    "operation": "read",
+    "fileSelector": "={{ $json.duongDan }}",
+    "options": {}
+   }
+  },
+  {
+   "id": "47e1bbad6920e1baa36e682078656d00",
+   "name": "Gửi ảnh xem",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    2460,
+    200
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendPhoto",
+    "chatId": "={{ $('Tách tin').item.json.chatId }}",
+    "binaryData": true,
+    "binaryPropertyName": "data",
+    "additionalFields": {
+     "caption": "={{ $('Tách tin').item.json.caption }}"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "47e1bbad69206368e1bbaf0000000000",
+   "name": "Gửi chữ",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    2240,
+    360
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "={{ $json.chatId }}",
+    "text": "={{ String($json.text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "47e1bbad69206ec3ba7420647579e1bb",
+   "name": "Gửi nút duyệt",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    2240,
+    520
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "={{ $json.chatId }}",
+    "text": "={{ String($json.text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') }}",
+    "replyMarkup": "inlineKeyboard",
+    "inlineKeyboard": {
+     "rows": [
+      {
+       "row": {
+        "buttons": [
+         {
+          "text": "Duyệt",
+          "additionalFields": {
+           "callback_data": "={{ $json.duyet }}"
+          }
+         },
+         {
+          "text": "Làm lại",
+          "additionalFields": {
+           "callback_data": "={{ $json.lamLai }}"
+          }
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "42c3a16f20c491616e67206768c3a970",
+   "name": "Báo đang ghép",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    680,
+    540
+   ],
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "={{ $json.chatId }}",
+    "text": "={{ String($json.reply).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML"
+    }
+   },
+   "credentials": {
+    "telegramApi": {
+     "id": "XuongVideoTele01",
+     "name": "Telegram Xuong Video"
+    }
+   }
+  },
+  {
+   "id": "4368e1baa17920776f726b666c6f7720",
+   "name": "Chạy workflow ghép",
+   "type": "n8n-nodes-base.executeWorkflow",
+   "typeVersion": 1.2,
+   "position": [
+    900,
+    620
+   ],
+   "parameters": {
+    "source": "database",
+    "workflowId": {
+     "__rl": true,
+     "value": "XuongVideoGhep01",
+     "mode": "id"
+    },
+    "workflowInputs": {
+     "mappingMode": "defineBelow",
+     "value": {},
+     "matchingColumns": [],
+     "schema": [],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": true
+    },
+    "mode": "once",
+    "options": {
+     "waitForSubWorkflow": false
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Telegram Long Poll": {
+   "main": [
+    [
+     {
+      "node": "Phân loại",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Phân loại": {
+   "main": [
+    [
+     {
+      "node": "Rẽ nhánh",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Rẽ nhánh": {
+   "main": [
+    [
+     {
+      "node": "Trả lời",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Chạy lệnh",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Tải file",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Báo đang ghép",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Chạy workflow ghép",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Đóng nút",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Đóng nút": {
+   "main": [
+    [
+     {
+      "node": "Chạy lệnh",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tải file": {
+   "main": [
+    [
+     {
+      "node": "Lưu tạm",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lưu tạm": {
+   "main": [
+    [
+     {
+      "node": "Xử lý file",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Chạy lệnh": {
+   "main": [
+    [
+     {
+      "node": "Mở kết quả",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Xử lý file": {
+   "main": [
+    [
+     {
+      "node": "Mở kết quả",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mở kết quả": {
+   "main": [
+    [
+     {
+      "node": "Giải mã",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Giải mã": {
+   "main": [
+    [
+     {
+      "node": "Tách tin",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tách tin": {
+   "main": [
+    [
+     {
+      "node": "Loại tin",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Loại tin": {
+   "main": [
+    [
+     {
+      "node": "Đọc tệp",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Đọc ảnh xem",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Gửi chữ",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Gửi nút duyệt",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Đọc tệp": {
+   "main": [
+    [
+     {
+      "node": "Gửi tệp",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Đọc ảnh xem": {
+   "main": [
+    [
+     {
+      "node": "Gửi ảnh xem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "font": "C:/Windows/Fonts/arialbd.ttf",
+  "openai_api_key": "",
+  "gemini_api_key": "",
+  "model_anh": "gpt-image-2",
+  "chat_luong_anh": "high",
+  "model_video": "veo-3.1-fast-generate-preview"
+}

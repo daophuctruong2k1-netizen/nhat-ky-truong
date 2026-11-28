@@ -1,0 +1,20 @@
+LỆNH GỬI CHATGPT — Làm lại hồ sơ Ông Thìn theo phong cách Pixar-cartoon
+(Phim: Gói Bánh Chưng Đầu Tiên — dùng lại nhân vật Ông Thìn từ phim "Tết Về Bên Ông Bà", đổi phong cách từ tả thực sang Pixar-cartoon)
+
+★ TRƯỚC KHI GỬI: đính kèm 1 ẢNH CŨ có mặt Ông Thìn (ảnh hồ sơ hoặc 1 khung hình/ảnh K bất kỳ từ phim "Tết Về Bên Ông Bà"). Ảnh này hiện không có trên máy — anh lấy lại từ cuộc trò chuyện claude.ai của dự án đó (tải ảnh K hoặc ảnh hồ sơ Ông Thìn xuống rồi đính kèm). Nếu không tìm lại được ảnh, bỏ qua phần đính kèm và chỉ dùng mô tả chữ bên dưới, nhưng chất lượng giữ nét mặt sẽ kém chắc chắn hơn.
+
+---
+
+Hãy vẽ một bảng tham chiếu nhân vật (character reference sheet) cho một ông cụ trong phim hoạt hình 3D phong cách Pixar — ấm áp, dễ thương, không phải ảnh thật.
+
+GIỮ NGUYÊN các đặc điểm nhận dạng sau từ ảnh đính kèm (nếu có): dáng người gầy, tóc hoa râm chải gọn, khuôn mặt nhiều nếp nhăn hiền hậu, nụ cười hiền. CHỈ ĐỔI phong cách render từ tả thực sang hoạt hình 3D Pixar-cartoon: mắt to và biểu cảm hơn, da mịn kiểu hoạt hình, nét mặt mềm mại, tỉ lệ đầu hơi lớn hơn một chút theo phong cách phim hoạt hình gia đình (không phải tỉ lệ trẻ con).
+
+Nhân vật: Ông Thìn, 67 tuổi, người Việt Nam, dáng gầy, tóc hoa râm chải gọn, mặt nhiều nếp nhăn, mắt híp lại khi cười, da sạm nắng. Trang phục: áo bà ba nâu cổ Tàu cài khuy vải, quần đen, dép lê.
+
+Bố cục bảng tham chiếu, cùng 1 trang:
+- Toàn thân nhìn thẳng (đứng thẳng, tay buông tự nhiên)
+- Toàn thân nhìn nghiêng 90 độ
+- Toàn thân nhìn từ sau lưng
+- 3 biểu cảm cận mặt: cười hiền, ngạc nhiên, rưng rưng xúc động
+
+Nền trắng trơn, không chữ, không watermark, không logo. Phong cách 3D Pixar nhất quán ở cả 6 khung hình, cùng 1 bộ trang phục.

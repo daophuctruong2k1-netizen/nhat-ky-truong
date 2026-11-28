@@ -1,0 +1,23 @@
+LỆNH GỬI CHATGPT — Hồ sơ nhân vật mới: Bống
+(Phim: Gói Bánh Chưng Đầu Tiên)
+
+★ Không cần đính kèm ảnh tham chiếu — đây là nhân vật hoàn toàn mới. Nếu đã có ảnh hồ sơ Ông Thìn (từ lệnh 1) đạt, có thể đính kèm thêm để ChatGPT khớp đúng tông màu da/ánh sáng phong cách Pixar chung của phim, không bắt buộc.
+
+---
+
+Hãy vẽ một bảng tham chiếu nhân vật (character reference sheet) cho một bé gái trong phim hoạt hình 3D phong cách Pixar — ấm áp, dễ thương, không phải ảnh thật.
+
+Nhân vật: Bống, bé gái người Việt Nam, 8 tuổi, cháu nội. Dáng nhỏ nhắn, mặt tròn, má phúng phính ửng hồng tự nhiên. Mắt to tròn, đen láy, long lanh, biểu cảm sinh động. Tóc đen dài ngang vai, buộc thành hai chùm nhỏ hai bên bằng dây chun màu đỏ, tóc mái cắt bằng ngang trán.
+
+Trang phục: áo len cổ tròn màu vàng mù tạt, quần nỉ màu xanh than, tất trắng, dép quai hậu màu hồng.
+
+Bố cục bảng tham chiếu, cùng 1 trang:
+- Toàn thân nhìn thẳng (đứng thẳng, tay buông tự nhiên)
+- Toàn thân nhìn nghiêng 90 độ
+- Toàn thân nhìn từ sau lưng
+- 3 biểu cảm cận mặt: (1) cười trừ hoảng hốt (mắt tròn, miệng cười gượng), (2) phụng phịu giận dỗi (mặt bĩu, mày nhíu), (3) reo vui phấn khích (mắt sáng, miệng cười toe)
+
+Nền trắng trơn, không chữ, không watermark, không logo. Phong cách 3D Pixar nhất quán ở cả 6 khung hình, cùng 1 bộ trang phục.
+
+---
+Sau khi có ảnh, kiểm tra: mặt có đúng 8 tuổi (không già hơn, không quá bé) không, màu áo/quần/dép có đúng như mô tả không, có giữ được qua cả 6 góc không. Nếu một góc bị lệch mặt/tóc, nhờ sửa riêng góc đó: "Giữ nguyên 100% các khung còn lại, CHỈ sửa khung [X] cho đúng khuôn mặt như khung nhìn thẳng."
