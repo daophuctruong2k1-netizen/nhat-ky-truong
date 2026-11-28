@@ -1,5 +1,7 @@
 # Nhật ký của anh Trương – 2 luồng
 
+Kho GitHub chung (PRIVATE): **`nhat-ky-truong`** – https://github.com/daophuctruong2k1-netizen/nhat-ky-truong
+
 | File | Ghi gì | Ai ghi |
 |---|---|---|
 | `1_NhatKy_CaNhan_AI.md` | **Chi tiết cá nhân**: mọi lần tương tác với AI (Claude, ChatGPT, Gemini, Flow, muse.ai...): hỏi gì, AI làm gì, lỗi gặp, bài học, cảm nhận | Claude tự ghi cuối mỗi phiên; anh thêm tay tuỳ ý |
