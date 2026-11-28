@@ -11,7 +11,7 @@
 - KHÔNG ghi token, mật khẩu, mã API, số tài khoản vào nhật ký (kho GitHub để chế độ riêng tư nhưng vẫn không ghi).
 - Phần trước 28/11/2026 là **ghi bù** từ hồ sơ dự án (CLAUDE.md, project-log, bộ nhớ Claude), không phải chép đủ từng cuộc trò chuyện.
 
-## Gửi lên GitHub hằng ngày
+## Gửi lên GitHub (3 ngày/lần)
 - `DayLenGitHub.bat`: gom thay đổi → commit → đẩy lên kho riêng tư trên GitHub.
 - Lịch Claude "Nhật ký → GitHub" chạy **3 ngày/lần lúc 22:00**. Không có gì mới thì bỏ qua.
 - Kết quả lần chạy gần nhất: `_log_day.txt` (không đẩy lên GitHub).
