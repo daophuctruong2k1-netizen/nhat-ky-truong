@@ -8,17 +8,26 @@ Mẫu mỗi việc:
 - Việc tiếp:
 ```
 
-## Việc đang mở (cập nhật 28/11/2026)
+## Việc đang mở (cập nhật 30/11/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
 | VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | 30/11/2026 | 🟡 3 video đã đăng, video Skill/MCP chờ đăng |
 | Đăng video "Skill và MCP là gì" (`mi-skillmcp-v11-final.mp4`) | 30/11/2026 | 🟡 đã duyệt, chưa đăng |
-| Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 đang tạo clip, chọn bản khớp mặt |
+| Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 đang tạo clip, vướng lỗi "vi phạm chính sách" khi ép khuôn mặt quá mạnh |
+| Phim "Gói Bánh Chưng Đầu Tiên" — Phần 4 "Món Quà Giấu Kỹ" (thêm Bà Xoan) | – | ⏸ chờ anh duyệt kịch bản |
+| Kịch bản mới "Bát Đũa Chờ Con" | – | ⏸ chờ anh duyệt |
+| Quy trình video "mặt thật" kiểu Vikki xe bay (`QuyTrinh_VideoNhacMatThat.md`) | – | ⏸ chưa chạy thử lần nào |
 | Tập 2 "Chuyện Tết Quê Nhà" | chờ Tập 1 được đón nhận | ⏸ |
 | n8n: dọn bản lỗi `%APPDATA%\npm` + .bat/log cũ | khi n8n ổn | ⏸ |
 | Thử qua web Xưởng Video: ghép, tải video lên | – | ⏸ chưa thử |
 
 ---
+
+## 30/11/2026 (4h30 chiều)
+### Video kênh cá nhân "tự làm AI Avatar" (nhân vật Minh/Trương)  [🟡]
+- Kế hoạch: dựng video hướng dẫn "tự làm AI Avatar miễn phí" theo đúng 3 bước của 1 video mẫu tham khảo (ChatGPT → Google Flow tạo nhân vật/giọng → tab tạo video), minh hoạ bằng cảnh quay thật.
+- Kết quả: ghép 8 clip avatar gốc + chỉnh đồng bộ sáng da/nét (`Truong_AIAvatar_ghep_v2_dongbo.mp4`); ghép thêm 3 đoạn minh hoạ đúng lúc nói "Bước 1/2/3" (`Truong_AIAvatar_v3/v4_minhhoa...mp4`); sau đó làm lại bước 2–3 BẰNG THẬT tài khoản Google Flow của anh: tạo nhân vật "Minh" (mô tả bằng chữ, không cần tải ảnh), tạo giọng nam miền Bắc tuỳ chỉnh, gõ `@Minh` + kịch bản + chọn khung 9:16, đã duyệt chi phí 15 tín dụng để tạo clip bước 3 thật.
+- Việc tiếp: tải video Google Flow thật vừa tạo về, ghép thay cho đoạn minh hoạ tạm; kiểm tra lại với tình trạng "vướng lỗi vi phạm chính sách" mà anh báo ở bản cập nhật khác (có thể là 2 nỗ lực song song, cần anh xác nhận bản nào dùng tiếp).
 
 ## 28/11/2026
 ### Nhật ký 2 luồng + tự gửi GitHub  [🟡]
@@ -35,6 +44,21 @@ Mẫu mỗi việc:
 - Kế hoạch: avatar AI mặt thật làm host kênh cá nhân.
 - Kết quả: đã tạo nhân vật + giọng; chốt bối cảnh, trang phục, khuôn prompt cuối; video "Man_warning_about_AI_impact" khớp mặt tốt.
 - Việc tiếp: tạo đủ 8 clip, mỗi clip 2–3 lần chọn bản khớp; thử thêm ảnh "Cơ thể" vào hồ sơ.
+
+### Phim hoạt hình mới "Gói Bánh Chưng Đầu Tiên" (18 clip)  [✅ Phần 1-3, 🟡 chờ duyệt Phần 4]
+- Kế hoạch: phim ngắn độc lập, nhân vật Ông Thìn + Bống, bối cảnh hiên nhà.
+- Kết quả: `Phim_GoiBanhChungDauTien\ghep\GoiBanhChungDauTien_FULL.mp4` (18 clip, ghép 3 phần + bản full).
+- Việc tiếp: anh duyệt kịch bản Phần 4 "Món Quà Giấu Kỹ" (thêm nhân vật Bà Xoan) trước khi làm tiếp.
+
+### Kịch bản mới "Bát Đũa Chờ Con"  [🟡 chờ duyệt]
+- Kế hoạch: nghiên cứu trend Tết (MV "Về Nhà Là Có Tết" 8,3 triệu view) → viết kịch bản mới bám trend đoàn viên.
+- Kết quả: `lam-phim-hoat-hinh\nghien-cuu-kichban-moi-11-2026.md` (3 đề xuất) + `lam-phim-hoat-hinh\phim-ve-nha-la-co-tet.md` (kịch bản đầy đủ 9 clip: Mẹ Tâm/Cô Lành/Hoài) + hồ sơ nhân vật `Phim_VeNhaLaCoTet\prompt\`.
+- Việc tiếp: anh duyệt kịch bản → làm ảnh hồ sơ nhân vật + bối cảnh trống → ảnh K01–K09.
+
+### Quy trình video "mặt thật" kiểu Vikki xe bay  [🟡 chưa chạy thử]
+- Kế hoạch: làm video nhạc rap bằng mặt thật anh Trương, đổi bối cảnh, không dính bản quyền thương hiệu/bài hát.
+- Kết quả: `XuongVideo\QuyTrinh_VideoNhacMatThat.md` (7 bước, dùng Wan2.2-Animate chế độ Move); thử tạo clip qua Google Flow bị chặn chính sách vì câu lệnh ép khuôn mặt quá mạnh, đã sửa câu lệnh để qua được.
+- Việc tiếp: anh chọn nhạc + 2 bối cảnh + vật trung tâm, chạy thử quy trình lần đầu.
 
 ## 26/11/2026
 ### Chuyển dự án Nhật Ký AI sang Claude Code  [✅]

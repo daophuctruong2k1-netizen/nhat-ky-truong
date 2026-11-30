@@ -12,6 +12,13 @@ Mẫu mỗi mục:
 
 ---
 
+## 30/11/2026
+### [Claude Code] Tự làm lại quy trình thật cho video "tự làm AI Avatar"
+- Mình giao: xem video TikTok mẫu (kênh ai.v.code, 3 bước ChatGPT→Google Flow→tab video), thu thập/làm lại minh hoạ giống hệt, nhưng khi phát hiện ảnh demo đầu có thể trùng mặt người thật thì yêu cầu làm lại bằng chính tài khoản của mình, "y hết như video hướng dẫn nhưng của mình thôi".
+- AI làm: ghép + đồng bộ sáng da/nét 8 clip avatar có sẵn; dựng 2 bản minh hoạ (lấy đoạn từ video mẫu, rồi chỉnh vị trí/kích thước theo yêu cầu); sau đó tự thao tác thật trên Google Flow (đã đăng nhập sẵn): tạo nhân vật "Minh" bằng mô tả chữ (tránh phải tải ảnh qua hộp thoại hệ điều hành không tự động hoá được), tạo giọng tuỳ chỉnh, gõ `@Minh` + kịch bản + chọn 9:16, xin duyệt trước khi bấm tốn 15 tín dụng.
+- Lỗi / vướng: không tự động hoá được hộp thoại chọn file của Windows và không được tự mở server cục bộ (bị chặn vì lý do an toàn) → né bằng cách dùng ô mô tả nhân vật bằng chữ thay vì tải ảnh.
+- Bài học: Google Flow cho tạo nhân vật thẳng từ mô tả chữ, không bắt buộc phải có ảnh — cách này nhanh hơn và né được giới hạn tự động hoá file-upload.
+
 ## 28/11/2026
 
 ### [Claude Code] Đóng gói nhật ký
@@ -33,6 +40,26 @@ Mẫu mỗi mục:
 ### [Claude Code + muse.ai] Video Mi "Skill và MCP là gì" – bản cuối
 - AI làm: ghép 10 giây đầu bản gốc + thân bài đã dựng Video Studio; dò từng khung hình xoá các khung chớp cảnh lỗi 0,1–0,3s; làm thêm bản v12 có minh hoạ.
 - Bài học: lỗi chớp cảnh rất ngắn, phải trích từng khung mới thấy.
+
+### [Claude Code + ChatGPT + Gemini] Phim hoạt hình mới "Gói Bánh Chưng Đầu Tiên" (18 clip)
+- Mình giao: làm phim ngắn hoạt hình mới, nhân vật Ông Thìn + Bống, bối cảnh hiên nhà.
+- AI làm: dùng computer-use điều khiển ChatGPT tạo hồ sơ nhân vật + bối cảnh + 18 ảnh K, Gemini tạo 18 clip, ffmpeg ghép 3 phần + bản FULL.
+- Bài học: quy trình làm phim ngắn độc lập (không qua khung n8n/bible.json) vẫn chạy trôi bằng computer-use điều khiển trực tiếp ChatGPT.
+- Việc tiếp: chờ anh duyệt kịch bản Phần 4 "Món Quà Giấu Kỹ" (thêm nhân vật Bà Xoan, cần làm hồ sơ mới).
+
+### [Claude Code] Nghiên cứu kịch bản mới + viết "Bát Đũa Chờ Con"
+- AI làm: nghiên cứu diện rộng kênh phim ngắn AI + MV "Về Nhà Là Có Tết" (8,3 triệu view) + trend quốc tế "gặp lại chính mình hồi nhỏ"; đề xuất 3 kịch bản mới; viết kịch bản đầy đủ "Bát Đũa Chờ Con" (Mẹ Tâm/Cô Lành/Hoài, 9 clip), chờ anh duyệt.
+- Bài học: bám đúng trend Tết đang hot nhất (đoàn viên) để tăng khả năng viral, nhưng đổi tên phim/câu thoại kết khác MV tham khảo để tránh trùng.
+
+### [Google Flow + Claude Code] Thử tạo video rap "xe bay" bằng mặt thật @trương
+- Mình hỏi: lấy giọng thật của mình vào Flow được không; muốn làm video kiểu quảng cáo Vikki Digital Bank (rap cạnh siêu xe bay) bằng mặt mình.
+- AI làm: xác nhận Flow không có nút ghi âm/khoá giọng thật (chỉ giọng AI dựng sẵn); dùng skill `watch` phân tích video TikTok Vikki; cảnh báo bản quyền thương hiệu/bài hát, đổi sang nhạc không lời; viết prompt `@me` thay nhân vật; viết quy trình riêng `QuyTrinh_VideoNhacMatThat.md` (7 bước, dùng Wan2.2-Animate chế độ Move, chưa chạy thử).
+- Lỗi/vướng: clip Flow bị báo "vi phạm chính sách" khi câu lệnh ép quá mạnh "bắt buộc giữ nguyên 100% khuôn mặt, không đổi má/hàm/cằm" — nghi bộ lọc chống deepfake; câu CTA "để lại bình luận, mình gửi tận tay" cũng nghi bị chặn vì giống mời thu thập thông tin.
+- Bài học: câu lệnh Flow không nên ép khuôn mặt bằng từ tuyệt đối ("bắt buộc", "100%") và tránh lời kêu gọi để lại thông tin cá nhân kiểu mời chào — dễ bị chặn chính sách, nên viết tự nhiên hơn.
+
+### [Claude Code] Cập nhật KyNang_ThamKhao.md — nghiên cứu Seedance/Wan2.2-Animate + kỹ thuật đồng bộ màu da
+- AI làm: tra nguồn mở (slopcore, seedance2-skill, awesome-seedance) làm MV theo nhịp; cài skill `seedance-prompt-en` (0đ); đo + chỉnh độ sáng da bằng ffmpeg (signalstats + eq) để đồng bộ 8 clip avatar @trương (lệch từ ~70–134 giảm còn ~106–116).
+- Bài học: máy card 4 GB VRAM không chạy được Wan2.2-Animate cục bộ, phải dùng bản web (Hugging Face Space, có hàng chờ).
 
 ## 27/11/2026
 ### [Claude Code] Video Studio
