@@ -32,6 +32,7 @@ $yeuCau = @"
 Hom nay la $homNay. Hay cap nhat nhat ky cuoi ngay trong kho nay.
 
 1. Tim nhung gi da lam TRONG NGAY HOM NAY: cac file duoc tao hoac sua hom nay trong kho nhat ky nay va trong C:\Users\Admin\Documents\github-backup\lam-phim-hoat-hinh (dua vao ngay sua file). Chi ghi nhung gi co bang chung thuc su - KHONG suy doan, KHONG bia so lieu view hay nguoi theo doi.
+   CANH BAO: ngay sua file KHONG dang tin khi kho vua duoc clone - luc do CA kho deu co ngay hom nay. Neu thay hang tram file cung mot gio phut thi do la gio clone, khong phai viec da lam. Khi do hay dua vao `git log` va nhung file co ngay sua MOI HON commit cuoi cung.
 2. Neu co viec moi: them muc ngay hom nay vao dau phan nhat ky cua 1_NhatKy_CaNhan_AI.md (quyet dinh / bai hoc) va/hoac 2_NhatKy_CongViec.md (ke hoach -> ket qua -> viec tiep), theo dung dinh dang cac muc da co san trong file. Viet bang tieng Viet co dau.
 3. Cap nhat bang "Viec dang mo" trong 2_NhatKy_CongViec.md neu trang thai da thay doi ro rang.
 4. KHONG chay bat ky lenh git nao - script se tu commit va push.
