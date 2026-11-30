@@ -11,8 +11,8 @@ Mẫu mỗi việc:
 ## Việc đang mở (cập nhật 30/11/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
-| VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | 30/11/2026 | 🟡 3 video đã đăng, video Skill/MCP chờ đăng |
-| Đăng video "Skill và MCP là gì" (`mi-skillmcp-v11-final.mp4`) | 30/11/2026 | 🟡 đã duyệt, chưa đăng |
+| VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | 30/11/2026 | 🟡 4 video đã đăng (gồm Skill/MCP) |
+| Nghe lại `mi-skillmcp-v11-final.mp4` đã đăng — kiểm tra câu lạ ở giây 0 như bản v6 | – | ⏸ chưa làm |
 | Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 đang tạo clip, vướng lỗi "vi phạm chính sách" khi ép khuôn mặt quá mạnh |
 | Phim "Gói Bánh Chưng Đầu Tiên" — Phần 4 "Món Quà Giấu Kỹ" (thêm Bà Xoan) | – | ⏸ chờ anh duyệt kịch bản |
 | Kịch bản mới "Bát Đũa Chờ Con" | – | ⏸ chờ anh duyệt |
@@ -22,6 +22,12 @@ Mẫu mỗi việc:
 | Thử qua web Xưởng Video: ghép, tải video lên | – | ⏸ chưa thử |
 
 ---
+
+## 30/11/2026 (5h chiều)
+### Công cụ nghe video ra chữ + lịch tự ghi nhật ký  [✅]
+- Kế hoạch: kéo kho nhật ký từ GitHub về máy; làm cho Claude nghe được video TikTok/YouTube; lưu thành skill; tự cập nhật nhật ký 17h hằng ngày trừ Chủ Nhật.
+- Kết quả: `_congcu/nghe-video/nghe.py` (faster-whisper chạy trên máy, 0đ) đã nghe trọn 82 giây lời thoại `mi-skillmcp-v6.mp4`; 3 skill cấp người dùng đã cài (`nghe-video`, `kenh-nhat-ky-ai`, `mau-cau-lenh-mi`); 9 file bộ nhớ từ `HoSoDuAn/_BoNhoClaude` đã nạp; tác vụ Windows `GhiNhatKyTuDong` chạy `_congcu/GhiNhatKy.ps1` lúc 17h thứ 2–thứ 7.
+- Việc tiếp: nghe bản `mi-skillmcp-v11-final.mp4` đã đăng để xem có bị câu lạ ở giây 0 như bản v6 không; thử tải trực tiếp từ link TikTok/YouTube (chưa thử lần nào, hai nền tảng này hay chặn tải tự động).
 
 ## 30/11/2026 (4h30 chiều)
 ### Video kênh cá nhân "tự làm AI Avatar" (nhân vật Minh/Trương)  [🟡]

@@ -13,6 +13,13 @@ Mẫu mỗi mục:
 ---
 
 ## 30/11/2026
+### [Claude Code] Công cụ nghe video ra chữ + lịch tự ghi nhật ký
+- Mình giao: kéo kho nhật ký từ GitHub về, làm cho Claude "nghe" được video, lưu thành skill, và tự cập nhật nhật ký 17h hằng ngày trừ Chủ Nhật.
+- AI làm: dựng `_congcu/nghe-video/nghe.py` chạy faster-whisper trên máy (0đ), nghe trọn lời thoại `mi-skillmcp-v6.mp4`; đóng 3 skill dùng được ở mọi phiên (`nghe-video`, `kenh-nhat-ky-ai`, `mau-cau-lenh-mi`); tạo `_congcu/GhiNhatKy.ps1` + tác vụ Windows `GhiNhatKyTuDong` chạy 17h thứ 2–thứ 7.
+- Lỗi / vướng: 3 lỗi liên tiếp mới chạy được — thư mục tạm của phiên dài quá giới hạn Windows ("File name too long"); bản `av` trên máy không khớp faster-whisper (`metadata_errors`); cửa sổ lệnh không in được tiếng Việt có dấu.
+- Phát hiện: bản `mi-skillmcp-v6.mp4` có một câu lạ ở giây 0 ("Và đó chính là lúc MCP xuất hiện...") không nằm trong kịch bản, đẩy hook thật xuống giây thứ 5 — trái quy tắc hook 2–3 giây đầu. Chưa kiểm tra bản v11 đã đăng.
+- Bài học: nghe video ra chữ không cần Whisper API trả phí, nhưng phải chạy từ thư mục có đường dẫn ngắn và phải đọc tiếng bằng ffmpeg rồi đưa mảng số vào mô hình, không đưa đường dẫn file. Kiến thức lâu dài nên để ở skill cấp người dùng, vì bộ nhớ chỉ sống trong một phiên.
+
 ### [Claude Code] Tự làm lại quy trình thật cho video "tự làm AI Avatar"
 - Mình giao: xem video TikTok mẫu (kênh ai.v.code, 3 bước ChatGPT→Google Flow→tab video), thu thập/làm lại minh hoạ giống hệt, nhưng khi phát hiện ảnh demo đầu có thể trùng mặt người thật thì yêu cầu làm lại bằng chính tài khoản của mình, "y hết như video hướng dẫn nhưng của mình thôi".
 - AI làm: ghép + đồng bộ sáng da/nét 8 clip avatar có sẵn; dựng 2 bản minh hoạ (lấy đoạn từ video mẫu, rồi chỉnh vị trí/kích thước theo yêu cầu); sau đó tự thao tác thật trên Google Flow (đã đăng nhập sẵn): tạo nhân vật "Minh" bằng mô tả chữ (tránh phải tải ảnh qua hộp thoại hệ điều hành không tự động hoá được), tạo giọng tuỳ chỉnh, gõ `@Minh` + kịch bản + chọn 9:16, xin duyệt trước khi bấm tốn 15 tín dụng.
