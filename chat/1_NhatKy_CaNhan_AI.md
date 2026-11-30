@@ -14,6 +14,21 @@ Mẫu mỗi mục:
 
 ---
 
+## 30/11/2026
+
+### [Claude.ai] Hoàn thiện quy tắc ghi nhật ký
+- Mình giao: mặc định ghi mọi cuộc chat vào cả 2 luồng, trừ khi mình nói rõ trong cuộc đó là "cá nhân thôi"/"đừng lưu công việc" thì bỏ qua luồng công việc; cuộc trò chuyện nào mình xoá thì khỏi ghi; rồi yêu cầu đóng gói toàn bộ lên nhật ký trước khi chuyển tài khoản.
+- AI làm: cập nhật lịch tự động 3 ngày/lần với 2 quy tắc trên, lưu lại vào bộ nhớ dự án; quét các cuộc chat gần đây (claude.ai) để ghi bù phần còn thiếu, đẩy lên GitHub ngay theo yêu cầu thay vì chờ lịch.
+- Bài học: cuộc chat đang mở (phiên hiện tại) không hiện trong danh sách "recent chats" — chỉ ghi được sau khi phiên kết thúc/được lưu, nên muốn chắc ăn trước khi đổi tài khoản thì nên nhờ ghi tay ngay trong phiên.
+
+## 28/11/2026
+
+### [Claude.ai] Tạo ảnh mẫu khuôn mặt (character reference) cho nhân vật Flow "trương"
+- Mình hỏi/giao: nhờ viết lệnh ChatGPT để từ ảnh thật tạo "character reference sheet" 3 góc (chính diện, nghiêng 3/4 trái/phải) dùng làm ảnh tham chiếu khi tạo video bằng Google Flow; sau đó chỉnh khi mặt ra chưa giống, rồi mô tả thêm tính cách/phong cách nhân vật.
+- AI làm: soạn lệnh ChatGPT tạo ảnh mẫu 3 góc (nền xám trơn, ánh sáng đều, không cách điệu); khi mặt ra thon/góc cạnh hơn ảnh gốc, soạn lệnh sửa (khuôn mặt đầy đặn hơn, hàm bo mềm, gò má thấp) kèm so sánh ảnh gốc; góp ý ảnh selfie cận quá gần bị méo góc rộng nên cần ảnh chụp xa hơn; viết mô tả tính cách nhân vật "trương" (nam ~25 tuổi, hơi gầy, điềm tĩnh, chân thành) làm prompt tham khảo.
+- Lỗi / vướng: ảnh AI tạo ra ban đầu mặt thon/góc cạnh hơn ảnh gốc; ảnh selfie cận mặt bị méo do góc rộng, dễ làm AI học sai tỉ lệ mặt; không fetch được link TikTok tham khảo (TikTok chặn truy cập tự động); mình xin "bê nguyên nội dung video" của người khác.
+- Bài học: nên chụp ảnh tham chiếu cách xa (~1m) thay vì selfie cận để tránh méo góc rộng; khi sửa ảnh AI, đính kèm cả ảnh gốc để so khớp sẽ chính xác hơn; không sao chép nguyên video của người khác (vi phạm bản quyền) — thay vào đó phân tích công thức (hook, nhịp kể, kiểu twist) rồi viết kịch bản mới theo đúng công thức đó.
+
 ## 28/11/2026
 
 ### [Claude.ai] Thiết lập nhánh nhật ký bên claude.ai

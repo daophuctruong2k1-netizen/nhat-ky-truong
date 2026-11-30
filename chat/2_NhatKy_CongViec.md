@@ -12,6 +12,13 @@ Mẫu mỗi việc:
 
 ---
 
+## 30/11/2026
+
+### Hoàn thiện quy tắc ghi nhật ký nhánh claude.ai  [✅]
+- Kế hoạch: bổ sung 2 quy tắc cho lịch tự động 3 ngày/lần — bỏ qua luồng công việc khi mình nói "cá nhân thôi"; không ghi cuộc chat đã xoá.
+- Kết quả: lịch tự động đã cập nhật prompt mới; quy tắc lưu vào bộ nhớ dự án (`/areas/nhat-ky-truong.md`); đóng gói thủ công ngay lần này (ghi bù phần còn thiếu từ 28/11, commit & push) theo yêu cầu trước khi đổi tài khoản.
+- Việc tiếp: lịch tự động tiếp tục chạy 3 ngày/lần (lần kế: 3/12/2026, 22:00 giờ VN).
+
 ## 28/11/2026
 
 ### Thiết lập nhánh nhật ký bên claude.ai  [✅]
