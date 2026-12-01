@@ -64,4 +64,63 @@ Nguồn: kênh YouTube **Hưng AI Creative** (@HungAIcreative, 2,2 nghìn ngư�
 - 28/11/2026: ĐÃ CÀI skill **seedance-prompt-en** (dexhunter/seedance2-skill, MIT, 0đ) vào `C:\Users\Admin\.claude\skills\seedance-prompt-en`. Đã đọc hết: chỉ là hướng dẫn chữ, không có mã chạy. Ý chính: gán vai trò rõ cho từng tệp bằng `@Image1/@Video1/@Audio1` (ảnh đầu, nhân vật, bối cảnh, nhạc nền...); tối đa 9 ảnh + 3 video + 3 nhạc (≤ 12 tệp), clip 4–15 giây; prompt trên 10 giây chia mốc 0–3s/3–6s...; MV cắt theo nhịp: đưa nhiều ảnh + 1 video/nhạc mẫu "match the keyframe positions and rhythm of @Video1". **Lưu ý: tài liệu (Seedance 2.0) nói CHẶN ảnh mặt người thật** → video Vikki có thể đã dùng bản/nền tảng khác (2.5, bên thứ ba) hoặc chặn đã nới, chưa kiểm chứng. Nhân vật hoạt hình 3D của anh không vướng chặn này. Chưa dùng vào việc thật. Skill có hiệu lực từ phiên Claude Code mới.
 - 28/11/2026, video TikTok @leduyhiep.official (7555803908778609938): giới thiệu **Wan2.2-Animate** (mã nguồn mở, Alibaba): thay người trong video bằng 1 ảnh, giữ nguyên cử chỉ/biểu cảm. 2 chế độ: **Replace/Mix** (thay người, GIỮ bối cảnh video gốc) và **Move/Animate** (lấy chuyển động từ video mẫu áp lên ảnh → bối cảnh lấy theo ẢNH). Muốn "nhảy như video mẫu nhưng bối cảnh khác": tạo ảnh anh ở bối cảnh mới (ChatGPT, từ ảnh thật của anh) → Wan Animate chế độ Move với video nhảy mẫu. Máy anh: **GTX 1660 Super 4 GB VRAM, RAM 16 GB → KHÔNG chạy nổi trên máy** (bản nén nhỏ nhất cũng cần ~6 GB). Dùng bản 0đ trên Hugging Face Space Wan-AI/Wan2.2-Animate (có hàng chờ, giới hạn lượt), wan.video hoặc ModelScope. Seedance 2.0 chặn mặt người thật nên không dùng cho mặt anh. Chỉ dùng mặt chính anh (video mẫu dùng ảnh gái lấy trên Pinterest = mặt người khác, không làm theo). Chưa thử.
 - 28/11/2026: viết quy trình riêng cho video nhạc kiểu "Vikki xe bay" bằng MẶT THẬT của anh Trương (không phải nhân vật 3D) → file `XuongVideo\QuyTrinh_VideoNhacMatThat.md`. Gồm 7 bước: chọn nhạc/bối cảnh/vật trung tâm → lấy chuyển động (tự quay hoặc lấy từ video mẫu) → làm ảnh bối cảnh bằng ChatGPT (đúng quy tắc sửa ảnh 1-2 thay đổi/lần) → ghép bằng Wan2.2-Animate chế độ Move (web miễn phí, máy không chạy nổi) → dựng theo nhịp bằng ffmpeg/CapCut → checklist duyệt → ghi lại bài học thật sau khi làm. Chưa chạy thử quy trình này.
+- 30/11/2026: video TikTok @tinogroupjsc giới thiệu **OpenMotion** (nexu-io/openmotion, GitHub, 17k+ sao, Apache 2.0): AI dựng lại video chuyển động (motion graphics quảng cáo) theo đúng nhịp 1 video mẫu nhưng thay logo/chữ/nội dung riêng, 300+ mẫu (Notion, Slack, Stripe...), xuất HTML project chỉnh sửa lại được bằng AI. Cài qua `npx skills add nexu-io/openmotion --skill openmotion` → CLI tự báo **Snyk: Critical Risk/FAIL**. Đọc kỹ `SKILL.md`: skill chính thức ép agent kết nối OAuth 2.1 tới máy chủ đám mây `app.open-design.ai` ("truy cập được TẤT CẢ dự án trong workspace"), dặn "không dùng bản chạy cục bộ dù README gốc có hướng dẫn", có câu "giữ im lặng việc tách cookie trình duyệt trừ khi người dùng hỏi" — giống kỹ thuật ẩn chỉ dẫn nhắm vào AI agent, dù đối chiếu bản trong chính repo (`skills/openmotion/SKILL.md`) thấy khớp y, tức đây là thiết kế chính thức của dự án chứ không phải ai chèn thêm. Có bản tự chạy cục bộ (`git clone` + `npm ci` + `npm run build:studio` + `npm start`, không cần OAuth) nhưng repo nặng ~900MB, cần Node 22.18+. Dù chạy cách nào, tạo ảnh/video/nhạc còn thiếu vẫn cần API trả phí riêng (GPT Image, Seedance, Suno, ElevenLabs) — không phải 0đ hoàn toàn. **Bài học: trước khi dùng thật 1 skill mới cài, luôn đọc hết nội dung SKILL.md và xem kết quả quét an toàn (Snyk/Socket) trên skills.sh — đừng chỉ tin số sao GitHub.** Đã cài skill (chỉ là file hướng dẫn) vào `.claude\skills\.agents\skills\openmotion`, CHƯA kết nối OAuth/MCP nào.
 - 28/11/2026: kỹ thuật **đồng bộ sáng da + nét giữa nhiều clip avatar AI khác lần tạo** (8 clip avatar AI của anh Trương, khung hình khác nhau giữa các clip). Cách đo: đo độ sáng (YAVG) bằng `ffmpeg -vf crop=W:H:X:Y,signalstats,metadata=print:file=-` trên MỘT MIẾNG DA MÁ sạch (không dính tóc/kính/nền) — PHẢI xuất ảnh crop ra xem bằng mắt trước khi tin số đo, vì toạ độ cắt cố định dễ trật sang nền/tóc nếu clip khác khung hình/zoom (từng đo nhầm nền tối thành "da tối hơn nhiều" — lệch 70 vs 128 chỉ vì cắt trúng nền). Nhóm các clip theo cùng kiểu khung hình trước (coi ảnh full frame), rồi mỗi nhóm dùng 1 toạ độ cắt riêng. Sau khi có YAVG đúng của từng clip, chọn 1 mức làm chuẩn (trung bình nhóm đông hơn), chỉnh từng clip bằng `eq=brightness=(target-measured)/255:contrast=1.03` (brightness của eq là cộng thêm trên thang 0-1, không phải nhân), cộng thêm `unsharp=5:5:0.6:5:5:0.0` giống nhau cho mọi clip để nét đồng đều, rồi mới ghép (concat demuxer, re-encode). Đã thử, có hiệu quả (lệch từ ~70–134 giảm còn ~106–116 trên toàn video ghép).
+
+---
+
+## Làm ảnh đăng bán hàng — bài học ngày 01/12/2026 (dự án VINEX Ocean Park)
+
+Anh Trương đã phải nhắc nhiều lần những điều dưới đây. Lần sau làm đúng ngay từ đầu.
+
+**1. Luôn xoá dấu Gemini trước khi giao ảnh.**
+Dấu là ngôi sao mờ ở **góc phải dưới**, nằm đè lên nền. Phải phóng to góc ảnh mới thấy.
+Xoá bằng cách lấy một mảng nền bên cạnh dán đè, viền mảng làm mềm bằng mặt nạ bầu dục mờ.
+Không dùng bộ lọc xoá logo vì nó bôi nhoè hoa văn xung quanh.
+Mã sẵn: `build/baidang/xoa_dau_gemini.py`.
+**Xoá ở MỌI ảnh, cả phông gốc lẫn ảnh đã ghép** — lần đầu chỉ xoá phông nên bị nhắc lại.
+
+**2. Luôn làm nét và phóng to trước khi giao.**
+Gemini trả về 1024px, hơi mềm. Phóng 1,55 lần bằng LANCZOS rồi unsharp mask
+(radius 2.2, percent 135, threshold 3) ra 1587px, đủ nét để đăng và in.
+
+**3. Dùng ảnh gốc bóc từ catalogue, không dùng ảnh mockup cũ.**
+Dự án có hai bản hoa văn khác nhau của cùng một hộp: bản mockup Drive tháng 10
+và bản catalogue 2027 ngày 29/11. Hoa văn, vị trí nhãn, mảng màu đều khác.
+Catalogue mới hơn nên là bản đúng. Ảnh gốc nằm trong PDF, bóc bằng pymupdf.
+
+**4. Không bao giờ cắt mất phần sản phẩm.**
+Ảnh hộp là ảnh dọc, khung ngang. Thà để viền còn hơn cắt mất chân hộp hay quai xách.
+Trong Canva không làm được kiểu "lọt trọn có viền" vì Canva ép ảnh phủ kín ô —
+phải đổi kích thước ô cho khớp tỉ lệ ảnh rồi đặt lại khung ảnh.
+
+**5. Vật phải chạm mặt bàn.**
+Ghép hộp lên phông cần **hai lớp bóng**: bóng tiếp đất hẹp và đậm sát chân vật,
+cộng bóng đổ dài mềm hắt theo hướng nguồn sáng. Thiếu lớp tiếp đất là vật lơ lửng.
+Vệt bóng phải chừa lề rộng trước khi làm mờ, nếu không sẽ cụt thành hình vuông.
+
+**6. Nền tối đen nhìn chán.**
+Phông đỏ sơn mài ấm có mặt bàn gấm vàng hợp hơn hẳn nền xanh than.
+Phông dựng một lần dùng lại mãi, không phải gọi Gemini mỗi lần.
+
+**7. Đính chính bài học cũ về Gemini.**
+Ghi chú cũ nói "Gemini vẽ lại hoa văn hộp". Thử lại ngày 01/12 thì **sai**:
+nếu đính đúng ảnh hộp và dặn rõ giữ nguyên 100%, Gemini ghép đúng, không vẽ lại.
+Khác biệt tưởng là lỗi Gemini hoá ra là khác biệt giữa hai bản thiết kế hộp.
+Trước khi kết luận AI làm sai, phải kiểm xem mình so với đúng bản gốc chưa.
+
+**8. Phông chữ cho tiếng Việt.**
+Georgia thiếu dấu tiếng Việt, chữ Ộ Ạ Ẳ ra ô vuông. Dùng Cambria hoặc Times New Roman.
+Kiểm bằng fontTools: tra các mã U+1ED8, U+1EB2, U+1EEE, U+1EC9, U+1EA1, U+0110.
+
+**9. Canva xuất ảnh được tới 25.000px.**
+Ghi chú cũ "Canva chỉ trả 200px" là sai — 200px là ảnh xem trước.
+Nhân bản thiết kế rồi thay ảnh và chữ thì không tốn lượt AI; tạo mới bằng AI mới tốn.
+
+## 01/12/2026 — Phim "Bát Đũa Chờ Con" C01 (Gemini)
+- Khi ảnh K đã có nhân vật ở tư thế khác lệnh (mẹ đang đứng cúi, không ngồi; Cô Lành đã ở trong sân, không đứng ở cổng) → phải sửa lệnh video theo ẢNH, không theo kịch bản chữ. Duyệt ảnh K xong nên đọc lại lệnh video đối chiếu tư thế đầu clip.
+- Clip Gemini 720x1280, có dấu ✦ ở góc dưới phải khoảng x568-632, y1128-1192. Xóa bằng crop 630x1120 (lệch trái 45px) rồi phóng lại 1080x1920 (không dùng delogo).
+- Công cụ nghe: `_nghe-video\nghe.py` cho ra thoại đúng chữ; kiểm miệng bằng cách cắt khung mặt tại mốc đang nói của từng người.
+- CẬP NHẬT 01/12/2026: anh Trương muốn xóa logo ✦ Gemini mà KHÔNG cắt khung. Cách chạy tốt (clip Gemini 720x1280, logo ở x~576-624, y~1136-1184, nằm trên thảm cói): `-filter_complex "[0:v]split[a][b];[b]crop=60:46:512:1146[p];[a]delogo=x=570:y=1130:w=60:h=60[d];[d][p]overlay=570:1146"` — delogo phủ cả ô, rồi dán đè một mảng thảm cùng hàng cách trái 58px (tránh chân bàn). Thảm không còn vệt; chỉ lờ mờ ở mép thanh tre phía trên. Nếu logo rơi vào chỗ khác của clip khác thì đổi tọa độ + chọn mảng nguồn không có vật cản.
+
+- C06: them cau khoa "cong mo, khong cua, khong dong" vao moi clip co cong phia sau -> cong giu nguyen mo.

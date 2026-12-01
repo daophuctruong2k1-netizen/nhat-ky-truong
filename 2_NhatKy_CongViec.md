@@ -8,20 +8,81 @@ Mẫu mỗi việc:
 - Việc tiếp:
 ```
 
-## Việc đang mở (cập nhật 30/11/2026)
+## Việc đang mở (cập nhật 01/12/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
+| VINEX bán quà Tết trên Facebook — làm tiếp ảnh + video các mẫu hộp | Tết 06/02/2027 | 🟡 nền trang xong, 5 ảnh + 3 video đã có, đang làm dần từng mẫu |
+| VINEX — thêm 3 dịch vụ, tên người dùng `vinexoceanpark`, số điện thoại + email | – | ⏸ chưa xong |
+| VINEX — chọn và ghép nhạc cho 3 video (Gemini quá tải giữa buổi) | – | 🟡 đang dở |
+| Phim "Về Nhà Là Có Tết" — clip C05 chạy lại, rồi C06–C09 và ghép ffmpeg | – | 🟡 C01–C04 đã duyệt |
+| Kịch bản "Cành Đào Của Bà" (kênh Chuyện Làng Việt) | – | ⏸ chờ anh duyệt |
+| Gộp 2 nơi ghi nhật ký (`github-backup\nhat-ky-truong` và `Pictures\NhatKy`) để không ghi trùng ngày | – | ⏸ chưa làm |
+| Chạy thử skill `veltrix-quy-trinh` cho một trang mới | – | ⏸ chưa thử |
 | VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | 30/11/2026 | 🟡 4 video đã đăng (gồm Skill/MCP) |
 | Nghe lại `mi-skillmcp-v11-final.mp4` đã đăng — kiểm tra câu lạ ở giây 0 như bản v6 | – | ⏸ chưa làm |
 | Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 đang tạo clip, vướng lỗi "vi phạm chính sách" khi ép khuôn mặt quá mạnh |
 | Phim "Gói Bánh Chưng Đầu Tiên" — Phần 4 "Món Quà Giấu Kỹ" (thêm Bà Xoan) | – | ⏸ chờ anh duyệt kịch bản |
-| Kịch bản mới "Bát Đũa Chờ Con" | – | ⏸ chờ anh duyệt |
 | Quy trình video "mặt thật" kiểu Vikki xe bay (`QuyTrinh_VideoNhacMatThat.md`) | – | ⏸ chưa chạy thử lần nào |
 | Tập 2 "Chuyện Tết Quê Nhà" | chờ Tập 1 được đón nhận | ⏸ |
 | n8n: dọn bản lỗi `%APPDATA%\npm` + .bat/log cũ | khi n8n ổn | ⏸ |
 | Thử qua web Xưởng Video: ghép, tải video lên | – | ⏸ chưa thử |
+| 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 01/12/2026
+
+### VINEX — 3 ảnh đăng mẫu Kim Quang Lộc + cap  [✅]
+- Kế hoạch: ảnh đăng Facebook phải trông như ảnh của page chính VINEX, không phải ảnh AI ghép thô; mỗi mẫu hộp một bộ ảnh kèm cap bán hàng.
+- Kết quả: `Desktop\ANH QUA VINEX` có 5 ảnh hoàn chỉnh (Bích Ngọc An, Chu Sa Khánh 1 hộp, Chu Sa Khánh chồng hộp, Kim Quang Lộc, Lâm Thịnh Dương) + 2 phông nền Gemini dùng lại được (phông đỏ Tết, phông kem vàng); cap ở `CAP - Kim Quang Loc 3 mau.txt` và `out\bai-dang\kim-quang-loc-3-mau.md`. Quy trình chốt: Gemini ghép và deco, ChatGPT xoá icon, Claude chèn logo và làm nét.
+- Việc tiếp: làm tiếp các mẫu còn lại, mỗi mẫu đổi phông và cải thiện deco dần (yêu cầu của anh Trương trong phiên).
+
+### VINEX — 3 video Tết + cap  [✅]
+- Kế hoạch: trang cần video, không chỉ ảnh tĩnh; thử Veo3 nhưng làm trên Canva để không phát sinh phí riêng.
+- Kết quả: 3 video lưu ở `Desktop\ANH QUA VINEX`, đều không có tiếng theo đúng ý: "VIDEO - Con 67 ngay nua la Tet.mp4" (36 giây, 1080×1920, thẻ chữ dựng từ HTML), "VIDEO - Kim Quang Loc 15 giay.mp4" và "VIDEO - Lam Thinh Duong 15 giay.mp4" (15 giây, làm trên Canva). Kèm 3 file cap + kịch bản `out\video-tet\KICH-BAN.md`, lệnh `LENH-VEO3.md`, script `dung.py`, `canh.py`, `nhac_tet.py`.
+- Việc tiếp: chọn nhạc phù hợp rồi ghép (đang dở vì Gemini quá tải); đăng lần lượt theo `LICH-DANG-DAN.md`.
+
+### Phim "Về Nhà Là Có Tết" — clip C01 đến C04  [🟡]
+- Kế hoạch: xong bộ keyframe thì viết lệnh video cho 9 clip, mỗi clip 10 giây, anh Trương tự chạy trên Gemini rồi Claude soi và duyệt.
+- Kết quả: K09 duyệt xong nên đủ bộ K01–K09; 9 lệnh video `prompt\C01_video.txt` đến `C09_video.txt`; đã duyệt C01, C02 (xoá logo bằng delogo + vá thảm, giữ 720×1280, bản crop cũ để ở `video\_cu_crop`), C03_goc, C04_goc (xoá logo ở bản ghép cuối). Thoại từng clip kiểm bằng công cụ nghe, kết quả ở `github-backup\_nghe-video\c01…c05b-ketqua.txt`.
+- Việc tiếp: C05 chạy lại (lần 1 cổng gỗ tự khép giữa clip, lần 2 gửi trùng file cũ), rồi C06–C09, cuối cùng ghép ffmpeg.
+
+### Skill veltrix-quy-trinh  [✅]
+- Kế hoạch: gom toàn bộ quy trình Veltrix trong kho GitHub H-Veltrix/veltrix-quy-trinh thành skill dùng được ở mọi phiên.
+- Kết quả: skill `veltrix-quy-trinh` đã cài trong thư mục skill của máy: SKILL.md 8 bước, 4 file hướng dẫn chi tiết, 12 trang mẫu, 61 script. Chi phí 0đ.
+- Việc tiếp: chạy thử một trang mới theo skill để kiểm xem hướng dẫn có đủ không.
+
+### Lịch ghi nhật ký — tạo lại sau khi đổi tài khoản  [✅]
+- Kế hoạch: nhật ký phải tự ghi và tự đẩy GitHub hằng ngày, chạy ban ngày vì buổi tối anh Trương tắt máy.
+- Kết quả: lịch cũ chỉ còn ở tài khoản Claude cũ nên từ 30/11 chưa chạy lần nào; đã tạo lại lịch 17:02 hằng ngày, lệnh mới bắt buộc ghi cả mạch trò chuyện ở 2 luồng và quét mọi phiên còn tồn tại.
+- Việc tiếp: gộp hai nơi ghi nhật ký (tác vụ Windows ghi ở `github-backup\nhat-ky-truong`, lịch Claude ghi ở `Pictures\NhatKy`) để không ghi trùng ngày.
+
+## 30/11/2026 (chiều – tối, ghi bổ sung)
+
+### Dự án mới: bán quà Tết VINEX trên Facebook  [🟡]
+- Kế hoạch: trang Page mới chỉ 25 ngày, chưa đủ tuổi đổi tên, nên dùng trang cá nhân cũ 628 người theo dõi bật chế độ chuyên nghiệp; nghiên cứu đối thủ trước, đăng sau.
+- Kết quả: trang đã đổi tên "VINEX - Quà tặng Ocean Park" (khoá 60 ngày), logo tròn, ảnh bìa 1640×856, tiểu sử, địa chỉ Ocean Park 2 Hưng Yên, liên kết vinexgroup.vn, 2 dịch vụ. Nghiên cứu 6 trang cùng nghề, tra Thư viện Quảng cáo Meta (đối thủ lớn ~170 mẫu, cả thị trường ~340 mẫu). Bóc 2 catalogue ra 32 bộ quà + bảng giá lẻ 26.000đ–520.000đ; tải 15 ảnh mockup + 39 ảnh lẻ; viết 26 bài. Tài liệu trong `Documents\VINEX-video-Tet`: KE-HOACH-BAN-QUA-TET.md, HOC-TU-DOI-THU.md, LICH-DANG-DAN.md, CAC-BUOC-XAY-DUNG.md, BAO-CAO-30-11-2026.md, BAN-GIAO-TRANG-FACEBOOK.md.
+- Việc tiếp: thêm 3 dịch vụ còn thiếu, đặt tên người dùng vinexoceanpark, điền số điện thoại và email; xin VINEX ảnh các mẫu hộp còn thiếu.
+
+### Chuyển dữ liệu từ tài khoản Claude cũ về máy  [✅]
+- Kế hoạch: mang hết ngữ cảnh, dự án, skill từ tài khoản Claude cũ sang tài khoản mới.
+- Kết quả: bộ nhớ cũ đã nhập thành bộ nhớ dùng chung; 2 kho GitHub tải về `Documents\github-backup`, đối chiếu mã SHA khớp với GitHub (nhat-ky-truong 10 commit, lam-phim-hoat-hinh 2 commit); 7 dự án claude.ai chép về `Documents\Claude-SaoLuu-TaiKhoanCu`.
+- Việc tiếp: 7 dự án đó chưa tạo lại trong tài khoản Claude mới — làm khi cần; các trình kết nối phải anh Trương tự bấm đăng nhập, không nối hết.
+
+### Cài 5 skill dùng chung cho mọi dự án  [✅]
+- Kế hoạch: áp dụng cho tất cả dự án, không phải nhắc lại từng phiên.
+- Kết quả: brainstorming, writing-plans, test-driven-development, theme-factory, web-design-guidelines đã cài ở thư mục skill chung; quy tắc dùng đúng lúc đã ghi vào `.claude\CLAUDE.md`; thêm huashu-design. Tất cả 0đ.
+- Việc tiếp: không có.
+
+### Kịch bản "Cành Đào Của Bà" cho kênh Chuyện Làng Việt  [🟡]
+- Kế hoạch: phim ngắn mới cho kênh Chuyện Làng Việt, dựa trên nghiên cứu kênh cùng ngách và cách viết thoại Tết có chiều sâu.
+- Kết quả: kịch bản 58 giây, dọc 1080×1920, phong cách tranh khắc gỗ, màu đỏ hoa đào chỉ hiện ở cao trào; giữ nguyên ruột 18 cảnh anh đã viết (ông Sáu, bé Mai, câu neo "Đào đẹp là cành có nụ hướng lên trời"), cắt lại theo mạch thiếu vắng → thấu hiểu → ấm.
+- Việc tiếp: anh Trương duyệt kịch bản, rồi dựng ảnh và clip.
+
+### Phim "Về Nhà Là Có Tết" — sửa hồ sơ + bộ ảnh K01–K07  [🟡]
+- Kế hoạch: nối lại ngữ cảnh phim đang dở ở tab mới, làm tiếp bộ keyframe.
+- Kết quả: sửa dòng khoá Mẹ Tâm trong `lam-phim-hoat-hinh\phim-ve-nha-la-co-tet.md` và file hồ sơ nhân vật cho khớp ảnh đã duyệt (áo gile tím than, khăn len nâu bắt buộc có); lệnh ảnh K01–K09 đã viết trong `Phim_VeNhaLaCoTet\prompt`; ghi mục "TRẠNG THÁI HIỆN TẠI" ở cuối hồ sơ để tab mới chỉ cần một câu là tiếp được.
+- Việc tiếp: duyệt nốt ảnh K rồi viết lệnh video (đã làm ngày 01/12).
 
 ## 30/11/2026 (5h chiều)
 ### Công cụ nghe video ra chữ + lịch tự ghi nhật ký  [✅]
