@@ -12,6 +12,13 @@ Mẫu mỗi việc:
 
 ---
 
+## 01/12/2026
+
+### Thiết lập quy tắc ghi nhật ký hằng ngày vào `chat/`  [✅]
+- Kế hoạch: chuyển từ đóng gói 3 ngày/lần sang ghi mỗi ngày vào cuối buổi; chốt 6 quy tắc ghi (một mục/ngày dạng `## dd/mm/2026`, đọc trước để tránh trùng ngày, ngày mới lên trên, không ghi thông tin bí mật, tiếng Việt, chỉ commit `main` và không sửa ngày cũ).
+- Kết quả: kết nối kho `daophuctruong2k1-netizen/nhat-ky-truong`, xác nhận 2 file trong `chat/` đúng định dạng và thứ tự; quy tắc đã lưu vào bộ nhớ; phát hiện lịch tự động 3 ngày/lần không còn trên tài khoản này.
+- Việc tiếp: anh Trương quyết có lập lịch nhắc ghi hằng ngày (22:00 giờ VN) hay không; ghi bù ngày 29/11 nếu hôm đó có việc.
+
 ## 30/11/2026
 
 ### Hoàn thiện quy tắc ghi nhật ký nhánh claude.ai  [✅]

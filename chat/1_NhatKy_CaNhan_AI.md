@@ -14,6 +14,14 @@ Mẫu mỗi mục:
 
 ---
 
+## 01/12/2026
+
+### [Claude.ai] Chốt quy tắc ghi nhật ký hằng ngày vào thư mục chat/
+- Mình giao: từ giờ mỗi ngày, cuối buổi nói chuyện thì ghi nhật ký vào kho riêng tư `nhat-ky-truong`, chỉ ghi trong thư mục `chat/` — file 1 là nhật ký cá nhân kể theo mạch trò chuyện (hỏi gì, ngữ cảnh ra sao, cảm nhận và quyết định), file 2 là nhật ký công việc mỗi việc 3 dòng Kế hoạch → Kết quả → Việc tiếp kèm dấu trạng thái. Kèm 6 quy tắc: mỗi ngày một mục tiêu đề `## dd/mm/2026`, đọc file trước để không tạo mục trùng ngày, ngày mới nằm trên, không ghi thông tin bí mật, gọi mình là "anh Trương" và viết tiếng Việt, chỉ commit vào nhánh `main` và không sửa ngày cũ. Nói "ghi nhật ký" là ghi ngay, thiếu ngày nào thì ghi bù.
+- AI làm: kết nối kho, đọc 2 file trong `chat/` để xác nhận trạng thái (mục mới nhất lúc đó là 30/11, ngày mới nằm trên), xác nhận không chạm file ở gốc kho; kiểm tra danh sách lịch tự động và phát hiện lịch 3 ngày/lần trước đây không còn trên tài khoản này nên đã nêu lại để mình quyết; hỏi thêm về ngày 29/11 không có mục.
+- Lỗi / vướng: lịch tự động cũ đã mất theo tài khoản cũ, nên việc ghi hiện phụ thuộc vào cuối mỗi buổi hoặc mình nhắc.
+- Bài học: quy trình nào phụ thuộc vào lịch tự động thì khi đổi tài khoản phải kiểm tra lại, vì lịch không đi theo.
+
 ## 30/11/2026
 
 ### [Claude.ai] Hoàn thiện quy tắc ghi nhật ký
