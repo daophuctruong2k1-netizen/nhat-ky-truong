@@ -1,0 +1,18 @@
+MẪU CHỮ ẢNH BÌA — theo đúng bìa cũ của anh Trương (AnhBia_Tap1_Phan4.png "Chuyện Tết Quê Nhà")
+
+Script làm sẵn: bia\lam_bia.py (chỉ đổi 4 dòng chữ). Khung 1080×1920.
+
+FONT: Arial Bold `arialbd.ttf` cho TẤT CẢ.
+  - KHÔNG dùng Arial Black (ariblk.ttf) và Georgia Bold: THIẾU Ệ Ờ Ư Ợ → ra ô vuông.
+  - KHÔNG dùng Segoe UI Black: nét hẹp, không giống mẫu cũ.
+
+BỐN KHỐI (đúng mẫu cũ):
+1. TÊN KÊNH, y=86, sát mép trên, in hoa — vàng kem (247,227,168), viền đỏ nâu (138,22,16) dày 5, bóng đen lệch 4px.
+2. TÊN PHIM (hoặc "TẬP x • PHẦN y"), y=212 — chữ vàng kem trên HUY HIỆU ĐỎ (176,26,20) BO TRÒN radius 34, không viền không bóng.
+3. CÂU THOẠI HOOK, y=1372, lớn nhất — vàng kem, viền đen dày 6, bóng 4px. Tự thu nhỏ cho chừa lề 80px mỗi bên.
+4. 1–2 DÒNG MÔ TẢ, y=1522 và 1598 — chữ trắng, viền đen dày 5.
+
+BA LỖI ĐÃ MẮC (02/12), đừng lặp lại:
+- Giãn chữ (letter-spacing): mẫu cũ KHÔNG giãn, chữ sát nhau bình thường.
+- Viền quá dày (9px) + bóng kép: mẫu cũ viền mảnh 5–6px, bóng một lớp nhẹ.
+- Đặt chữ xuống giữa khung: mẫu cũ để tên kênh SÁT MÉP TRÊN, hook + mô tả ở dưới.

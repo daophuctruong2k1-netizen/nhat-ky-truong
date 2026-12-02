@@ -139,3 +139,21 @@ Thư mục phim: `C:\Users\Admin\Pictures\Phim_VeNhaLaCoTet\` (`anh_chuan`, `pro
 
 ### 01/12/2026 - C06 duyet
 C06_goc.mp4 (720x1280, 10s): Me ngoi suot clip, cong mo suot clip, kep ao gile, cuoi nhe; loi thoai nghe dung "Ve duoc luc nao cung duoc con a, me cho." o giay 3. Cau khoa cong mo hieu qua o clip nay. Con thieu: C05 chay lai, K07/C07, C08, C09.
+
+### 01/12/2026 - C08 duyet
+C08_goc.mp4: om nhau dung nguyen, may tinh, khong ai di. Whisper nghe "giao thua" thanh "rau thua" (anh nghe lai).
+
+### 01/12/2026 - C08 duyet
+C08_goc.mp4: om nhau dung nguyen, may tinh, khong ai di. Whisper nghe "giao thua" thanh "rau thua" (anh nghe lai).
+
+### 02/12/2026 - C09 duyet
+C09_goc.mp4: ngoi doi dien, Me gap ga 0-5s noi truoc, Hoai noi 5-10s, nguoi nghe khep mieng; loi thoai dung ca 2 cau (chi "mam com" bi nghe thanh "mam com" - ok). Dang cho: C05 chay lai, K07/C07.
+
+### 02/12/2026 - Quyet dinh
+Anh Truong chot: giu ban ngay nang vang, khong lam lai sang toi. Tiep tuc C05 chay lai, K07/C07, roi ghep.
+
+### 02/12/2026 - K07 duyet
+K07.png luu anh_chuan: Me dung, nghieng ve cong, tay che mieng, vet sang vang o cong, cong mo. Da sua C07_video.txt khop anh (dung san, khoa cong mo).
+
+### 02/12/2026 - C07 lan 1 KHONG DAT
+C07_goc.mp4: cong xuat hien canh cua giua clip roi mat lai (loi cong giong C05), Me khong buoc ve phia cong. Loi thoai dung. Can chay lai.

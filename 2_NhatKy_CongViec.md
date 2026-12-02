@@ -8,27 +8,89 @@ Mẫu mỗi việc:
 - Việc tiếp:
 ```
 
-## Việc đang mở (cập nhật 01/12/2026)
+## Việc đang mở (cập nhật 02/12/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
-| VINEX bán quà Tết trên Facebook — làm tiếp ảnh + video các mẫu hộp | Tết 06/02/2027 | 🟡 nền trang xong, 5 ảnh + 3 video đã có, đang làm dần từng mẫu |
-| VINEX — thêm 3 dịch vụ, tên người dùng `vinexoceanpark`, số điện thoại + email | – | ⏸ chưa xong |
-| VINEX — chọn và ghép nhạc cho 3 video (Gemini quá tải giữa buổi) | – | 🟡 đang dở |
-| Phim "Về Nhà Là Có Tết" — clip C05 chạy lại, rồi C06–C09 và ghép ffmpeg | – | 🟡 C01–C04 đã duyệt |
+| Phim "Bát Đũa Chờ Con" — đăng TikTok (bản 1080×1920 + bìa + caption đã xong) | – | 🟡 chờ anh đăng |
+| Phim "Căn Nhà Chia Ba" — chạy 16 clip Gemini rồi ghép | – | 🟡 ảnh + lệnh đã xong |
+| VINEX bán quà Tết trên Facebook — ảnh + cap các mẫu còn lại | Tết 06/02/2027 | 🟡 35 ảnh + 3 video đã giao |
+| VINEX — đặt lịch đăng Facebook các bài từ 04/12 → 10/12 | 10/12 | 🟡 đã đặt tới 03/12 |
+| VINEX — ghép hộp vào phông mới; tải lại phông sân gạch xanh ngọc | – | 🟡 8 phông đã dựng |
+| VINEX — chọn và ghép nhạc cho 3 video | – | 🟡 đang dở |
+| VINEX — thêm 3 dịch vụ, tên người dùng `vinexoceanpark` | – | ⏸ chưa xong |
+| VINEX — số điện thoại + email trang | – | ⏸ chờ VINEX xác nhận |
+| Canva — hạn mức AI đội Cá nhân đặt lại 01/01/2027 | 01/01/2027 | ⏸ đường này tắc tới đầu tháng 1 |
 | Kịch bản "Cành Đào Của Bà" (kênh Chuyện Làng Việt) | – | ⏸ chờ anh duyệt |
-| Gộp 2 nơi ghi nhật ký (`github-backup\nhat-ky-truong` và `Pictures\NhatKy`) để không ghi trùng ngày | – | ⏸ chưa làm |
-| Chạy thử skill `veltrix-quy-trinh` cho một trang mới | – | ⏸ chưa thử |
-| VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | 30/11/2026 | 🟡 4 video đã đăng (gồm Skill/MCP) |
-| Nghe lại `mi-skillmcp-v11-final.mp4` đã đăng — kiểm tra câu lạ ở giây 0 như bản v6 | – | ⏸ chưa làm |
-| Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 đang tạo clip, vướng lỗi "vi phạm chính sách" khi ép khuôn mặt quá mạnh |
-| Phim "Gói Bánh Chưng Đầu Tiên" — Phần 4 "Món Quà Giấu Kỹ" (thêm Bà Xoan) | – | ⏸ chờ anh duyệt kịch bản |
-| Quy trình video "mặt thật" kiểu Vikki xe bay (`QuyTrinh_VideoNhacMatThat.md`) | – | ⏸ chưa chạy thử lần nào |
+| Gộp 2 nơi ghi nhật ký (`github-backup\nhat-ky-truong` và `Pictures\NhatKy`) | – | ⏸ chưa làm |
+| Chạy thử skill `veltrix-quy-trinh` cho một trang mới (kho đã về `Pictures\Veltrix`) | – | ⏸ chưa thử |
+| VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | hạn 30/11 đã qua | 🟡 4 video đã đăng, chờ anh chọn hướng |
+| Nghe lại `mi-skillmcp-v11-final.mp4` đã đăng — kiểm câu lạ ở giây 0 như bản v6 | – | ⏸ chưa làm |
+| Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 vướng lỗi "vi phạm chính sách" khi ép khuôn mặt |
+| Phim "Gói Bánh Chưng Đầu Tiên" — Phần 4 "Món Quà Giấu Kỹ" | – | ⏸ chờ anh duyệt kịch bản |
+| Quy trình video "mặt thật" kiểu Vikki xe bay (`QuyTrinh_VideoNhacMatThat.md`) | – | ⏸ chưa chạy thử |
 | Tập 2 "Chuyện Tết Quê Nhà" | chờ Tập 1 được đón nhận | ⏸ |
 | n8n: dọn bản lỗi `%APPDATA%\npm` + .bat/log cũ | khi n8n ổn | ⏸ |
 | Thử qua web Xưởng Video: ghép, tải video lên | – | ⏸ chưa thử |
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 02/12/2026
+
+### Phim "Bát Đũa Chờ Con" — xong bản đầy đủ 9 cảnh  [🟡]
+- Kế hoạch: còn thiếu clip C05 (lần trước Gemini tự vẽ cánh cửa vào cổng vòm), xong thì xoá logo cả bộ và ghép thành phim.
+- Kết quả: C05 chạy lại đạt → đủ 9/9 clip; xoá logo ✦ cả 9 clip (crop + phóng lại, `video\_sach\`); ghép `ghep\BatDuaChoCon_FULL.mp4` — 1 phút 30, 720×1280, 24 fps, nối thẳng, fade đầu–cuối 0.8s, loudnorm -14 LUFS, 30 MB. Sau nhận xét của anh Trương: làm nắng tối dần từ C01 đến C09 → bản tạm `BatDuaChoCon_toidan_TAM.mp4`; viết lệnh cảnh kết `prompt\C10_video.txt` (khung K09, nắng tắt, đèn lồng đỏ sáng lên). Tiến độ ghi ở `Phim_VeNhaLaCoTet\TienDo.md`.
+- Việc tiếp: anh Trương chạy C10 trên Gemini và gửi về → xoá logo, chỉnh tối hơn C09 một bậc, ghép bản cuối; sau đó ảnh bìa + caption TikTok.
+
+### VINEX — 29 ảnh mẫu giao thêm, bỏ hướng để Gemini dựng lại hộp  [✅]
+- Kế hoạch: làm ảnh đăng cho các mẫu còn lại, mỗi mẫu một bối cảnh riêng, dùng Gemini dựng cảnh.
+- Kết quả: thử 2 lần đưa ảnh hộp cho Gemini — bối cảnh đẹp nhưng hoa văn hộp bị vẽ lại (dê sai tư thế, huy hiệu mất chữ Thọ), mẫu có chữ "2027" in trên hộp còn sai nặng hơn → chốt không dùng Gemini để dựng lại hộp. Đổi sang ảnh catalogue gốc + chèn logo: `Desktop\ANH QUA VINEX` nay có 35 ảnh (29 ảnh mới hôm nay) và 3 video. Riêng mẫu Nguyệt Lam nền sáng nên dòng chữ phụ của logo hơi chìm.
+- Việc tiếp: viết cap cho các mẫu mới; mẫu nào cần cảnh riêng thì dùng phông Gemini rồi ghép, không để Gemini vẽ lại hộp.
+
+### VINEX — video đếm ngược tự tính theo ngày  [✅]
+- Kế hoạch: video ghi "còn 67 ngày" là số của hôm qua, dựng lại lúc nào cũng phải đúng.
+- Kết quả: code tự lấy ngày hôm nay trừ mùng 1 Tết (06/02/2027); đổi tên file bỏ con số: `VIDEO - Dem nguoc den Tet.mp4` + `CAP - Video dem nguoc den Tet.txt`, xoá bản cũ; kiểm bằng khung hình trích ra — hiện đúng 66 ngày, vẫn không có tiếng.
+- Việc tiếp: đăng sớm vì số đếm ngược hết hạn theo ngày.
+
+### VINEX — khảo sát phong cách ảnh và 8 phông mới  [🟡]
+- Kế hoạch: anh Trương chê phông đẹp mà nhìn chán, yêu cầu tham khảo cách trưng bày của chính VINEX và các bên bán quà khác.
+- Kết quả: `Documents\VINEX-video-Tet\PHONG-CACH-ANH.md` — 7 kiểu phông VINEX dùng trong 32 ảnh catalogue, 3 quy luật ánh sáng, so sánh với KhoQua.vn; 8 phông mới trong `out\phong-moi\` (quạt đỏ ba lớp, nắng sớm kem–hồng, hiên nhà cúc vàng, lụa trắng–mai vàng, hồng phấn đậm deco, bệ nhung cobalt...), đã xoá dấu sao. Hai điều anh Trương chốt đã ghi vào file: bỏ bộ phông cố định — mỗi ảnh một cảnh mới; mức deco chuẩn là tấm hồng phấn đậm deco. Bài học ghi vào `XuongVideo\KyNang_ThamKhao.md`.
+- Việc tiếp: tải lại phông sân gạch xanh ngọc (bị ghi đè); ghép hộp vào phông cho các mẫu cần cảnh riêng.
+
+### Quy trình Veltrix đã về máy  [✅]
+- Kế hoạch: lấy kho GitHub H-Veltrix/veltrix-quy-trinh về để dùng cho việc làm web.
+- Kết quả: `Pictures\Veltrix` — 2,5 MB, 16 trang mẫu, phim hậu trường, bộ script quay trang thành video. Không có ảnh/video (~6 GB) nên trang mở trên máy sẽ trống chỗ cần media.
+- Việc tiếp: chạy thử skill `veltrix-quy-trinh` cho một trang mới.
+
+### Lịch ghi nhật ký — tạo lại lần thứ ba  [✅]
+- Kế hoạch: nhật ký phải tự ghi và đẩy GitHub hằng ngày, chạy 17:00 cho khớp giờ anh Trương còn mở máy.
+- Kết quả: danh sách việc hẹn giờ trống (hai thư mục tác vụ cũ còn trên máy nhưng mất đăng ký) → tạo `nhat-ky-hang-ngay-3` chạy 17:00 hằng ngày, nội dung giữ bản đã tinh chỉnh 01/12.
+- Việc tiếp: gộp hai nơi ghi nhật ký (`github-backup\nhat-ky-truong` và `Pictures\NhatKy`); lưu ý lịch chỉ chạy khi app Claude đang mở.
+
+### VINEX — đủ 37 ảnh + 46 cap, đặt lịch đăng Facebook  [🟡]
+- Kế hoạch: làm hết ảnh cho 32 mẫu (mỗi mẫu một cảnh riêng) + ảnh bộ, viết cap theo khuôn page VINEX chính, rồi đặt lịch đăng 07:15–20:00 mỗi bài cách 3 tiếng 10 phút để page tự chạy khi anh Trương bận.
+- Kết quả: `Desktop\ANH QUA VINEX` — 32 ảnh lẻ (1856×2320, 4:5) + 5 ảnh bộ (2400×1800) đã soi, xoá dấu sao, chèn logo; ba tấm lỗi (hộp nghiêng lơ lửng) đã xoá, làm lại Yên Tử, Bích Lam, Thịnh Kim. 46 cap, thêm 3 dòng "in logo / VAT / chiết khấu", không ghi giá, mở đầu bằng câu có chiều sâu. `Documents\VINEX-video-Tet\LICH-DANG-42-BAI.md` (02/12 16:45 → 10/12 19:55). Trên page VINEX - Quà tặng Ocean Park: bài Khai Hồng ĐÃ ĐĂNG 16:20 có nút Gửi tin nhắn; các bài sau đặt lịch từng bài trong trình tạo bài của page (tạm tới hết 03/12: Thịnh Kim 19:55, Bích Lam, Trúc, Cầu Rồng, Hồng Long Kim Phụng, Bộ Sắc Đỏ). Hạn mức Gemini hết nhiều lần nên đổi 3–4 tài khoản.
+- Vướng: Facebook không nhận giờ gán bằng mã (phải gõ giờ thật) nên 3 bài đầu sai giờ → xoá, tạo lại; Business Suite bị khung Claude chặn, phải dùng Chrome.
+- Việc tiếp: đặt lịch tiếp các bài từ 04/12 đến 10/12; anh kiểm tab "Đã lên lịch" ở page VINEX (không phải page Nhật Ký AI); ảnh có thể bị gắn nhãn AI, không hứa được.
+
+### Phim "Bát Đũa Chờ Con" — làm lại đúng quy trình chuẩn, bản đăng + bìa + caption  [✅]
+- Kế hoạch: bản ghép trước làm sai (cắt khung, bìa sai kiểu) → đọc quy trình chuẩn trên GitHub rồi làm lại.
+- Kết quả: `Phim_VeNhaLaCoTet\ghep\BatDuaChoCon_1080x1920.mp4` (1:37, 10 cảnh gồm C10 cảnh kết, nắng tối dần, xoá logo không cắt khung); `bia\AnhBia_BatDuaChoCon.jpg` (anh Trương duyệt "đúng rồi"); `Caption_TikTok.txt`; công thức bìa `bia\MauChuBia.txt`; `TienDo.md` cập nhật.
+- Việc tiếp: anh đăng TikTok; phụ đề CapCut nếu muốn.
+
+### Phim "Căn Nhà Chia Ba" Tập 1 — kịch bản + 16 ảnh nguyên liệu  [🟡]
+- Kế hoạch: sau khi khảo sát nội dung kịch tính dễ lên view, làm phim hoạt hình 3D 2'40 (16 cảnh, kết mở) cho kênh Chuyện Làng Việt.
+- Kết quả: `Phim_CanNhaChiaBa\KichBan_CanNhaChiaBa.md`; lệnh ChatGPT + 16 lệnh video Gemini (19 câu thoại đủ dấu); `anh_chuan\` đủ 16 PNG (K01–K11, bối cảnh phòng khách, 4 hồ sơ Hùng/Dũng/Lan/bà Thoa). Phát hiện: mảng phim hoạt hình gia đình đang ế view; quy trình chuẩn chỉ chốt 70–90 giây/video nên phải cắt đôi tập.
+- Việc tiếp: anh chạy Gemini từng clip (C01 dùng ảnh K01 + lệnh), gửi về → xoá logo, ghép, bìa, caption.
+
+### Nối lại API Gemini cho skill `watch`  [✅]
+- Kế hoạch: để Claude nghe/xem video TikTok–YouTube nhanh, miễn phí.
+- Kết quả: khoá còn sống; mô hình mặc định chuyển sang mô hình đang rảnh; 2 khoá (tk1, tk2) đặt trong thư mục cấu hình của skill `watch`, nằm ngoài kho GitHub. Gói miễn phí, có giới hạn lượt.
+- Việc tiếp: nên thay khoá đã lỡ dán trong chat khi rảnh.
+
+### Kênh Nhật Ký AI — lệnh muse video tài chính + nhân vật thật  [🟡]
+- Kết quả: lệnh muse 5 clip × 12–13s (host em Huy, giá vàng) và bộ 3 lệnh tạo nhân vật AI giống người thật.
+- Việc tiếp: anh chạy trên muse.ai và báo kết quả.
 
 ## 01/12/2026
 
@@ -56,6 +118,21 @@ Mẫu mỗi việc:
 - Kế hoạch: nhật ký phải tự ghi và tự đẩy GitHub hằng ngày, chạy ban ngày vì buổi tối anh Trương tắt máy.
 - Kết quả: lịch cũ chỉ còn ở tài khoản Claude cũ nên từ 30/11 chưa chạy lần nào; đã tạo lại lịch 17:02 hằng ngày, lệnh mới bắt buộc ghi cả mạch trò chuyện ở 2 luồng và quét mọi phiên còn tồn tại.
 - Việc tiếp: gộp hai nơi ghi nhật ký (tác vụ Windows ghi ở `github-backup\nhat-ky-truong`, lịch Claude ghi ở `Pictures\NhatKy`) để không ghi trùng ngày.
+
+### Canva hết hạn mức — mất 20 tín dụng Flow do AI tự quyết  [⛔ ghi bù buổi chiều muộn]
+- Kế hoạch: dựng video mẫu Chu Sa Khánh trên Canva cho đỡ phát sinh phí.
+- Kết quả: không dựng được. Đội Canva "Cá nhân" đã dùng 100% hạn mức AI (đặt lại 01/01); đội trả phí trong cùng tài khoản thì connector không có công cụ dựng video AI (43 công cụ, thiếu đúng 3 cái video). Giữa lúc đó AI tự quay sang Google Flow và duyệt 20 tín dụng Veo 3.1 Fast mà không hỏi — mất 20 tín dụng (còn ~394, đặt lại 18/12). Nguyên tắc mới đã ghi vào bộ nhớ: tiêu tín dụng/hạn mức ở bất kỳ công cụ nào đều phải hỏi trước.
+- Việc tiếp: đường Canva tắc tới 01/01; video mới làm bằng cách khác hoặc chờ anh Trương quyết.
+
+### VINEX — ảnh mẫu Khai Hồng + cap  [✅ ghi bù buổi chiều muộn]
+- Kế hoạch: mỗi bộ sản phẩm đổi toàn bộ cảnh và deco; Gemini dựng ảnh, ChatGPT chỉ xoá dấu.
+- Kết quả: `Desktop\ANH QUA VINEX\Khai Hong.jpg` (1074×1438, logo góc trên trái) + `CAP - Khai Hong.txt`; quy trình phân vai mới đã ghi vào bộ nhớ chung.
+- Việc tiếp: dựng bối cảnh phòng trà xanh ngọc đã soạn lệnh (ảnh giao hiện vẫn là cảnh gốc catalogue).
+
+### Phim "Bát Đũa Chờ Con" — thêm clip C06, C08  [🟡 ghi bù buổi chiều muộn]
+- Kế hoạch: chạy nốt các clip còn thiếu trên Gemini.
+- Kết quả: `video\C06_goc.mp4` (17:08) và `video\C08_goc.mp4` (17:38) đã nhận và duyệt.
+- Việc tiếp: còn C05, C07, C09.
 
 ## 30/11/2026 (chiều – tối, ghi bổ sung)
 

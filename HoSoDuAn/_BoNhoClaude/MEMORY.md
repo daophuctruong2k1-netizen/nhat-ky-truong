@@ -7,3 +7,5 @@
 - [Nhật Ký AI](project-nhat-ky-ai.md) — VX-5 TikTok channel, character Mi (muse.ai), deadline 30/11/2026, separate "em Huy" gold project
 - [Google Flow](project-google-flow.md) — created 28/11/2026, personal channel only
 - [Nhật ký 2 luồng](project-nhat-ky-2-luong.md) — Pictures\NhatKy, personal-AI + work logs, daily push to private GitHub
+- [Phim Bát Đũa Chờ Con](project-phim-bat-dua-cho-con.md) — phim đang làm, tiến độ trong Phim_VeNhaLaCoTet\TienDo.md
+- [Đọc quy trình GitHub trước](feedback-doc-quy-trinh-github-truoc.md) — làm phim: đọc quy trình chuẩn + hồ sơ phim + bìa bộ cũ trước khi làm

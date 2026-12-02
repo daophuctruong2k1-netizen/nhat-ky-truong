@@ -124,3 +124,103 @@ Nhân bản thiết kế rồi thay ảnh và chữ thì không tốn lượt AI
 - CẬP NHẬT 01/12/2026: anh Trương muốn xóa logo ✦ Gemini mà KHÔNG cắt khung. Cách chạy tốt (clip Gemini 720x1280, logo ở x~576-624, y~1136-1184, nằm trên thảm cói): `-filter_complex "[0:v]split[a][b];[b]crop=60:46:512:1146[p];[a]delogo=x=570:y=1130:w=60:h=60[d];[d][p]overlay=570:1146"` — delogo phủ cả ô, rồi dán đè một mảng thảm cùng hàng cách trái 58px (tránh chân bàn). Thảm không còn vệt; chỉ lờ mờ ở mép thanh tre phía trên. Nếu logo rơi vào chỗ khác của clip khác thì đổi tọa độ + chọn mảng nguồn không có vật cản.
 
 - C06: them cau khoa "cong mo, khong cua, khong dong" vao moi clip co cong phia sau -> cong giu nguyen mo.
+
+- C08/C09: clip 2 nguoi noi nhau dat khi ghi ro "nguoi nghe mieng khep" + chia nua thoi gian; Whisper hay nghe nham tu (giao thua->rau thua), de anh nghe lai.
+
+- C07 lan 1: Gemini tu ve canh cua go vao cong khi nhan vat nhin ve cong. Sua: mo ta cong la "vom gach tro, KHONG co canh cua nao" thay vi "cong go mo"; bo viec cho Me di ve cong.
+
+## 02/12/2026 — Làm phông nền cho ảnh bán hàng VINEX (đã thử, tốt hơn)
+
+**Lỗi:** làm phông tối giản theo đúng catalogue VINEX (đạo cụ 1–2 món, nền trơn) →
+anh Trương chê "phông đẹp mà nhìn chán". Lý do: catalogue chụp hộp làm chính nên
+phông trống thì hộp nổi; phông làm riêng, chưa có hộp, trống thành chán.
+
+**Cách sửa (đã thử, anh duyệt):** công thức ba lớp + ít màu
+- Hậu cảnh: một hình khối LỚN để mờ (quạt giấy xoè, cành đào cao vượt khung, rèm, bình phong)
+- Giữa: khối bệ vuông, mặt bệ trống, chừa 60% chiều cao khung cho hộp
+- Tiền cảnh: vật thấp (lì xì, thỏi vàng, cánh hoa rụng), đặt lệch hai bên
+- Cả khung tối đa 3 màu → đầy đặn mà không rối
+- Mặt bệ phải là chỗ sáng nhất; mọi vật có bóng tiếp đất
+
+**Bài học quy trình:** trước khi viết lệnh phông, phải xem ảnh của các bên bán quà khác
+(Bing Images: "lunar new year luxury gift box product photography set design") chứ không
+tự suy từ một nguồn duy nhất. Lối Việt (đỏ rực, mở nắp, kín khay) nhìn rẻ; lối quốc tế
+cao cấp mới là lối nên theo.
+
+**Xoá dấu sao Gemini trên phông (0đ, không cần ChatGPT):**
+`ffmpeg -i vao.png -vf "crop=W*0.94:H*0.94*1.0:0:0,scale=W:H:flags=lanczos" ra.png`
+— cắt 6% rìa phải/dưới rồi phóng lại đúng kích thước cũ. Đã soi góc, sạch hẳn.
+
+---
+## 02/12/2026 — Phim "Bát Đũa Chờ Con" (Phim_VeNhaLaCoTet)
+- **Đã thử, tốt:** xoá logo ✦ của Gemini bằng crop + phóng lại. Logo nằm cố định x 577–623, y 1136–1186 trên khung 720×1280 → `crop=636:1130:42:0,scale=720:1280:flags=lanczos`. Giữ đúng 9:16, phóng 1,13 lần, mất 11% đáy khung mà bố cục vẫn đủ. Không dùng delogo (để lại vết mờ).
+- **Đã thử, tốt:** Gemini hay tự vẽ thêm cánh cửa vào cổng vòm. Câu chặn hiệu quả: "a plain open brick archway with NO doors at all, never any: no door leaves, no wooden panels, no hinges. It is permanently empty and unchanged for the whole clip". Clip C05 làm lại 1 lần là đúng.
+- **Đã thử, tốt:** nối thẳng (concat demuxer) thay vì xfade khi mỗi cảnh có lời thoại kéo tới ~9s — xfade 0.4s sẽ chồng tiếng nói. Chỉ fade in/out 0.8s ở đầu và cuối phim, kèm loudnorm I=-14.
+- **Bài học quản lý:** anh Trương mở phiên mới là mất ngữ cảnh chat → mỗi dự án phim phải có `TienDo.md` trong chính thư mục phim, cập nhật sau mỗi buổi làm.
+- **Đã thử, tốt (02/12):** phim nhiều cảnh mà cảnh nào cũng cùng một thứ nắng thì xem thấy "không trôi thời gian", và kết bị cụt. Cách chữa 0đ: chỉnh màu tối dần bằng ffmpeg theo thang tăng đều (không quay lại cảnh nào), rồi thêm 1 cảnh kết dùng lại đúng khung ảnh cảnh trước nhưng lệnh yêu cầu "THE LIGHT MUST FADE ACROSS THIS CLIP" + đèn lồng sáng dần → vừa đóng phim vừa nối liền mạch, anh chỉ phải chạy thêm 1 clip.
+- **Đã thử, tốt:** đo độ sáng trung bình của clip để nối cho khớp: `ffmpeg -ss T -i f.mp4 -frames:v 1 -vf scale=1:1 -f rawvideo -pix_fmt gray - | od -An -tu1`. Clip Gemini mới sinh có thể sáng hơn cả cảnh đầu phim, phải kéo xuống trước khi nối.
+- **Đã thử, tốt (02/12):** ảnh bìa TikTok 1080×1920 — chữ tiêu đề phải đặt từ y≈300 trở xuống. Lưới hồ sơ TikTok cắt ảnh về khung 3:4 (giữ y 240–1680), chữ đặt cao hơn sẽ bị cắt mất. Kiểm tra trước bằng `crop=1080:1440:0:240`. Chọn khung bìa gợi tò mò (mẹ ngóng ra cổng) thay vì khung cao trào (hai mẹ con ôm nhau) để không lộ kết.
+
+## 02/12/2026 — Cách Claude tự đính ảnh vào Gemini (đã thử, chạy được)
+
+Trước nay phải nhờ anh Trương tự chọn tệp. Đã tìm ra cách Claude tự làm, 0đ:
+
+**Không dùng được:** khung trình duyệt trong app Claude (không có công cụ tải tệp);
+dán clipboard bằng phím giả (khung không đọc clipboard của Windows);
+nạp qua máy chủ cục bộ rồi dispatch sự kiện paste (Chrome chặn vì mixed content);
+điều khiển chuột thật trên app Claude (bị cấm vĩnh viễn — Claude không được điều khiển cửa sổ của chính nó).
+
+**Cách chạy được:** dùng tiện ích **Claude in Chrome** trên Chrome của anh (đã đăng nhập Gemini sẵn).
+1. `list_connected_browsers` → hỏi anh chọn trình duyệt → `select_browser`
+2. Mở gemini.google.com, bấm nút "Nội dung tải lên và công cụ" để trang sinh ra thẻ input file
+3. `find` với "input type file hidden" → lấy ref → `file_upload` với đường dẫn tuyệt đối
+4. Gõ lệnh vào ô nhập, bấm "Gửi tin nhắn"
+
+**Bẫy:** `file_upload` chỉ nhận tệp nằm trong thư mục phiên làm việc (`C:\Users\Admin\Pictures`).
+Tệp ở `Documents` bị từ chối → chép tạm sang `Pictures\_vinex_tam\` rồi tải lên.
+
+**Bẫy 2:** Gemini hay xuất ảnh khung ngang dù lệnh ghi "dọc 4:5". Cách sửa: gửi tiếp
+"giữ nguyên y hệt cảnh này, chỉ đổi khung thành dọc 4:5, mở rộng thêm trên và dưới,
+thu hẹp hai bên" — giữ được nguyên hoa văn hộp.
+- **LỖI QUY TRÌNH (02/12) — phải rút kinh nghiệm:** làm xong cả phim mới đọc `quy-trinh-lam-phim-chuan.md` và hồ sơ phim trên GitHub → sai một loạt: xuất 720×1280 thay vì 1080×1920, nối thẳng thay vì xfade, tự chế công thức xoá logo bằng cách CẮT KHUNG trong khi anh Trương đã chốt 01/12 là "xoá logo KHÔNG cắt khung", ảnh bìa đặt chữ sát mép trên thay vì giữa khung, caption thiếu dòng đầu "TÊN PHIM – Tập X | Phần Y". **Bài học: mở phiên làm phim là đọc `HoSoDuAn/lam-phim-hoat-hinh/quy-trinh-lam-phim-chuan.md` + file hồ sơ của chính phim đó TRƯỚC khi chạm vào ffmpeg.**
+- **Đã thử, tốt (02/12):** xoá logo không cắt khung bằng cách vá đè mảng nền sạch dịch ngang, thay vì delogo (delogo để lại vệt mờ dọc thấy rõ ở nền chiếu cói): `[0:v]split=2[a][b];[b]crop=76:76:446:1124[p];[a][p]overlay=566:1124`.
+- **Đã thử, tốt (02/12):** mẫu chữ ảnh bìa của anh Trương là mẫu cũ dùng xuyên các bộ — vàng kem 0xF5E0A8 viền đỏ nâu 0x8C1710 cho tên kênh, huy hiệu nền đỏ 0xA3160E cho tên phim/tập, câu thoại hook vàng kem viền đen ở dưới, 1–2 dòng mô tả chữ trắng viền đen. Công thức đầy đủ: `Phim_VeNhaLaCoTet\bia\MauChuBia.txt`. **Không tự nghĩ kiểu chữ mới — xem ảnh bìa bộ cũ trước.**
+- **Lỗi font (02/12):** `ariblk.ttf` (Arial Black) và `georgiab.ttf` THIẾU ký tự tiếng Việt (Ệ, Ờ, Ư, Ợ → ô vuông) trong drawtext. Dùng `seguibl.ttf` cho chữ đậm lớn và `arialbd.ttf` cho chữ nhỏ.
+
+## 02/12/2026 — Ảnh BỘ nhiều hộp trong một khung (đã thử, chạy được)
+
+**Cách làm:** `file_upload` nhận NHIỀU đường dẫn một lúc → đính 3 ảnh hộp vào cùng
+một tin nhắn Gemini, rồi tả cách xếp. Tổng dung lượng phải dưới 10 MB.
+
+**Công thức ảnh bộ (khác ảnh lẻ):**
+- Ba tầng cao thấp: một hộp đứng cao sau, một đứng nghiêng giữa, một nằm thấp trước
+- **Deco ít hơn hẳn ảnh lẻ** — hộp đã chiếm khung, chỉ cần hậu cảnh một khối màu
+  và hai ba món nhỏ ở chân
+- Nền một khối màu duy nhất để các hộp khác hoa văn vẫn đứng chung được
+- Khung NGANG 4:3 (ảnh lẻ thì dọc 4:5), f/5.6 để cả ba hộp đều nét
+- Dặn rõ "không hộp nào che hoa văn chính của hộp kia" và "không tạo hộp thứ tư"
+
+**Bẫy quan trọng:** ô nhập của Gemini GIỮ LẠI chữ của lệnh trước (bản nháp). Nếu gõ
+tiếp thì hai lệnh dính vào nhau và Gemini dựng nhầm cảnh cũ. **Luôn bấm ctrl+a
+trước khi gõ** để chữ mới đè lên chữ cũ.
+
+**Hạn mức:** mỗi tài khoản Gemini Plus hết hạn mức sau khoảng 25–30 ảnh một ngày.
+Đổi sang tài khoản thứ hai bằng cách mở gemini.google.com/u/1/app trong cùng Chrome.
+
+**Lỗi hay gặp ở ảnh bộ (anh Trương bắt được 02/12):** khi tả "hộp đặt nghiêng",
+Gemini dựng cái nắp hộp dựng nghiêng mà BÊN DƯỚI KHÔNG CÓ GÌ KÊ — nắp lơ lửng một
+góc so với thân, sai vật lý. Phải dặn rõ trong lệnh:
+"vật nào đặt nghiêng cũng phải có một khối gỗ, bục đá hoặc khay kê rõ ràng dưới mép
+cao, nhìn thấy được vật kê và chỗ tiếp xúc; nếu không thì đặt bằng phẳng hẳn."
+Soi lại từng vật nghiêng trước khi giao.
+
+## 02/12/2026 — Ba cách xoá icon sao Gemini: đã thử đủ, chốt cách cắt rìa
+
+| Cách | Kết quả | Dùng không |
+|---|---|---|
+| **Cắt rìa 6% rồi phóng lại** | Giữ 1856x2304, mất 6% khung, góc sạch hẳn | **DÙNG** |
+| Gửi ChatGPT nhờ xoá | Nó VẼ LẠI cả ảnh, trả về 1125x1398 — mất ~40% chi tiết, có thể đổi hoa văn hộp | Không |
+| Vá đè mảng nền tại chỗ (PIL, nội suy ngang) | Giữ nguyên 100% khung và độ nét, NHƯNG để lại vệt chữ nhật mờ trên nền có vân gỗ, gạch hoa, vải. Chỉ đẹp khi nền trơn mịn | Không, trừ nền trơn |
+
+Kết luận: cứ cắt rìa. Mất 6% khung là cái giá rẻ nhất trong ba cách.
+Khi viết lệnh Gemini nên chừa lề rộng hơn một chút để cắt 6% không phạm vào đạo cụ.

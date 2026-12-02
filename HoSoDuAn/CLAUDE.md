@@ -130,6 +130,6 @@ Tập 1 "Chuyện Tết Quê Nhà" chuyển sang làm mẫu đầu tiên (bible.
 `C:\Users\Admin\Pictures\NhatKy\` → kho GitHub PRIVATE **`nhat-ky-truong`** (https://github.com/daophuctruong2k1-netizen/nhat-ky-truong), gộp chung với claude.ai (bên chat ghi vào `chat/`):
 - `1_NhatKy_CaNhan_AI.md` – chi tiết mọi tương tác với AI (hỏi gì, AI làm gì, lỗi, bài học).
 - `2_NhatKy_CongViec.md` – việc làm được: Kế hoạch → Kết quả → Việc tiếp + bảng việc đang mở.
-- Lịch Claude "Nhật ký + hồ sơ → GitHub (3 ngày/lần)" 22:00: ghi 2 luồng cho các ngày chưa ghi, gom hồ sơ dự án (chữ, không media) vào `HoSoDuAn`, chạy `DayLenGitHub.bat`. Nối kho lần đầu: anh chạy `NoiGitHub.bat` và tự đăng nhập GitHub.
+- Lịch Claude "Nhật ký + hồ sơ → GitHub hằng ngày)" 17:00 (tác vụ `nhat-ky-hang-ngay-3`, tạo lại 02/12/2026): ghi 2 luồng cho các ngày chưa ghi, gom hồ sơ dự án (chữ, không media) vào `HoSoDuAn`, chạy `DayLenGitHub.bat`. Nối kho lần đầu: anh chạy `NoiGitHub.bat` và tự đăng nhập GitHub.
 - Anh nói "ghi nhật ký" → ghi ngay phiên hiện tại. Không ghi token/mật khẩu/email vào nhật ký.
 - Mặc định: luồng 1 ghi MỌI tab/phiên (việc gì cũng được); luồng 2 ghi mọi việc có kết quả, TRỪ khi anh nói rõ trong phiên đó "không phải công việc" / "đừng lưu vào công việc" → khi đó bỏ qua luồng 2 cho phiên đó (vẫn ghi luồng 1).

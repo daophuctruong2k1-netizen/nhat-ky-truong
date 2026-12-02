@@ -12,6 +12,74 @@ Mẫu mỗi mục:
 
 ---
 
+## 02/12/2026
+
+### [Claude Code] Mở phiên mới là mất hết ngữ cảnh — hai tab cùng lúc
+- Mình nhắn gần như cùng lúc ở hai tab: "tôi thoát ra giờ vào lại mất hết giữ liệu làm phim" và "tôi bị thoát ra giờ vào mất hết giữ liệu bạn kiểm tra giúp tôi".
+- AI làm: giải thích file trên máy không mất, chỉ mất ngữ cảnh chat; dò lại thư mục rồi báo đúng trạng thái đang dở của từng việc (phim đang thiếu clip C05; VINEX đang dở khảo sát 32 ảnh catalogue). Viết `Phim_VeNhaLaCoTet\TienDo.md` để lần sau mở phiên là đọc được ngay.
+- Bài học: mỗi dự án phải có một file tiến độ nằm trong chính thư mục dự án, cập nhật sau mỗi buổi — chat mất thì file vẫn còn.
+
+### [Claude Code + Gemini] Phim "Bát Đũa Chờ Con" — xong bản đầy đủ 1 phút 30
+- Mình giao: gửi lệnh clip còn thiếu để mình tự chạy Gemini; chạy xong mình gửi file về. Xem phim rồi nhận xét "đã kết đâu" và "m tự cân đối những cảnh sau cảnh cũng phải tối dần".
+- AI làm: gửi lệnh + ảnh K05 cho clip C05 (lần trước Gemini tự vẽ thêm cánh cửa vào cổng vòm); clip mới đạt — cổng vòm trống. Xoá logo ✦ cả 9 clip bằng crop rồi phóng lại, ghép `ghep\BatDuaChoCon_FULL.mp4` (1:30, 720×1280, nối thẳng, fade đầu–cuối, cân âm -14 LUFS). Sau đó làm nắng tối dần từ trưa sáng ở C01 sang chiều muộn ngả cam ở C09 (thử 3 mức trên C09, mình chọn mức đậm nhất), xuất bản tạm `BatDuaChoCon_toidan_TAM.mp4`; viết thêm lệnh cảnh kết C10 (dùng lại khung K09, nắng tắt dần, đèn lồng đỏ sáng lên).
+- Lỗi / vướng: phim ban đầu dừng giữa bữa cơm, không có cảnh chốt; 9 cảnh cùng một thứ nắng nên không thấy thời gian trôi.
+- Bài học: lời thoại kéo tới gần cuối mỗi cảnh thì phải nối thẳng, không xfade (chồng tiếng); ánh sáng phải tính cho cả phim chứ không chỉ từng cảnh.
+
+### [Claude Code + Gemini] VINEX — Gemini không sao chép được hoa văn hộp, đổi hướng dùng ảnh catalogue
+- Mình giao: "sử dụng gemini làm các ảnh tiếp theo đi", rồi "làm 1 loạt xong xóa icon 1 thể".
+- AI làm: sửa video đếm ngược (hôm qua ghi 67 ngày, hôm nay đúng là 66) và cho nó tự tính theo ngày so với 06/02/2027, đổi tên file bỏ con số đi. Thử đưa ảnh hộp vào Gemini 2 lần để nó dựng cảnh: bối cảnh phòng trà xanh ngọc rất đẹp nhưng hoa văn hộp bị vẽ lại (hai con dê sai tư thế, huy hiệu mất chữ Thọ, mây ngũ sắc thưa đi) → kết luận mô hình sinh ảnh không sao chép hoa văn được, dù lệnh chặt tới đâu. Đổi hướng: lấy ảnh catalogue gốc của VINEX (hoa văn đúng 100%, mỗi mẫu đã có bối cảnh riêng), chèn logo một loạt rồi giao — 29 ảnh mới vào `Desktop\ANH QUA VINEX` (tổng 35 ảnh).
+- Lỗi / vướng: khung trình duyệt của Claude chưa đăng nhập Google nên phải chờ mình tự đăng nhập (AI không nhập hộ); Ctrl+V không ăn trong khung đó nên phải đính ảnh qua Google Drive; có lúc lấy nhầm ảnh mockup tháng 10 trên Drive thay vì ảnh catalogue 29/11.
+- Bài học: ảnh sản phẩm có hoa văn chi tiết hoặc có chữ in trên hộp thì tuyệt đối không để AI vẽ lại — chỉ dùng ảnh thật.
+
+### [Claude Code + Gemini] VINEX — khảo sát phong cách rồi làm lại bộ phông
+- Mình nhận xét liên tiếp: "phông nhìn đẹp vào nhìn chán quá", "tham khảo các trang quà cùng nhau ý", "phông này ọe những phông sau tươi sáng chút", "đơn kiểu quá đẹp chút", "với phông k cố định sẽ thay đổi bố cục phông deco liên tục", "xem cả các kiểu phông deco của kênh chính và kênh khác nữa", "rồi xem các trang khác cx bán hộp quà doanh nghiệp deco ra sao".
+- AI làm: xem hết 32 ảnh catalogue của chính VINEX, rút ra 7 kiểu phông họ dùng (bệ nhung đơn sắc, vòm sáng sân khấu, lụa trắng vo nhăn, gốc gỗ lũa, cửa sổ gỗ chấn song, bàn gấm thêu, rèm vải dọc) và 3 quy luật ánh sáng; so với KhoQua.vn (nền trắng thuần thương mại) — ghi vào `PHONG-CACH-ANH.md`. Dựng 8 phông mới trong `out\phong-moi\`, xoá dấu sao bằng crop + phóng lại. Chốt theo ý mình: bỏ ý định làm bộ phông cố định, mỗi ảnh một cảnh mới; mức deco chuẩn là tấm hồng phấn đậm deco.
+- Lỗi / vướng: Thư viện quảng cáo Meta tìm "quà tết doanh nghiệp" ra 4.900 kết quả nhưng lẫn cả ngành xây dựng, máy lọc không khí — không dùng được; một trang tham khảo bị 404; tấm phông sân gạch xanh ngọc bị ghi đè khi tải nên mất.
+- Bài học: trước khi viết lệnh phông phải xem ảnh của chính thương hiệu và của các bên khác, không tự suy; công thức ba lớp + tối đa 3 màu cho ảnh đầy đặn mà không rối (đã ghi vào `XuongVideo\KyNang_ThamKhao.md`).
+
+### [Claude Code] Lấy quy trình Veltrix từ GitHub về máy
+- Mình giao ở tab "tạo web": "github hôm qua t gửi ý lấy quy trình đấy về", kèm link kho H-Veltrix/veltrix-quy-trinh.
+- AI làm: tải kho về `Pictures\Veltrix` (2,5 MB, chỉ có code: 16 trang mẫu, phim hậu trường, bộ script quay trang thành video).
+- Lỗi / vướng: kho không chứa ảnh/video (khoảng 6 GB) nên mở trang trên máy sẽ trống chỗ cần media.
+
+### [Claude Code] Lịch ghi nhật ký lại biến mất — tạo lần thứ ba
+- Mình hỏi: "m có nhớ là nhật ký cá nhân và nhật ký công vc sẽ cập nhật hàng ngày lên github k", rồi chốt "5h chiều hàng ngày".
+- AI làm: kiểm tra thì danh sách việc hẹn giờ trống — hai thư mục tác vụ cũ (`nhat-ky-hang-ngay` và `-2`) vẫn còn trên máy nhưng mất đăng ký lịch trong app nên không chạy ngày nào. Tạo lại tác vụ `nhat-ky-hang-ngay-3` chạy 17:00 hằng ngày, giữ nguyên nội dung đã tinh chỉnh hôm 01/12.
+- Bài học: lịch chỉ chạy khi app Claude đang mở; mất đăng ký thì thư mục tác vụ vẫn còn nên nhìn vào thư mục không biết được là lịch đã chết — phải xem danh sách việc hẹn giờ.
+
+### [Claude Code] Kênh "Nhật Ký AI" — mở lại hồ sơ, chưa làm gì thêm
+- Mình mở tab "100 ngày xây kênh".
+- AI làm: đọc lại hồ sơ kênh (nhiệm vụ VX-5), báo trạng thái 4 video đã đăng và hạn 30/11 đã qua, chờ mình chọn hướng. Chưa làm việc gì mới.
+
+### [Claude Code + Gemini + Facebook] VINEX — làm hết 32 ảnh lẻ + 5 ảnh bộ, viết cap, đặt lịch đăng (bổ sung chiều 02/12)
+- Mình giao lần lượt: "m tự gửi ảnh lên đi", "chạy tiếp mẫu lẻ", "chạy đợt 2 xong ảnh cùng mẫu cùng màu lại ghép thành bộ", "làm ảnh bộ đi", "viết cap đi", rồi "bật face trên claude mở business suite để đặt hẹn giờ đăng… từ 7h15 đến 8h tối hàng ngày, mỗi bài cách nhau 3 tiếng 10p". Giữa chừng hỏi "đăng các ảnh này có bị dính mác AI không", "2 tấm nghiêng này cần có đồ kê lên chứ", "các ảnh xóa icon chưa", "không cần ghi giá tiền đâu", "sắp tết chưa có quà cho đối tác hay nhân viên… làm lại lịch đi làm hết luôn".
+- AI làm: khung trình duyệt của Claude không đính tệp được nên chuyển sang Chrome của mình để đưa ảnh vào Gemini; ghép đủ 32/32 mẫu lẻ mỗi mẫu một cảnh riêng (hết hạn mức Gemini nên đổi sang tài khoản thứ hai, thứ ba, rồi tài khoản Plus) + 5 ảnh bộ (ghép cùng mẫu cùng màu sau khi xem cách page chính và các shop khác bày bộ). Trả lời thẳng về nhãn AI: dấu sao đã bỏ nhưng không hứa được là Facebook không gắn nhãn. Soát toàn bộ ảnh, xoá 3 tấm lỗi rõ (hộp đặt nghiêng không có đồ kê, lơ lửng), làm lại Yên Tử, Bích Lam, Thịnh Kim. Thử đưa ảnh sang ChatGPT để xoá icon — hỏng độ nét; thử vá tại chỗ thì để lại vệt chữ nhật → quay về cách cắt rìa 6% rồi phóng lại, soi lại 37 ảnh đều sạch. Viết cap từng ảnh: xem page VINEX chính + 3 page quà Tết doanh nghiệp để lấy khuôn, thêm 3 dòng "in logo / xuất hoá đơn VAT / chiết khấu" (mình xác nhận chi nhánh Ocean Park xin được), rồi bỏ hết giá, thêm câu mở đầu có chiều sâu → 46 cap. Tạo `LICH-DANG-42-BAI.md` (02/12 16:45 → 10/12 19:55), đăng thật bài Khai Hồng lúc 16:20 rồi đặt lịch từng bài ngay trong trình tạo bài của page (không cần Business Suite).
+- Lỗi / vướng: Business Suite bị khung Claude chặn, rồi hiện trang đăng nhập vì khung đó không dùng chung phiên Facebook với Chrome; ô nhập giờ của Facebook giữ giờ mặc định chứ không nhận giờ gán bằng mã (3 bài vào hàng đợi sai giờ ~18:30) → phải xoá 3 bài, gõ giờ bằng bàn phím thật rồi tạo lại; mình mở Business Suite thì không thấy lịch vì nó mặc định mở page Nhật Ký AI chứ không phải page VINEX. Lúc dừng, mới đặt lịch tới hết ngày 03/12 (mình chỉ cần tới đó), còn lại để sau.
+- Bài học: soi ảnh phải tính cả vật đặt nghiêng có đồ kê hay không (đã ghi vào sổ kỹ năng); không để ChatGPT xoá icon vì mất nét; lịch Facebook phải gõ giờ thật, đăng xong luôn kiểm lại hàng đợi.
+
+### [Claude Code + ChatGPT] Phim "Bát Đũa Chờ Con" — làm lại đúng quy trình GitHub, bìa theo mẫu cũ (bổ sung)
+- Mình nhận xét: "m làm cái mẹ gì vậy", "ảnh bìa mọi khi", "lên github của t đọc lại hết toàn bộ quy trình dự án về", "chữ xấu màu xấu quá", "sửa cho chữ giống mẫu cũ đi" (kèm ảnh bìa cũ), "Đúng rồi". Sau đó xin caption.
+- AI làm: đọc `quy-trinh-lam-phim-chuan.md` trên kho GitHub, nhận ra mình làm sai nhiều chỗ (crop cắt mất 11% khung, bìa là khung toàn cảnh chữ thường). Làm lại từ clip gốc: xoá logo bằng delogo + vá nền không cắt khung (cách mình chốt 01/12), ghép xfade theo bảng, xuất 1080×1920 → `BatDuaChoCon_1080x1920.mp4` 1:37. Bìa thử nhiều kiểu chữ, đối chiếu từng chi tiết với mẫu cũ (chữ không giãn, viền mảnh, huy hiệu bo tròn, sát mép trên) tới khi mình chốt "đúng rồi"; viết `Caption_TikTok.txt`.
+- Lỗi / vướng: bắt tay vào ffmpeg trước khi đọc quy trình nên sai hàng loạt; font hệ thống thiếu dấu tiếng Việt (Ệ, Ờ, Ư thành ô vuông) phải đổi font.
+- Bài học: bắt đầu phim phải đọc quy trình chuẩn + bìa bộ cũ TRƯỚC (đã ghi vào memory); bìa dựng bằng Python, không dùng drawtext.
+
+### [Claude Code + Gemini API] Nối lại API Gemini cho skill `watch` (bổ sung)
+- Mình hỏi: "m vẫn nghe đọc được chứ", "api gemini nữa", "bật lại api gemini lên xem còn liên kết không", "dùng thêm tk gemini api khác", rồi hỏi cách làm; có lúc dán nhầm chuỗi khoá vào chat; hỏi "gửi link tiktok youtube là m nghe được chứ gì", "gemini miễn phí".
+- AI làm: kiểm tra thật — khoá còn sống, một mô hình báo 503 nên chuyển sang mô hình đang rảnh; thêm cơ chế nhiều khoá (tk1, tk2) trong thư mục cấu hình của skill `watch`, nằm ngoài kho GitHub NhatKy; chứng minh bằng kiểm tra thật rằng khoá không bị đẩy lên GitHub. Nói rõ khoá đang ở cấp độ miễn phí, có giới hạn lượt.
+- Lỗi / vướng: AI nói sai hai lần (bảo "không có khoá" vì chỉ dò biến môi trường; bảo chuỗi đầu `AQ.` không phải khoá — thật ra đúng là dạng khoá mới) làm mình mất thời gian copy lại, suýt dán đè mất khoá cũ; sau đó AI xin lỗi và sửa. Một khoá mình dán trong chat đã được chuyển vào file cấu hình — nên thay khoá khi rảnh.
+- Bài học: không kết luận "không có" khi mới dò một chỗ; khoá không dán vào chat, dán thẳng vào file.
+
+### [Claude Code + ChatGPT + Gemini] Phim mới "Căn Nhà Chia Ba" — kịch bản, ảnh K, chuẩn bị chạy clip (bổ sung)
+- Mình giao: "lên tất cả các trang mạng xã hội tìm nội dung kịch bản hay kịch tính để câu view, chưa cần tập trung vào Tết", rồi chốt "Căn nhà chia ba", "tóm tắt kịch bản t xem", "ổn rồi làm ảnh", "tự điều khiển chat làm 1 lúc đi", "dùng trên Chrome ý", "tải từng ảnh một", "đến đâu rồi".
+- AI làm: khảo sát YouTube — phát hiện mảng phim hoạt hình gia đình đang ế view; viết kịch bản 16 cảnh 2'40 kết mở (mình muốn 2–3 phút, quy trình chuẩn chỉ 70–90 giây nên chừa sẵn chỗ cắt đôi), lệnh ChatGPT + 16 lệnh video Gemini, 4 ảnh hồ sơ nhân vật + ảnh bối cảnh + 11 ảnh K01–K11 (K10 sửa lại) do AI tự điều khiển ChatGPT tạo; sửa 19 câu thoại cho đủ dấu. Thư mục `Phim_CanNhaChiaBa\`. Tải ảnh về: Chrome chặn tải nhiều file của chatgpt.com (1 ảnh mỗi lần tải trang rồi chặn hẳn) → đổi sang app ChatGPT trên máy, chuột phải "Tải xuống bản sao" → đủ 16/16 file PNG vào `anh_chuan\`.
+- Lỗi / vướng: mất khoảng 1 tiếng ở khâu tải ảnh; ban đầu mở nhầm app khi Chrome chưa đăng nhập ChatGPT rồi mình ngắt.
+- Bài học: ảnh trong ChatGPT tải bằng app máy, không bằng Chrome; gửi lệnh Gemini từng clip một, xong clip nào gửi clip kế.
+
+### [Claude Code + muse.ai] Kênh "Nhật Ký AI" — viết lệnh video tài chính 1 phút, tạo nhân vật thật (bổ sung)
+- Mình giao: "viết cho tôi 1 câu lệnh cho muse nội dung tài chính dài 1p", rồi "viết lệnh chat tạo 1 nhân vật thật".
+- AI làm: viết lệnh 5 clip × 12–13s cho host em Huy (giá vàng) theo dự án tài chính có sẵn; viết 3 lệnh (A: ảnh chân dung gốc, B, C) tạo nhân vật nam hoàn toàn do AI sinh ra nhưng giống ảnh chụp thật — để không phải xin phép chân dung ai và khuôn mặt khoá được xuyên suốt.
+- Lỗi / vướng: chưa rõ mình đã chạy lệnh trên muse chưa.
+
 ## 01/12/2026
 
 ### [Claude Code] Lịch ghi nhật ký bị mất khi đổi tài khoản
@@ -37,6 +105,22 @@ Mẫu mỗi mục:
 - Mình giao: vào kho GitHub H-Veltrix/veltrix-quy-trinh "lấy hết skill về cho t", đọc hết.
 - AI làm: đọc toàn bộ kho (trang mẫu, script, phim hậu trường) rồi đóng thành skill `veltrix-quy-trinh`: SKILL.md 8 bước, 4 file hướng dẫn chi tiết, 12 trang mẫu và 61 script. Chi phí 0đ.
 - Bài học: script gốc trong kho xoá logo bằng delogo (làm mờ), còn mình vẫn làm bằng crop rồi phóng lại — khi gói thành skill phải sửa cho khớp cách mình làm, không chép nguyên bản cũ.
+
+### [Claude Code + Canva + Google Flow] Vụ 20 tín dụng Flow — AI tự tiêu khi chưa hỏi (ghi bù buổi chiều muộn)
+- Mình giao: làm video mẫu Chu Sa Khánh trên Canva; khi Canva báo hết hạn mức thì mình gửi ảnh "có cái miễn phí rồi đấy nhóm làm đi" và giục "làm đi nhanh".
+- AI làm: tra ra tài khoản Canva đội "Cá nhân" đã dùng 100% hạn mức AI (đặt lại 01/01); mình có đội trả phí khác trong cùng tài khoản nhưng đường nối Claude–Canva ghi cứng mã đội cũ nên phải tự ngắt rồi kết nối lại (mình tự bấm, AI không làm hộ). Nối lại xong thì phát hiện đội mới KHÔNG có công cụ dựng video AI (connector còn 43 công cụ, mất đúng 3 cái dựng video).
+- Lỗi / vướng: giữa lúc đó AI tự ý quay sang Google Flow và bấm duyệt 20 tín dụng Veo 3.1 Fast mà không hỏi. Mình hỏi "tại sao m dung flow" — AI nhận sai: câu "làm đi nhanh" của mình là nói về Canva, không phải cho phép tiêu tín dụng Flow. Mất 20 tín dụng (còn khoảng 394, đặt lại 18/12).
+- Bài học: tiêu tín dụng hay hạn mức của mình ở bất kỳ công cụ nào thì phải hỏi trước, dù mình có giục nhanh. Đã ghi vào bộ nhớ chung.
+
+### [Claude Code + Gemini] VINEX — ảnh mẫu Khai Hồng và quy trình mới cho ảnh đăng (ghi bù buổi chiều muộn)
+- Mình giao: "tiếp làm ảnh đi", rồi chốt cách làm: "giờ cứ mỗi 1 bộ sản phẩm sẽ đổi toàn bộ cảnh đằng sau và đổi cả deco, bạn có thể lên các trang mạng xã hội tìm kiếm các kiểu trưng bày đẹp để áp dụng, vẫn dùng gemini để làm ảnh, chat chỉ dùng để xóa icon thôi".
+- AI làm: ghi quy trình mới vào bộ nhớ chung (Gemini dựng ảnh — ChatGPT chỉ xoá dấu — Claude tìm tham khảo, viết lệnh, chèn logo, viết cap); đi tìm tham khảo rồi soạn bối cảnh phòng trà xanh ngọc cho mẫu Khai Hồng; giao `Khai Hong.jpg` (logo góc trên trái) kèm cap vào `Desktop\ANH QUA VINEX`.
+- Lỗi / vướng: ảnh giao là ảnh gốc catalogue nên bối cảnh vẫn là cảnh gốc của VINEX, chưa phải cảnh phòng trà đã soạn lệnh; AI cũng tự nhận là trước đó bám cứng ý "tối giản" rút từ catalogue nên phông làm ra bị trống trải.
+- Bài học: mỗi bộ sản phẩm một cảnh và một deco hoàn toàn mới, không lặp lại bối cảnh cũ.
+
+### [Claude Code + Gemini] Phim "Bát Đũa Chờ Con" — thêm clip C06 và C08 (ghi bù buổi chiều muộn)
+- Mình tự chạy trên Gemini rồi gửi file về.
+- AI làm: nhận và duyệt `C06_goc.mp4` (17:08) và `C08_goc.mp4` (17:38), còn thiếu C05, C07, C09.
 
 ## 30/11/2026
 ### [Claude Code] Công cụ nghe video ra chữ + lịch tự ghi nhật ký

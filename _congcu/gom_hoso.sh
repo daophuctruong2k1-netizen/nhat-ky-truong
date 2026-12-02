@@ -15,5 +15,5 @@ done
 # Bộ nhớ Claude (quy tắc làm việc)
 mkdir -p "$DST/_BoNhoClaude"; cp /c/Users/Admin/.claude/projects/C--Users-Admin-Pictures/memory/*.md "$DST/_BoNhoClaude/"
 # Chặn bí mật: file nào có dạng token/khoá thì bỏ khỏi gói
-grep -rlE '[0-9]{8,10}:[A-Za-z0-9_-]{35}|sk-[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{35}|ghp_[A-Za-z0-9]{30,}|(api[_-]?key|token|password|secret)"?\s*[:=]\s*"[^"<> ]{12,}' "$DST" | while read -r f; do echo "BO (nghi co bi mat): $f"; rm -f "$f"; done
+grep -rlE '[0-9]{8,10}:[A-Za-z0-9_-]{35}|sk-[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{35}|AQ\.[A-Za-z0-9_.-]{30,}|ghp_[A-Za-z0-9]{30,}|(api[_-]?key|token|password|secret)"?\s*[:=]\s*"[^"<> ]{12,}' "$DST" | while read -r f; do echo "BO (nghi co bi mat): $f"; rm -f "$f"; done
 echo "So file: $(find "$DST" -type f | wc -l)  Dung luong: $(du -sh "$DST" | cut -f1)"
