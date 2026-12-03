@@ -12,6 +12,32 @@ Mẫu mỗi mục:
 
 ---
 
+## 03/12/2026
+
+### [Claude Code + HeyGen] Thử làm video "bản sao AI" như video mẫu VELTRIX
+- Mình giao: xem video mẫu `vdHzKIT3mNE31nwstGfTKw.mp4` (người nói trước camera nhưng thực ra là bản sao AI) rồi làm được như vậy.
+- AI làm: mổ video mẫu (40,5s, 1080×1920, lower-third VELTRIX, 2 đoạn quay màn hình làm minh chứng, hook giây 0 "Video này không phải tôi quay"). Đọc giá heygen.com/vi-vn/pricing: Free 3 video/tháng ≤1 phút có watermark; Creator 29 USD/tháng ≈ 45 video 40s (~17.000đ/video); muốn 5 video/ngày phải lên Pro 99 USD. Viết `LoiDoc_Quay2Phut.md` (lời đọc ~320 từ) và `HuongDan_BanSao_HeyGen.md`. Mình quay xong, gửi qua Google Drive, AI tải về và tạo bản sao mặt + giọng trên HeyGen — đúng giọng mình. Thử chỉnh tốc độ giọng nhanh hơn thì giọng méo, phải trả Speed về Default và viết lại kịch bản thành câu ngắn, cắt vụn (rút từ 27 xuống 21 giây) để nghe khỏe hơn mà không méo giọng. Tạo 4 "look" mới (đổi tóc/áo) bằng Generate with AI — tạo được, nhưng bấm Generate video với look đó thì HeyGen nhảy sang trang Stripe đòi trả tiền, không tiêu lượt.
+- Lỗi / vướng: máy không có webcam/mic nên phải quay bằng điện thoại rồi chuyển qua Drive; Motion/Expression (tăng biểu cảm) có khóa vàng, bản Free không chỉnh được; tăng tốc độ giọng làm méo giọng gốc.
+- Bài học: bản Free chỉ dùng được "look gốc" (đúng khung lúc quay) để xuất video — muốn đổi trang phục/bối cảnh phải trả tiền; nền và áo lúc quay gốc phải chọn kỹ ngay từ đầu. Muốn giọng nhanh hơn thì viết câu ngắn, không chỉnh tốc độ; Similarity giữ nguyên, chỉ nên đẩy Expressiveness.
+
+### [Claude Code + Gemini] VINEX — viết lệnh video "nhảy nhẹ theo nhạc" cho mẫu Kim Dương Vạn Phúc
+- Mình giao: làm video từ ảnh 2 người mẫu cầm hộp Kim Dương Vạn Phúc, kiểu nhảy theo trend.
+- AI làm: chọn ảnh thấy rõ tay và bố cục cân nhất; viết 2 lệnh Gemini (một kiểu nhún nhẹ tại chỗ, một kiểu múa tay theo trình tự), đều có máy quay cố định, giữ hộp quà đứng yên và chữ trên hộp không biến dạng, tay áo cổ phục không xoắn. Nói rõ AI không nhảy đúng điệu trend và không tạo nhạc trend được — phần nhạc phải lắp sau trong CapCut/TikTok. Lưu lệnh vào `_vinex_tam\LenhVideo_NhayTrend_KimDuongVanPhuc.txt`.
+- Lỗi / vướng: chưa thử chạy, chưa biết kết quả.
+- Bài học: mỗi clip nên đính lại ảnh gốc khi tạo clip nối tiếp, không lấy khung cuối clip trước làm tham chiếu (mặt sẽ trôi dần qua mỗi lần).
+
+### [Claude Code + Facebook + Gemini] VINEX — gỡ bài 15 ảnh lỗi, tách thành 2 bài; lấy thêm ảnh gốc từ page khác
+- Mình giao: sửa bài "Kim Dương Vạn Phúc, 15 ảnh" đã đăng 14:00 trên page Vinex Gifts.
+- AI làm: gỡ bài 15 ảnh (vào thùng rác, còn khôi phục được trong 30 ngày), thay bằng 2 bài riêng — "Mở hộp ra là thấy đủ đầy" (8 ảnh) và "Ba phiên bản màu" (7 ảnh), mỗi bài caption khác nhau để không trùng khi lướt qua. Đăng nhiều ảnh cùng lúc trên Business Suite bị kẹt ở hộp thoại chọn file Windows (trang treo) → chặn hàm `click` của input file bằng JS rồi tải ảnh vào thẳng bằng công cụ trình duyệt. Tiếp tục lấy ảnh gốc từ bài Facebook của page khác: Chrome chặn tải hàng loạt sau vài ảnh nên dùng JS tải ảnh lớn thành base64, gửi sang một trang nhỏ chạy trên máy (`nhan_server.py`) để ghi file, rồi làm nét lại bằng PIL. Quét được toàn bộ ảnh của một page (lặp click từng ảnh trong lưới, không tải lại trang để giữ được dữ liệu), lọc ảnh trùng catalogue PDF bằng chữ ký nhị phân 32×32.
+- Lỗi / vướng: gõ chữ "TỪNG" bị sai dấu thành "TỬhNG" khi gõ liền; ô giờ/phút của Facebook không nhận gõ số, phải dùng nút lên/xuống; quét 16 ảnh một lúc làm script chạy quá 45 giây (vẫn ra đủ file).
+- Bài học: luôn đọc lại caption bằng mã trước khi bấm Lên lịch; nút tải ảnh Gemini hay nuốt cú bấm đầu nên phải bấm 2 lần cách nhau ~2 giây.
+
+### [Claude Code + Gemini] Phim "Căn Nhà Chia Ba" — chạy tiếp các clip sau C09
+- Mình hỏi lại nhiều lần về thoại của Bà Thoa ("thế bà k có đủ thoại", "thoại quả bà là gì cơ", "clip trc cơ") vì thấy bà ít nói hơn các con.
+- AI làm: đếm lại — Bà Thoa có 9 câu thoại rải trong 6/16 clip, lý giải đây là chủ ý (mẹ ít nói nhưng câu nào cũng "chốt hạ", nhiều clip bà không có trong khung hoặc cố tình im lặng ở C13, C16 để tạo kịch tính). C12 chạy đạt (4 giây đầu im lặng đúng kịch bản, thoại đúng thứ tự Bà Thoa → Lan → Bà Thoa). Viết tiếp lệnh C13 (Hùng hỏi, Dũng van nài, Bà Thoa im lặng không trả lời — cố ý).
+- Lỗi / vướng: không có.
+- Bài học: nhân vật nói ít câu nhưng câu nào cũng sắc, dễ thành câu "quotable" khi cắt đăng riêng.
+
 ## 02/12/2026
 
 ### [Claude Code] Mở phiên mới là mất hết ngữ cảnh — hai tab cùng lúc

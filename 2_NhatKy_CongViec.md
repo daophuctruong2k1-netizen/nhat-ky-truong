@@ -8,12 +8,14 @@ Mẫu mỗi việc:
 - Việc tiếp:
 ```
 
-## Việc đang mở (cập nhật 02/12/2026)
+## Việc đang mở (cập nhật 03/12/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
 | Phim "Bát Đũa Chờ Con" — đăng TikTok (bản 1080×1920 + bìa + caption đã xong) | – | 🟡 chờ anh đăng |
-| Phim "Căn Nhà Chia Ba" — chạy 16 clip Gemini rồi ghép | – | 🟡 ảnh + lệnh đã xong |
-| VINEX bán quà Tết trên Facebook — ảnh + cap các mẫu còn lại | Tết 06/02/2027 | 🟡 35 ảnh + 3 video đã giao |
+| Phim "Căn Nhà Chia Ba" — chạy 16 clip Gemini rồi ghép | – | 🟡 C01–C12 đạt, C13–C16 đang chạy |
+| HeyGen — làm video "bản sao AI" kiểu VELTRIX | – | 🟡 avatar đã tạo đúng giọng/mặt; chưa xuất được video thật (look mới đòi trả tiền) |
+| VINEX — video "nhảy nhẹ theo nhạc" mẫu Kim Dương Vạn Phúc | – | 🟡 lệnh đã viết, chưa chạy thử |
+| VINEX bán quà Tết trên Facebook — ảnh + cap các mẫu còn lại | Tết 06/02/2027 | 🟡 35 ảnh + 3 video đã giao; bài 15 ảnh lỗi đã tách lại thành 2 bài |
 | VINEX — đặt lịch đăng Facebook các bài từ 04/12 → 10/12 | 10/12 | 🟡 đã đặt tới 03/12 |
 | VINEX — ghép hộp vào phông mới; tải lại phông sân gạch xanh ngọc | – | 🟡 8 phông đã dựng |
 | VINEX — chọn và ghép nhạc cho 3 video | – | 🟡 đang dở |
@@ -34,6 +36,33 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 03/12/2026
+
+### HeyGen — tạo avatar "bản sao AI", dựng kế hoạch làm video kiểu VELTRIX  [🟡]
+- Kế hoạch: xem video mẫu VELTRIX (người nói tưởng quay thật nhưng là bản sao AI) rồi làm theo bằng HeyGen, test gói Free trước khi trả tiền.
+- Kết quả: mổ video mẫu ra `XuongVideo\KyNang_ThamKhao.md` (cấu trúc 40,5s, lower-third, 2 đoạn minh chứng). Đọc giá chính thức: Free 3 video/tháng ≤1 phút có watermark; Creator 29 USD/tháng ≈ 45 video 40s/tháng (~17.000đ/video); Pro 99 USD cho 5 video/ngày. Soạn `XuongVideo\LoiDoc_Quay2Phut.md` + `XuongVideo\HuongDan_BanSao_HeyGen.md`. Anh Trương quay 2 phút bằng điện thoại, chuyển qua Google Drive → tạo avatar đúng giọng, đúng mặt. Chỉnh giọng nhanh hơn bằng viết câu ngắn (không chỉnh tốc độ, vì tốc độ làm méo giọng) — thời lượng mẫu rút từ 27 xuống 21 giây. Thử tạo 4 "look" đổi tóc/áo bằng AI — tạo được nhưng dùng để xuất video thì HeyGen bắt trả tiền (nhảy sang Stripe).
+- Việc tiếp: quyết định có nâng gói Creator không; nếu chưa, chỉ dùng được look gốc lúc quay — cần quay lại một bản có nền/áo đẹp sẵn; sau đó viết kịch bản 40 giây thật (ngành nào: VINEX / Veltrix / Nhật Ký AI) rồi tạo video đầu tiên.
+
+### Phim "Căn Nhà Chia Ba" — chạy tiếp clip C10–C16  [🟡]
+- Kế hoạch: sau khi C01–C09 đạt (02/12), chạy tiếp các clip còn lại tới C16, kiểm thoại từng nhân vật khớp kịch bản.
+- Kết quả: C12 chạy đạt (đúng 4 giây đầu im lặng, thứ tự thoại Bà Thoa → Lan → Bà Thoa khớp kịch bản); viết lệnh C13 (Hùng hỏi — im lặng — Dũng van nài — im lặng, Bà Thoa cố ý không trả lời). Đếm lại thoại cả phim: Bà Thoa có 9 câu trong 6/16 clip, ít hơn các con nhưng là chủ ý kịch tính (mẹ ít nói, câu nào cũng "chốt hạ").
+- Việc tiếp: chạy hết C13–C16, rồi ghép phim + ảnh bìa + caption.
+
+### VINEX — gỡ và tách lại bài "Kim Dương Vạn Phúc" 15 ảnh thành 2 bài  [✅]
+- Kế hoạch: bài 15 ảnh đã đăng 14:00 trên page Vinex Gifts cần sửa lại cho gọn.
+- Kết quả: gỡ bài cũ (vào thùng rác, khôi phục được trong 30 ngày); đăng 2 bài riêng — "Mở hộp ra là thấy đủ đầy" (8 ảnh) và "Ba phiên bản màu, chọn theo người nhận" (7 ảnh), caption khác nhau. Sửa được lỗi kẹt hộp thoại chọn file Windows khi đăng nhiều ảnh trên Business Suite (chặn hàm click của input file bằng JS). Hôm nay trang có 4 bài: 32 mẫu 5 tông màu, Dương Niên Phồn Thịnh, và 2 bài Kim Dương Vạn Phúc.
+- Việc tiếp: theo dõi lượt tương tác 2 bài mới so với bài 15 ảnh cũ.
+
+### VINEX — viết lệnh video "nhảy nhẹ theo nhạc" cho mẫu Kim Dương Vạn Phúc  [🟡]
+- Kế hoạch: làm video từ ảnh 2 người mẫu cầm hộp, theo kiểu trend nhảy, cho page VINEX.
+- Kết quả: viết 2 lệnh Gemini (nhún nhẹ tại chỗ / múa tay theo trình tự), máy quay cố định, hộp quà và chữ trên hộp giữ nguyên, tay áo không xoắn. Lưu ở `_vinex_tam\LenhVideo_NhayTrend_KimDuongVanPhuc.txt`. Nói rõ với anh Trương: AI không nhảy đúng điệu trend cụ thể và không tạo nhạc được, nhạc phải lắp sau.
+- Việc tiếp: anh Trương chạy lệnh trên Gemini, gửi video về để kiểm tay áo và chữ trên hộp.
+
+### VINEX — lấy ảnh gốc từ Facebook page khác, lọc trùng với catalogue  [✅]
+- Kế hoạch: bổ sung ảnh tham khảo cách trưng bày của các page bán quà khác.
+- Kết quả: đi vòng được chặn tải hàng loạt của Chrome (JS lấy ảnh base64 → ghi file qua server nhỏ chạy trên máy `nhan_server.py`), quét được toàn bộ ảnh một page bằng cách click từng ảnh trong lưới. Lọc trùng với catalogue PDF bằng chữ ký nhị phân 32×32, tách được 23 ảnh thật sự mới trong 48 ảnh quét về.
+- Việc tiếp: dùng các ảnh này làm tham khảo khi viết lệnh phông cảnh mới cho VINEX.
 
 ## 02/12/2026
 

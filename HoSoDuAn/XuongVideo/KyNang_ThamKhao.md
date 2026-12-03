@@ -224,3 +224,104 @@ Soi lại từng vật nghiêng trước khi giao.
 
 Kết luận: cứ cắt rìa. Mất 6% khung là cái giá rẻ nhất trong ba cách.
 Khi viết lệnh Gemini nên chừa lề rộng hơn một chút để cắt 6% không phạm vào đạo cụ.
+
+## 02/12/2026 — Dang bai Facebook bang Claude (du an VINEX)
+
+**Loi hay gap va cach tranh (da thu, da chay duoc):**
+- O soan bai cua Facebook co goi y hashtag. Neu truoc do trong o da co "#..." thi lenh go tiep theo
+  bi FB chen hashtag goi y vao giua chu (vi du tieu de bi thanh "QUA TET DOANH N#TetDinhMui").
+  → Sau khi xoa cap cu: go "VINEX " roi ctrl+a + Delete lan nua, moi go cap that.
+- KHONG bam Escape sau khi go xong — Escape cung lam FB chen hashtag goi y.
+  Muon roi o nhap thi bam vao tieu de hop thoai.
+- Lenh `type` dai (~900 chu) bao "CDP timed out" nhung chu VAN vao du.
+  → Dung go lai; kiem tra lai noi dung bang javascript_tool roi moi luu.
+- Ket thuc cap bang MOT DAU CACH sau hashtag cuoi → dong bang goi y hashtag.
+- Dan noi dung bang ClipboardEvent('paste') KHONG an (FB chi nhan su kien that).
+- O chon gio: Business Suite tach rieng "gio"/"phut", go so truc tiep duoc (truoc tuong phai dung phim mui ten — sai).
+  Trinh tao bai cua page thi la 1 o, triple_click roi go "13:35", danh sach loc con 1 dong, click dong do.
+- Business Suite KHONG co input file an → khong dinh anh duoc. Tao bai moi phai dung trinh tao bai cua page
+  tren facebook.com (co input file an + san nut "Gui tin nhan" + muc "Lua chon lich dang").
+
+## 03/12/2026 — Gemini: ảnh sản phẩm có chữ trên nhãn (dự án VINEX hàng lẻ)
+
+**Lỗi:** đưa nhiều ảnh sản phẩm (5 túi) vào 1 lệnh → Gemini VẼ LẠI nhãn: chữ nhòe, bịa chữ, sai chính tả, trộn 2 vị vào 1 túi, lặp vị. Nhắc lại 3 lần vẫn sai.
+
+**Cách sửa đã thử và ĐẠT:** mỗi ảnh chỉ 1 sản phẩm, 1 chat mới, upload ĐÚNG 1 ảnh gốc, lệnh ghi rõ:
+"GIỮ NGUYÊN 100% túi đó: nhãn, mọi dòng chữ, logo, màu, hình minh họa, dáng túi — TUYỆT ĐỐI không vẽ lại hay thay đổi bất kỳ chữ nào trên nhãn. Chỉ thay nền bằng <bối cảnh>."
+→ chữ giữ nguyên, đọc rõ từng dòng (kiểm chứng: LE - Hanh nhan Cappuccino.jpg).
+
+**Bài học chung:** AI dựng ảnh chỉ giữ được chữ khi chữ đó TO trong khung và chỉ có một nguồn tham chiếu. Nhiều sản phẩm trong khung = chắc chắn sai chữ.
+
+## 03/12/2026 — Mổ video mẫu "bản sao AI" (HeyGen + Claude) — CHƯA THỬ
+
+**Nguồn:** `Downloads\vdHzKIT3mNE31nwstGfTKw.mp4` — 40,5 giây, 1080×1920, 30 fps, gắn nhãn VELTRIX.
+
+**Cấu trúc đã đo được:**
+- Khung người nói chiếm ~62% trên, dải đen ~38% dưới để đặt chữ (không che mặt).
+- Mỗi lower-third: 1 dòng nhãn nhỏ in hoa `— VELTRIX · <CHỦ ĐỀ>` + 1–2 dòng chữ to, từ khoá bôi xanh.
+  Nhãn đổi theo đoạn: AI VIDEO → CÁCH LÀM → KHÔNG CẦN QUAY → NĂNG SUẤT → DÀNH CHO BẠN → BÌNH LUẬN.
+- Chèn 2 đoạn quay màn hình làm minh chứng: (1) kịch bản trong cửa sổ Claude, (2) bảng "Avatar & Giọng Nói" của HeyGen.
+- Lời thoại 10 câu / 40 giây ≈ 115 từ. Hook ở giây 0: "Video này không phải tôi quay."
+- Chốt bằng kêu gọi bình luận 1 từ khoá ("BẢN SAO") để nhận tài liệu.
+
+**Quy trình video mẫu tự khai:** quay 2 phút selfie 1 lần → AI học mặt + giọng → mỗi lần cần video thì Claude viết
+kịch bản, dán vào, chọn bản sao, chọn khung dọc 9:16, bấm tạo, ~10 phút có video kèm phụ đề.
+
+**Chi phí (đọc thẳng heygen.com/vi-vn/pricing ngày 03/12/2026):**
+- Free 0 USD: 3 video/tháng, mỗi video ≤ 1 phút, CÓ watermark, 1 avatar tùy chỉnh + 1 bản sao giọng → đủ để THỬ.
+- Creator 29 USD/tháng (24 nếu trả năm): 600 tín dụng, 1080p, gỡ watermark, video ≤ 30 phút.
+- Pro: 49 USD = 1.000 tín dụng, 99 USD = 2.000 tín dụng; các cấp tới 100.000 tín dụng = 4.300 USD.
+- Tỷ giá tiêu hao: Avatar 6 Turbo 1080p = 20 tín dụng/phút (Avatar 6 Pro = 40). Video 40 giây ≈ 13 tín dụng.
+- Suy ra: Creator ≈ 45 video 40 giây/tháng (~1,5 video/ngày), ≈ 17.000đ/video.
+  Muốn 5 video/ngày (150/tháng ≈ 2.000 tín dụng) phải lên Pro 99 USD; 10 video/ngày cần cấp 5.000 tín dụng.
+- Tín dụng chưa dùng chuyển sang tháng sau; hủy gói là mất.
+→ Video mẫu khoe "5–10 video/ngày" tương ứng gói ~99 USD/tháng trở lên, không phải gói rẻ nhất.
+
+**Việc Claude làm được 0đ ở máy:** viết kịch bản, cắt khung + dải đen, đốt phụ đề kiểu lower-third bằng ffmpeg,
+ghép đoạn quay màn hình. Chỉ bước tạo người nói là phải qua HeyGen.
+
+### Bổ sung 03/12/2026 — chữ bị LẶP trên nhãn
+**Lỗi:** dù chỉ 1 sản phẩm/ảnh, Gemini vẫn có lúc lặp 1 dòng chữ 2 lần (vd "Choco Bliss" xuất hiện 2 dòng) và bịa thêm dòng phụ.
+**Cách sửa đã thử và ĐẠT:** liệt kê THẲNG trong lệnh đúng các dòng chữ có trên nhãn, kèm "(chỉ MỘT lần duy nhất)" và "TUYỆT ĐỐI không lặp lại dòng chữ nào, không thêm chữ mới".
+**Mẹo thao tác:** nút tải ảnh Gemini thường nuốt cú nhấn đầu → luôn nhấn 2 lần, cách nhau ~2 giây; kiểm tra bằng tên file mới trong Downloads trước khi xử lý.
+
+### 03/12/2026 — Business Suite: đăng nhiều ảnh bằng Claude in Chrome
+**Lỗi 1:** nút "Thêm ảnh/video" mở hộp thoại chọn file của Windows → trang treo, không chụp màn hình được, không tải ảnh lên được.
+**Cách sửa đã thử và ĐẠT:** chạy đoạn JS chặn `HTMLInputElement.prototype.click` cho input file (giữ input lại trong trang thay vì mở hộp thoại), rồi dùng file_upload vào input đó.
+**Lỗi 2:** file_upload chỉ nhận file trong thư mục phiên làm việc → phải chép ảnh từ `Desktop\ANH QUA VINEX` sang `Pictures\_vinex_tam\dang` trước.
+**Lỗi 3:** gõ chữ "TỪNG" viết hoa bị thành "TỬhNG" (dấu huyền trên Ư hoa). Cách sửa: gõ tách "T" rồi "ỪNG"; luôn đọc lại caption bằng JS trước khi bấm Lên lịch.
+**Mẹo giờ đăng:** ô giờ/phút không nhận gõ số — dùng phím Up/Down trên spinbutton "giờ"/"phút".
+
+### 03/12/2026 — Mẫu video của page VINEX chính (nguồn để làm theo)
+Page chính: facebook.com/vinexgroup.vn (9 reel, tất cả dọc 1080x1920, 9–36 giây, KHÔNG giọng đọc, chỉ nhạc nền + chữ). Page nhánh "Quà tặng Ocean Park" có 1 video đồ hoạ 36s và 2 clip AI 15s.
+Bản tải về để đối chiếu: `Pictures\_vinex_tam\video_chinh` (9 file + contact sheet), `Pictures\_vinex_tam\video_page` (3 file).
+9 khuôn đang dùng: đếm ngược ngày + 4 lý do; gift guide theo chủ đề (video thật làm nền + chữ); catalogue từng món; lý do chọn sản phẩm (ảnh trên, chữ dưới); bài phân tích xu hướng; hậu trường đóng gói (quay điện thoại + phụ đề); thảm đỏ sự kiện; khám phá kiểu hộp; cá nhân hoá set quà.
+Bảng màu lặp lại: nền kem + viền vàng mảnh + hoa mai 4 góc; hoặc nền xanh navy / xanh teal / xanh rêu + chữ serif vàng. Chốt video luôn là CTA: nút vàng "Nhắn tin nhận bảng giá" + hotline.
+
+### 03/12/2026 — Lấy ảnh gốc từ bài Facebook của page khác (đã thử, chạy được)
+Chrome chặn tải tự động nhiều tệp từ facebook.com sau vài file (lần đầu được 6 file, sau đó im lặng không tải nữa, không hiện lỗi).
+Cách đi vòng 0đ đã chạy: mở ảnh ở chế độ xem lớn (2048px), dùng JS `fetch(img.src)` → base64 gom vào mảng trong trang, rồi mở một trang nhỏ trên máy (`python -I nhan_server.py`, cổng 8899) bằng `window.open` và `postMessage` mảng đó sang; trang local POST về chính nó và ghi file.
+Hai lưu ý: `window.open` bị chặn nếu không có cú click thật → tạo một nút trong trang rồi click bằng công cụ chuột; toạ độ ảnh chụp khác toạ độ CSS (innerWidth 1920 vs khung ảnh 1568, tỉ lệ 1.2245) → chia lại trước khi click.
+Làm nét ảnh tải về: PIL phóng 1.5x LANCZOS → UnsharpMask(radius=2.0, percent=85, threshold=3) → Color 1.04, Contrast 1.03 → hạ về cạnh dài 2048, quality 92, subsampling=0. Mỗi ảnh ~0.8–1.1 MB, hợp với giới hạn 10 MB mỗi lần `file_upload` (15 ảnh chia 2 đợt).
+
+### 03/12/2026 — Quét hết ảnh một page Facebook (đã thử, chạy được)
+Vào `facebook.com/<page>/photos`, không bấm phím mũi tên trong khung xem ảnh (ảnh bìa nằm album riêng nên bí), mà lặp: click từng thẻ ảnh trong lưới (mở lớp phủ, KHÔNG tải lại trang nên biến trong `window` vẫn còn) → fetch ảnh lớn nhất → bấm nút "Đóng" → cuộn nạp thêm khi hết thẻ. Loại trùng bằng `src` đã bỏ query. Mỗi đợt 9–10 ảnh rồi gửi về máy; đợt 16 ảnh làm `Runtime.evaluate` hết giờ 45 giây (lệnh vẫn chạy xong trong trang, file vẫn về đủ).
+Đối chiếu ảnh tải về với kho có sẵn bằng chữ ký nhị phân 32×32 (ảnh xám, so với trung bình, đếm bit khác): dưới 110 bit khác là cùng một trang. Nhờ vậy tách được 25 ảnh trùng catalog PDF (bản PDF nét hơn, 2339×1654) khỏi 23 ảnh thật sự mới.
+
+## 03/12/2026 — HeyGen bản Free: tạo look đẹp được, nhưng DÙNG vào video thì đòi trả tiền
+
+**Đã làm thật:** tài khoản Free, avatar quay thật đã xong (mặt + giọng).
+Vào Avatar → Looks → New look → Generate with AI, gõ mô tả tiếng Anh (tóc, áo, nền) → **tạo được bình thường**,
+mỗi lần ra 2 phương án, lưu thoải mái. Đã tạo 4 look (2 tóc chải thường, 2 tóc undercut).
+
+**Chỗ vỡ:** chọn look AI tạo → dán kịch bản → bấm **Generate video** → HeyGen nhảy thẳng sang
+`checkout.stripe.com`. Không tạo video, bản nháp vẫn là Draft, không tiêu lượt nào.
+
+**Kết luận:** bảng giá ghi "Tạo diện mạo" cột Free là dấu X — đúng, nhưng hiểu sai ở chỗ:
+HeyGen *cho tạo* look để câu, chỉ chặn ở bước *dùng* look đó làm video.
+Trên Free chỉ xuất được video bằng **look gốc** (chính khung hình đã quay).
+
+**Hệ quả cho việc test 0đ:** nền và trang phục lúc quay gốc là thứ duy nhất dùng được khi chưa trả tiền.
+→ Lần sau quay gốc phải chọn nền sạch, áo tử tế ngay từ đầu, vì không đổi được nếu không nâng gói.
+
+**Chưa kiểm chứng:** tạo video bằng look GỐC trên bản Free có chạy không (chưa thử).

@@ -9,3 +9,5 @@
 - [Nhật ký 2 luồng](project-nhat-ky-2-luong.md) — Pictures\NhatKy, personal-AI + work logs, daily push to private GitHub
 - [Phim Bát Đũa Chờ Con](project-phim-bat-dua-cho-con.md) — phim đang làm, tiến độ trong Phim_VeNhaLaCoTet\TienDo.md
 - [Đọc quy trình GitHub trước](feedback-doc-quy-trinh-github-truoc.md) — làm phim: đọc quy trình chuẩn + hồ sơ phim + bìa bộ cũ trước khi làm
+- [VINEX lịch đăng](project-vinex-lich-dang.md) — 3-6 ảnh/bài, xen kẽ bộ-lẻ, 3 bài/ngày 13:35/16:45/19:55
+- [Không tự lên lịch đăng](feedback-khong-tu-len-lich-dang.md) — "làm hết" khi đang bàn ảnh = làm ảnh, không phải lên lịch
