@@ -131,5 +131,34 @@ Tập 1 "Chuyện Tết Quê Nhà" chuyển sang làm mẫu đầu tiên (bible.
 - `1_NhatKy_CaNhan_AI.md` – chi tiết mọi tương tác với AI (hỏi gì, AI làm gì, lỗi, bài học).
 - `2_NhatKy_CongViec.md` – việc làm được: Kế hoạch → Kết quả → Việc tiếp + bảng việc đang mở.
 - Lịch Claude "Nhật ký + hồ sơ → GitHub hằng ngày)" 17:00 (tác vụ `nhat-ky-hang-ngay-3`, tạo lại 02/12/2026): ghi 2 luồng cho các ngày chưa ghi, gom hồ sơ dự án (chữ, không media) vào `HoSoDuAn`, chạy `DayLenGitHub.bat`. Nối kho lần đầu: anh chạy `NoiGitHub.bat` và tự đăng nhập GitHub.
+- **Cập nhật công việc 17:00 hằng ngày (anh yêu cầu 04/12/2026):** nội dung ghi theo TỪNG DỰ ÁN — hôm nay làm thêm được gì → đang vướng gì → việc tiếp theo; giữ bảng "Dự án đang chạy" ở đầu `2_NhatKy_CongViec.md`; có dự án mới thì thêm dòng kèm ngày bắt đầu. Tóm tắt cuối viết cho anh đọc trên điện thoại: làm thêm được gì → dự án mới → đang vướng/chờ ai. Việc anh bảo là chuyện cá nhân thì không đưa vào (vẫn ghi ở luồng 1).
 - Anh nói "ghi nhật ký" → ghi ngay phiên hiện tại. Không ghi token/mật khẩu/email vào nhật ký.
 - Mặc định: luồng 1 ghi MỌI tab/phiên (việc gì cũng được); luồng 2 ghi mọi việc có kết quả, TRỪ khi anh nói rõ trong phiên đó "không phải công việc" / "đừng lưu vào công việc" → khi đó bỏ qua luồng 2 cho phiên đó (vẫn ghi luồng 1).
+
+---
+
+## 5. Phòng agent VINEX (04/12/2026, 0đ)
+
+Dự án VINEX có phòng agent riêng trong `Pictures\.claude`. Điều khiển từ điện thoại qua **Remote Control** (mở claude.ai trên điện thoại → phiên Claude Code này trên máy), chạy được qua 4G, nằm trong gói Claude đã trả.
+
+- **Nguồn chuẩn nguyên tắc đăng bài:** `.claude\NguyenTac_DangBai_VINEX.md` — nhịp 5 bài/ngày, 5 khung giờ lệch dần, **vòng xen kẽ MẪU → LẺ → VIDEO**, luật cứng (bật "Thu hút tin nhắn", cap không ghi giá, chưa duyệt thì không lên lịch, chân bài 085 207 6688). Agent nào cũng đọc file này trước.
+- **5 nhân viên agent** trong `.claude\agents`: `vinex-caption` (viết cap), `vinex-anh` (làm/soi ảnh), `vinex-tuvan` (giá, chiết khấu, trả lời khách), `vinex-lichdang` (lên lịch Business Suite), `vinex-thuthap` (gom video & bài đăng có người thật).
+- **Lệnh gọi nhanh:** `/vinex <việc cần làm>` → lễ tân phân việc cho đúng agent.
+- **Kho tham khảo:** `Pictures\VINEX_Kho_ThamKhao\` — `ChoDuyet.json` (agent tìm được, chờ anh duyệt), `video\` + `baidang\` (đã duyệt), `DanhMuc.md`. **Video chỉ vào kho sau khi anh Trương duyệt** — agent tìm xong chỉ trình danh sách, anh nhắn "duyệt 1,3,5" mới tải. Kho để học cách làm và tự quay lại, KHÔNG đăng lại của người khác.
+- **Duyệt từ điện thoại (04/12/2026):** anh Trương dùng **app Claude trên điện thoại** (tab Code → phiên "Phòng agent VINEX", Remote Control đã bật, chạy 3G). Agent soạn bài xong **trình thẳng trong phiên** (ảnh gửi bằng `SendUserFile`, kèm loại bài + giờ định đăng + cap, đánh số nếu nhiều bài) → anh nhắn "duyệt" / "sửa ..." / "bỏ" → **chưa duyệt thì không lên lịch, không đăng**. Video vào kho cũng theo luật này.
+- **App điện thoại "Phòng agent VINEX" (04/12/2026, 0đ):** `MoPhongAgent_VINEX.bat` mở máy chủ `VINEX_PhongAgent\server.js` (cổng 7799) **và** đường ra internet bằng `_tunnel\cloudflared.exe`. Ba tab: **Phòng** (chat tổng, nhắn lệnh cho cả phòng) · **Bảng** · **Duyệt**. Chat gọi Claude Code CLI (`claude -p`, `chat.js`), giữ phiên bằng `--resume`, quyền để trong `QuyenApp.json` — **anh Trương chọn mức C ngày 04/12/2026: phòng tự sửa file và chạy lệnh (ffmpeg, yt-dlp) được**. Muốn quay về an toàn thì đổi `cheDo` thành `default` và bỏ `Write Edit Bash` khỏi `tools`. Luật "chưa duyệt thì không đăng, không lên lịch" vẫn giữ nguyên. Mật khẩu ở `VINEX_PhongAgent\MatKhau.txt`. Địa chỉ 3G đổi mỗi lần mở lại — đọc dòng trycloudflare trong `_tunnel\tunnel.log`. Mọi agent báo việc về phòng chat bằng `node baocao.js <agent> "<nội dung>" <ảnh...>`, kèm ảnh dẫn chứng; luật này đã ghi trong hồ sơ cả 5 agent. Báo cáo KHÔNG thay cho duyệt.
+- **Bảng điều khiển (tuỳ chọn, chỉ ở nhà):** `MoPhongAgent_VINEX.bat` → `VINEX_PhongAgent\server.js`, cổng 7799, giao diện iPhone, `http://192.168.1.21:7799` khi cùng Wi-Fi. Chỉ để nhìn tổng quan.
+- **Chân bài bắt buộc mọi cap:** VINEX - Quà tặng Ocean Park / 📍 Số 42, San Hô 4, Vinhomes Ocean Park 2, Xã Nghĩa Trụ, Hưng Yên / ☎️ **085 207 6688** / 🌐 vinexgroup.vn. Số B2B 0911 359 989 là số nội bộ, không đưa lên bài.
+- Kênh Telegram đã viết xong nhưng **không dùng**, để ở `VINEX_PhongAgent\_dutru\`.
+
+## 6. Phòng agent Làm Phim (04/12/2026, 0đ)
+
+Nhân bản kiến trúc Phòng agent VINEX (mục 5) cho mọi phim hoạt hình AI — dùng chung cho cả Chuyện Tết Quê Nhà và các phim sau này, không riêng một phim.
+
+- **Nguồn chuẩn nguyên tắc:** `.claude\NguyenTac_LamPhim_PhongAgent.md` — luật cứng: 1 ảnh tham chiếu mới phải qua 4 agent "bàn với nhau" (phim-kiemduyet chủ trì, gọi 3 agent kia góp ý) rồi mới trình anh Trương; ảnh đạt mới làm video; mỗi video 10 giây xong phải đợi duyệt qua điện thoại mới làm clip tiếp; ghép phần/tập xong cũng phải đợi duyệt; duyệt xong toàn bộ thì cả 5 agent mới bàn nhau làm ảnh bìa + cap. Agent nào cũng đọc file này trước.
+- **5 nhân viên agent** trong `.claude\agents`: `phim-kichban` (chia cảnh, kịch bản), `phim-anh` (soạn prompt ảnh, soi ảnh), `phim-video` (soạn prompt video 10s, soi video), `phim-kiemduyet` (chủ trì soi + "bàn với nhau", dùng tool Agent gọi 3 agent kia), `phim-ghep` (ffmpeg nối clip).
+- **Lệnh gọi nhanh:** `/phim <việc cần làm>` → lễ tân phân việc cho đúng agent.
+- **Dữ liệu phim** vẫn theo cấu trúc cũ (mục 3.1): `XuongPhim\<MaPhim>\` (bible.json, kichban.xlsx, trangthai.json, anh\, video\, ghep\, prompt\), phim đang chọn ở `XuongPhim\_dangchon.json`.
+- **App điện thoại "Phòng agent Làm Phim" (04/12/2026, 0đ):** `MoPhongAgent_LamPhim.bat` mở máy chủ `PhongAgent_LamPhim\server.js` (cổng **7800**, khác cổng VINEX 7799 để chạy song song được) và đường ra internet bằng `_tunnel\cloudflared.exe` riêng. Ba tab: **Phòng** (chat tổng) · **Bảng** (tiến độ ảnh/video của phim đang chọn + 5 nhân viên) · **Duyệt** (ảnh/video/ghép chờ quyết, nút Duyệt/Làm lại). Quyền ở `QuyenApp.json`, đang để **Mức C** như VINEX (phòng tự sửa file, chạy ffmpeg). Mật khẩu ở `PhongAgent_LamPhim\MatKhau.txt`. Địa chỉ 3G đổi mỗi lần mở lại — đọc dòng trycloudflare trong `PhongAgent_LamPhim\_tunnel\tunnel.log`. Agent báo việc bằng `node baocao.js <agent> "<nội dung>" <ảnh/video...>` (file `baocao.js` giống VINEX nguyên vẹn). Báo cáo KHÔNG thay cho duyệt.
+- Mục chờ duyệt ghi vào `PhongAgent_LamPhim\ChoDuyet.json` (mảng `muc`, `loai`: `anh`/`video`/`ghep`).
+- Việc còn để sau: thử thật quy trình "bàn với nhau" (phim-kiemduyet gọi 3 agent qua tool Agent) trên một ảnh thật; dùng `/phimmoi` (hệ thống n8n cũ, mục 3.2) hay lệnh phòng chat để tạo phim mới khi cần.

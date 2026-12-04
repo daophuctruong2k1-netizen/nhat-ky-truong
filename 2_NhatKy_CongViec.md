@@ -8,15 +8,37 @@ Mẫu mỗi việc:
 - Việc tiếp:
 ```
 
-## Việc đang mở (cập nhật 03/12/2026)
+## Dự án đang chạy (tạo 04/12/2026)
+| Dự án | Mục tiêu | Trạng thái | Làm thêm gần nhất | Ngày cập nhật |
+|---|---|---|---|---|
+| Phim "Chuyện Tết Quê Nhà" (Tập 1) | Hoạt hình 3D Tết, đăng TikTok | ✅ Tập 1 xong | Ghép full tập, 31 clip | 09/11/2026 |
+| Phim "Bát Đũa Chờ Con" | Phim ngắn, đăng TikTok | 🟡 chờ anh đăng | Bản 1080×1920 + bìa + cap xong | – |
+| Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 1 xong, Tập 2 đang viết | Ghép hoàn chỉnh Tập 1 (2p34), viết xong kịch bản Tập 2 | 04/12/2026 |
+| Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
+| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Lịch đăng 5–6/12 xếp lại, chốt hotline 085 207 6688, viết lệnh múa mới cho video hộp quà | 04/12/2026 |
+| Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | ✅ chạy ổn | Sửa app giữ cache cũ, thêm chấm đỏ báo bài chờ duyệt; ghép xong vocals clip 09–10 | 04/12/2026 |
+| Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟡 đang dùng, sửa lỗi nhỏ | Sửa lỗi 5 agent báo cáo bị mất dấu tiếng Việt | 04/12/2026 |
+| n8n Xưởng Video | Tự động hoá quy trình làm phim | ⏸ tạm dừng | WF1–WF6 đã bật, chờ dọn bản lỗi cũ | 11/11/2026 |
+| Kênh "Nhật Ký AI" / VX-5 100 ngày | Kênh TikTok host AI "Mi" | 🟡 chờ anh chọn hướng | 4 video đã đăng, hạn 30/11 đã qua | – |
+| HeyGen "bản sao AI" kiểu VELTRIX | Video người nói trước camera bằng AI | 🟡 đang cân nhắc gói | Tra lại giá gói tháng/năm theo câu hỏi của anh, chưa chốt nâng gói | 04/12/2026 |
+| VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng) — dự án mới, bắt đầu 04/12/2026 | Thử công cụ TTS/lồng tiếng chạy qua MCP trên máy | 🟡 đang thử | Kiểm tra máy chạy được, phát hiện giọng mặc định không dùng thương mại được | 04/12/2026 |
+| Danh mục công cụ Veltrix (GitHub `veltrix-technology/veltrix-tool-catalog`) — dự án mới, bắt đầu 04/12/2026 | Công ty Veltrix Technology theo dõi danh mục công cụ nội bộ | ✅ PR #2 đã merge | Thêm `QUYTRINH.md` + 3 công cụ nội bộ + Video Studio/Flow/Nhật Ký AI vào `PRODUCTS.md` | 04/12/2026 |
+| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Thêm yêu cầu báo cáo theo dự án vào tác vụ lịch 17:00 | 04/12/2026 |
+
+## Việc đang mở (cập nhật 04/12/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
 | Phim "Bát Đũa Chờ Con" — đăng TikTok (bản 1080×1920 + bìa + caption đã xong) | – | 🟡 chờ anh đăng |
-| Phim "Căn Nhà Chia Ba" — chạy 16 clip Gemini rồi ghép | – | 🟡 C01–C12 đạt, C13–C16 đang chạy |
+| Phim "Căn Nhà Chia Ba" Tập 1 — làm ảnh bìa + caption đăng TikTok | – | 🟡 phim đã ghép hoàn chỉnh (2p34), còn bìa+cap |
+| Phim "Căn Nhà Chia Ba" Tập 2 — chạy 16 clip theo kịch bản mới | – | 🟡 kịch bản xong, chưa chạy clip |
+| VINEX — lệnh múa mới cho video hộp quà Tết (muse.ai) | – | 🟡 lệnh đã viết, chưa chạy thử |
+| VoiceStudio/OmniVoice — thử công cụ TTS lồng tiếng | – | 🟡 chờ anh đồng ý tải bộ cài |
 | HeyGen — làm video "bản sao AI" kiểu VELTRIX | – | 🟡 avatar đã tạo đúng giọng/mặt; chưa xuất được video thật (look mới đòi trả tiền) |
 | VINEX — video "nhảy nhẹ theo nhạc" mẫu Kim Dương Vạn Phúc | – | 🟡 lệnh đã viết, chưa chạy thử |
 | VINEX bán quà Tết trên Facebook — ảnh + cap các mẫu còn lại | Tết 06/02/2027 | 🟡 35 ảnh + 3 video đã giao; bài 15 ảnh lỗi đã tách lại thành 2 bài |
-| VINEX — đặt lịch đăng Facebook các bài từ 04/12 → 10/12 | 10/12 | 🟡 đã đặt tới 03/12 |
+| VINEX — đặt lịch đăng Facebook các bài từ 04/12 → 10/12 | 10/12 | 🟡 đã đặt tới 06/12 |
+| VINEX — thả bình luận m.me dưới 2 bài video khi lên sóng (5/12 13:35, 6/12 13:45) | 06/12 | ⏸ chờ bài lên |
+| VINEX — 2 video 09 và 10 (Miss World nếm hạt điều) chờ anh chèn nhạc | – | ⏸ anh giữ |
 | VINEX — ghép hộp vào phông mới; tải lại phông sân gạch xanh ngọc | – | 🟡 8 phông đã dựng |
 | VINEX — chọn và ghép nhạc cho 3 video | – | 🟡 đang dở |
 | VINEX — thêm 3 dịch vụ, tên người dùng `vinexoceanpark` | – | ⏸ chưa xong |
@@ -36,6 +58,63 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 04/12/2026
+
+### VINEX — app điện thoại "Phòng agent VINEX"  [✅ Xong]
+- Ke hoach: anh Trương muốn một app trên điện thoại để chat tương tác giao việc cho agent, agent báo việc kèm ảnh dẫn chứng, dùng được cả bằng 3G.
+- Ket qua: dựng xong và đang chạy. `VINEX_PhongAgent\server.js` (cổng 7799) + `chat.js` gọi Claude Code CLI, `baocao.js` cho agent báo việc kèm ảnh, `khoa.js` khoá mật khẩu, `web\index.html` ba tab Phòng / Bảng / Duyệt, có icon cài lên màn hình chính. Mở ra internet bằng `_tunnel\cloudflared.exe` — anh đã vào được bằng 3G. Quyền để mức C (phòng tự sửa file, chạy ffmpeg/yt-dlp) theo anh chọn. Luật báo cáo kèm ảnh đã ghi vào hồ sơ cả 5 agent. Quy trình: `VINEX_PhongAgent\QuyTrinh_PhongAgent.md`; skill: `phong-agent-dien-thoai`.
+- Viec tiep: địa chỉ 3G đổi mỗi lần mở lại app — lấy lại bằng cách mở `MoPhongAgent_VINEX.bat` hoặc nhắn Claude "lấy địa chỉ app".
+
+### VINEX — lịch đăng 5/12 và 6/12  [✅ Xong]
+- Ke hoach: xếp lại cho đúng vòng MẪU → LẺ → VIDEO, 5 bài/ngày.
+- Ket qua: dời 4 bài cũ + tạo 5 bài mới, tổng 10 bài hai ngày. 11/11 bài ảnh đều bật nút "Thu hút tin nhắn"; 2 bài video không có nút (Facebook khoá). Snapshot trước khi đổi: `_vinex_tam\Lich_5-12_truoc_khi_don.md`; bảng đã xếp: `_vinex_tam\Lich_5-6-12_da_xep.md`.
+- Viec tiep: hai bài video lên sóng (5/12 13:35 và 6/12 13:45) thì vào thả bình luận m.me dưới mỗi bài.
+
+### VINEX — chốt luật nút "Thu hút tin nhắn" cho bài video  [✅ Xong]
+- Ke hoach: anh Trương hỏi lại vì vẫn thấy nút trên Business Suite.
+- Ket qua: thử đủ 6 đường, đều không bật được — video dọc luôn thành Reels, Reels không mang nút. Đã đăng video 01 lúc 12:08 kèm bình luận m.me thay nút. Ghi thành mục 7, 8 và 8b trong `.claude\NguyenTac_DangBai_VINEX.md`.
+- Viec tiep: không thử lại nữa.
+
+### VINEX — gom video từ 3 page Facebook của VINEX  [✅ Xong, không phải tải gì]
+- Ke hoach: cho `vinex-thuthap` đi các page VINEX gom video sản phẩm Tết 2027 về kho.
+- Ket qua: quét 48 video, lọc còn 11 cái từ 20/11 trở lại. Kiểm tra lại thì cả 11 đã có sẵn trong `_vinex_tam\video_page` (81 clip, tải từ 03/12) nên không tải trùng. Đã ghi vào hồ sơ `vinex-thuthap`: bước đầu tiên của mọi việc thu thập là tra thư mục sẵn có; mốc hàng Tết 2027 là từ 18/11/2026 trở lại.
+- Viec tiep: không.
+
+### `vinex-caption` — nâng thành "viết cap hằng ngày"  [✅ Xong]
+- Ke hoach: anh Trương muốn agent này bàn với các agent khác để ra cap hay nhất.
+- Ket qua: sửa hồ sơ agent — trước khi chốt phải hỏi `vinex-tuvan` (mốc chốt đơn, chiết khấu), `vinex-anh` (trong ảnh có gì), `vinex-thuthap` (kho tham khảo đang ăn khách kiểu nào); viết 2 bản khác hướng, tự chấm 4 ý, chỉ trình bản thắng kèm một dòng lý do.
+- Viec tiep: chạy thử ở đợt cap tiếp theo.
+
+### Phim "Căn Nhà Chia Ba" — ghép hoàn chỉnh Tập 1, viết kịch bản Tập 2  [✅ Tập 1 xong / 🟡 Tập 2 đang viết]
+- Ke hoach: ghép 16 clip Tập 1 đã duyệt (C01–C16) thành phim hoàn chỉnh, đồng thời viết tiếp kịch bản Tập 2.
+- Ket qua: ghép xong Tập 1 — 2 phút 34 giây, 1080×1920, sạch icon Gemini, 16 clip nối xfade mượt, âm thanh chuẩn hoá; đã gửi file cho anh. Kịch bản Tập 2 (16 clip, ~2 phút 40) viết xong: hook Lan mở tờ giấy, twist nhà đứng tên Lan vì bán vòng cưới cứu mẹ mổ gấp 2 năm trước, kết mở gợi Tập 3. Sửa luôn lỗi agent báo cáo bị mất dấu tiếng Việt trong hồ sơ cả 5 agent phòng Làm Phim.
+- Viec tiep: làm ảnh bìa + caption cho Tập 1; chạy clip cho Tập 2 sau khi anh duyệt kịch bản.
+
+### Dự án VINEX — bàn giao toàn bộ video sang Phòng agent VINEX  [✅ Xong]
+- Ke hoach: chuyển ngữ cảnh và việc dở dang (81 clip gốc, 13 clip thành phẩm, 2 clip cần tách nhạc) từ phiên "Dự án Vinex" sang phòng agent để quản lý tập trung một nơi.
+- Ket qua: viết hồ sơ bàn giao 8 mục (`_vinex_tam\BanGiao_VideoVINEX_04-12-2026.md`), tách tiếng khỏi nhạc bằng Demucs cho clip 09–10 (Miss World nếm hạt điều), hỏi Gemini gợi ý nhạc + mốc khớp beat, gửi sang Phòng agent VINEX. Phòng agent đã ghép xong vocals vào clip 09–10 (`..._tiengnguoi.mp4`) và sửa hotline 13 bài cap về đúng số 085 207 6688.
+- Viec tiep: còn 67 clip gốc VINEX chưa dựng; bổ sung chân bài chuẩn (địa chỉ + vinexgroup.vn) cho 13 cap trước khi lên lịch.
+
+### VINEX — viết lại lệnh múa cho video hộp quà Tết (muse.ai)  [🟡 Lệnh xong, chưa chạy]
+- Ke hoach: sửa lệnh múa cho video quảng cáo hộp quà Tết sau khi thấy bản thử bị lỗi đổi hoa văn áo và đổi sản phẩm trong hộp giữa các clip nối tiếp.
+- Ket qua: xem video mẫu TikTok bằng skill `watch`, soi lỗi bản thử của anh, viết lại lệnh muse 3 clip × 10 giây khoá chặt áo/hộp quà, nối liền bằng khung cuối clip trước → khung đầu clip sau, có khung tự chấm điểm. Lưu `_vinex_tam\LenhMuse_MuaTruyenThong_25s.txt`.
+- Viec tiep: anh chạy clip 1 trên muse rồi gửi về để cắt khung cuối làm ảnh đầu clip 2.
+
+### Tìm hiểu công cụ VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng qua MCP) — dự án mới, bắt đầu 04/12/2026  [🟡 Đang thử]
+- Ke hoach: xem video giới thiệu công cụ nhân bản giọng/lồng tiếng mã nguồn mở, kiểm tra máy anh có chạy được không trước khi cài.
+- Ket qua: đọc tài liệu GitHub, xác nhận card GTX 1660 SUPER chạy được không cần Docker; ổ C chỉ còn 16,3 GB (hơi sát); giọng mặc định OmniVoice phi thương mại (CC-BY-NC) — không dùng được cho bài bán VINEX, chỉ dùng cho việc cá nhân/phim. Đang chờ anh đồng ý tải bộ cài 222 MB.
+- Viec tiep: anh xác nhận có muốn cài không.
+
+### HeyGen — tra lại giá gói Creator/Pro theo câu hỏi của anh  [🟡 Chưa chốt]
+- Ke hoach: trả lời câu hỏi giá và số video làm được mỗi tháng với gói Creator 29$.
+- Ket qua: tra bảng giá thật (Creator 600 tín dụng/tháng ≈ 30 video 1 phút hoặc 15 video 2 phút); so sánh gói năm có thể rẻ hơn ~2,5 lần nếu còn khuyến mãi, nhưng khuyên chưa chốt gói năm vì avatar chưa test xong (khoá 12 tháng nếu không ưng).
+- Viec tiep: anh quay lại test bản sao AI trước, rồi mới quyết gói.
+
+### Công ty Veltrix Technology — PR danh mục công cụ nội bộ `veltrix-tool-catalog`  [✅ Xong]
+- Ke hoach: theo yêu cầu giám đốc, thêm 3 công cụ nội bộ (web Xưởng Video AI, Phòng agent VINEX, Video Studio) + quy trình làm phim vào danh mục công ty, giữ nguyên phần người khác đã viết, điền link repo gốc nếu có.
+- Ket qua: mở và merge [PR #2](https://github.com/veltrix-technology/veltrix-tool-catalog/pull/2) — thêm `QUYTRINH.md` (quy trình làm phim) + cập nhật `PRODUCTS.md`. Nêu rõ 2 việc cần công ty xử lý: kho `lam-phim-hoat-hinh` đang riêng tư cá nhân (cần chuyển vào org), mã Video Studio nằm thư mục tạm dễ mất khi dọn máy. Gắn thêm yêu cầu "báo cập nhật công việc 17:00 hằng ngày, trừ chuyện cá nhân" vào đúng tác vụ lịch có sẵn (`nhat-ky-hang-ngay-3`), không tạo lịch mới.
+- Viec tiep: chờ giám đốc xử lý 2 việc trên; theo dõi có 2 nơi cùng ghi nhật ký (tác vụ Claude + job Windows 17:00 T2–T7) có thể trùng ngày.
 
 ## 03/12/2026
 

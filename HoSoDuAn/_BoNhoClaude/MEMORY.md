@@ -11,3 +11,8 @@
 - [Đọc quy trình GitHub trước](feedback-doc-quy-trinh-github-truoc.md) — làm phim: đọc quy trình chuẩn + hồ sơ phim + bìa bộ cũ trước khi làm
 - [VINEX lịch đăng](project-vinex-lich-dang.md) — 3-6 ảnh/bài, xen kẽ bộ-lẻ, 3 bài/ngày 13:35/16:45/19:55
 - [Không tự lên lịch đăng](feedback-khong-tu-len-lich-dang.md) — "làm hết" khi đang bàn ảnh = làm ảnh, không phải lên lịch
+- [VINEX Tết 2027](project-vinex-tet-2027.md) — giá/chiết khấu/mốc chốt đơn nằm ở tài liệu training trên máy, đọc trước khi trả lời
+- [Không giấu lỗi API](feedback-khong-giau-loi-api.md) — xoá file kết quả trước khi gọi, in lỗi rõ, đừng >/dev/null
+- [Bài FB phải có nút Gửi tin nhắn](feedback-fb-nut-gui-tin-nhan.md) — luôn bật "Thu hút tin nhắn" trước khi đăng/lên lịch cho page VINEX
+- [Video VINEX xào lại](project-video-vinex-xao-lai.md) — 81 clip thu về, 13 clip đã dựng, hồ sơ ở BanGiao_VideoVINEX_04-12-2026.md
+- [Phòng agent Làm Phim](project-phong-agent-lam-phim.md) — clone VINEX, cổng 7800, 5 agent "bàn với nhau", chưa thử việc thật

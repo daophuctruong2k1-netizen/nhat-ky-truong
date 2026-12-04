@@ -325,3 +325,105 @@ Trên Free chỉ xuất được video bằng **look gốc** (chính khung hình
 → Lần sau quay gốc phải chọn nền sạch, áo tử tế ngay từ đầu, vì không đổi được nếu không nâng gói.
 
 **Chưa kiểm chứng:** tạo video bằng look GỐC trên bản Free có chạy không (chưa thử).
+
+### 03/12/2026 — Nghe và ghi lại một cuộc họp Zoom (đã thử, chạy được, 0đ)
+Máy anh Trương KHÔNG có thiết bị ghi tiếng loa (ffmpeg -list_devices chỉ thấy micro ảo DeskIn) nên không tap được tiếng hệ thống. Game Bar (Win+Alt+R) ghi được cả hình lẫn tiếng nhưng phải anh tự bấm (Windows chặn phần mềm gửi phím tắt hệ thống) và phải tick "Enable gaming features for this app" cho cửa sổ Claude trước.
+Cách tốt hơn, Claude tự làm được: mở Zoom trong trình duyệt của Claude, rồi trong trang dùng AudioContext tap thẳng các thẻ `<audio>` của Zoom (`createMediaStreamSource(el.srcObject)` → một `MediaStreamDestination` chung) → `MediaRecorder` → cắt từng đoạn → `<a download>` lưu xuống Downloads. Zoom chặn `fetch` về 127.0.0.1 (CSP) nên không dùng được cầu nối localhost; `<a download>` thì chạy được trong trình duyệt pane. Đặt blob type `application/octet-stream` và đuôi .bin thì tải ổn định hơn audio/webm.
+Ba cái bẫy đã vấp:
+1. Mỗi lần tạo MediaRecorder mới mà không dừng cái cũ thì nhiều bộ ghi cùng đẩy vào một mảng chunk chung → file ra bị lặp, mất nội dung thật. Phải giữ đúng một recorder, mảng chunk nằm trong closure của chính recorder đó, và chỉ tạo cái mới trong `onstop`.
+2. Zoom có nhiều thẻ audio (7 luồng người nói). Lọc trùng phải theo *đối tượng* MediaStream (Set), không theo id chuỗi, kẻo tap trùng một luồng nhiều lần.
+3. Nguy hiểm nhất: script bóc băng ghi ra `out.txt`, khi Gemini trả 503/429 thì KHÔNG ghi đè, mình đọc lại file cũ và tưởng tiếng bị lặp. Mất gần 30 phút đi sửa nhầm chỗ. Bài học: script gọi API phải xoá file kết quả trước khi gọi, in rõ lỗi, và thoát mã khác 0 khi thất bại — đừng bao giờ `>/dev/null` phần báo lỗi.
+Bóc băng: ffmpeg về mono 16k 32kbps rồi gửi Gemini `gemini-3.5-transcribe` (dự phòng gemini-3.6-flash / 3.8-flash / flash-latest). Bản miễn phí dính 429 nếu gọi dồn → giãn 10–12 giây mỗi lần gọi.
+CẢNH BÁO: đoạn audio quá ngắn hoặc gần như im lặng thì Gemini BỊA ra cả bài nói dài. Đoạn 15 giây cuối buổi nó dựng nguyên một bài khai mạc không hề có thật. Luôn đối chiếu độ dài file với lượng chữ trả về trước khi tin.
+Chụp slide song song: tìm canvas lớn nhất trong shadow DOM + iframe của Zoom, `toDataURL('image/jpeg')` mỗi 4–10 giây, so chữ ký chuỗi để bỏ khung trùng, gom thành JSON tải về. Phần hình không mất khung nào kể cả lúc tiếng bị lỗi — nhờ đó cứu lại được 14 phút mất tiếng.
+
+## 03/12/2026 — Thêm nút "Gửi tin nhắn" cho bài Facebook (Business Suite)
+
+- Nút "Gửi tin nhắn" dưới bài đến từ công cụ **"Thu hút tin nhắn"** trong trình soạn bài. Mặc định TẮT → phải bật thủ công mỗi bài.
+- **Mở bài cũ ra sửa thì nút này bị khoá** (kể cả bài đã lên lịch chưa đăng). Cách duy nhất không phải tải ảnh lại: menu "..." → Quản lý bài viết → **Nhân bản bài viết** → bật "Thu hút tin nhắn" → đặt lại ngày giờ → Lên lịch → xoá bản gốc.
+- Bản nhân bản luôn nằm **ngay phía trên** bản gốc trong danh sách "Đã lên lịch" (cùng giờ). Kiểm chứng bằng `business_content_id` trên URL khi mở Chỉnh sửa.
+- Ô giờ là spinbutton 2 ngăn: gõ số hay set value đều không ăn. Phải bấm vào ô rồi dùng Up/Down, Left/Right để chuyển ngăn. Bấm xong một thao tác khác (di chuột ra ngoài) là mất focus → phải bấm lại vào ô.
+- Xoá bài **đã đăng** = chuyển vào thùng rác (khôi phục được trong 30 ngày). Xoá bài **đã lên lịch** = xoá vĩnh viễn → lưu caption ra file trước.
+- Bài lên lịch xong Facebook mời chạy quảng cáo → luôn bấm "Để sau" (0đ).
+
+## Bài học 04/12/2026 — nối clip muse.ai cho video có sản phẩm (VINEX)
+**Lỗi:** bản ghép thử `mua-truyen-thong-20s-ghep-thu.mp4` (2 clip x 10s) vỡ ở đúng mốc 10 giây: trang phục đổi hoa văn (tay áo trơn → tay áo thêu chim phượng), trâm cài tóc đổi kiểu, và **ruột hộp quà đổi hẳn sản phẩm** (Duck Rice/Jasmine Rice → Vietnamese Tea/Mooncake), tờ thư trong nắp hộp cũng đổi chữ.
+**Nguyên nhân:** clip 2 được tạo mới từ ảnh gốc, không nối từ khung cuối clip 1. Muse vẽ lại chi tiết mỗi lần render.
+**Cách sửa (anh Trương chốt):** khung hình CUỐI clip trước phải là khung hình ĐẦU clip sau — cắt khung cuối ra ảnh, dùng ảnh đó làm ảnh đầu vào cho clip kế, kèm ảnh gốc để giữ mặt.
+Lệnh cắt khung cuối: `ffmpeg -sseof -0.3 -i clip1.mp4 -frames:v 1 -q:v 2 khung_cuoi_clip1.jpg`
+**Chưa kiểm chứng:** chain khung cuối từng gây "mặt trôi dần" ở Google Flow; với muse + ảnh người thật thì chưa thử đủ nhiều — cần soi mặt sau mỗi mối nối.
+**Bài học phụ:** video có sản phẩm bán thì ruột hộp/chữ trên hộp là chỗ phải soi đầu tiên, trước cả mặt và tay.
+
+## 04/12/2026 — HeyGen: giá gói năm (đọc thẳng trang giá, chưa đăng nhập)
+
+| Gói | Trả tháng | Trả năm | Tổng tiền năm |
+|---|---|---|---|
+| Creator | $29/th | $24/th | **$288/năm** (~7,5 triệu) |
+| Pro (1.000 tín dụng) | $49/th | $41/th | **$488/năm** (~12,7 triệu) |
+
+Trả năm = "2 tháng miễn phí". Tín dụng gói năm tích lũy đến hết hạn gói (gói tháng chỉ chuyển 1 kỳ).
+
+**Khuyến mãi cuối năm (chỉ thấy khi đã đăng nhập, còn ~12 ngày tính từ 04/12/2026):**
+"Extra 50% off annual plans". Nếu đúng là giảm 50% trên giá năm thì:
+- Creator: $288 → ~$144/năm (~3,75 triệu, ~312k/tháng)
+- Pro: $488 → ~$244/năm (~6,3 triệu, ~528k/tháng)
+→ **CHƯA KIỂM CHỨNG** — phải đăng nhập vào app mới thấy số thật.
+
+**Chi phí mỗi video 40 giây (13 tín dụng, Creator 600 tín dụng ≈ 45 video/tháng):**
+- Trả tháng: ~17.000đ/video
+- Trả năm có sale (nếu đúng): ~7.000đ/video
+
+## 04/12/2026 — Thu video từ các page Facebook của VINEX (0đ)
+
+- Lấy ID reel của một page: mở `.../<page>?sk=reels_tab`, chạy JS cuộn + gom `a[href]` khớp `/reel/(\d+)`. Chỉ trả về dãy số (trả về href sẽ bị bộ lọc chặn).
+- Tab `/videos` và `/reels` của page VINEX cho cùng một danh sách → chỉ cần quét `/reels`.
+- Tải bằng `yt-dlp -a urls.txt -o "%(id)s.%(ext)s" --write-info-json --ignore-errors`, URL dạng `facebook.com/reel/<id>`. Reel công khai KHÔNG cần cookie.
+- Tìm page chi nhánh: `facebook.com/search/pages?q=<tên>`. Tab `/following` của page chính thường vô dụng (chỉ follow vài tài khoản cá nhân).
+- Kết quả: 81 video / 574 MB từ 3 page (vinexgroup.vn 42, Vinex Gifts 4, VINEX Quà Tặng Doanh Nghiệp 35), lưu ở `_vinex_tam\video_page\`.
+
+## 04/12/2026 — Xào lại video VINEX thành clip đăng page (0đ)
+
+- Video của các page VINEX có dải credit cố định ở TRÊN: logo Vinex + "HÌNH ẢNH: VINEX" + chip "NGÀY ĐĂNG: dd/mm/yyyy". Trên khung 1080×1920 dải này chiếm y = 0…360 (chip ngày ở y≈295–345). **Cắt 300px là còn sót chip ngày** — phải cắt đủ 360.
+- Công thức clip dọc: `crop=1080:1560:0:360,scale=1080:1920:flags=lanczos` (crop + phóng lại, không dùng delogo). Khung 1440×2560 thì cắt 480.
+- Clip ngang/vuông → nền mờ: `crop=iw:ih*0.86:0:ih*0.14,split[a][b];[a]scale=...,crop=1080:1920,gblur=sigma=28[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2`.
+- Clip của page phụ có **thẻ tiêu đề đầu clip** (nền xanh rêu, 4–5,5 giây) — cắt bỏ bằng `-ss` để lấy footage sạch, tự viết hook riêng.
+- Xuất: `crf 18`, `loudnorm I=-14:TP=-1.5:LRA=11`, `+faststart`. 14 clip ≈ 150 MB.
+- Lọc nhanh 81 clip bằng `.info.json` (view_count, duration, title) trước khi mở video — nhanh và 0đ. Clip người thật (Miss World nếm hạt điều) có view cao nhất nhóm, ưu tiên xào trước.
+
+## 04/12/2026 — Làm phim "Căn Nhà Chia Ba" (16 clip Gemini) — bài học QC & ghép
+
+- **Luôn mở chat Gemini MỚI cho mỗi clip, kể cả khi dùng lại đúng ảnh K vừa dùng ở clip trước.** Dùng chung chat từng gây 2 lỗi khác nhau: (1) C07 — Gemini trả nhầm cảnh cũ trong chat thay vì cảnh ảnh mới upload; (2) C11 — thoại bị lẫn câu của clip trước đó dù ảnh/lệnh đúng (whisper nghe ra câu không có trong kịch bản clip hiện tại). Cả hai chỉ hết khi mở chat mới.
+- **Xác minh clip bằng whisper transcript, không tin theo tên file hay thứ tự anh gửi.** Nhiều lần anh gửi nhầm (hoặc Downloads lưu đè) đúng file của clip đã duyệt trước đó cho một clip khác — nhìn hình tưởng đúng bối cảnh (cùng ảnh K) nhưng nghe thoại mới phát hiện bị lặp.
+- **Vị trí icon/logo Gemini không cố định giữa các phim/tài khoản.** Phim này icon ở giữa-dưới-phải khung (không sát góc), phải đo tọa độ bằng cách zoom từng góc khung hình rồi tính crop riêng: `scale=850:-1,crop=720:1280:65:0` (khác hẳn công thức cũ của phim Chuyện Tết Quê Nhà `scale=822:1460,crop=720:1280:51:0`). Luôn kiểm 4 góc khung hình của clip mẫu trước khi áp dụng công thức cũ.
+- **Lỗi lặp từ/câu cuối dòng thoại** (Gemini tự lặp 1-2 chữ cuối, ví dụ "...không thương mẹ, không thương mẹ" hay "...đang vay, vay") — chấp nhận được, không cần làm lại; cắt tỉa trong video liên tục rất dễ gây giật hình nên để nguyên, ghi chú lại thôi.
+- **Ghép 16 clip 10 giây bằng xfade/acrossfade chain:** offset clip thứ k (1-index) = k × (thời lượng clip − thời gian chuyển cảnh). Viết script Python sinh filter_complex thay vì gõ tay — với >8 clip rất dễ tính sai offset nếu làm thủ công.
+
+## 04/12/2026 — Lên lịch VINEX: phải đọc lịch thật, không suy từ tên file
+
+**Lỗi:** agent `vinex-lichdang` soạn bài cho khung 8:20 ngày 5/12, suy loại bài (MẪU/LẺ) từ thời điểm ghi của các file `CAP - *.txt` trong `Desktop\ANH QUA VINEX`. Thực tế trên Meta Business Suite ngày 5/12 **đã kín cả 5 khung**, và khung 16:45 hôm đó đã là bài trà — đúng chủ đề agent vừa soạn. Soạn thừa một bài trùng.
+
+**Nguyên nhân:** file cap trong thư mục ảnh chỉ là lời bài đã viết, không nói bài nào đã lên lịch vào giờ nào. Hai thứ khác nhau.
+
+**Cách sửa (đã áp dụng):** thêm Bước 0 bắt buộc vào `.claude\agents\vinex-lichdang.md` — mở `business.facebook.com/latest/posts/scheduled_posts`, đọc danh sách bài đã lên lịch (ngày giờ + tiêu đề), rồi mới biết khung nào trống, bài gần nhất loại gì, chủ đề nào vừa dùng. Cấm suy từ tên hay ngày sửa file.
+
+**Đã thử, có hiệu quả:** trang `scheduled_posts` ở dạng danh sách cho đủ tiêu đề + ngày giờ, đọc bằng `get_page_text` là ra hết. Trang `content_calendar` dạng ô chỉ hiện giờ, không hiện tiêu đề — không dùng để kiểm.
+
+**Lưu ý thêm:** khung trình duyệt riêng của Claude chưa đăng nhập Facebook; phải dùng Chrome của anh Trương (đã đăng nhập sẵn).
+
+## 04/12/2026 — Tách nhạc nền nhưng giữ tiếng người (Demucs, 0đ)
+
+- "Xoá nhạc nền" KHÔNG phải là `-an`. Lần đầu làm sai: xoá cả tiếng người, anh Trương không chịu.
+- Cách đúng: **Demucs** (mã nguồn mở, chạy CPU offline). Cài vào venv có `--system-site-packages` để dùng lại torch sẵn có, khỏi tải mấy GB:
+  `python -m venv --system-site-packages <venv>` rồi `pip install demucs`.
+- Tách: `python -m demucs --two-stems=vocals -d cpu -o <ra> <file.wav>` → `vocals.wav` (giọng + tiếng hiện trường) và `no_vocals.wav` (nhạc). Clip 18s mất 8–12 giây trên CPU.
+- Mô hình htdemucs ~300 MB tải một lần về `~/.cache/huggingface`, sau đó chạy offline.
+
+## 04/12/2026 — Ảnh bìa TikTok: chữ phải nằm trong 80% trên, không đặt sát đáy
+
+**Lỗi:** `lam_bia.py` (mẫu cũ) đặt câu hook ở y=1372 và mô tả ở y=1522+ trên khung 1080×1920 — đúng chuẩn thiết kế nhưng khi anh Trương vào màn "Chọn ảnh bìa" trong TikTok để đăng, khung xem trước của TikTok **cắt mất khoảng 19% chiều cao phía dưới** (chỉ hiện ~80% trên của ảnh). Kết quả: câu hook bị cắt sát, 2 dòng mô tả bị cắt mất hoàn toàn khỏi màn chọn bìa — dù file gốc vẫn đủ chữ.
+
+**Cách phát hiện:** anh Trương chụp màn hình trực tiếp từ app TikTok (màn "Chọn ảnh bìa"), đo lại bằng code (tìm biên ảnh trong screenshot bằng numpy, so tỉ lệ) mới xác định đúng là TikTok cắt bớt, không phải lỗi căn giữa.
+
+**Cách sửa (đã áp dụng):** dồn toàn bộ chữ (tên kênh, badge tên phim, câu hook, mô tả) lên nằm trong khoảng 0–650px (≈34% chiều cao) của khung 1920px — rõ an toàn trong vùng TikTok không cắt, đồng thời né mặt nhân vật (đầu bắt đầu ~y950) và bàn thờ (y590–820, chỉ chạm nhẹ, không che mặt).
+
+**Quy tắc rút ra cho mọi ảnh bìa TikTok 9:16 sau này:** không đặt chữ quan trọng (hook, mô tả) thấp hơn ~75–78% chiều cao khung — khung chọn ảnh bìa của TikTok sẽ cắt mất. Nên dồn chữ lên nửa trên hoặc giữa khung.

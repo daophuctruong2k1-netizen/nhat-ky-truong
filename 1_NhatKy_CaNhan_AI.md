@@ -12,6 +12,73 @@ Mẫu mỗi mục:
 
 ---
 
+## 04/12/2026
+
+### [Claude Code] VINEX — chốt luật nút "Thu hút tin nhắn" cho bài video
+- Mình giao: đăng một video lên page, rồi thắc mắc sao bài video không có nút Gửi tin nhắn như mình vẫn thấy trên Business Suite.
+- AI làm: thử đủ sáu đường — đính video trước rồi bật nút (nút xám), bật nút trước rồi đính video (Facebook tự đổi sang ảnh), video dài 1 phút 40 (vẫn thành thước phim), sửa bài video đã lên lịch (nút vẫn khoá), ô soạn bài ngay trên trang facebook.com (chưa đính gì thì có thẻ Gửi tin nhắn, vừa đính video là nhảy sang luồng thước phim và mất thẻ), và soi lại 5 bài video page đã đăng (không bài nào có nút).
+- Lỗi / vướng: mình nhắc hai lần vì AI vội kết luận trước khi thử hết; sau đó AI mới chịu thử thêm hai đường cuối.
+- Bài học: video dọc 9:16 luôn bị Facebook biến thành Reels, mà Reels thì không mang nút kêu gọi hành động. Bù bằng bình luận đầu tiên dưới tên page có link m.me. Đã ghi thành mục 7–8b trong `NguyenTac_DangBai_VINEX.md` để không ai thử lại.
+
+### [Claude Code] Gom video từ 3 page Facebook của VINEX — hoá ra đã có sẵn
+- Mình giao: cho agent đi các page Facebook của VINEX thu video về kho.
+- AI làm: quét 3 page (vinexgroup.vn 42 clip, Vinex Gifts 4, page thứ ba 2), lọc theo ngày đăng còn 15 video Tết 2027, trình danh sách cho mình duyệt. Mình soi và bác 4 cái đăng trước 18/11 vì không phải hàng mùa này. Đến lúc chốt thì mình thấy quen, bảo kiểm tra lại — AI tra ra cả 11 video đều đã nằm sẵn trong `_vinex_tam\video_page` từ hôm trước (81 clip).
+- Bài học: trước khi đi gom bất cứ thứ gì phải tra thư mục sẵn có trước. Đã ghi thành bước bắt buộc đầu tiên trong hồ sơ agent `vinex-thuthap`, kèm mốc "chỉ lấy video đăng từ 18/11/2026 trở lại".
+
+### [Claude Code] Làm app điện thoại "Phòng agent VINEX"
+- Mình giao: muốn một app trên điện thoại, chat tương tác giao việc cho agent, agent làm gì đăng gì cũng gửi vào phòng chat tổng kèm hình ảnh dẫn chứng, và về nhà hay đi đường dùng 3G đều điều khiển được.
+- AI làm: dựng app web chạy trên máy (Node thuần, không thư viện ngoài) với ba tab Phòng / Bảng / Duyệt; phòng chat gọi Claude Code trên máy nên trả lời đúng ngữ cảnh dự án; thêm đường cho agent báo việc kèm ảnh, bấm vào ảnh là phóng to; thêm icon để cài lên màn hình chính thành app thật; đặt mật khẩu cho app rồi mới mở ra internet bằng cloudflared để dùng 3G.
+- Lỗi / vướng: Claude trên máy chưa đăng nhập nên lúc đầu phòng không trả lời được — mình tự đăng nhập một lần (AI không nhập hộ). Cloudflare từ chối cấp địa chỉ mấy lần (lỗi 429) nên phải để tự thử lại. Mình gõ nhầm `/exit` ở cửa sổ PowerShell trống mấy lần.
+- Bài học: khoá mật khẩu phải làm TRƯỚC khi mở ra internet, không bao giờ ngược lại. Địa chỉ miễn phí của Cloudflare đổi mỗi lần mở lại app, phải nói trước để khỏi tưởng hỏng. Mình chọn mức quyền C (phòng tự sửa file và chạy lệnh) sau khi nghe AI nêu đủ cái được và cái mất.
+
+### [Claude Code] Phòng agent VINEX — sửa app giữ bản cũ trong bộ nhớ điện thoại, ghép xong vocals clip 09–10
+- Mình báo: tab Duyệt vẫn không hiện thẻ bài mới dù đã có 5 thẻ đang chờ.
+- AI làm: tìm ra app trên điện thoại giữ bản cache cũ; sửa để app luôn lấy bản mới, thêm chấm đỏ trên tab Duyệt khi còn bài chưa quyết. Nhận bàn giao từ phiên "Dự án Vinex": chạy Demucs tách tiếng khỏi nhạc cho clip 09–10 (Miss World nếm hạt điều), ghép lại vocals vào hình (giữ giọng thuyết minh, bỏ nhạc), sửa hotline 13 bài cap về đúng số 085 207 6688 theo chốt sáng nay.
+- Lỗi / vướng: phải nhắc mình đóng hẳn app rồi mở lại từ icon một lần để bỏ cache cũ.
+- Bài học: app cài lên màn hình chính có thể giữ bản cache riêng, sửa code chưa chắc hiện ngay — cần chủ động kiểm tra và nhắc người dùng làm mới.
+
+### [Claude Code] Dự án Vinex — bàn giao toàn bộ video VINEX sang Phòng agent
+- Mình giao: chuyển ngữ cảnh video VINEX đang làm sang phòng agent VINEX.
+- AI làm: viết hồ sơ bàn giao đầy đủ 8 mục (`_vinex_tam\BanGiao_VideoVINEX_04-12-2026.md`), tách tiếng khỏi nhạc bằng Demucs cho 2 clip Miss World nếm hạt điều, hỏi Gemini gợi ý thể loại nhạc + mốc khớp beat cho clip quảng cáo, rồi gửi qua `send_message` sang phiên Phòng agent VINEX.
+- Lỗi/vướng: file tách nhạc nằm trong thư mục tạm, phải chuyển sang `THANH_PHAM` để không mất khi dọn máy.
+- Bài học: khi hai phiên cùng làm một dự án, bàn giao bằng file + `send_message` giúp phiên kia đọc đúng ngữ cảnh ngay, không phải hỏi lại từ đầu.
+
+### [Claude Code] "100 ngày xây kênh" — viết lại lệnh múa cho video VINEX (hộp quà Tết)
+- Mình giao: xem video TikTok múa dân gian mẫu rồi chỉnh lệnh để video quảng cáo VINEX múa giống vậy, đồng thời đồng bộ trang phục/hộp quà giữa các clip nối tiếp.
+- AI làm: dùng skill `watch` xem cả video tham khảo và bản ghép thử của mình — phát hiện lỗi nặng: hoa văn áo đổi hẳn (thêu chim phượng mới), ruột hộp quà đổi sản phẩm giữa 2 clip. Viết lại lệnh muse 3 clip × 10 giây, khoá chặt mọi chi tiết áo/hộp quà, dùng khung cuối clip trước làm ảnh đầu clip sau để nối liền mạch, có khung tự chấm điểm. Lưu `_vinex_tam\LenhMuse_MuaTruyenThong_25s.txt`.
+- Lỗi/vướng: người mẫu đứng sau hộp quà nên không thể bước đi theo điệu múa gốc, phải đổi thành múa thân trên + tay.
+- Bài học: nối cảnh bằng khung cuối từng làm mặt trôi ở Google Flow; với muse cần soi kỹ sau mỗi mối nối, chưa chắc muse tránh được lỗi này.
+
+### [Claude Code] "Omini voi" — tìm hiểu VoiceStudio (nhân bản giọng, lồng tiếng, MCP)
+- Mình hỏi: xem video giới thiệu công cụ rồi tư vấn có dùng được trên máy mình không.
+- AI làm: gọi agent đọc tài liệu GitHub (README, cài Windows/Docker, MCP, hiệu năng), kiểm tra máy — card GTX 1660 SUPER chạy được không cần Docker, có bộ cài EXE sẵn; nhưng ổ C chỉ còn 16,3 GB trống (hơi sát); giọng mặc định OmniVoice là phi thương mại (CC-BY-NC) → không dùng được cho bài bán VINEX. Đang chờ mình đồng ý để tải bộ cài 222 MB.
+- Lỗi/vướng: không có.
+- Bài học: trước khi tải công cụ TTS mới phải tra giấy phép model mặc định — nhiều công cụ free chỉ miễn phí phần mềm, model giọng vẫn khoá thương mại.
+
+### [Claude Code] "HeyGen video với Claude" — so giá gói tháng/năm theo câu hỏi "giá bn"
+- Mình hỏi: giá bao nhiêu, rồi hỏi gói 29 đô làm được bao nhiêu video.
+- AI làm: tra bảng giá thật (không suy đoán) vì phiên đăng nhập HeyGen hết hạn giữa lúc soi giá — mở tab giá không cần đăng nhập. Creator 29$/tháng = 600 tín dụng (~30 video 1 phút hoặc 15 video 2 phút); so sánh trả năm (có thể rẻ hơn ~2,5 lần nếu còn khuyến mãi) nhưng khuyên chưa nên chốt gói năm vì chưa test xong bản sao.
+- Lỗi/vướng: không lưu được đăng nhập hộ (đúng luật không nhập mật khẩu); gợi ý 3 cách để đỡ phải đăng nhập lại (tick "Ghi nhớ", đừng đóng pane, nhập cookie Chrome).
+- Bài học: không giữ mật khẩu/token của mình dù mình yêu cầu "lưu lại cho đỡ đăng nhập" — chỉ hướng dẫn cách trình duyệt tự nhớ, không tự nhập hộ.
+
+### [Claude Code] "Làm phim" — sửa lỗi báo cáo mất dấu, viết kịch bản Tập 2 "Căn Nhà Chia Ba"
+- Mình chỉnh: báo cáo trong phòng chat tổng bị mất dấu tiếng Việt.
+- AI làm: xác nhận `baocao.js` nhận tiếng Việt có dấu bình thường — lỗi do agent tự gõ không dấu, không phải lỗi kỹ thuật; sửa thẳng bản ghi cũ và thêm dòng bắt buộc viết có dấu vào hồ sơ cả 5 agent. Viết xong kịch bản Tập 2 "Căn Nhà Chia Ba" (16 clip, ~2 phút 40): hook Lan mở tờ giấy đầu tập, twist nhà đứng tên Lan vì bán vòng cưới cứu mẹ mổ gấp 2 năm trước, kết mở gợi Tập 3.
+- Lỗi/vướng: không có.
+- Bài học: khi agent tự gõ báo cáo, phải nhắc rõ "viết có dấu" trong hồ sơ, không mặc định công cụ nhận tiếng Việt là agent sẽ gõ đúng.
+
+### [Claude Code] "Đoạn chat phụ" (nhánh của Làm phim) — ghép hoàn chỉnh phim "Căn Nhà Chia Ba" Tập 1
+- Mình giao: ghép 16 clip đã duyệt thành phim hoàn chỉnh.
+- AI làm: copy 16 file đúng thứ tự, viết script ghép (crop bỏ icon Gemini, nối xfade 0.4s, fade in/out, chuẩn hoá âm thanh, xuất 1080×1920) — ra phim 2 phút 34 giây. Kiểm QC lát cắt đầu/giữa/cuối, xác nhận sạch icon và chuyển cảnh mượt, gửi file qua `SendUserFile`, cập nhật tiến độ + ghi bài học.
+- Lỗi/vướng: không có.
+- Bài học: công thức ghép cũ (crop + xfade + fade) áp dụng lại tốt cho phim mới, không cần chỉnh.
+
+### [Claude Code] "Products file review" — gửi PR danh mục công cụ nội bộ cho công ty Veltrix Technology
+- Mình giao: theo lệnh giám đốc, cập nhật `PRODUCTS.md` trong kho công ty, giữ nguyên phần người khác đã viết, điền link repo gốc cho sản phẩm nào có repo; sau đó dặn thêm mỗi ngày 17:00 báo cập nhật công việc (trừ chuyện cá nhân).
+- AI làm: mở PR #2 lên `veltrix-technology/veltrix-tool-catalog` (thêm `QUYTRINH.md` quy trình làm phim + 3 công cụ nội bộ chưa có repo + Video Studio/Google Flow/kênh Nhật Ký AI/12 dự án phim vào `PRODUCTS.md`), nêu rõ 2 chỗ công ty cần xử lý (kho `lam-phim-hoat-hinh` đang riêng tư cá nhân, mã Video Studio nằm thư mục tạm dễ mất). Mình xác nhận xong, PR đã merge. Theo yêu cầu báo cáo hằng ngày, AI gắn thêm phần "ghi theo dự án" vào đúng tác vụ lịch 17:00 có sẵn (không tạo lịch mới).
+- Lỗi/vướng: có 2 nơi cùng ghi vào kho nhật ký (tác vụ Claude này và một job Windows 17:00 thứ Hai–Bảy) nên có ngày có thể bị ghi trùng — đã báo trước.
+- Bài học: công ty Veltrix Technology có kho GitHub riêng theo dõi "danh mục công cụ" (`veltrix-tool-catalog`) khác với kho `nhat-ky-truong` cá nhân — việc dự án và việc cá nhân nay tách bạch rõ theo đúng yêu cầu của mình.
+
 ## 03/12/2026
 
 ### [Claude Code + HeyGen] Thử làm video "bản sao AI" như video mẫu VELTRIX
