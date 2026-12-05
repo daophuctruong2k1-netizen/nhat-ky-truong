@@ -54,7 +54,10 @@ Máy: Windows, user `Admin`. Thư mục làm việc: `C:\Users\Admin\Pictures`.
 
 ---
 
-## 2. Dự án n8n: tự động hoá quy trình video
+## 2. Dự án n8n: tự động hoá quy trình video — ĐÃ GỠ 05/12/2026
+
+> **Đã gỡ bỏ (05/12/2026, anh Trương duyệt):** n8n không còn dùng từ tháng 11 — đã thay bằng trang web Xưởng Video (`MoWeb_XuongVideo.bat`) và 2 phòng agent (VINEX, Làm Phim). Đã xoá bản cài trong `%LOCALAPPDATA%\n8n_npm` (1,9 GB) và các file `CaiDatN8N.bat`, `CaiN8N_KhongAdmin.bat`, `ChayN8N.bat`, `ChayN8N_Node22.bat`, `SuaNode22.bat`. **Còn giữ:** thư mục `C:\Users\Admin\.n8n` (6 MB — workflow + credential token Telegram) và Node 22 portable `%LOCALAPPDATA%\node22` (95 MB). Muốn dùng lại thì cài lại n8n bằng npm với Node 22. Phần dưới giữ nguyên làm tư liệu.
+
 
 Mục tiêu: 2 chế độ – **bán tự động** (vẫn tạo ảnh/video thủ công trên gói tháng, n8n lo quản lý, nhắc việc, duyệt) và **tự động hoàn toàn qua API** (cho dự án khách). Duyệt qua **Telegram bot "Xưởng Video AI" (@XuongVideoAI_bot)**, dùng chung cho mọi dự án sau này.
 
@@ -148,7 +151,7 @@ Dự án VINEX có phòng agent riêng trong `Pictures\.claude`. Điều khiển
 - **Duyệt từ điện thoại (04/12/2026):** anh Trương dùng **app Claude trên điện thoại** (tab Code → phiên "Phòng agent VINEX", Remote Control đã bật, chạy 3G). Agent soạn bài xong **trình thẳng trong phiên** (ảnh gửi bằng `SendUserFile`, kèm loại bài + giờ định đăng + cap, đánh số nếu nhiều bài) → anh nhắn "duyệt" / "sửa ..." / "bỏ" → **chưa duyệt thì không lên lịch, không đăng**. Video vào kho cũng theo luật này.
 - **App điện thoại "Phòng agent VINEX" (04/12/2026, 0đ):** `MoPhongAgent_VINEX.bat` mở máy chủ `VINEX_PhongAgent\server.js` (cổng 7799) **và** đường ra internet bằng `_tunnel\cloudflared.exe`. Ba tab: **Phòng** (chat tổng, nhắn lệnh cho cả phòng) · **Bảng** · **Duyệt**. Chat gọi Claude Code CLI (`claude -p`, `chat.js`), giữ phiên bằng `--resume`, quyền để trong `QuyenApp.json` — **anh Trương chọn mức C ngày 04/12/2026: phòng tự sửa file và chạy lệnh (ffmpeg, yt-dlp) được**. Muốn quay về an toàn thì đổi `cheDo` thành `default` và bỏ `Write Edit Bash` khỏi `tools`. Luật "chưa duyệt thì không đăng, không lên lịch" vẫn giữ nguyên. Mật khẩu ở `VINEX_PhongAgent\MatKhau.txt`. Địa chỉ 3G đổi mỗi lần mở lại — đọc dòng trycloudflare trong `_tunnel\tunnel.log`. Mọi agent báo việc về phòng chat bằng `node baocao.js <agent> "<nội dung>" <ảnh...>`, kèm ảnh dẫn chứng; luật này đã ghi trong hồ sơ cả 5 agent. Báo cáo KHÔNG thay cho duyệt.
 - **Bảng điều khiển (tuỳ chọn, chỉ ở nhà):** `MoPhongAgent_VINEX.bat` → `VINEX_PhongAgent\server.js`, cổng 7799, giao diện iPhone, `http://192.168.1.21:7799` khi cùng Wi-Fi. Chỉ để nhìn tổng quan.
-- **Chân bài bắt buộc mọi cap:** VINEX - Quà tặng Ocean Park / 📍 Số 42, San Hô 4, Vinhomes Ocean Park 2, Xã Nghĩa Trụ, Hưng Yên / ☎️ **085 207 6688** / 🌐 vinexgroup.vn. Số B2B 0911 359 989 là số nội bộ, không đưa lên bài.
+- **Chân bài bắt buộc mọi cap:** VINEX - Quà tặng Ocean Park / 📍 Số 42, San Hô 4, Vinhomes Ocean Park 2, Xã Nghĩa Trụ, Hưng Yên / ☎️ **085 207 6688** / 🌐 vinexgroup.vn. Số khách gọi luôn là 085 207 6688, kể cả khi gửi giấy tờ. Giấy ATTP in sẵn 0911 359 989 thì gửi kèm câu "Mọi liên hệ anh/chị gọi giúp em 085 207 6688"; không đưa số 0911 ra như số liên hệ.
 - Kênh Telegram đã viết xong nhưng **không dùng**, để ở `VINEX_PhongAgent\_dutru\`.
 
 ## 6. Phòng agent Làm Phim (04/12/2026, 0đ)

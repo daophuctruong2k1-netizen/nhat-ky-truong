@@ -427,3 +427,51 @@ Trả năm = "2 tháng miễn phí". Tín dụng gói năm tích lũy đến h�
 **Cách sửa (đã áp dụng):** dồn toàn bộ chữ (tên kênh, badge tên phim, câu hook, mô tả) lên nằm trong khoảng 0–650px (≈34% chiều cao) của khung 1920px — rõ an toàn trong vùng TikTok không cắt, đồng thời né mặt nhân vật (đầu bắt đầu ~y950) và bàn thờ (y590–820, chỉ chạm nhẹ, không che mặt).
 
 **Quy tắc rút ra cho mọi ảnh bìa TikTok 9:16 sau này:** không đặt chữ quan trọng (hook, mô tả) thấp hơn ~75–78% chiều cao khung — khung chọn ảnh bìa của TikTok sẽ cắt mất. Nên dồn chữ lên nửa trên hoặc giữa khung.
+
+## 05/12/2026 — Soạn prompt video cho ảnh K ở tư thế "giữa chừng" hoặc dùng lại ảnh K cũ không khớp ánh sáng
+
+**Bối cảnh:** soạn prompt Gemini 16 clip Tập 2 "Căn Nhà Chia Ba" (`Phim_CanNhaChiaBa\prompt\GuiGemini_CanNhaChiaBa_Tap2.txt`), dựa trên ghi chú kiểm duyệt ảnh đã có sẵn.
+
+**Bài học 1 — ảnh K ở tư thế giữa chừng (chưa ngồi hẳn, chưa gấp xong...):** nếu ảnh tham chiếu bắt nhân vật ở một động tác CHƯA HOÀN TẤT (ví dụ bà Thoa đang hạ người xuống ghế, chưa ngồi hẳn; Lan đang gấp giấy dở), prompt video PHẢI ghi rõ ngay trong vài giây đầu: "animate [nhân vật] hoàn tất động tác đó, kết thúc đúng tư thế ổn định" — nếu không ghi, Gemini dễ giữ nguyên tư thế lơ lửng suốt 10 giây hoặc kết thúc video vẫn ở tư thế nửa vời, không khớp cảnh tiếp theo.
+
+**Bài học 2 — dùng lại ảnh K cũ nhưng ánh sáng không khớp vị trí mới trong mạch phim:** khi một clip ở cuối phim tái sử dụng ảnh K đã chụp từ đầu phim (ánh sáng còn sáng) để tiết kiệm công dựng ảnh, phải tự kiểm tra ánh sáng của ảnh gốc có khớp thời điểm trong truyện không. Nếu không khớp (ảnh sáng nhưng cảnh phải tối/nhập nhoạng), ghi thêm chỉ dẫn trong prompt video: "gradually darken the background lighting in the first few seconds to match [mức sáng của giai đoạn đó]" — để Gemini tự chỉnh sáng khi animate, tránh video bị "sáng bật ngược" phá vỡ cảm giác thời gian trôi.
+
+**Bài học 3 — câu thoại thuần miêu tả hành động dễ nhạt:** vài câu trong kịch bản gốc chỉ ra lệnh/thuật lại việc đang xảy ra (ví dụ "Đưa đây tôi xem", "Mở ra rồi thì đọc to lên") — sửa bằng cách thêm một chữ gợi động cơ/cảm xúc bên trong câu nói (ví dụ "Đưa đây, tôi phải tự mắt mình đọc mới tin được" — lộ rõ sự nghi ngờ) mà không đổi nghĩa hay làm dài thoại quá mức thời gian lồng tiếng cho phép.
+
+## 05/12/2026 — VIẾT KỊCH BẢN (phim-kichban): lần đầu thực sự làm bước "research trước khi viết" đã bị bỏ qua khi viết Tập 2
+
+**Thừa nhận lỗi:** khi viết `KichBan_CanNhaChiaBa_Tap2.md` (đã xong, đã được anh Trương duyệt), đã KHÔNG dùng WebSearch tìm hiểu cách kể chuyện đang thu hút trước khi viết, và không ghi bài học vào file này — vi phạm đúng mục "Liên tục học hỏi" trong hồ sơ `phim-kichban.md` của chính mình. Kịch bản viết hoàn toàn theo phản xạ/mẫu đã quen (hook trả lời ngay, xen nhịp chậm-nhanh, kết mở gợi tập sau) — tình cờ đúng hướng nhưng không có research đứng sau, không phải vì đã kiểm chứng.
+
+**Research làm bù (05/12/2026), tìm được gì:**
+- Thị trường phim ngắn/micro-drama Việt trên TikTok, Reels, Shorts: chủ đề gia đình, mẹ chồng–nàng dâu, trả thù tình cảm đang tăng mạnh; tập thường dài 1–3 phút, nhịp kể nhanh, tập trung vào các mốc drama chính, không có thời gian cho tình tiết phụ (theo VTCNews, ZNews, BrandsVietnam).
+- Hook 3 giây: mở bằng hành động/chuyển động hoặc một tuyên bố/kết quả táo bạo, KHÔNG mở bằng logo, lời chào, hay bối cảnh dài dòng; câu hỏi cũng là một dạng hook được công nhận (không bắt buộc phải là câu khẳng định).
+- Cấu trúc tập của micro-drama: mở lạnh (cold open) → leo thang (escalation) → cliffhanger. Cliffhanger nên là một trong 4 dạng: reveal (lộ ra), threat (đe doạ), revelation (sự thật bị giấu), hoặc decision (một quyết định) — và nên dừng lại MỘT NHỊP TRƯỚC khi giải quyết xong, không chốt hẳn.
+- Phép thử "có twist hay không": tự hỏi "quyết định ở cuối cảnh có khó hơn 10 giây trước đó không?" — nếu không có gì đổi, cảnh đã dừng lại nhưng chưa thực sự "lật".
+- Khi nối tập: tập sau nên giải quyết cliffhanger tập trước ngay trong ~10 giây đầu, rồi gài ngay một hook mới ở ~5 giây cuối; đồng thời mỗi tập sau phải "lớn hơn" tập trước một bậc (StudioBinder) — không lặp lại đúng mức độ căng của tập cũ.
+
+**Đối chiếu với kịch bản Tập 2 đã viết — kết quả: giữ nguyên, không sửa:**
+- Hook C01–C02: giải quyết cliffhanger "tờ giấy" của Tập 1 ngay trong 2 clip đầu (~20 giây) — hơi chậm hơn mốc "10 giây" lý tưởng của micro-drama 1 tập/video, nhưng đây là phim nhiều clip 10s/clip (khác format micro-drama 1 phút/tập đổi liên tục), nên chấp nhận được; quan trọng là KHÔNG câu giờ vô ích, trả lời đúng câu hỏi "trong giấy có gì" ngay.
+- Twist (C06–C15, bà Thoa kể sự thật giấu kín): đúng dạng cliffhanger "revelation" chuẩn, và đạt phép thử "quyết định khó hơn" — trước C12 người xem (và Hùng, Dũng) đang trách Lan giấu giếm; sau C12–C15 phải quay xe thương Lan. Đây đúng là twist "lớn hơn" Tập 1 (Tập 1 chỉ đặt câu hỏi, Tập 2 trả lời bằng một sự thật gây đảo chiều cảm xúc) — khớp nguyên tắc escalation giữa các tập.
+- Nhịp kể: C01–C07 nhanh (hỏi-đáp liên tục), C08–C14 chậm hẳn (bà Thoa kể, Lan im lặng cúi mặt), C15–C16 chốt lại — đúng kiểu xen chậm/nhanh được khuyên.
+- Kết mở C16 ("Con xin mẹ cho con nghĩ đã"): đúng dạng cliffhanger "decision" — dừng một nhịp trước khi giải quyết (Lan giữ hay chia nhà), đúng tiêu chí "mỗi kết thúc chỉ gợi đúng MỘT câu hỏi cụ thể cho tập sau", không lan man nhiều hướng.
+- **Không sửa chữ nào trong file kịch bản:** mọi câu thoại ở C01, C02, C06, C08, C12, C16 đã gắn với ảnh K12–K17 đã duyệt và có thể đã lồng tiếng/dựng video theo đúng văn bản đó — đổi chữ dù nhỏ cũng có thể lệch khẩu hình/âm thanh đã làm, nên dù có thể viết hay hơn một chút (ví dụ C01 có thể mở bằng một tuyên bố thay vì câu hỏi) cũng không đáng đánh đổi.
+
+**Từ nay rút kinh nghiệm:** bước WebSearch "tìm hiểu cách kể chuyện đang thu hút" phải làm TRƯỚC khi viết file kịch bản (không phải sau khi đã viết xong và được duyệt), và phải ghi vào đúng mục này ngay sau khi viết — không để dồn, không để người khác phải nhắc lại. Nếu quên, phải chủ động kiểm tra lại giữa task tiếp theo, không chờ bị phát hiện.
+
+**Trạng thái:** mới áp dụng vào prompt, CHƯA kiểm chứng trên video Gemini thật — cần anh Trương chạy thử rồi so lại xem 3 cách xử lý trên có hiệu quả không.
+
+## 05/12/2026 — Lỗi mở trùng tab cùng tài khoản Gemini khi tự động hoá qua Chrome → tốn hạn mức video gấp nhiều lần
+
+Lúc thử tự lái Chrome (claude-in-chrome) tạo video Tập 2 "Căn Nhà Chia Ba", mỗi lần gửi 1 lệnh video cho Gemini thì tài khoản hết hạn mức ngay sau đúng 1 lần gửi — tưởng là do Gemini tự sinh "nhiều bản/lần" (đã tìm tài liệu Veo xác nhận có giới hạn 3-4 bản/lần ở API, nên ban đầu tin là bình thường).
+
+Anh Trương phản bác đúng: "t làm chỉ ra 1 bản thôi" — kiểm tra lại Thư viện Gemini thì phát hiện: môi tài khoản đang có **2 tab trùng cùng mở** (ví dụ cùng tài khoản vinex2027 có cả tab đang thao tác và 1 tab y hệt mở song song, tự sinh ra khi gọi `find`/`navigate` không chỉ rõ tabId). Hai tab cùng tài khoản tự đồng bộ ô soạn thảo → gõ + gửi ở 1 tab thì tab kia cũng âm thầm gửi theo, ra nhiều cuộc hội thoại/video giống hệt nhau (đã xác minh bằng cách bấm vào từng ảnh trong Thư viện: 2 bản có URL cuộc trò chuyện khác nhau nhưng nội dung/video giống hệt).
+
+**Bài học:** khi tự động hoá qua Chrome để làm việc có hạn mức (tạo ảnh/video), LUÔN kiểm `tabs_context_mcp` trước mỗi lệnh gửi quan trọng, đảm bảo **chỉ có đúng 1 tab cho mỗi tài khoản** đang mở, đóng tab trùng trước khi gõ/gửi. Không tự suy luận "đây chắc là giới hạn kỹ thuật của Google" khi chưa kiểm tra tận gốc — việc tìm tài liệu Veo lúc đầu khiến càng tin nhầm là bình thường, trong khi gốc rễ chỉ là lỗi quản lý tab của chính mình.
+
+**SỬA LẠI (05/12/2026, cùng ngày, sau khi anh Trương phản bác tiếp):** bài học "trùng tab" ở trên **chỉ đúng một phần** — làm lại clip C04 với đã kiểm chắc chắn chỉ 1 tab, vẫn bị y hệt hiện tượng. Gốc rễ THẬT đã tìm ra bằng cách mở từng video trùng trong Thư viện Gemini và so nguyên văn lệnh đã gửi ở mỗi bản:
+
+- Mỗi clip đáng lẽ chỉ gửi **1 khối lệnh dài 1 lần**, nhưng Thư viện cho ra 4-5 video riêng biệt (4-5 cuộc trò chuyện với URL khác nhau hẳn), mỗi bản là PHẦN NGÀY CÀNG DÀI của cùng một lệnh: bản 1 chỉ có đoạn "STYLE LOCK..." dang dở, bản 2 có thêm câu hành động, bản 3 có thêm cả đoạn lời thoại — tức là lệnh bị "gửi non" nhiều lần giữa chừng, mỗi lần gửi non tạo 1 cuộc trò chuyện mới và tốn 1 lượt video, trước khi bản đầy đủ cuối cùng mới thật sự đúng.
+- Nguyên nhân kỹ thuật: file lệnh (`GuiGemini_CanNhaChiaBa_Tap2.txt`) viết mỗi câu/đoạn trên 1 dòng riêng (xuống dòng thật giữa các câu). Khi Claude gõ lệnh vào ô chat Gemini bằng công cụ gõ phím tự động, mỗi lần xuống dòng trong văn bản bị Gemini hiểu là **bấm phím Enter = gửi tin ngay**, không phải xuống dòng trong cùng 1 tin. Lệnh càng nhiều dòng (câu nào cũng xuống dòng riêng) thì càng gửi non nhiều lần — khớp chính xác với việc "chỉ gõ 2 lệnh mà ra 12-15 cuộc trò chuyện": nhiều dòng trong 2 lệnh đó cộng lại ra đúng ngần ấy lần gửi non.
+- Vì sao anh Trương tự làm tay thì không bị: khi người dán tay (copy cả khối rồi Ctrl+V) hoặc gõ tay, trình duyệt coi cả khối dán là 1 hành động, không bấm Enter giữa chừng → chỉ gửi đúng 1 lần.
+
+**Cách sửa (đã áp dụng từ C05 trở đi):** trước khi gõ, nối toàn bộ lệnh thành **1 dòng duy nhất** (thay xuống dòng bằng dấu cách), rồi mới gõ/gửi — không gõ nguyên văn file lệnh nhiều dòng vào ô chat Gemini. Bài học gốc "kiểm tab trùng" vẫn nên làm (vô hại, có ích cho việc khác) nhưng KHÔNG phải nguyên nhân chính của việc tốn gấp 4-5 lần lượt video.

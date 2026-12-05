@@ -12,6 +12,44 @@ Mẫu mỗi mục:
 
 ---
 
+## 05/12/2026
+
+### [Claude Code] Phim "Căn Nhà Chia Ba" Tập 2 — tốn gấp 4-5 lần hạn mức Gemini mỗi lệnh, đi tìm nguyên nhân hai lần
+- Mình hỏi/giao: agent tự lái Chrome gửi lệnh video cho Gemini (clip C01–C09 Tập 2); anh Trương phản bác khi agent báo "Gemini tự sinh nhiều bản/lần là bình thường" — anh nói "t làm chỉ ra 1 bản thôi".
+- AI làm: lần 1 kiểm tra Thư viện Gemini, thấy mỗi tài khoản có 2 tab trùng mở song song (do gọi `find`/`navigate` không chỉ rõ tabId) → kết luận do tab trùng, sửa bằng cách luôn đóng tab trùng trước khi gửi. Làm lại clip C04 với đúng 1 tab vẫn bị lặp lại hiện tượng → lần 2 mở từng video trùng trong Thư viện so nguyên văn lệnh đã gửi ở mỗi bản, phát hiện gốc rễ thật: file lệnh viết mỗi câu một dòng, công cụ gõ phím tự động hiểu mỗi lần xuống dòng là bấm Enter = gửi non, nên 1 lệnh nhiều dòng thành nhiều lượt gửi dở dang, mỗi lượt tốn 1 video. Sửa bằng cách nối lệnh thành 1 dòng duy nhất trước khi gõ (áp dụng từ C05).
+- Lỗi / vướng: kết luận lần 1 tưởng đúng (có vẻ hợp lý, còn tìm thêm tài liệu Veo để tin thêm) nhưng chỉ là nguyên nhân phụ; phải bị anh Trương phản bác tiếp mới tìm ra gốc rễ thật.
+- Bài học: không tự tin vào kết luận đầu tiên "nghe hợp lý" khi chưa so dữ liệu gốc (ở đây là so nguyên văn lệnh từng bản lặp); việc kiểm tab trùng vẫn nên giữ làm thói quen tốt nhưng không phải là nguyên nhân chính. Đã ghi chi tiết vào `XuongVideo\KyNang_ThamKhao.md`.
+
+### [Claude Code] phim-kichban — bị nhắc đã bỏ qua bước "research trước khi viết" kịch bản Tập 2
+- Mình hỏi/giao: không có yêu cầu trực tiếp trong ngày — agent tự rà lại và thừa nhận khi viết `KichBan_CanNhaChiaBa_Tap2.md` (đã xong, đã được anh Trương duyệt từ trước) đã KHÔNG dùng WebSearch tìm hiểu cách kể chuyện đang thu hút trước khi viết, vi phạm đúng mục "liên tục học hỏi" trong hồ sơ `phim-kichban.md` của chính nó.
+- AI làm: làm bù nghiên cứu (xu hướng phim ngắn/micro-drama Việt trên TikTok/Reels/Shorts, hook 3 giây, cấu trúc cold open → escalation → cliffhanger, phép thử "quyết định cuối cảnh có khó hơn lúc đầu không") rồi đối chiếu lại với kịch bản Tập 2 đã viết. Kết quả: kịch bản đã viết khớp phần lớn nguyên tắc (hook trả lời ngay, nhịp chậm-nhanh xen nhau, kết mở đúng kiểu "decision") — nhưng là trùng hợp đúng hướng, không phải vì đã kiểm chứng trước — nên quyết định GIỮ NGUYÊN không sửa chữ nào (sửa có thể lệch khẩu hình/âm thanh đã dựng theo văn bản cũ).
+- Lỗi / vướng: quên ghi bài học ngay sau khi viết kịch bản, phải tự phát hiện sau.
+- Bài học: bước research phải làm TRƯỚC khi viết, không phải sau khi đã được duyệt; ghi lại ngay, không để dồn. Đã ghi vào `XuongVideo\KyNang_ThamKhao.md`.
+
+### [Claude Code] VINEX — giải được bài toán tải ảnh lên Business Suite qua trình duyệt
+- Mình hỏi/giao: agent `vinex-lichdang` cần đính ảnh vào bài đăng qua Business Suite nhưng nút "Thêm ảnh/video" mở hộp thoại chọn file của Windows, nằm ngoài tầm tay công cụ trình duyệt.
+- AI làm: phát hiện Facebook dựng `input[type=file]` thật rồi giấu ngay; gài một "bẫy" `document.createElement` bằng `javascript_tool` để giữ lại ô input file trước khi bấm nút, đặt nhãn để `find` nhận ra, rồi dùng `file_upload` đẩy ảnh từ `Pictures\_vinex_tam\_anh_dang\` (ảnh phải nằm trong thư mục phiên đọc được, không lấy trực tiếp từ Desktop).
+- Lỗi / vướng: ảnh ở `Desktop\ANH QUA VINEX` bị từ chối vì ngoài thư mục phiên; phải gài bẫy lại mỗi lần tải trang vì bẫy mất khi reload; mỗi lượt gọi phải dưới 10 MB tổng dung lượng.
+- Bài học: quy trình 5 bước đã viết thành tài liệu `.claude\CachTaiAnhLen_BusinessSuite.md` để agent sau dùng lại ngay, không phải dò lại từ đầu.
+
+### [Claude Code] VoiceStudio/OmniVoice — cài xong app nhân bản giọng, còn chờ anh Trương ghi âm
+- Mình hỏi/giao: anh Trương hỏi dồn "xóa xong thì dùng được omini để nhái giọng t rồi chứ".
+- AI làm: dọn ổ cứng lấy chỗ trống, cài app VoiceStudio (nhận đúng card NVIDIA GPU/CUDA), từ chối gửi thống kê sử dụng, bấm cài bộ chạy local (~9 GB), dò cổng máy nhân giọng (OmniVoice, cổng 3900) chưa bật nên mở lại cửa sổ app.
+- Lỗi / vướng: máy không có micro thật (chỉ có micro ảo của DeskIn) nên không tự ghi mẫu giọng được.
+- Bài học: cần anh Trương ghi âm 30 giây bằng điện thoại (giọng nói thường, không nhạc, không ồn) rồi gửi qua Zalo để có mẫu giọng nhân bản — việc chỉ anh làm được.
+
+### [Claude Code] Veltrix — làm video "hậu trường dựng web" cho trang Thuận Thiên Shop
+- Mình hỏi/giao: tiếp tục làm video hậu trường kiểu @hieulab3 (đã làm cho Lụa/Soleform/Nhà Ven Hồ) cho một trang mới — "làm web này cơ" kèm ảnh trang Thuận Thiên.
+- AI làm: dựng theo đúng công thức 5 chương (Phác bố cục → Thiết kế ảnh → Màn đầu thành hình → Website hoàn chỉnh → Đẹp trên mọi màn hình), sửa 2 lần: thêm ảnh trang thật mờ phía sau để nét vẽ bám đúng bố cục thay vì vẽ trên khung trống, rồi sửa tiếp vị trí nhãn "BẢN THẬT LÀM THAM CHIẾU" và giấy note đang che chữ. Xuất `_web_tam\phim_lua\HauTruong_ThuanThien_v2.mp4`.
+- Lỗi / vướng: trình duyệt của AI chưa vào được trang Thuận Thiên trên claude.ai (báo Sign in) vì trang chưa bật chia sẻ công khai — phải dùng tạm ảnh anh gửi; nửa dưới khung hình (chỗ người ngồi gõ máy) vẫn đang trống, cần anh Trương quay.
+- Bài học: nét vẽ phác bố cục phải bám theo ảnh trang thật mờ phía sau ngay từ đầu mới nhìn hợp lý, không vẽ tay theo cảm giác.
+
+### [Claude Code] VINEX — thêm nick phụ quản trị page, rà lại toàn bộ bài đã lên lịch
+- Mình hỏi/giao: anh Trương thêm một nick phụ có quyền quản trị cho page VINEX (không đổi page); phiên "Dự án Vinex" giao cho "Phòng agent VINEX" kiểm tra xem nick mới có đăng/lên lịch được không, có giữ được nút "Thu hút tin nhắn" không.
+- AI làm: tạo một bài hẹn giờ xa (31/12) để thử kín (không lộ ra ngoài cho khách thấy), xác nhận lên lịch được và bật được nút, rồi xoá bài thử, đếm lại đúng 9 bài gốc. Sau đó rà lại toàn bộ 12 bài MẪU + 11 bài video đã lên lịch để chắc nick mới không làm hỏng gì.
+- Lỗi / vướng: không ghi nhận lỗi trong lần thử này.
+- Bài học: với page bán hàng thật đang có khách xem, mọi phép thử phải làm kín (hẹn giờ xa, xoá ngay sau khi xác nhận) để không lộ ra ngoài.
+
 ## 04/12/2026
 
 ### [Claude Code] VINEX — chốt luật nút "Thu hút tin nhắn" cho bài video

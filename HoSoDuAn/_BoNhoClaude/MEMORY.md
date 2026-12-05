@@ -1,6 +1,6 @@
 - [Anh Trương](user-anh-truong.md) — Vietnamese, CLI beginner, never ask for tokens in chat
 - [No extra cost](feedback-no-extra-cost.md) — free local options only, flag anything paid
-- [n8n Xưởng Video](project-n8n-xuong-video.md) — portable Node 22 setup, slow first start, cleanup pending
+- [n8n Xưởng Video](project-n8n-xuong-video.md) — ĐÃ GỠ 05/12/2026, thay bằng web Xưởng Video + 2 phòng agent
 - [Token: anh tự dán](feedback-token-self-entry.md) — never enter the bot token, never import:credentials on real n8n
 - [Tự cải thiện](feedback-tu-cai-thien.md) — log lessons after each review, update bot, draft skill snippets
 - [Video research role](feedback-video-research-role.md) — Code tab owns video research/analysis (skill watch); claude.ai project just gets reports
@@ -16,3 +16,7 @@
 - [Bài FB phải có nút Gửi tin nhắn](feedback-fb-nut-gui-tin-nhan.md) — luôn bật "Thu hút tin nhắn" trước khi đăng/lên lịch cho page VINEX
 - [Video VINEX xào lại](project-video-vinex-xao-lai.md) — 81 clip thu về, 13 clip đã dựng, hồ sơ ở BanGiao_VideoVINEX_04-12-2026.md
 - [Phòng agent Làm Phim](project-phong-agent-lam-phim.md) — clone VINEX, cổng 7800, 5 agent "bàn với nhau", chưa thử việc thật
+- [Trực page: chỉ tin nhắn + kèm ảnh](feedback-truc-page-chi-tin-nhan.md) — không trả lời bình luận, mọi câu trả lời phải có ảnh mẫu
+- [Agent tự duyệt bài](feedback-agent-tu-duyet-bai.md) — anh uỷ quyền 05/12, vinex-kiemduyet duyệt thay anh
+- [Nói chuyện tự nhiên](feedback-noi-chuyen-tu-nhien.md) — tin trả lời khách: tối giản 2–3 câu, không rập khuôn kiểu AI
+- [Tải ảnh lên Business Suite](project-tai-anh-business-suite.md) — gài bẫy input file + file_upload, ảnh phải ở Pictures\_vinex_tam\_anh_dang

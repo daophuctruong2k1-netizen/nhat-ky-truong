@@ -13,26 +13,27 @@ Mẫu mỗi việc:
 |---|---|---|---|---|
 | Phim "Chuyện Tết Quê Nhà" (Tập 1) | Hoạt hình 3D Tết, đăng TikTok | ✅ Tập 1 xong | Ghép full tập, 31 clip | 09/11/2026 |
 | Phim "Bát Đũa Chờ Con" | Phim ngắn, đăng TikTok | 🟡 chờ anh đăng | Bản 1080×1920 + bìa + cap xong | – |
-| Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 1 xong, Tập 2 đang viết | Ghép hoàn chỉnh Tập 1 (2p34), viết xong kịch bản Tập 2 | 04/12/2026 |
+| Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 1 xong, Tập 2 đang chạy clip | Tìm ra và sửa lỗi tốn gấp 4-5 lần hạn mức Gemini (lỗi gửi non do xuống dòng); làm bù research cách kể chuyện cho kịch bản Tập 2 (giữ nguyên, không sửa) | 05/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
-| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Lịch đăng 5–6/12 xếp lại, chốt hotline 085 207 6688, viết lệnh múa mới cho video hộp quà | 04/12/2026 |
-| Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | ✅ chạy ổn | Sửa app giữ cache cũ, thêm chấm đỏ báo bài chờ duyệt; ghép xong vocals clip 09–10 | 04/12/2026 |
+| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Thêm nick phụ quản trị page, rà lại 12 bài MẪU + 11 bài video đã lên lịch; giải được bài toán tải ảnh lên Business Suite qua trình duyệt (gài bẫy input file) | 05/12/2026 |
+| Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | ✅ chạy ổn | Rà lại toàn bộ bài đã lên lịch sau khi thêm nick phụ quản trị | 05/12/2026 |
 | Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟡 đang dùng, sửa lỗi nhỏ | Sửa lỗi 5 agent báo cáo bị mất dấu tiếng Việt | 04/12/2026 |
 | n8n Xưởng Video | Tự động hoá quy trình làm phim | ⏸ tạm dừng | WF1–WF6 đã bật, chờ dọn bản lỗi cũ | 11/11/2026 |
 | Kênh "Nhật Ký AI" / VX-5 100 ngày | Kênh TikTok host AI "Mi" | 🟡 chờ anh chọn hướng | 4 video đã đăng, hạn 30/11 đã qua | – |
 | HeyGen "bản sao AI" kiểu VELTRIX | Video người nói trước camera bằng AI | 🟡 đang cân nhắc gói | Tra lại giá gói tháng/năm theo câu hỏi của anh, chưa chốt nâng gói | 04/12/2026 |
-| VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng) — dự án mới, bắt đầu 04/12/2026 | Thử công cụ TTS/lồng tiếng chạy qua MCP trên máy | 🟡 đang thử | Kiểm tra máy chạy được, phát hiện giọng mặc định không dùng thương mại được | 04/12/2026 |
+| VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng) | Thử công cụ TTS/lồng tiếng chạy qua MCP trên máy | 🟡 đang thử | Dọn ổ cứng, cài xong app (nhận đúng GPU NVIDIA/CUDA); máy không có micro thật, chờ anh ghi âm mẫu giọng qua điện thoại gửi Zalo | 05/12/2026 |
+| Veltrix — video "hậu trường dựng web" cho khách — dự án mới, bắt đầu 05/12/2026 | Video kiểu @hieulab3 quảng bá dịch vụ làm web Veltrix | 🟢 đang chạy | Làm bản cho trang Thuận Thiên Shop (`_web_tam\phim_lua\HauTruong_ThuanThien_v2.mp4`); còn thiếu đoạn người thật ngồi gõ máy và trang chưa bật Share để cuộn hết | 05/12/2026 |
 | Danh mục công cụ Veltrix (GitHub `veltrix-technology/veltrix-tool-catalog`) — dự án mới, bắt đầu 04/12/2026 | Công ty Veltrix Technology theo dõi danh mục công cụ nội bộ | ✅ PR #2 đã merge | Thêm `QUYTRINH.md` + 3 công cụ nội bộ + Video Studio/Flow/Nhật Ký AI vào `PRODUCTS.md` | 04/12/2026 |
-| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Thêm yêu cầu báo cáo theo dự án vào tác vụ lịch 17:00 | 04/12/2026 |
+| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi bù ngày 05/12/2026 | 05/12/2026 |
 
-## Việc đang mở (cập nhật 04/12/2026)
+## Việc đang mở (cập nhật 05/12/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
 | Phim "Bát Đũa Chờ Con" — đăng TikTok (bản 1080×1920 + bìa + caption đã xong) | – | 🟡 chờ anh đăng |
 | Phim "Căn Nhà Chia Ba" Tập 1 — làm ảnh bìa + caption đăng TikTok | – | 🟡 phim đã ghép hoàn chỉnh (2p34), còn bìa+cap |
-| Phim "Căn Nhà Chia Ba" Tập 2 — chạy 16 clip theo kịch bản mới | – | 🟡 kịch bản xong, chưa chạy clip |
+| Phim "Căn Nhà Chia Ba" Tập 2 — chạy 16 clip theo kịch bản mới | – | 🟡 C01–C09 đã chạy (vừa sửa lỗi gửi non tốn hạn mức), C10–C16 chờ Gemini mở hạn mức lại (~18:11) |
 | VINEX — lệnh múa mới cho video hộp quà Tết (muse.ai) | – | 🟡 lệnh đã viết, chưa chạy thử |
-| VoiceStudio/OmniVoice — thử công cụ TTS lồng tiếng | – | 🟡 chờ anh đồng ý tải bộ cài |
+| VoiceStudio/OmniVoice — nhân bản giọng anh Trương | – | 🟡 app đã cài xong, chờ anh ghi âm 30s gửi qua Zalo |
 | HeyGen — làm video "bản sao AI" kiểu VELTRIX | – | 🟡 avatar đã tạo đúng giọng/mặt; chưa xuất được video thật (look mới đòi trả tiền) |
 | VINEX — video "nhảy nhẹ theo nhạc" mẫu Kim Dương Vạn Phúc | – | 🟡 lệnh đã viết, chưa chạy thử |
 | VINEX bán quà Tết trên Facebook — ảnh + cap các mẫu còn lại | Tết 06/02/2027 | 🟡 35 ảnh + 3 video đã giao; bài 15 ảnh lỗi đã tách lại thành 2 bài |
@@ -46,7 +47,7 @@ Mẫu mỗi việc:
 | Canva — hạn mức AI đội Cá nhân đặt lại 01/01/2027 | 01/01/2027 | ⏸ đường này tắc tới đầu tháng 1 |
 | Kịch bản "Cành Đào Của Bà" (kênh Chuyện Làng Việt) | – | ⏸ chờ anh duyệt |
 | Gộp 2 nơi ghi nhật ký (`github-backup\nhat-ky-truong` và `Pictures\NhatKy`) | – | ⏸ chưa làm |
-| Chạy thử skill `veltrix-quy-trinh` cho một trang mới (kho đã về `Pictures\Veltrix`) | – | ⏸ chưa thử |
+| Veltrix — quay đoạn người thật ngồi gõ máy + bật Share trang Thuận Thiên để video hậu trường cuộn hết trang | – | 🟡 đang chờ anh |
 | VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | hạn 30/11 đã qua | 🟡 4 video đã đăng, chờ anh chọn hướng |
 | Nghe lại `mi-skillmcp-v11-final.mp4` đã đăng — kiểm câu lạ ở giây 0 như bản v6 | – | ⏸ chưa làm |
 | Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 vướng lỗi "vi phạm chính sách" khi ép khuôn mặt |
@@ -58,6 +59,33 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 05/12/2026
+
+### Phim "Căn Nhà Chia Ba" Tập 2 — chạy clip, tìm ra lỗi tốn hạn mức Gemini  [🟡 Đang làm]
+- Ke hoach: chạy 16 clip C01–C16 theo kịch bản Tập 2 đã duyệt, dùng Chrome tự động gửi lệnh cho 4 tài khoản Gemini.
+- Ket qua: C01–C09 đã chạy nhưng tốn gấp 4-5 lần hạn mức mỗi clip. Tìm ra gốc rễ: file lệnh xuống dòng giữa các câu, công cụ gõ phím tự động hiểu mỗi lần xuống dòng là bấm Enter gửi non — sửa bằng cách nối lệnh thành 1 dòng trước khi gõ (áp dụng từ C05). Làm bù research cách kể chuyện thu hút cho kịch bản Tập 2 (đã xong, đã duyệt) — đối chiếu lại thấy khớp phần lớn nguyên tắc micro-drama (hook, escalation, cliffhanger), quyết định giữ nguyên không sửa. Cả hai bài học đã ghi vào `XuongVideo\KyNang_ThamKhao.md`.
+- Viec tiep: C10–C16 chờ 4 tài khoản Gemini mở hạn mức lại (~18:11 cùng ngày) rồi chạy tiếp theo cách gõ lệnh 1 dòng mới.
+
+### VINEX — thêm nick phụ quản trị page, rà lại bài đã lên lịch  [✅ Xong]
+- Ke hoach: anh Trương thêm một nick phụ có quyền quản trị cho page "VINEX - Quà tặng Ocean Park"; cần xác nhận nick mới không làm hỏng lịch đăng hay mất nút "Thu hút tin nhắn".
+- Ket qua: thử kín bằng 1 bài hẹn giờ xa (31/12) rồi xoá ngay sau khi xác nhận lên lịch được + giữ được nút; rà lại toàn bộ 12 bài MẪU + 11 bài video đã lên lịch, không phát sinh lỗi.
+- Viec tiep: không có, coi như xong.
+
+### VINEX — giải bài toán tải ảnh lên Business Suite qua trình duyệt  [✅ Xong]
+- Ke hoach: agent lên lịch bài cần đính ảnh qua Business Suite nhưng nút "Thêm ảnh/video" mở hộp thoại chọn file của Windows, công cụ trình duyệt không chạm vào được.
+- Ket qua: tìm ra Facebook dựng `input[type=file]` thật rồi giấu đi — gài bẫy giữ lại ô input trước khi bấm nút, dùng `file_upload` đẩy ảnh từ `Pictures\_vinex_tam\_anh_dang\` (ảnh phải nằm trong thư mục phiên đọc được). Quy trình 5 bước đã viết vào `.claude\CachTaiAnhLen_BusinessSuite.md`.
+- Viec tiep: dùng lại tài liệu này cho các lần đính ảnh tiếp theo, không cần dò lại.
+
+### Veltrix — video "hậu trường dựng web" cho trang Thuận Thiên Shop  [🟡 Đang làm]
+- Ke hoach: làm tiếp video quảng bá dịch vụ làm web Veltrix theo công thức đã rút ra từ clip mẫu @hieulab3 (đã làm cho Lụa/Soleform/Nhà Ven Hồ), lần này cho trang mới "Thuận Thiên Shop".
+- Ket qua: dựng xong bản v2, 5 chương, xuất `_web_tam\phim_lua\HauTruong_ThuanThien_v2.mp4` — dùng ảnh anh Trương gửi vì trang chưa bật chia sẻ công khai nên trình duyệt AI chưa vào xem được.
+- Viec tiep: anh Trương bật Share cho trang Thuận Thiên để quay cảnh cuộn hết trang, và quay ~40 giây cảnh ngồi gõ máy để lắp vào nửa dưới khung hình còn trống.
+
+### VoiceStudio/OmniVoice — cài xong app nhân bản giọng  [🟡 Đang làm]
+- Ke hoach: dọn ổ cứng, cài app VoiceStudio/OmniVoice để nhân bản giọng anh Trương, chạy local qua MCP computer-use.
+- Ket qua: dọn đủ chỗ trống, cài xong app (nhận đúng GPU NVIDIA/CUDA, 9 GB bộ chạy local), từ chối gửi thống kê sử dụng.
+- Viec tiep: máy không có micro thật — chờ anh Trương ghi âm mẫu giọng 30 giây bằng điện thoại, gửi qua Zalo để nhân bản.
 
 ## 04/12/2026
 
