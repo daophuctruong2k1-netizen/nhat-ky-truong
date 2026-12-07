@@ -12,6 +12,14 @@ Mẫu mỗi mục:
 
 ---
 
+## 07/12/2026
+
+### [Claude Code] Phòng Làm Phim — tác vụ tự học hằng ngày của agent viết kịch bản, chạy lần đầu nhưng bị treo
+- Mình hỏi/giao: không có — đây là tác vụ lịch tự động "phim-kichban-hoc-moi-ngay" lần đầu được tạo và tự chạy lúc 09:07 sáng, không ai ngồi cạnh.
+- AI làm: agent `phim-kichban` đọc hồ sơ của chính mình và `KyNang_ThamKhao.md` để tránh lặp bài học cũ, bắt đầu tìm kiếm trên mạng cách kể chuyện/viết kịch bản hấp dẫn.
+- Lỗi/vướng: dừng treo ngay ở bước ghi file (cần ai bấm cho phép quyền Edit) vì không có người ngồi cạnh phiên tự động — tới hết ngày vẫn chưa ghi được bài học mới vào `KyNang_ThamKhao.md`, chưa gửi báo cáo vào phòng chat.
+- Bài học: tác vụ tự động có bước cần quyền (Edit/Bash) sẽ bị treo nếu chưa cấu hình cho phép chạy không cần duyệt; cần xem lại quyền của agent `phim-kichban` hoặc cách tác vụ lịch này được gọi.
+
 ## 05/12/2026
 
 ### [Claude Code] Phim "Căn Nhà Chia Ba" Tập 2 — tốn gấp 4-5 lần hạn mức Gemini mỗi lệnh, đi tìm nguyên nhân hai lần
@@ -44,11 +52,41 @@ Mẫu mỗi mục:
 - Lỗi / vướng: trình duyệt của AI chưa vào được trang Thuận Thiên trên claude.ai (báo Sign in) vì trang chưa bật chia sẻ công khai — phải dùng tạm ảnh anh gửi; nửa dưới khung hình (chỗ người ngồi gõ máy) vẫn đang trống, cần anh Trương quay.
 - Bài học: nét vẽ phác bố cục phải bám theo ảnh trang thật mờ phía sau ngay từ đầu mới nhìn hợp lý, không vẽ tay theo cảm giác.
 
+### [Claude Code] VINEX — sửa 2 lỗi cap đã đăng, dựng thêm agent duyệt bài tự động
+- Mình hỏi/giao: anh Trương phát hiện cap bài "TẾT CẬN KỀ RỒI" (đăng 4/12) bị hashtag `#kimduongvanphuctamson` dính liền ngay sau dòng cuối, nuốt mất chữ "QUÀ CHƯA?"; cũng phát hiện bài video "Duyên Hoạ Tứ Bình" ghi sai "Duyên HỎA" ở tiêu đề khác với thân bài "Duyên HỌA".
+- AI làm: sửa lại 2 cap, rà toàn bộ 23 bài đã đăng + 7 bài đã lên lịch tìm lỗi tương tự (chỉ còn đúng 1 bài lỗi hashtag), thêm luật hashtag phải cách chân bài 1 dòng trống. Dựng thêm agent thứ 6 cho phòng VINEX là `vinex-kiemduyet` — anh Trương uỷ quyền cho agent này tự duyệt bài thay anh, không cần gõ "duyệt" nữa.
+- Lỗi/vướng: trước đó có vài thẻ "Vướng" bị kẹt oan do agent con thiếu tool Chrome từ phiên cũ, việc thực ra đã xong — phải dọn lại cho đúng trạng thái.
+- Bài học: hashtag phải tách dòng rõ với chân bài; có agent chuyên duyệt giúp bớt việc chờ anh gõ tay mỗi bài.
+
+### [Claude Code] VINEX — chuẩn bị chuyển phòng agent sang máy chủ chạy 24/24
+- Mình hỏi/giao: anh Trương muốn tắt máy nhà vẫn dùng được app điện thoại — cần chuyển "Phòng agent VINEX" sang một máy chủ Windows khác chạy liên tục.
+- AI làm: viết bộ 3 file trong `_ChuyenSangMayChu\` (`1_DongGoi.bat` đóng gói 7 phần ~1,8 GB qua USB, `2_CaiTrenMayChu.bat` cài ở máy chủ, `HuongDan_MayChu.md` hướng dẫn), kèm cảnh báo 3 điểm dễ sập: tên tài khoản Windows phải là `Admin` (đường dẫn đang ghi cứng), tài khoản Claude trên máy chủ khác nên ăn hạn mức riêng của nó, và `CLAUDE.md` sẽ bị ghi đè trên máy chủ (có giữ lại bản cũ). Viết thêm cách chạy `canhgac.js` để server tự bật lại khi chết, và cách Claude ở máy nhà vẫn sửa được phòng qua ổ mạng chia sẻ, không cần Remote Desktop.
+- Lỗi/vướng: việc này mới ở bước viết tài liệu/công cụ, anh Trương chưa thực hiện (chưa cắm USB đóng gói).
+- Bài học: tách rõ việc máy chủ bắt buộc phải tự làm (đăng nhập Claude, đăng nhập Facebook trên Chrome) khỏi việc có thể làm hộ qua chia sẻ ổ mạng.
+
 ### [Claude Code] VINEX — thêm nick phụ quản trị page, rà lại toàn bộ bài đã lên lịch
 - Mình hỏi/giao: anh Trương thêm một nick phụ có quyền quản trị cho page VINEX (không đổi page); phiên "Dự án Vinex" giao cho "Phòng agent VINEX" kiểm tra xem nick mới có đăng/lên lịch được không, có giữ được nút "Thu hút tin nhắn" không.
 - AI làm: tạo một bài hẹn giờ xa (31/12) để thử kín (không lộ ra ngoài cho khách thấy), xác nhận lên lịch được và bật được nút, rồi xoá bài thử, đếm lại đúng 9 bài gốc. Sau đó rà lại toàn bộ 12 bài MẪU + 11 bài video đã lên lịch để chắc nick mới không làm hỏng gì.
 - Lỗi / vướng: không ghi nhận lỗi trong lần thử này.
 - Bài học: với page bán hàng thật đang có khách xem, mọi phép thử phải làm kín (hẹn giờ xa, xoá ngay sau khi xác nhận) để không lộ ra ngoài.
+
+### [Claude Code] Veltrix — hoàn thiện chương "Phác bố cục" qua nhiều vòng sửa, rồi làm bản v5 bằng cách tải nguyên trang về quay
+- Mình hỏi/giao: anh Trương liên tục góp ý qua ảnh/video thật của trang Thuận Thiên: chương "Phác bố cục" phải vẽ khung như thật rồi từng ô hiện nội dung ra, không phải chỉ mờ-rõ nguyên trang.
+- AI làm: sửa nhiều vòng (ảnh tham chiếu mờ phía sau → bố cục vẽ bằng bút chì từng ô có nhãn → từng ô quét hiện nội dung → nền vàng hiện cuối) tới khi khớp đúng mô tả của anh; tự bắt và sửa 1 lỗi kỹ thuật (ảnh trang phình tràn khung giấy) trước khi gửi. Sau đó tìm được cách lấy nguyên trang Thuận Thiên thật (đang ở claude.ai, bị Cloudflare chặn chụp trực tiếp): dùng địa chỉ frame dạng `*.frame.claudeusercontent.com` → `curl` tải HTML + toàn bộ ảnh/video → chạy `python -m http.server` ngay trên máy → quay/chụp y hệt bản thật, không cần mạng, không bị chặn. Ra bản v5 dài 70 giây, đủ 6 phần cuộn, có bản điện thoại co giãn thật (không còn là ảnh desktop bị cắt dải).
+- Lỗi/vướng: vẫn còn 2 việc chờ anh — quay đoạn người ngồi gõ máy cho góc trống, và quyết có ghép nhạc nền miễn phí không.
+- Bài học: khi trang demo không bật Share, đi tìm địa chỉ frame rồi tải nguyên trang về chạy local là cách chắc nhất để quay/chụp đúng pixel — áp dụng được cho các trang Veltrix khác sau này.
+
+### [Claude Code] Làm phim — soi C10 "Căn Nhà Chia Ba" Tập 2, báo số liệu 2 phim đã đăng, mở lại phòng với link mới
+- Mình hỏi/giao: tiếp tục soi clip C10 bản làm lại (Hùng mấp máy môi); cuối ngày anh Trương gõ "mở phòng phim".
+- AI làm: soi sơ bộ C10 thấy khá tốt rồi chuyển cho `phim-kiemduyet` soi chính thức (một agent con soi video bị cắt ngang khi phiên trước tắt, chưa rõ kết quả cuối); viết 2 báo cáo số liệu để anh dán vào nơi theo dõi: "Bát Đũa Chờ Con" sau 3 ngày (320 thích, 7 bình luận, 28 lưu) và "Căn Nhà Chia Ba" Tập 1 sau 1 ngày (40 thích, 1 bình luận, 5 lưu); mở lại server + cloudflared cho phòng Làm Phim, cấp link 3G mới (mật khẩu đổi theo, không ghi vào đây).
+- Lỗi/vướng: không rõ kết quả soi chính thức C10 vì agent con bị dừng giữa chừng; link/mật khẩu phòng mới khác lần trước — anh dùng link cũ sẽ không vào được, phải xem lại `tunnel.log`/`MatKhau.txt`.
+- Bài học: khi một agent con soi video bị cắt ngang do tắt phiên, nên chủ động resume/giao lại chứ không để treo lửng.
+
+### [Claude Code] Omini voi (VoiceStudio) — tìm ra nguyên nhân thật khiến GPU không chạy được: driver quá cũ
+- Mình hỏi/giao: tiếp tục cài VoiceStudio/OmniVoice; CUDA vẫn báo `False`.
+- AI làm: phát hiện driver card màn hình đang là bản từ 04/2021, quá cũ so với yêu cầu; chọn tải driver NVIDIA bản 617.42 (990 MB, có chữ ký số hợp lệ) thay vì bản mới nhất 621.47 (đang bị nhiều người báo lỗi màn hình đen). Cài lần 1 không rõ có xong hay bị tắt dở; lần 2 bị kẹt vì 2 trình cài chạy cùng lúc (cần quyền admin nên AI không tự tắt được); anh Trương báo "đã khởi động lại" nhưng kiểm tra thấy máy thực ra chưa restart (chạy liên tục từ 18:12), có thể anh chỉ đóng cửa sổ; đang chạy lại trình cài lần 3.
+- Lỗi/vướng: bước bấm Agree/Express/Restart của trình cài driver Windows không tự bấm hộ được, phải chờ anh Trương ngồi máy; vẫn chưa có mẫu giọng ghi âm nào để nhân bản.
+- Bài học: "đã khởi động lại" nói miệng cần được xác minh lại bằng lệnh kiểm tra thời gian chạy máy, không mặc định tin đúng.
 
 ## 04/12/2026
 

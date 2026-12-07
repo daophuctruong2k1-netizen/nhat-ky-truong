@@ -475,3 +475,40 @@ Anh Trương phản bác đúng: "t làm chỉ ra 1 bản thôi" — kiểm tra 
 - Vì sao anh Trương tự làm tay thì không bị: khi người dán tay (copy cả khối rồi Ctrl+V) hoặc gõ tay, trình duyệt coi cả khối dán là 1 hành động, không bấm Enter giữa chừng → chỉ gửi đúng 1 lần.
 
 **Cách sửa (đã áp dụng từ C05 trở đi):** trước khi gõ, nối toàn bộ lệnh thành **1 dòng duy nhất** (thay xuống dòng bằng dấu cách), rồi mới gõ/gửi — không gõ nguyên văn file lệnh nhiều dòng vào ô chat Gemini. Bài học gốc "kiểm tab trùng" vẫn nên làm (vô hại, có ích cho việc khác) nhưng KHÔNG phải nguyên nhân chính của việc tốn gấp 4-5 lần lượt video.
+
+## 05/12/2026 — Tỉ lệ làm lại video quá cao (4/10 clip Tập 2 phải làm lại ít nhất 1 lần) — anh Trương phản ánh tốn hạn mức
+
+**Thừa nhận:** tính tới C10, 10 clip đã thử thì 4 clip (C05, C07, C08, C10) phải làm lại — tỉ lệ 40%, rất tốn hạn mức video/ngày của cả 4 tài khoản. Chia rõ 2 nhóm nguyên nhân để sửa đúng chỗ:
+
+1. **Nhóm tránh được — lỗi do chọn/chuẩn bị ảnh tham chiếu sai, phát hiện quá muộn (C05, C07, C08):** cả 3 ca đều là lỗi đã NẰM SẴN TRONG ẢNH (nhầm người lọt khung — C05; tư thế sai hẳn với kịch bản — C07; tư thế "giữa chừng" chưa hoàn tất — C08) nhưng mãi tới khi xem VIDEO xong mới bắt lỗi, trong khi lẽ ra phải bắt được ngay ở bước ẢNH (trước khi tốn 1 lượt video). **Sửa:** trước khi dùng một ảnh K làm ảnh gốc cho video, bắt buộc so ảnh đó với bible.json + kịch bản clip đó (đúng số người, đúng tư thế yêu cầu, không phải tư thế dang dở trừ khi đã có dòng chỉ dẫn animate-cho-hoàn-tất trong prompt) — làm bước này ở phim-anh/phim-kiemduyet TRƯỚC khi chuyển prompt sang phim-video, không phải sau khi có video mới kiểm.
+2. **Nhóm khó tránh hết — lỗi ngẫu nhiên của Gemini khi tạo video dù prompt đã đúng (C10):** Hùng không mấp máy môi dù prompt đã ghi "Only the character who is speaking moves their lips". **Sửa:** viết prompt lip-sync cụ thể hơn ngay từ lần đầu — nêu thẳng tên nhân vật phải mấp máy môi và tên nhân vật phải khép miệng hoàn toàn trong câu riêng (ví dụ "ONLY Hùng's lips move and visibly open/close while speaking; Dũng and Lan's mouths stay fully closed, no hand gestures"), thay vì chỉ ghi chung chung "only the speaker moves their lips" — tăng xác suất đúng ngay lần đầu, dù không thể đảm bảo 100% vì vẫn là Gemini tự sinh.
+
+**Trạng thái:** 2 cách sửa trên mới là chủ trương, CHƯA kiểm chứng trên clip thật (C10 làm lại lần 2, và các clip C11-C16 còn lại, sẽ là phép thử) — cần so lại tỉ lệ làm lại sau khi áp dụng.
+
+## 05/12/2026 — Phim hậu trường dựng web (dọc 1080×1920), bản v5
+
+Đã thử, tốt hơn hẳn:
+- **Chương "viết code": chia đôi khung — nửa trái code gõ dần, nửa phải trang hiện dần theo đúng nhịp gõ.** Trang lộ từ trên xuống bằng `clip-path: inset(0 0 X% 0)`, có vạch quét cam ở mép lộ. Gõ chữ phải **tuyến tính** (như người gõ thật); dùng ease-in-out thì 3 giây đầu gần như không có chữ nào.
+- **Chương "hoàn chỉnh": con trỏ chuột + thanh cuộn chạy thật, cuộn xuống rồi lên, cuối cùng chuột bay tới nút "Đặt hàng" và nhấn** (vòng sóng lan ra + viền nút sáng). Thanh cuộn trên nền sáng phải có viền trắng mờ, nếu để đen trong suốt thì không nhìn thấy.
+- **Chương "mọi màn hình": tự dựng ảnh giao diện điện thoại bằng cách XẾP CHỒNG ffmpeg** (nav + ảnh sản phẩm + khối chữ, mỗi phần crop riêng rồi `vstack`) thay vì cắt một dải dọc của ảnh máy tính — cắt dải dọc nhìn ra ngay là ảnh desktop bị bóp.
+- **Thanh tiến trình 5 đoạn + tên 5 chương ở đáy** cho người xem biết đang ở bước mấy; thêm số chương to viền mờ (`-webkit-text-stroke`) để lấp khoảng trống 1/3 dưới của khung dọc.
+- **Chuyển cảnh:** 0,5 giây cuối mỗi chương cho chữ + khung mờ và thu nhỏ nhẹ (`ra = 1 - eo(seg(t, t1-0.5, t1))`), hết hẳn cảm giác cắt cứng.
+
+Lỗi gặp và cách tránh:
+- Emoji (🎉 ✏️) trong Chrome headless ra **đen trắng**, không có màu → bỏ emoji khỏi chữ chính.
+- `#thantrang img` quét trúng mọi ảnh con bên trong → đổi thành `#thantrang > img`.
+- Heredoc bash nuốt dấu `\` khi ghi file .mjs → trong mã Node dùng `String.fromCharCode(92)` thay cho `'\'`.
+- Ảnh trong khung xem thử thấp hơn khung → để nền khung **tối** và căn ảnh giữa (có bóng đổ) thay vì để dải trắng thừa.
+
+Cách soi nhanh: `soi.mjs <url> <thư mục> <t1,t2,...>` chụp đúng vài mốc giây để kiểm tra từng chương, không phải quay cả 1710 khung mới biết sai.
+
+### Bổ sung cùng ngày — cách lấy trang web thật để quay (0đ)
+Trang Veltrix nằm trên claude.ai nên Chrome ẩn danh bị Cloudflare chặn, chụp không được. Cách chạy được:
+1. `mcp__claude-artifacts__read_artifact` báo lỗi nhưng **kèm luôn địa chỉ frame** dạng `https://<id>.frame.claudeusercontent.com/_f/current/`.
+2. `curl` địa chỉ đó → được file HTML. `grep -oE "assets/[A-Za-z0-9._-]+"` rồi curl từng file → tải đủ ảnh/video.
+3. Chạy `python -m http.server` trong thư mục đó → **trang chạy y hệt trên máy, không cần mạng, không bị chặn**.
+4. Từ đó chụp/quay tuỳ ý: `chup.mjs` ở khổ 390×844 ra **bản điện thoại thật** (trang tự co giãn, không phải cắt ảnh desktop), `quaytrang.mjs` quay cảnh cuộn cả trang thành từng khung hình.
+
+Lấy ID trang trong "Veltrix Web Index": đọc từ ảnh chụp mờ **rất dễ nhầm chữ hoa/số** (`AJv52` vs `AJvS2`). Phải phóng to đúng dòng link (`computer zoom`) rồi mới đọc.
+
+Trang Veltrix có **video tua theo cuộn**, nên không thể ghép một ảnh dài rồi kéo — phải quay từng khung theo vị trí cuộn thật. Nhịp cuộn: chậm lúc vào (10% đầu), đều ở giữa, **chậm hẳn 45% ở 38% cuối** để người xem kịp đọc.
