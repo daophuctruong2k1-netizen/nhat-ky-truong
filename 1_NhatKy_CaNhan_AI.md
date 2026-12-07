@@ -20,6 +20,42 @@ Mẫu mỗi mục:
 - Lỗi/vướng: dừng treo ngay ở bước ghi file (cần ai bấm cho phép quyền Edit) vì không có người ngồi cạnh phiên tự động — tới hết ngày vẫn chưa ghi được bài học mới vào `KyNang_ThamKhao.md`, chưa gửi báo cáo vào phòng chat.
 - Bài học: tác vụ tự động có bước cần quyền (Edit/Bash) sẽ bị treo nếu chưa cấu hình cho phép chạy không cần duyệt; cần xem lại quyền của agent `phim-kichban` hoặc cách tác vụ lịch này được gọi.
 
+### [Claude Code] phim-kichban — buổi tự học được gỡ treo, chạy xong trong ngày
+- Mình hỏi/giao: không trực tiếp — sau khi lần chạy sáng bị treo (mục trên), tác vụ được chạy/duyệt tiếp trong phiên "Kịch bản phim - học mỗi ngày" và hoàn tất lúc 09:49.
+- AI làm: đọc lại hồ sơ `phim-kichban.md` + `KyNang_ThamKhao.md` để tránh lặp bài cũ, WebSearch 3 chủ đề mới (lời thoại tự nhiên bớt sến — tránh nói thẳng cảm xúc ra miệng, mỗi nhân vật có "tật nói" riêng; phân tích phim ngắn viral "If Anything Happens I Love You"; cách khớp cấu trúc hook→conflict→payoff với định dạng 6 clip 10s/phần của anh), ghi vào `XuongVideo\KyNang_ThamKhao.md` và báo vào phòng chat Làm Phim bằng `baocao.js`.
+- Lỗi/vướng: không có, chạy trọn buổi.
+- Bài học: 3 mẹo mới sẽ được thử áp dụng vào lần viết kịch bản thật tiếp theo rồi ghi lại có hợp hay không.
+
+### [Claude Code] Phim "Căn Nhà Chia Ba" Tập 3 — agent phim-video tự làm clip C04, dừng đúng luật chờ duyệt
+- Mình hỏi/giao: không trực tiếp trong ngày — agent con (subagent trong phiên "Làm phim") tiếp tục làm clip theo kịch bản Tập 3 đã có.
+- AI làm: soạn prompt video (Lan nói "Mẹ giấu. Cả em cũng không biết, cho tới hôm nay.", Minh ngồi yên khép miệng tuyệt đối), lấy khung cuối C03 làm ảnh gốc cho đúng continuity, gửi Gemini (tài khoản Đào Phúc Trương CO25.10), tải về, tự kiểm kỹ thuật bằng ffmpeg (dò cắt cảnh, so khung đầu/cuối tránh trôi máy, cắt khung theo mốc giây) và Whisper (khớp 100% lời thoại, không lặp, đúng 1 giọng).
+- Lỗi/vướng: không có, kỹ thuật đạt ngay.
+- Bài học: đúng luật cứng của phòng Làm Phim — làm xong 1 clip 10s là dừng, không tự chạy tiếp C05 mà chờ anh Trương duyệt qua điện thoại; C01 đã đạt, C02–C04 đang chờ duyệt.
+
+### [Claude Code] Phòng Agent dạy AI — dựng xong văn phòng 22 agent cho một kênh mới
+- Mình hỏi/giao: anh Trương quyết các lựa chọn khi dựng: kênh mới (đặt tên sau), cho agent tự đăng 100% không cần duyệt từng bài (khác hẳn luật "chưa duyệt thì không đăng" của VINEX/Làm Phim), dùng HeyGen bản miễn phí.
+- AI làm: dựng `C:\PhongAgent` — 22 "nhân sự" Claude Code chạy ẩn theo Task Scheduler, viết trần an toàn cứng trong `cong-cu\chot-quota.py` (giới hạn 5 Reel/8 bài fanpage/5 TikTok/20 bình luận/40 tin Zalo mỗi ngày, chỉ chạy 07:00–22:00, có cầu dao tắt `TAM-DUNG.txt`), trang giám sát riêng tư dạng văn phòng 3D, bài kiểm tra an toàn 35 bài. Phát hiện 2 vướng kỹ thuật Windows: thư mục chưa "tin cậy" thì Claude bỏ qua cả allow/deny trong settings.json nên phải truyền `--allowedTools`/`--disallowedTools` qua dòng lệnh; prompt nhiều dòng phải đưa qua stdin vì PowerShell tách chuỗi nhiều dòng thành nhiều đối số.
+- Lỗi/vướng: hai điểm kỹ thuật trên, đã có cách né.
+- Bài học: hệ thống chạy tự động hoàn toàn (không ai duyệt) cần trần an toàn cứng viết trong code, không chỉ dựa vào lời hứa trong prompt.
+
+### [Claude Code] Biến công nghệ phòng agent thành sản phẩm bán cho khách — bắt đầu dựng 2 nhánh demo
+- Mình hỏi/giao: anh Trương muốn thử bán lại công nghệ hai phòng agent (VINEX, Làm Phim) cho khách khác; với nhánh Làm Phim, anh chọn hướng "Tự động 100%" — khách bấm nút, hệ thống ra thẳng một phim hoàn chỉnh, không qua thao tác tay/duyệt nào.
+- AI làm: mở 2 phiên con song song — "Xây sản phẩm web Làm Phim AI tự động để bán" (đang dò/thử các trang tạo ảnh/video AI qua trình duyệt để ráp quy trình tự động) và "Phần mềm trực page bán cho khách" (dựng demo phần mềm phỏng vấn chủ shop 12 câu hỏi rồi tự sinh "sổ tay" tư vấn bán hàng, viết theo kiểu viết bài kiểm tra trước — 34/34 bài qua — xong 2 lõi `phongvan.js` và `sotay.js`).
+- Lỗi/vướng: 2 lỗi nhỏ tự bắt được khi chạy thử (nói "0đ" phải sửa thành "miễn phí"; câu hỏi món thứ 2 trở đi lặp lại dài dòng, sửa gọn lại) — đã sửa ngay.
+- Bài học: phát hiện demo phần mềm trực page có thể chạy bằng `claude -p` giống `chat.js` của Phòng agent VINEX đang dùng → ăn vào gói Claude đã trả, demo 0đ, chỉ phát sinh phí API khi bán thật cho khách (~135.000đ/khách/tháng).
+
+### [Claude Code / ChatGPT] MKT kênh "LƯỜI" — hoàn thiện cap và đăng video "hậu trường dựng web" Thuận Thiên (v17)
+- Mình hỏi/giao: anh Trương yêu cầu viết lại cap nhiều lần (bỏ câu nhắc thời lượng, thêm câu mời khách liên hệ làm web, rồi viết lại theo đúng văn anh đọc), cuối cùng báo "đã đăng".
+- AI làm: sửa bìa (bỏ dòng "1 phút 20 giây"), soạn nhiều bản cap (dài/ngắn) mời khách nhắn tin làm web, để "nhắn tin/inbox" thay số điện thoại vì TikTok hay chặn hiển thị số, ghi bài học buổi vào `KyNang_ThamKhao.md` (cách xoá phông người, tua nhanh trước rồi mới tách nền tiết kiệm 2/3 công, cỡ/vị trí người theo mẫu @hieulab3, không nhắc thời lượng/AI trong cap).
+- Lỗi/vướng: không có.
+- Bài học: cap mời khách nên dùng "nhắn tin/inbox" thay số điện thoại trần để tránh TikTok chặn hiển thị.
+
+### [Claude Code] Dọn ổ C — phát hiện rác tạm ~9,8 GB sinh ra trong ngày
+- Mình hỏi/giao: anh Trương hỏi đã chuyển dữ liệu từ ổ D sang C chưa (câu trả lời: chưa, không có gì chuyển ngược).
+- AI làm: soi lại dung lượng ổ C (tụt từ 20,34 GB xuống 12,5 GB), tìm ra rác tạm của chính hôm nay: `.cache\watch` (video skill watch) 3,6 GB, `.cache\codex-runtimes` 2,6 GB, `Temp\claude` 2,1 GB, hơn 20 thư mục `Temp\chrq_*` của Chrome ~1,1 GB, `.cache\hyperframes` 269 MB — đề xuất xoá hết (~9,8 GB, không mất dữ liệu).
+- Lỗi/vướng: không có, đang chờ anh đồng ý xoá.
+- Bài học: không có gì mới, giữ thói quen theo dõi dung lượng ổ C sau các việc dùng công cụ trình duyệt/video.
+
 ## 05/12/2026
 
 ### [Claude Code] Phim "Căn Nhà Chia Ba" Tập 2 — tốn gấp 4-5 lần hạn mức Gemini mỗi lệnh, đi tìm nguyên nhân hai lần

@@ -512,3 +512,135 @@ Trang Veltrix nằm trên claude.ai nên Chrome ẩn danh bị Cloudflare chặn
 Lấy ID trang trong "Veltrix Web Index": đọc từ ảnh chụp mờ **rất dễ nhầm chữ hoa/số** (`AJv52` vs `AJvS2`). Phải phóng to đúng dòng link (`computer zoom`) rồi mới đọc.
 
 Trang Veltrix có **video tua theo cuộn**, nên không thể ghép một ảnh dài rồi kéo — phải quay từng khung theo vị trí cuộn thật. Nhịp cuộn: chậm lúc vào (10% đầu), đều ở giữa, **chậm hẳn 45% ở 38% cuối** để người xem kịp đọc.
+
+## 07/12/2026 — Tự học kịch bản: lời thoại tự nhiên, phân tích phim ngắn viral, cấu trúc "1 phút"
+
+Buổi tự học định kỳ của phim-kichban (không viết kịch bản thật, chỉ gom kỹ năng để dùng cho lần viết sau). Đã đọc lại `phim-kichban.md` và các mục kịch bản cũ (05/12 — hook/cliffhanger/escalation) để không lặp lại; hôm nay đào 3 góc MỚI chưa ghi.
+
+**1. Vì sao thoại hay nghe "sến"/giả — và cách sửa cụ thể hơn "thêm cảm xúc vào câu":**
+- Gốc rễ của câu sến không phải thiếu từ ngữ hoa mỹ, mà là **"on the nose"** — nhân vật NÓI THẲNG ra cảm xúc/ý nghĩa ("Mẹ buồn lắm con biết không") thay vì để hành động/subtext lộ ra cảm xúc đó. Sửa bằng cách bắt nhân vật nói một câu CÓ VẺ không liên quan tới cảm xúc chính, nhưng người xem tự suy ra được cảm xúc qua ngữ cảnh.
+- Thoại sến còn do **thiếu hồ sơ riêng cho giọng từng người** — hai nhân vật dùng chung một kiểu câu, chung độ dài câu. Cách áp dụng cho bible.json: mỗi nhân vật nên có 1 "tật nói" cố định (Bà Tư nói câu ngắn, hay bỏ lửng; Bố Nam nói câu đầy đủ chủ-vị, ít cảm xúc lộ ra ngoài) — không phải chỉ khác ngoại hình mà còn khác cách nói.
+- Hội thoại thật có **ngắt lời, chen ngang** — câu sau không lặp lại cấu trúc câu trước. Soi lại kịch bản cũ: nếu 2 câu liên tiếp của 2 người có cùng cấu trúc ngữ pháp (hỏi-đáp y khuôn) thì nên phá nhịp bằng cách cho 1 người chen ngang giữa câu, hoặc trả lời lệch câu hỏi.
+- **Áp dụng ngay cho phim đang làm:** khi soi lại kịch bản Bát Đũa Chờ Con/Căn Nhà Chia Ba, câu nào nhân vật tự giải thích cảm xúc của chính mình thì nên đổi thành một câu hành động/chi tiết cụ thể để người xem tự suy luận ra cảm xúc đó.
+(Nguồn: [Final Draft – How To Write Naturalistic Dialogue](https://www.finaldraft.com/blog/how-to-write-naturalistic-dialogue), [StudioBinder – Say What? Writing Realistic Dialogue](https://www.studiobinder.com/blog/say-what-writing-realistic-dialogue), [Celtx Blog – Tips for Writing Realistic Dialogue](https://blog.celtx.com/tips-for-writing-realistic-dialogue/))
+
+**2. Phân tích phim ngắn hoạt hình/gia đình viral — "If Anything Happens I Love You" (Netflix, top 10 ở 14 nước):**
+- Bài học chính: phim **xây dần tới tiền đề trung tâm** (chuyện gì đã xảy ra với gia đình) thay vì nói huỵch toẹt ngay từ đầu — đúng kiểu giữ một câu hỏi lớn xuyên suốt, chỉ trả lời gần cuối. Khớp với cách Tập 2 "Căn Nhà Chia Ba" đang giữ bí mật bà Thoa tới C12 (đã áp dụng đúng hướng, không cần sửa).
+- Bài học từ phân tích định dạng "animation 1 phút" nói chung: thành công nằm ở **hình ảnh RÕ, một tiêu điểm DUY NHẤT** mỗi đoạn (không rối nhiều việc cùng lúc trong 1 clip 10 giây) — khớp với nguyên tắc "mỗi clip 10s = 1 hành động/1 diễn biến" đã có sẵn trong quy trình chia cảnh, không phải dồn 2 việc vào 1 clip cho nhanh.
+- Nhạc nền: bài phân tích platform-specific nhắc *nhạc piano nhẹ/nhạc dàn dây cảm xúc* giúp người xem gắn cảm xúc với nhân vật hoạt hình nhanh hơn lời thoại — gợi ý cho các phần không có thoại (cảnh chuyển, cảnh im lặng) nên có nhạc nền rõ tâm trạng hơn là để im hoàn toàn.
+(Nguồn: [RogerEbert.com — short films in focus: if anything happens i love you](https://www.rogerebert.com/features/short-films-in-focus-if-anything-happens-i-love-you), [Binus DKV — Story Arcs in Short Animation: How to Hook the Audience in One Minute](https://binus.ac.id/bandung/dkv/2025/11/04/story-arcs-in-short-animation-how-to-hook-the-audience-in-one-minute/))
+
+**3. Cấu trúc riêng cho đúng khuôn "1 phần = ~1 phút = 6 clip 10s" (khớp sát định dạng phim của anh Trương hơn mọi bài học cũ):**
+- Khung rút gọn 3 phần: **hook (mở) → conflict (đẩy căng) → payoff (trả lời đúng câu hỏi hook đặt ra)** — không cần đủ 3 hồi kịch đầy đủ như phim dài; một phần 1 phút chỉ nên có **1 nhân vật trọng tâm, 1 mục tiêu, 1 trở ngại** cho riêng phần đó, đừng cố nhồi nhiều tuyến.
+- Payoff hay nhất là dạng **"punchline trả lời đúng câu hỏi hook"** — tức là xem xong phần đó phải thấy câu hỏi mở đầu ĐƯỢC TRẢ LỜI (dù trả lời bằng một câu hỏi/twist mới cho phần sau, không phải lấp lửng mà không trả lời gì).
+- Một nguồn (sách viết kịch bản hoạt hình) cảnh báo ngược: **phim ngắn kiểu gag/giải trí thì KHÔNG cần cấu trúc dày** — nếu một phần nào đó của phim anh Trương chỉ là đoạn đệm/hài hước (không cần twist), thì đừng ép nhồi hook-conflict-payoff vào, dễ làm nó cứng và giả tạo.
+- **Cách kiểm nhanh một bản chia cảnh mới (áp dụng ngay):** đọc lại đúng 6 câu mở đầu của 6 clip trong 1 phần — nếu gộp lại không ra được MỘT câu hỏi rõ ràng cho cả phần, nghĩa là phần đó đang bị chia cảnh máy móc (đủ hành động nhưng không có hook/mục tiêu xuyên suốt).
+(Nguồn: [Binus DKV — Story Arcs in Short Animation](https://binus.ac.id/bandung/dkv/2025/11/04/story-arcs-in-short-animation-how-to-hook-the-audience-in-one-minute/), [O'Reilly — Animation Writing and Development, Chapter 7](https://www.oreilly.com/library/view/animation-writing-and/9780240805498/14_Chapter07.html))
+
+**Chưa kiểm chứng:** cả 3 điều trên mới là lý thuyết đọc được, CHƯA thử áp lên một kịch bản thật nào sau ngày hôm nay — lần viết kịch bản tiếp theo (Tập 3 "Căn Nhà Chia Ba" hoặc phim mới) nên soi theo đúng 3 mục trên rồi ghi lại có hợp hay không, như đã làm với bài học 05/12.
+
+### 07/12/2026 — Thêm chương mở đầu (trang bìa trong trình duyệt)
+Học từ video mẫu thứ hai của @hieulab3 (cùng trang Thuận Thiên, 43 giây, chỉ nhạc không lời): phim hậu trường nên **mở bằng một trang bìa hiện NGAY TRONG khung trình duyệt**, chứ không vào thẳng chương đầu. Trình tự 4 giây: khung đen → nền tổ ong mờ sáng dần kèm quầng sáng vàng → logo lục giác phóng từ 0,72 lên 1 → tên thương hiệu giãn chữ từ 16px về 8px → chữ nghiêng "Dựng website" trượt lên → tên sản phẩm trượt lên. Khán giả biết ngay sắp xem gì.
+
+Mẹo lấy nguyên liệu: **dùng luôn ảnh nền gốc của trang** (`assets/hero-bg.jpg`) làm nền bìa, chỉ làm tối bằng `colorchannelmixer=rr=0.34:gg=0.32:bb=0.30`. KHÔNG dùng `eq=brightness=-0.46:saturation=1.25` — ảnh bị ám đỏ. Cũng đừng làm mờ ảnh màn đầu để làm nền: hũ sản phẩm vẫn lộ thành vệt xấu.
+
+Chương mở đầu KHÔNG tính là một bước: thanh tiến trình vẫn 5 đoạn, số bước ẩn đi ở chương này (`b = i - 1`, b < 0 thì ẩn).
+
+Gemini của skill `watch` trả 503 lúc cao điểm → chạy lại với `--engine local --start 0 --end 16 --fps 2 --resolution 700` là đủ soi kỹ đoạn đầu, 0đ. `ffmpeg -pattern_type glob` KHÔNG chạy trên bản Windows này — phải copy sang tên `s00.jpg, s01.jpg...` rồi dùng `-i "s%02d.jpg"`.
+
+### 07/12/2026 — Chương "Thiết kế hình ảnh" làm lại cho rõ
+Kiểu xếp chồng lớp (nền → menu → chữ → hũ) nhìn rối, có ô mờ xấu đè lên. Đổi sang cách của video mẫu, rõ hơn hẳn: **hai tấm ảnh nguyên liệu đặt cạnh nhau, rồi lần lượt được tách nền**. Tấm trái là hũ sản phẩm trên nền trắng, tấm phải là con ong trên **nền xanh**; nền mờ dần nhường chỗ cho **ô caro trong suốt**, kèm huy hiệu xanh "✓ đã tách nền"; tách xong thì hình nhấc lên, con ong nghiêng 5° như đang bay.
+
+Nguyên liệu lấy ngay trong `assets/` của trang: `bee-top.webp` và `hu-cutout.webp` **đã có sẵn kênh trong suốt** (`yuva420p`) — chuyển sang PNG bằng ffmpeg là giữ nguyên nền trong. Không cần tự tách nền.
+
+Ô caro trong suốt bằng CSS: hai `linear-gradient(45deg,...)` chồng nhau, `background-size:28px 28px`, `background-position:0 0, 14px 14px`.
+
+**Phiên đứt giữa lúc quay:** các khung hình đang ghi dở vẫn đủ dung lượng nên `find -size -8k` không tìm ra. Phải kiểm bằng dấu đầu/cuối của JPEG (`FFD8` ... `FFD9`) rồi xoá, `quay.mjs` tự quay lại đúng những khung đã xoá. Lần này hỏng 32 khung.
+
+Lệnh ffmpeg hay vấp trên máy này: `tile` chỉ nhận 1 đầu vào trong `filter_complex` (phải `hstack`/`vstack`); xuất một ảnh từ `lavfi` phải thêm `-frames:v 1`.
+
+---
+
+## Bài học 07/12/2026 — SUÝT MẤT DỮ LIỆU vì nhầm "bản sao thừa" (đã gây thiệt hại thật)
+
+**Lỗi đã xảy ra:** Claude báo có "bản sao thừa 13,3 GB" của VoiceStudio tại
+`AppData\Local\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\VoiceStudio` và xoá nó.
+Thực ra **không có bản sao nào** — đó chính là thư mục thật `AppData\Roaming\VoiceStudio`
+nhìn qua đường dẫn khác (lớp cách ly của app Claude tự đổi tên đường dẫn ghi vào AppData).
+Kết quả: xoá sạch `runtime\project` (11 GB: Python + torch + toàn bộ thư viện). Backend vẫn
+trả `ok` thêm một lúc vì tiến trình đã nạp vào RAM — nên tưởng không sao.
+
+**Khắc phục:** mã nguồn gốc còn nguyên trong `Programs\VoiceStudio\resources` (648 MB) →
+copy lại vào `runtime\project` (phải copy ĐỦ cả `README.md`, thiếu nó thì build lỗi
+`OSError: Readme file does not exist`) → `uv python install 3.11` → `uv sync` với đường dẫn
+python.exe chỉ định rõ. Mất ~1 giờ tải lại ~3 GB. Không mất file nào của anh Trương.
+
+**Nguyên tắc BẮT BUỘC từ nay, trước khi xoá bất kỳ thư mục nào > 100 MB:**
+1. Tạo file đánh dấu trong thư mục "thật": `echo test > <thatduong>\__danhdau.txt`
+2. Kiểm tra file đó có xuất hiện ở thư mục định xoá hay không.
+   Có xuất hiện = CÙNG MỘT THƯ MỤC → KHÔNG ĐƯỢC XOÁ.
+3. Chỉ xoá khi file đánh dấu KHÔNG xuất hiện.
+4. Mọi đường dẫn chứa `AppData\Local\Packages\Claude_*\LocalCache\` đều là ảnh chiếu của
+   thư mục thật — coi như không tồn tại, tuyệt đối không xoá.
+5. Không dùng `robocopy /MIR <thumucrong>` để xoá nữa — nó xoá không hỏi, không vào Thùng rác.
+
+**Dấu hiệu nhận ra sớm:** file "đang bận / Device or resource busy" khi xoá cái mình nghĩ là
+bản sao thừa → chứng tỏ app đang chạy đang GIỮ chính những file đó → đó là bản thật.
+
+
+### 07/12/2026 (chiều) — Hai sửa nhỏ nhưng quan trọng
+1. **Không chép địa chỉ máy của người khác.** Thanh tab trình duyệt từng ghi `localhost:5173` (lấy từ video mẫu) — anh Trương bắt bỏ vì "mình đang dùng máy khác". Đổi thành tên trang (`Thuận Thiên Shop`) và `index.html`. Bài học: mọi chi tiết chép từ video tham khảo phải soi lại xem có phải của mình không.
+2. **Nhãn viết gì thì phải làm đủ cái đó.** Đầu khung chương 2 ghi "TÁCH NỀN · MÀU · CHỮ" mà phim chỉ có phần tách nền → anh Trương hỏi ngay "đoạn này phải chọn màu đã chứ". Đã thêm **bảng màu thương hiệu** ở đáy khung: 5 ô màu lấy đúng từ trang (#1E1206, #8A5A17, #E0A21A, #F3C65B, #FBF4E4) hiện lần lượt, ô vàng mật nhích lên + viền trắng + ghi "#E0A21A · vàng mật ong". Nén phần tách nền lại để vẫn gọn trong 11 giây, không phải dịch các chương sau.
+
+Mẹo tiết kiệm thời gian: **chỉ xoá các khung của chương vừa sửa rồi chạy lại `quay.mjs`** — nó bỏ qua khung đã có, chỉ quay phần thiếu (446 khung thay vì 2280).
+
+### 07/12/2026 — Thanh trình duyệt phải đúng hệ điều hành của mình
+Khung trình duyệt trong phim đang dùng **3 chấm tròn đỏ/vàng/xanh — đó là macOS**, trong khi anh Trương dùng Windows. Anh bắt đổi. Kiểu Windows đúng là:
+- Tab hình chữ nhật **bo góc trên**, nền sáng hơn thanh tiêu đề, có favicon nhỏ bên trái, kế bên là dấu `+` thêm tab.
+- Ba nút ở **bên PHẢI**: gạch ngang (thu nhỏ) · ô vuông (phóng to) · dấu X; nút X nền **đỏ #c42b1c**, dấu X trắng. Vẽ bằng SVG cho nét sắc.
+- Màn hình máy tính nhỏ ở chương cuối cũng phải đổi theo (trước là 3 chấm xám).
+
+Bài học chung: chép bố cục từ video tham khảo thì phải soi lại từng chi tiết xem có hợp với mình không — địa chỉ máy (`localhost:5173`), nút cửa sổ kiểu Mac đều là của người ta.
+
+## 07/12/2026 — Đoạn giữa "viết code dựng web" (Thuận Thiên)
+- **Dựng preview thật thay vì ghép giả:** muốn cảnh "code tới đâu web hiện tới đó", đừng crop ảnh rồi dán lớp (nền sẽ lệch). Cách đúng: mở trang thật offline, inject CSS `visibility:hidden` cho các phần chưa có, chụp 6 trạng thái (`chupbuoc.mjs`) → nền khớp 100%. ĐÃ THỬ, tốt.
+- **Ẩn luôn phần tử bay tự do** (`.bee-anim`, `.b3d`, `.halo`) ở các bước đầu, không chỉ ẩn khối cha — nếu không con ong hiện ra khi trang còn trắng.
+- **Tô màu code: không dùng chuỗi replace nối tiếp.** Regex thứ hai sẽ ăn vào `<span class=...>` mà regex thứ nhất vừa chèn, làm lộ thẻ ra màn hình. Phải quét ký tự một lượt (tokenizer) rồi mới escape. ĐÃ THỬ, lỗi rõ trên ảnh soi.
+- **Chiều dài dòng code phải tính trước:** editor rộng W px, số dòng 54 px, JetBrains Mono cỡ F → mỗi ký tự ≈ 0,6×F. Với W=620, F=18 thì tối đa ≈ 49 ký tự. Dòng dài hơn bị cắt mép, phải rút gọn (bỏ `href`, bỏ `assets/`, tách `h1` thành 2 dòng).
+- **Toạ độ vùng hover trong preview:** lấy toạ độ trong ảnh gốc (1048 px) rồi nhân tỉ lệ preview, cộng offset của khung — đừng ước lượng bằng mắt, lệch là quầng sáng rơi ra ngoài nút.
+- **Python ghi file phải đặt TRƯỚC lệnh print tiếng Việt**, nếu không `UnicodeEncodeError` làm hỏng cả lần sửa mà vẫn tưởng đã lưu.
+- **Đừng cho con trỏ chuột kéo thanh cuộn.** Anh Trương nhận xét 07/12/2026: cảnh "tay cầm thanh trượt kéo xuống" trông nghiệp dư. Chuyên nghiệp hơn là người đang gõ bàn phím, chuột nằm ngoài khung, còn trang xem trước TỰ cuộn và tự cập nhật. Thanh cuộn vẫn hiện, nhưng tự trôi.
+- **Phần xem thành phẩm cần dài gấp nhiều lần phần dựng.** Nhịp anh duyệt: gõ code 0–7 giây, trang cuộn chậm 7–23 giây (16 giây), kết 23–26,6. Code vẫn gõ tiếp bên trái suốt lúc trang cuộn, mỗi nhóm code khớp đúng phần trang đang trôi qua.
+- **"Cuộn nhanh quá" có khi không phải do tốc độ mà do thiếu khung.** 120 ảnh cho 4589 px trang = mỗi ảnh nhảy 38 px; phát 15 giây thì mắt thấy giật bậc và tưởng là nhanh. Quay lại 460 khung cho cùng quãng đường thì trôi mượt hẳn, cảm giác chậm hơn nhiều dù tốc độ px/giây gần như cũ. Kiểm tra số khung TRƯỚC khi chỉnh thời lượng. ĐÃ THỬ 07/12/2026, đúng.
+- **Dùng nội suy tuyến tính cho cuộn dài**, không dùng ease-in-out: eio làm đoạn giữa chạy nhanh gần gấp rưỡi trung bình, chính là chỗ người xem thấy "vèo một cái".
+
+## 07/12/2026 — Video "các con trỏ dựng web" (DungWeb_ThuanThien.mp4)
+
+Đã thử, kết quả tốt (0đ):
+- **Chụp theo từng bước xây (chupbuoc.mjs / chupsection.mjs)** là cách đúng để diễn tả trang web đang hình thành: chèn `<style id="buocCss">` vào trang thật rồi `visibility:hidden` phần chưa dựng, chụp ảnh. Nền khớp 100%, hơn hẳn cắt-ghép lớp.
+- **Chụp theo selector, không theo id**: `PHAN` lúc đầu chỉ liệt kê id (`#nguyen-lieu`...) nên **sót `section.premium`** (ảnh hũ lớn + "Viên Tinh Nghệ Sữa Ong Chúa") — anh Trương phát hiện bằng ảnh chụp giây 19. Bài học: liệt kê khối theo selector, đối chiếu lại toàn trang trước khi quay.
+- **Con ong bay phải là một mảnh được dựng**, không được tự hiện: ẩn `.bee-anim,.bee-far,.b3d,.halo,video.fly` ở bản `pNa`/`pNb`, bản `pNc` mới có ong; lưu khung bao của ong vào `ong.json` để vẽ khung kéo đúng chỗ.
+- **Mở đầu cho 10 con trỏ tụ lại quay tròn rồi tách ra nhận việc** (giống video mẫu): bay từ ngoài khung vào vòng tròn R=236 ở (524,900), quay 162°/s từ 0,6s đến 2,0s, tản ra vị trí làm việc tới 2,52s. Dựng bắt đầu ở 2,60s.
+- **Mỗi mảnh hai nhịp**: một con trỏ kéo ra khung nét đứt kèm nhãn CSS (`h1 .copy`, `#dat-hang`...), rồi một con trỏ *khác* quét nội dung thật vào. 42 mảnh → cảm giác "tạo từng tí một", không phải một cú click ra cả khung.
+
+Lỗi đã gặp và cách tránh:
+- **Regex lọc danh sách `<img>` đòi đúng 4 dấu cách đầu dòng** — một lần `.strip()` trước đó đã bỏ thụt lề nên chỉ thấy 19/21 ảnh mà không báo lỗi. Đừng đưa thụt lề vào regex.
+- **TDZ của JavaScript**: `const VAT` ở trên dùng `VONG_T3` khai báo ở dưới → trang chết ngay lúc nạp, biểu hiện là `window.__setup is not a function`. Khai báo hằng số thời gian trước mọi khối dùng nó.
+- **Khai báo trùng `const VAT`** (đoạn cũ sót lại sau một lần replace) → `SyntaxError`. Cách dò nhanh: tách `<script>` ra `kt.js` → `node --check kt.js` → chạy với DOM giả, trước khi tốn công quay.
+- **Mốc thời gian trượt trang chép tay** sẽ lệch khỏi lúc mảnh dựng xong. Phải suy ra: `MANH[idx].xong + 0.26`.
+- **10 con trỏ dồn hết xuống đáy** vì vị trí nghỉ đặt gần nhau → rải `nghi` khắp khung 1080×1920.
+- **Ghép phim: đừng để trang hoàn chỉnh xuất hiện nhiều lần.** v11 nối cả 3 đoạn → trang thành phẩm hiện 3 lần (chương "Website hoàn chỉnh", "Đẹp trên mọi màn hình" của phim cũ, rồi lại cuộn trang ở cuối đoạn con trỏ). Anh Trương bắt ngay. Cách sửa: cắt phim cũ ở hết chương "Màn đầu thành hình" (40,4s), để bản hoàn chỉnh chỉ nằm ở đoạn cuối cùng → v12 dài 1'25. Lần sau trước khi ghép phải liệt kê từng chương xem cảnh nào lặp lại.
+
+## 07/12/2026 — Ghép người thật vào video (v17, đã đăng)
+
+Đã thử, kết quả tốt (0đ):
+- **Xoá phông người bằng rembg + model `u2net_human_seg`**, chạy trên máy: `pip install rembg`, model tự tải 176 MB về `C:\Users\Admin\.rembg\models`. Tách sạch cả tóc và gọng kính. ~0,57 giây/khung trên CPU → 2.412 khung mất ~20 phút; **chạy 2 tiến trình song song** (một chạy xuôi, một chạy ngược danh sách, bỏ qua file đã có) thì còn một nửa.
+- **Tua nhanh trước, tách nền sau.** Video gốc 3 phút 54 → `setpts=PTS/2.914` còn đúng 1 phút 20 (bằng độ dài phim) → cắt ra 2.412 khung → mới tách nền. Làm ngược lại thì phí gấp 3 lần công.
+- **Cỡ và vị trí người theo mẫu Hiếu Lab**: cao ~440px trên khung 1920 (23%), sát đáy, cách mép phải ~70px, thân dưới bị khung cắt. Tính bằng cách chụp một khung của video mẫu rồi đo. Trước đó tự đoán 45% → anh Trương bảo "thu nhỏ lại cho cân đối".
+- **Cắt sát viền người trước khi ghép**: đo khung bao alpha>40 trên các khung lấy mẫu (`np.where`), ở đây ra y 319–959, nên `crop=540:641:0:319` rồi mới `scale`. Không cắt thì người bị nhỏ tí trong một ô trong suốt to.
+
+Bài học khác:
+- **Nhạc không lời thì đừng cố dò lời.** Anh Trương muốn lời bài hát TikTok để tìm nhạc. Đã tách giọng bằng `demucs --two-stems=vocals` rồi cho Whisper `medium` và `large-v3` nghe: chỉ ra câu vô nghĩa khác nhau mỗi lần ("Thank you", "Welcome to teaching...") — dấu hiệu máy đoán bừa khi không có tiếng người. Cái demucs tách ra là tiếng synth lead. Kết luận sớm, đừng chạy thêm model to.
+- `faster_whisper` bản trên máy lỗi `av.open() got an unexpected keyword 'metadata_errors'` khi truyền đường dẫn file → cách tránh: tự `ffmpeg` ra wav 16 kHz mono rồi truyền mảng numpy vào `transcribe`.
+- **Git Bash chạy `python ... &` thì tiến trình bị bỏ rơi**, Claude nhận thông báo "đã xong" ngay trong khi việc còn chạy. Dùng PowerShell `Start-Process -WindowStyle Hidden`, rồi đặt một lệnh nền `until [ $(ls thumuc | wc -l) -ge N ]; do sleep 20; done` để biết lúc nào thật sự xong.
+- **Ảnh bìa: bỏ mọi câu nhắc thời lượng và mọi chữ "AI".** Anh Trương gạt cả hai. Hướng cuối cùng anh chốt: anh là người **thiết kế website** (không phải người bán sản phẩm trong web mẫu), tiêu đề "QUY TRÌNH LÀM MỘT WEBSITE", cap mở bằng "Thiết kế một trang bán hàng từ con số 0" và kết bằng lời mời liên hệ làm web.

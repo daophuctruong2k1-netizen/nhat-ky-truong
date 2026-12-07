@@ -165,3 +165,27 @@ Nhân bản kiến trúc Phòng agent VINEX (mục 5) cho mọi phim hoạt hìn
 - **App điện thoại "Phòng agent Làm Phim" (04/12/2026, 0đ):** `MoPhongAgent_LamPhim.bat` mở máy chủ `PhongAgent_LamPhim\server.js` (cổng **7800**, khác cổng VINEX 7799 để chạy song song được) và đường ra internet bằng `_tunnel\cloudflared.exe` riêng. Ba tab: **Phòng** (chat tổng) · **Bảng** (tiến độ ảnh/video của phim đang chọn + 5 nhân viên) · **Duyệt** (ảnh/video/ghép chờ quyết, nút Duyệt/Làm lại). Quyền ở `QuyenApp.json`, đang để **Mức C** như VINEX (phòng tự sửa file, chạy ffmpeg). Mật khẩu ở `PhongAgent_LamPhim\MatKhau.txt`. Địa chỉ 3G đổi mỗi lần mở lại — đọc dòng trycloudflare trong `PhongAgent_LamPhim\_tunnel\tunnel.log`. Agent báo việc bằng `node baocao.js <agent> "<nội dung>" <ảnh/video...>` (file `baocao.js` giống VINEX nguyên vẹn). Báo cáo KHÔNG thay cho duyệt.
 - Mục chờ duyệt ghi vào `PhongAgent_LamPhim\ChoDuyet.json` (mảng `muc`, `loai`: `anh`/`video`/`ghep`).
 - Việc còn để sau: thử thật quy trình "bàn với nhau" (phim-kiemduyet gọi 3 agent qua tool Agent) trên một ảnh thật; dùng `/phimmoi` (hệ thống n8n cũ, mục 3.2) hay lệnh phòng chat để tạo phim mới khi cần.
+
+---
+
+## 7. Dọn ổ đĩa 07/12/2026 — các thư mục đã chuyển sang ổ D
+
+Ổ C từ 4,55 GB → **20,33 GB** trống. Ổ D còn 8,7 GB.
+
+**Đã chuyển sang ổ D (dữ liệu tĩnh, không script nào trỏ tới):**
+| Cũ (ổ C) | Mới (ổ D) | Dung lượng |
+|---|---|---|
+| `C:\Users\Admin\Videos` | `D:\Videos_tuC` | 5,9 GB |
+| `C:\Users\Admin\Downloads` | `D:\Downloads_cu` | 4,7 GB |
+| `C:\Users\Admin\Documents\Claude-SaoLuu-TaiKhoanCu` | `D:\Claude-SaoLuu-TaiKhoanCu` | 1,3 GB |
+| `C:\Users\Admin\Documents\Codex` | `D:\Codex` | 0,5 GB |
+
+`Downloads` và `Videos` bên C đã được tạo lại rỗng để dùng tiếp như thường.
+
+**KHÔNG chuyển, giữ nguyên ở ổ C:**
+- Toàn bộ `C:\Users\Admin\Pictures` — mọi script, 10 agent, bot và CLAUDE.md đều trỏ vào đây.
+- `C:\Users\Admin\Documents\VINEX-video-Tet` (2 GB) — `NguyenTac_DangBai_VINEX.md` và lịch đăng đang trỏ tới.
+
+**Đã xoá:** `D:\vinex-ai\pylib` + `hf` + `pipcache` (11,7 GB — môi trường Stable Diffusion, bỏ từ 01/12). **Giữ `D:\vinex-ai\esrgan`** 51 MB — công cụ làm nét Real-ESRGAN, bản duy nhất trên máy.
+
+**Bài học:** máy reset giữa lúc copy làm file 2,7 GB bên đích có đủ dung lượng nhưng nội dung hỏng. Từ nay chuyển file lớn phải đối chiếu mã hạch MD5 trước khi xoá bản nguồn, không tin con số dung lượng.

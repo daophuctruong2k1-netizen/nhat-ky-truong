@@ -16,7 +16,10 @@
 - [Bài FB phải có nút Gửi tin nhắn](feedback-fb-nut-gui-tin-nhan.md) — luôn bật "Thu hút tin nhắn" trước khi đăng/lên lịch cho page VINEX
 - [Video VINEX xào lại](project-video-vinex-xao-lai.md) — 81 clip thu về, 13 clip đã dựng, hồ sơ ở BanGiao_VideoVINEX_04-12-2026.md
 - [Phòng agent Làm Phim](project-phong-agent-lam-phim.md) — clone VINEX, cổng 7800, 5 agent "bàn với nhau", chưa thử việc thật
-- [Trực page: chỉ tin nhắn + kèm ảnh](feedback-truc-page-chi-tin-nhan.md) — không trả lời bình luận, mọi câu trả lời phải có ảnh mẫu
+- [Chia việc page VINEX](feedback-truc-page-chi-tin-nhan.md) — tuvan trực tin nhắn, binhluan trả lời bình luận bài đăng, bỏ qua LIVE
 - [Agent tự duyệt bài](feedback-agent-tu-duyet-bai.md) — anh uỷ quyền 05/12, vinex-kiemduyet duyệt thay anh
 - [Nói chuyện tự nhiên](feedback-noi-chuyen-tu-nhien.md) — tin trả lời khách: tối giản 2–3 câu, không rập khuôn kiểu AI
 - [Tải ảnh lên Business Suite](project-tai-anh-business-suite.md) — gài bẫy input file + file_upload, ảnh phải ở Pictures\_vinex_tam\_anh_dang
+- [Kiểm tra trước khi xoá](feedback-kiem-tra-truoc-khi-xoa.md) — tạo file đánh dấu chứng minh 2 đường dẫn khác nhau; LocalCache\Claude_* là ảnh chiếu, không phải bản sao
+- [Công cụ làm nét Real-ESRGAN](reference-cong-cu-lam-net-esrgan.md) — D:\vinex-ai\esrgan, bản duy nhất trên máy, đừng xoá
+- [Phòng Agent dạy AI](project-phong-agent-day-ai.md) — 22 agent chạy ẩn ở C:\PhongAgent, tự đăng 100%, trần an toàn trong chot-quota.py
