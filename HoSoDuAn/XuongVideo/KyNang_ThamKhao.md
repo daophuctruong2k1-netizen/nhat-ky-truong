@@ -644,3 +644,101 @@ Bài học khác:
 - `faster_whisper` bản trên máy lỗi `av.open() got an unexpected keyword 'metadata_errors'` khi truyền đường dẫn file → cách tránh: tự `ffmpeg` ra wav 16 kHz mono rồi truyền mảng numpy vào `transcribe`.
 - **Git Bash chạy `python ... &` thì tiến trình bị bỏ rơi**, Claude nhận thông báo "đã xong" ngay trong khi việc còn chạy. Dùng PowerShell `Start-Process -WindowStyle Hidden`, rồi đặt một lệnh nền `until [ $(ls thumuc | wc -l) -ge N ]; do sleep 20; done` để biết lúc nào thật sự xong.
 - **Ảnh bìa: bỏ mọi câu nhắc thời lượng và mọi chữ "AI".** Anh Trương gạt cả hai. Hướng cuối cùng anh chốt: anh là người **thiết kế website** (không phải người bán sản phẩm trong web mẫu), tiêu đề "QUY TRÌNH LÀM MỘT WEBSITE", cap mở bằng "Thiết kế một trang bán hàng từ con số 0" và kết bằng lời mời liên hệ làm web.
+
+## 07/12/2026 — Bài học khi dựng chốt chặn số liệu (sản phẩm trực page)
+
+Bối cảnh: `SanPham_TrucPage\loi\traloi.js` — chốt chặn đọc lại câu AI soạn, chặn nếu có con số
+không có trong sổ tay. Mục đích: phần mềm không bao giờ nói sai giá với khách.
+
+**Đã thử, tốt hơn:**
+- Tách phần thuần (đọc số, đếm câu, nhận diện việc phải hỏi chủ shop) khỏi phần gọi AI →
+  kiểm tra được 64 bài mà không tốn một lượt gọi AI nào.
+- Chặn ngay ở đầu vào trước khi gọi AI (khách đòi hoàn tiền, xin giảm thêm) → tiết kiệm lượt gọi.
+
+**Lỗi đã gặp, cách sửa:**
+- **Hai bộ xử lý cùng một thứ thì sẽ lệch.** Em viết bộ đọc số tiền ở cả `phongvan.js` và
+  `traloi.js`; bộ sau thiếu `\s*` nên đọc "1 triệu 8" thành 1.000.000 → chặn oan câu trả lời đúng.
+  Sửa: thêm bài kiểm tra buộc hai bộ khớp nhau trên cùng một danh sách mẫu.
+- **Đếm câu bằng dấu chấm thì vỡ khi gặp số tiền tiếng Việt.** "1.800.000đ" thành 3 câu.
+  Sửa: gộp dấu chấm/phẩy nằm giữa hai chữ số trước khi tách câu.
+- **Chặn oan tệ hơn không chặn.** Khách nhắn mà không được trả lời, chủ shop không biết vì sao.
+  Mỗi luật chặn phải có kèm bài kiểm tra "trường hợp đúng thì KHÔNG được chặn".
+
+**Chỉ chạy thử bằng AI thật mới lộ hai lỗi này** — bài kiểm tra ban đầu đều xanh hết.
+
+---
+
+## 08/12/2026 — Tự học kịch bản: hook 3 giây, cấu trúc cliffhanger, lời thoại tự nhiên
+
+Buổi tự học định kỳ của nhân viên kịch bản (chưa viết kịch bản cụ thể cho phim nào, chỉ gom kỹ năng để dùng ngay khi viết thật). 3 chủ đề hôm nay, không trùng các mục đã ghi trước.
+
+**1. Hook 3 giây đầu — đừng mở bằng cảnh yên bình, mở bằng thứ gây hỏi**
+- Mẹo thực chiến: câu/cảnh mở đầu phải tạo CĂNG THẲNG, TÒ MÒ hoặc SỰ NHẬN RA — không chỉ công bố chủ đề. Mở yếu kiểu "Đây là cảnh nhà bà gói bánh chưng ngày Tết" chỉ là chú thích, không phải hook.
+- Chủ đề phải nhận ra được NGAY CẢ KHI TẮT TIẾNG (quan trọng vì TikTok hay tự động phát không âm thanh) — nghĩa là khung hình đầu tiên phải tự kể được chuyện bằng hình, không chỉ dựa vào lời.
+- Một dạng hook hợp phim gia đình: "kết quả trước" (cho xem khoảnh khắc đẹp/căng trước, rồi mới kể quá trình) và "nỗi đau/khoảnh khắc quen thuộc" (đúng cảnh ai cũng từng gặp, như mâm cơm thiếu người, đứa trẻ đợi ở cổng).
+- **Áp dụng cho "Chuyện Tết Quê Nhà" Tập 2 (khi làm):** đừng mở Tập 2 bằng cảnh nồi bánh chưng đang sôi yên bình như Tập 1 đã làm — nên mở bằng một chi tiết lạ/thiếu vắng gây hỏi ngay (ví dụ: bếp lửa tắt, chỗ ngồi gói bánh năm ngoái giờ trống, hoặc một câu hỏi ai đó buông ra mà chưa giải thích). Để cảnh yên bình (nồi bánh, sân nhà) xuất hiện SAU hook, làm bối cảnh.
+- **Áp dụng cho "Bát Đũa Chờ Con":** mỗi clip C0x khi ghép thành 1 phần, cảnh MỞ phần (không phải mở từng clip 10s) nên bắt đầu từ chi tiết gây hỏi (bát đũa dư ra một bộ, ghế trống) thay vì cảnh sinh hoạt thường.
+
+**2. Cấu trúc kể có "nút thắt → mở nút" rõ, kết mỗi phần theo kiểu cliffhanger không hụt hẫng**
+- Khung phổ biến: HOOK → CONFLICT (xung đột nhỏ) → ESCALATION (đẩy lên) → REVERSAL (một chi tiết làm người xem hiểu lại vấn đề) → PAYOFF/kết. Với phim ngắn hoạt hình, một nguồn rút gọn thành ba nhịp: Hook → Conflict → Payoff, và nhấn mạnh: **kết phải giải đúng cái hook đã mở ra**, không lệch chủ đề.
+- Cách kết một tập/phần có tập sau mà KHÔNG hụt hẫng: phần kết phải NO ĐỦ cảm xúc của chính tập đó (đóng xong một nút thắt nhỏ) nhưng để lại một chi tiết chưa giải (thường là "mối đe doạ/câu hỏi sắp xảy ra" — nhân vật SẮP đối mặt với điều gì đó, chưa phải lúc đối mặt). Tránh kiểu "đánh lừa rồi bỏ lơ" (gợi một câu hỏi ở cuối mà tập sau không trả lời) — làm vậy được xem nhiều lần đầu nhưng hỏng cả loạt về sau.
+- Phim ngắn gia đình quốc tế hay dùng việc "sửa lỗi quá khứ" hoặc "một vật/đồ gia truyền" làm mạch xung đột chính (khớp với "nồi bánh chưng của bà", "bát đũa chờ con" — cả hai phim của anh Trương đều đã đi đúng hướng này tự nhiên, không cần đổi).
+- **Áp dụng:** khi viết lại hoặc chia cảnh cho các phần sau, luôn tự hỏi "kết phần này đã NO ĐỦ cảm xúc của chính phần đó chưa, và chi tiết gợi mở tập sau có PHẢI nối thẳng vào xung đột đã có (không phải chi tiết mới bịa ra) không".
+
+**3. Lời thoại tự nhiên, không sến, không giảng đạo**
+- Cách kiểm tra nhanh "có sến không": đọc thoại to lên — câu viết trên giấy có thể ổn nhưng đọc thành tiếng lại cứng, kịch. Trước khi chốt lời thoại một cảnh, nên đọc thử.
+- Tránh thoại kiểu "giảng đạo"/nói đúc kết cảm xúc hộ người xem (ví dụ nhân vật tự nói "Con thấy yêu gia đình mình lắm") — khán giả Việt phản ứng xấu với kiểu này (dẫn chứng: phản hồi thật trên VnExpress về thoại phim Việt mang tính thuyết giáo). Nên để HÀNH ĐỘNG mang cảm xúc, thoại chỉ cần ngắn, có thể ngập ngừng hoặc nói lệch ý thật của nhân vật.
+- Đặt xung đột vào việc NHỎ hằng ngày (mâm cơm, tiền nong, một món đồ, một chỗ ngồi) thay vì lời tuyên bố lớn — đúng với hướng "nồi bánh chưng", "bát đũa" đang làm, không cần đổi kiểu xung đột, chỉ cần giữ thoại NGẮN và bớt nói huỵch cảm xúc ra miệng nhân vật.
+- **Áp dụng khi duyệt lại kịch bản đã viết (C01–C09 Bát Đũa Chờ Con):** rà các dòng thoại dài giải thích cảm xúc — cắt ngắn, chuyển phần đó sang hành động/ánh mắt/khoảng lặng nếu có thể (phim đã dùng camera tĩnh, góc rộng — hợp để diễn bằng hình hơn là lời).
+
+Nguồn tham khảo đã đọc hôm nay (bài blog công cụ AI + 1 bài tổng hợp góp ý thật trên báo Việt, không phải nghiên cứu học thuật, nên các mẹo trên dùng như kinh nghiệm thực chiến, không phải số liệu đã kiểm chứng): dev.to (hook engineering 2026), capcut.com (hook formulas, cliffhanger endings), binus.ac.id (story arcs in short animation), genra.ai/wavespeed.ai (AI short drama cliffhanger formula), vnexpress.net (phản hồi về lời thoại phim Việt), brandsvietnam.com (7 điều viết kịch bản phim ngắn).
+
+## 08/12/2026 — Dựng trang web cho phần mềm trực page (SanPham_TrucPage, B6)
+
+- **Đã thử, tốt:** mọi con số phải bấm nút xác nhận mới vào sổ tay. Trên điện thoại làm hai nút
+  TO, xanh "Đúng rồi" / đỏ "Chưa đúng" — chủ shop không cần đọc, nhìn màu là biết bấm gì.
+- **Đã thử, tốt:** tách máy chủ thành hàm `taoMay({goiAI})` để bài kiểm tra tiêm hàm AI giả vào,
+  chạy 17 bài kiểm tra web mà không tốn một lượt gọi AI nào.
+- **Đã thử, tốt:** chặn 5 việc phải hỏi chủ shop TRƯỚC khi gọi AI → câu "bớt giá đi em" bị chặn
+  tức thì, không tốn lượt gọi.
+- **Bài học:** khi điều khiển trang web bằng trình duyệt tự động, đừng gộp "gõ chữ" và "bấm nút"
+  vào cùng một lượt nếu trang có xoá ô nhập sau khi gửi — chữ bị nuốt. Gõ xong, lượt sau mới bấm.
+- **Bài học (lặp lại từ B3):** viết hai bộ xử lý cùng một thứ là sẽ lệch. Nếu buộc phải có hai,
+  viết luôn một bài kiểm tra so hai bộ với nhau.
+
+## Bài học 08/12/2026 — đọc TÊN thư mục cache là đoán sai, phải soi vào trong
+
+Dọn ổ C, em đã định xoá 2 thứ dựa trên cái tên, cả 2 đều sai:
+
+| Em tưởng | Thực tế | Nếu xoá |
+|---|---|---|
+| `.cache\watch` 3.648 MB = video tải về của skill `watch` | là `whisperx-venv` — bộ Python + faster-whisper của skill `nghe-video` và `watch` | mất 3,6 GB, phải cài lại cả torch |
+| `.cache\codex-runtimes` 2.665 MB = runtime của Codex đã chuyển sang D | Codex **đang chạy thật** (`AppData\Local\OpenAI\Codex`); bên trong có 1 bản đang dùng + 17 bản `.previous-*` cũ | gãy Codex đang chạy |
+
+**Cách làm đúng, theo thứ tự:**
+1. `Get-ChildItem <thư mục> -Force` xem bên trong là gì — đừng tin cái tên.
+2. `Get-Process | Where-Object { $_.Path -like '*<tên>*' }` xem có tiến trình nào đang dùng; lấy cả `.Path` vì tên tiến trình trùng nhau (`codex` ở đây là OpenAI Codex, không phải app Claude).
+3. Với kho mô hình AI: `grep` vào skill xem **nó gọi bản nào**. Skill `nghe-video` (`nghe.py:25`) và `watch` (`config.py:154`) đều mặc định `small` 464 MB — nên `large-v3` 2.948 MB và `medium` 1.460 MB mới là bản dư, không phải ngược lại.
+4. Thư mục `.previous-*` / `.old` trong kho runtime là bản cũ đã bị thay — xoá được, nhưng **giữ lại 1 bản mới nhất làm đường lùi**.
+
+**Lỗi đo dung lượng:** hôm 07/12 em báo `.cache\huggingface` = 685 MB, thực tế 5.092 MB — em đã đo một thư mục con rồi gọi đó là cả kho. Đo thư mục nào thì `robocopy <chính thư mục đó> NUL /L /S /BYTES`, rồi cộng các con lại so với tổng; lệch là đo sai.
+
+**Dấu hiệu "ổ C tụt nhanh" có thể là ảo:** C 12,5 → 9,34 GB nhìn như đang bị ngốn trong mấy phút, thực ra tin nhắn trước cách đó cả một đêm. Trước khi báo động, xem lại mốc thời gian của chính lần đo trước.
+
+## 08/12/2026 — Nối Facebook cho phần mềm trực page (B4 + B5)
+
+- **Bài học quan trọng nhất, lặp lại lần thứ hai:** vá cho hai bộ xử lý khớp nhau là chưa đủ —
+  chúng sẽ lệch ở chỗ khác. Phải **gộp làm một**. Lần 07/12 em thêm bài kiểm tra canh hai bộ
+  đọc số; 08/12 chúng lệch tiếp ở chỗ khác. Gộp vào `loi/so.js` mới hết.
+- **Đã thử, tốt:** chạy thử cả đường với "Facebook giả, AI thật" (tự ký chữ ký giống hệt
+  Facebook rồi tự bắn vào máy chủ của mình). Bắt được 2 lỗi mà 111 bài kiểm tra không bắt được.
+- **Bài học về đọc số tiền Việt:** dấu chấm vừa là phân cách nghìn ("1.800.000") vừa là dấu
+  thập phân ("1.8 triệu"). Phân biệt bằng độ dài nhóm cuối — đúng 3 chữ số thì là phân cách nghìn.
+- **Đã thử, tốt:** token đi trong header, không bao giờ nằm trên URL (URL bị ghi vào log máy chủ,
+  log proxy). Và che token trong mọi câu báo lỗi trước khi in ra hay ghi nhật ký.
+- **Bài học:** webhook phải trả 200 cho Facebook NGAY, rồi mới làm việc. Chờ làm xong mới trả lời
+  thì quá 20 giây Facebook bắn lại, khách bị trả lời hai lần.
+- **Bài học thêm (08/12, chạy thật mới lộ):** Facebook nhắc lại token trong câu báo lỗi của nó
+  ("Malformed access token EAA..."). In nguyên văn là token hiện lên màn hình — mà màn hình
+  thì hay bị chụp gửi đi. Mọi chữ nhận từ dịch vụ ngoài phải qua một hàm che trước khi in
+  hay ghi nhật ký, và hàm đó để MỘT chỗ dùng chung.

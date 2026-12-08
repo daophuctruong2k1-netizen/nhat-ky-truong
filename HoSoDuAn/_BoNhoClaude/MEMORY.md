@@ -23,3 +23,6 @@
 - [Kiểm tra trước khi xoá](feedback-kiem-tra-truoc-khi-xoa.md) — tạo file đánh dấu chứng minh 2 đường dẫn khác nhau; LocalCache\Claude_* là ảnh chiếu, không phải bản sao
 - [Công cụ làm nét Real-ESRGAN](reference-cong-cu-lam-net-esrgan.md) — D:\vinex-ai\esrgan, bản duy nhất trên máy, đừng xoá
 - [Phòng Agent dạy AI](project-phong-agent-day-ai.md) — 22 agent chạy ẩn ở C:\PhongAgent, tự đăng 100%, trần an toàn trong chot-quota.py
+- [SanPham_TrucPage](project-sanpham-trucpage.md) — phần mềm trực page bán cho khách, thiết kế đã duyệt 07/12, đang dựng demo
+- [Agent tự duyệt phim](feedback-agent-tu-duyet-phim.md) — anh uỷ quyền 08/12, phim-kiemduyet duyệt thay anh, chỉ đăng TikTok vẫn tự tay
+- [Cấm nén video](feedback-cam-nen-video.md) — gửi bản chuẩn không nén, nặng mấy anh tự tải, đừng tự ý tạo bản "xem thử" nén nhẹ

@@ -12,6 +12,56 @@ Mẫu mỗi mục:
 
 ---
 
+## 08/12/2026
+
+### [Claude Code] Phòng agent VINEX — kiểm kê 3 phòng agent đang chồng chéo, bắt đầu tái cơ cấu với một "Master"
+- Mình hỏi/giao: anh Trương đưa một báo cáo đề xuất tái cơ cấu "Phòng Agent VELTRIX" (soạn bằng Codex/ChatGPT, lưu ở `Documents\Codex\2026-12-08\...\Bao-cao-de-xuat-tai-co-cau-Phong-Agent-VELTRIX.md`), giao kiểm kê lại cho đúng trước khi làm theo.
+- AI làm: đọc kỹ mới phát hiện trên máy có **3 phòng agent** chứ không phải 1 — (A) 22 vai trò ở `C:\PhongAgent` mà báo cáo Codex nhắm tới, (B) 7 agent VINEX + 5 agent Làm Phim ở `Pictures\.claude` (phòng ĐANG chạy Page thật), (C) 7 agent ở `Documents\film-ai-studio` (chưa kiểm sâu). Vạch ra báo cáo Codex sai 2 điểm (tự nhận "0 hồ sơ được xem" và "chưa chép bản khung" trong khi `C:\PhongAgent` đã có đủ 22 hồ sơ), và chứng minh phòng A **chưa từng chạy thật** (0 task lịch Windows, cấu hình còn để trống tên kênh, mọi thư mục sản phẩm đều rỗng, chỉ có 1 lượt thử khô 07/12). Viết báo cáo kiểm kê (`_veltrix\KiemKe_PhongAgent_08-12-2026.md`) rồi phương án riêng cho phòng B (`_veltrix\PhuongAn_Master_PhongVINEX.md`): thêm agent `vinex-master` (model opus, tool Agent) nhận MỤC TIÊU rồi tự chia việc cho 7 agent VINEX cũ (không xoá ai), cộng sổ bài học `_vinex_tam\KyNang\` và trần an toàn `Pictures\.claude\settings.json` (chặn agent tự sửa luật/tự sinh đồng nghiệp).
+- Lỗi/vướng: gọi thử `vinex-master` ngay trong phiên vừa tạo hồ sơ thì báo lỗi "Agent type not found" — xác nhận được một giới hạn nền tảng: hồ sơ agent mới chỉ nạp lúc phiên bắt đầu, không nạp giữa phiên.
+- Bài học: trước khi làm theo một báo cáo do AI khác soạn, phải tự kiểm lại bằng chứng từ tệp thật — báo cáo Codex đưa ra số liệu "trùng lặp" mà chưa hề đọc hồ sơ nó đề xuất gộp. Muốn thêm "Master" gọi agent con lâu dài thì phải ghi hồ sơ rồi mở phiên MỚI, không dùng được ngay trong phiên đang tạo.
+
+### [Claude Code] Phim mới "Người Hùng Đường Ray" — chạy một buổi rồi bị anh Trương cho dừng hẳn
+- Mình hỏi/giao: bắt đầu dự án phim ngắn mới "Người Hùng Đường Ray" (ông Nhơn, cháu Phúc, bối cảnh đường ray); trong lúc làm, anh Trương sửa gắt góc máy K08 ("xe máy phải hướng về đường ray chứ, sao lại nhìn góc khác") vì bản trước làm sai logic không gian.
+- AI làm: tạo ảnh gốc nhân vật/bối cảnh bằng ChatGPT (K02–K19, trong đó K11/K13/K14/K15 có vài bản thử lại), viết kịch bản (`Phim_NguoiHungDuongRay\kichban.md`), chạy C01 trên Gemini và ĐẠT; sửa lại góc máy K08 theo đúng góp ý (nhìn dọc theo đường thấy cả xe máy hướng đường ray + cháu Phúc + ông Nhơn chạy xa dần).
+- Lỗi/vướng: C07 bị Gemini từ chối thẳng vì bộ lọc an toàn (không rõ lý do cụ thể, ghi vào `KinhNghiem_PhongAgent.md` lúc 14:56); anh Trương ra lệnh **tạm dừng hẳn** dự án lúc 14:35 hôm nay, chỉ có đúng C01 đạt.
+- Bài học: gặp bộ lọc an toàn của Gemini từ chối clip thì dừng lại hỏi ý anh Trương (đổi lời thoại nhẹ hơn hoặc thử lại sau), không tự ý viết lại lệnh để lách luật.
+
+### [Claude Code] Phim "Căn Nhà Chia Ba" Tập 3 — ghép xong bản đầy đủ, làm nét kỹ hơn mọi lần trước
+- Mình hỏi/giao: clip C01–C16 (trừ C07 vướng ở trên) đã được anh duyệt qua điện thoại từng clip trong vài ngày qua; hôm nay ghép lại thành Tập 3 hoàn chỉnh.
+- AI làm: ghép full (`ghep\CanNhaChiaBa_Tap3_full.mp4`, ~105 MB, xong 16:42), làm nét qua nhiều bước (bản trước khi làm nét `_v1_truoc_lam_net`, bản chuyển cảnh `_v3_chuyencanh`, bản `_v4`, rồi bản gốc 720 `_full_goc720`), có đối chiếu ảnh so sánh trước/sau làm nét ở 3 mốc thời gian (`_so_sanh_lam_net\`); xuất bản 1080 nét tối đa (`_1080_netmax`) + bản xem thử nhẹ; làm bìa `bia\AnhBia_CanNhaChiaBa_Tap3.jpg` (16:20) và `Caption_TikTok_Tap3.txt`.
+- Lỗi/vướng: không ghi nhận lỗi kỹ thuật lớn trong lượt ghép này.
+- Bài học: quy trình làm nét nhiều bước (so khung trước/sau ở nhiều mốc giây) giúp kiểm tra được mức nét có đều cả tập hay chỉ đẹp một đoạn.
+
+### [Claude Code] Dọn ổ C — tự phát hiện và sửa 2 chỗ đo nhầm từ hôm trước
+- Mình hỏi/giao: tiếp tục dọn ổ C sau khi hôm trước (07/12) mới dừng ở bước đề xuất.
+- AI làm: xoá 16 bản runtime Codex cũ, 28 thư mục rác Chrome, cache HyperFrames, vài scratchpad phiên cũ — thu hồi 4.155 MB, ổ C từ 9,34 GB lên 13,4 GB trống; tự phát hiện và sửa 2 câu nói sai hôm 07/12: `.cache\watch` 3,6 GB thực ra là `whisperx-venv` (bộ Python của skill nghe-video, PHẢI GIỮ, suýt xoá nhầm) không phải video; `.cache\huggingface` thực ra 5,1 GB chứ không phải 685 MB (hôm trước chỉ đo một thư mục con). Cả hai đã ghi vào `XuongVideo\KyNang_ThamKhao.md`.
+- Lỗi/vướng: soi code 2 skill (`nghe-video`, `watch`) thấy cả hai chỉ dùng đúng bản `small` 464 MB, còn 3 bản model to (`large-v3` 2,9 GB, `medium` 1,5 GB, `whisper small.pt` mồ côi 461 MB) và cache n8n cũ 61 MB là dư — đã hỏi anh Trương có đồng ý xoá thêm ~5 GB không, CHƯA xoá.
+- Bài học: trước khi báo dung lượng một thư mục, phải đo đúng cấp thư mục cần đo, không đo nhầm thư mục con rồi suy ra cho cả thư mục lớn.
+
+### [Claude Code] Phần mềm "trực page" bán cho khách — demo 3 tab, thử một câu hỏi thật
+- Mình hỏi/giao: anh Trương xem demo qua điện thoại, hỏi tiến độ.
+- AI làm: chụp gửi 3 ảnh tab Nạp (khai báo sản phẩm, có nút micro nói thay gõ), tab Sổ tay (luật "chỉ nói đúng trong sổ tay, không bịa") và tab Thử; gõ thật câu khách hay hỏi "shop có hộp nào tặng sếp được không em" — phần mềm trả lời đúng hướng, tự chọn gợi hộp đắt hơn hợp cảnh tặng sếp rồi hỏi tiếp giữ chuyện. Thêm nhiều file thật cho phần nối Facebook (`fb\graph.js`, `fb\webhook.js`, `fb\trucpage.js`) và bộ bài kiểm tra (`kiemtra\*.test.js`).
+- Lỗi/vướng: không có trong lượt này.
+- Bài học: chỗ đáng tiền của phần mềm không phải trả lời đúng giá, mà là tự đọc ra hoàn cảnh (tặng sếp) để gợi đúng sản phẩm và giữ được mạch chuyện.
+
+### [Claude Code] phim-kichban — buổi tự học hằng ngày lần thứ hai, chạy trôi không bị treo
+- Mình hỏi/giao: không trực tiếp — tác vụ lịch `phim-kichban-hoc-moi-ngay` (08:13) tự chạy, lần này không bị treo quyền như hôm 07/12.
+- AI làm: nghiên cứu 3 chủ đề mới (hook 3 giây đầu nên mở bằng chi tiết gây hỏi chứ không phải cảnh yên bình; kết tập kiểu "no cảm xúc nhưng chưa giải hết" để cliffhanger không hụt hẫng; giữ lời thoại tự nhiên, ngắn, không giảng đạo), ghi vào `KyNang_ThamKhao.md` kèm cách áp cho Tập 2 và rà lại thoại "Bát Đũa Chờ Con", báo vào phòng chat Làm Phim.
+- Lỗi/vướng: không có.
+- Bài học: việc tự học hằng ngày này không cần anh Trương duyệt gì, chạy xong tự báo cáo là đủ.
+
+### [Claude Code] Trực page VINEX — nhiều lượt trong ngày, chưa có tin khách mới
+- Mình hỏi/giao: lệnh trực page lặp lại nhiều lượt trong ngày (phiên "Phòng agent VINEX") để canh tin nhắn khách ngoài 8 câu FAQ tự động.
+- AI làm: mỗi lượt mở hộp thư Business Suite, đọc, không thấy tin khách chưa có người trả lời nên đóng tab và báo "Trực page: không có tin mới."
+- Lỗi/vướng: không có.
+- Bài học: không có gì mới; giữ nhịp trực page đều để không bỏ lỡ khách thật khi có.
+
+### [Claude Code] Phòng Làm Phim — thêm 2 nhân viên đăng bài FB/YouTube + "cấp bậc" cho agent + văn phòng 3D mới (phiên "Làm phim" vẫn đang mở lúc ghi mục này)
+- Mình giao: lập thêm agent đăng phim đã hoàn chỉnh lên một trang Facebook và kênh YouTube MỚI (khác VINEX) — chỉ đăng SAU KHI mình báo đã đăng TikTok rồi; dựng thêm toà nhà "Văn phòng Truyền thông" trong trang xem 3D của phòng cho các nhân viên mới.
+- AI làm: tạo xong `phim-dangfb.md`, `phim-dangyoutube.md` (chờ lệnh "đã đăng tiktok" mới chạy); viết thêm agent thứ 3 "Tìm xu hướng" (`phim-xuhuong.md`, để trong thư mục tạm, chờ mình tự dán vào `.claude\agents`); dựng toà nhà mới trong `vanphong3d.html`, nối lối đi sang Phim trường, thêm nút xem camera riêng; cùng lúc thêm một hệ "sao/cấp bậc" (`CapBac.json`) để chấm điểm từng nhân viên theo mốc việc làm đúng/sai (ví dụ phim-video được cộng sao vì "dừng đúng khi Gemini chặn, không lách luật" và vì dựng xong C11–C13).
+- Lỗi/vướng: toà nhà mới lúc đầu bị đặt RA NGOÀI hàng rào khuôn viên — mình bắt được "ở trong khuôn viên chứ đây là ngoài rồi", AI đang sửa lại ranh giới hàng rào; một đoạn cần mật khẩu để xem trang, AI chủ động không tự đọc file mật khẩu mà nhờ mình gõ tay.
+- Bài học: khi thêm toà nhà mới vào bản đồ 3D phải kiểm lại ranh giới khuôn viên ngay, không chỉ vẽ toà nhà là xong; việc riêng của hệ thống (mật khẩu) luôn để mình tự gõ, AI không tự đọc hộ dù đọc được.
+
 ## 07/12/2026
 
 ### [Claude Code] Phòng Làm Phim — tác vụ tự học hằng ngày của agent viết kịch bản, chạy lần đầu nhưng bị treo

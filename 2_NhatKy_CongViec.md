@@ -13,29 +13,34 @@ Mẫu mỗi việc:
 |---|---|---|---|---|
 | Phim "Chuyện Tết Quê Nhà" (Tập 1) | Hoạt hình 3D Tết, đăng TikTok | ✅ Tập 1 xong | Ghép full tập, 31 clip | 09/11/2026 |
 | Phim "Bát Đũa Chờ Con" | Phim ngắn, đăng TikTok | 🟡 chờ anh đăng | Bản 1080×1920 + bìa + cap xong | – |
-| Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 2 xong, Tập 3 đang chạy clip (C01–C04) | C01 đạt kỹ thuật; C02–C04 (gồm C04 vừa làm, kiểm ffmpeg+Whisper đạt) đang chờ anh duyệt qua điện thoại trước khi làm C05 | 07/12/2026 |
+| Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 3 ghép xong, chờ bìa/cap duyệt rồi đăng | Ghép full Tập 3 (16 cảnh, trừ C07 vướng bộ lọc Gemini) + làm nét nhiều bước + bìa + caption xong 16:19–16:46 | 08/12/2026 |
+| Phim "Người Hùng Đường Ray" — dự án mới, bắt đầu 08/12/2026, TẠM DỪNG cùng ngày | Phim ngắn mới (ông Nhơn, cháu Phúc, bối cảnh đường ray) | ⛔ anh Trương dừng hẳn 14:35 | Mới có C01 đạt kỹ thuật; C07 bị Gemini từ chối vì bộ lọc an toàn; anh dừng vì góc máy K08 sai logic không gian | 08/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
-| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Lên đủ lịch 35/35 bài tuần 7–13/12 (12 VIDEO+12 MẪU+11 LẺ); sửa 2 lỗi cap đã đăng; dựng agent `vinex-kiemduyet` tự duyệt bài; bắt đầu trực page trả lời khách ngoài 8 câu FAQ | 07/12/2026 |
-| Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | 🟢 chạy, có lỗi hạ tầng lặp lại | Trực page xử vài ca khách thật (Hà Loan, Phúc Trương, David Cường); máy chủ cổng 7799 + cloudflared tự chết nhiều lần (có lần Cloudflare chặn mở lại quá nhanh) | 07/12/2026 |
+| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 08/12/2026 |
+| Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | 🟢 chạy, đang tái cơ cấu thêm lớp Master | Kiểm kê lại phát hiện 3 phòng agent chồng chéo trên máy; thêm `vinex-master` (opus, tool Agent) nhận mục tiêu tự chia việc; thêm trần an toàn `settings.json` + sổ bài học `_vinex_tam\KyNang\`; dựng thêm văn phòng 3D "Truyền thông" cho các agent mới | 08/12/2026 |
 | VINEX — chuyển phòng agent sang máy chủ chạy 24/24 — dự án mới, bắt đầu 05/12/2026 | Tắt máy nhà vẫn dùng được app điện thoại VINEX | 🟡 đã viết công cụ, chờ anh thực hiện | Viết bộ đóng gói + cài máy chủ (`_ChuyenSangMayChu\`) và 3 điểm dễ sập cần kiểm trước | 05/12/2026 |
-| Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟢 đang dùng | Tác vụ tự học hằng ngày của `phim-kichban` (treo sáng 07/12) đã chạy xong buổi chiều, ghi 3 bài học mới vào `KyNang_ThamKhao.md` | 07/12/2026 |
-| Phòng Agent dạy AI (kênh dạy người Việt dùng AI miễn phí) — dự án mới, bắt đầu 07/12/2026 | Văn phòng 22 agent chạy ẩn 100% tự động (không chờ duyệt) cho một kênh mới chưa đặt tên | 🟢 đang dựng | Dựng xong tại `C:\PhongAgent`, trần an toàn cứng trong `chot-quota.py`, trang giám sát riêng, bắt đầu soạn phác đồ nội dung + 30 video đầu qua ChatGPT | 07/12/2026 |
+| Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟢 đang dùng, thêm nhân viên mới | Thêm agent `phim-dangfb`, `phim-dangyoutube` (đăng FB/YouTube riêng sau khi đã đăng TikTok) + `phim-xuhuong` (chờ dán vào `.claude\agents`); thêm toà nhà "Văn phòng Truyền thông" + hệ sao/cấp bậc `CapBac.json` cho văn phòng 3D; toà nhà đang bị lệch ra ngoài hàng rào, đang sửa | 08/12/2026 |
+| Phòng Agent dạy AI (kênh dạy người Việt dùng AI miễn phí) — dự án mới, bắt đầu 07/12/2026 | Văn phòng 22 agent chạy ẩn 100% tự động (không chờ duyệt) cho một kênh mới chưa đặt tên | 🟡 dựng xong khung, CHƯA chạy thật | Kiểm kê 08/12 phát hiện: 0 task lịch Windows thật, cấu hình còn `CHUA_DIEN` tên kênh/kênh mạng xã hội, mọi thư mục sản phẩm rỗng — chỉ có 1 lượt thử khô 07/12 | 08/12/2026 |
 | Sản phẩm web "Làm Phim AI tự động" để bán cho khách — dự án mới, bắt đầu 07/12/2026 | Đóng công nghệ Phòng agent Làm Phim thành web bán cho khách, khách bấm nút ra thẳng phim hoàn chỉnh, không qua duyệt tay | 🟡 đang dựng | Chọn xong hướng "Tự động 100%"; đang dò/thử các trang AI tạo ảnh/video qua trình duyệt để ráp quy trình | 07/12/2026 |
-| Phần mềm "trực page" bán cho khách — dự án mới, bắt đầu 07/12/2026 | Đóng công nghệ trực page VINEX thành phần mềm bán cho chủ shop khác: phỏng vấn 12 câu rồi tự sinh sổ tay tư vấn bán hàng | 🟡 đang dựng demo | Xong B1 (phỏng vấn) + B2 (sinh sổ tay), 34/34 bài kiểm tra qua, demo chạy bằng `claude -p` nên 0đ; đang làm B3 (soạn câu trả lời từ sổ tay) | 07/12/2026 |
+| Phần mềm "trực page" bán cho khách — dự án mới, bắt đầu 07/12/2026 | Đóng công nghệ trực page VINEX thành phần mềm bán cho chủ shop khác: phỏng vấn 12 câu rồi tự sinh sổ tay tư vấn bán hàng | 🟡 đang dựng demo | Demo 3 tab (Nạp/Sổ tay/Thử) chạy ở cổng 7801, thử câu hỏi thật trả lời tốt; thêm file nối Facebook thật (`fb\graph.js`, `webhook.js`, `trucpage.js`) + bộ test | 08/12/2026 |
 | n8n Xưởng Video | Tự động hoá quy trình làm phim | ⏸ tạm dừng | WF1–WF6 đã bật, chờ dọn bản lỗi cũ | 11/11/2026 |
 | Kênh "Nhật Ký AI" / VX-5 100 ngày | Kênh TikTok host AI "Mi" | 🟡 chờ anh chọn hướng | 4 video đã đăng, hạn 30/11 đã qua | – |
 | HeyGen "bản sao AI" kiểu VELTRIX | Video người nói trước camera bằng AI | 🟡 đang cân nhắc gói | Tra lại giá gói tháng/năm theo câu hỏi của anh, chưa chốt nâng gói | 04/12/2026 |
-| VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng) | Thử công cụ TTS/lồng tiếng chạy qua MCP trên máy | 🟡 vướng driver cũ | CUDA báo False vì driver card màn hình từ 2021 quá cũ; đang cài lại driver 617.42, chờ anh ngồi máy bấm qua trình cài rồi ghi âm mẫu giọng | 05/12/2026 |
+| VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng) | Thử công cụ TTS/lồng tiếng chạy qua MCP trên máy | 🟡 vướng driver cũ | Nhân dịp dọn ổ C: thu hồi 4.155 MB (Codex cũ, rác Chrome, cache), sửa 2 chỗ đo nhầm dung lượng hôm 07/12; còn chờ anh ngồi máy bấm qua trình cài driver rồi ghi âm mẫu giọng | 08/12/2026 |
 | Veltrix — video "hậu trường dựng web" cho khách (kênh TikTok "LƯỜI") — dự án mới, bắt đầu 05/12/2026 | Video kiểu @hieulab3 quảng bá dịch vụ làm web Veltrix | 🟢 đang chạy | Bản v17 cho Thuận Thiên Shop đã đăng lên TikTok, cap mời khách nhắn tin làm web | 07/12/2026 |
 | Danh mục công cụ Veltrix (GitHub `veltrix-technology/veltrix-tool-catalog`) — dự án mới, bắt đầu 04/12/2026 | Công ty Veltrix Technology theo dõi danh mục công cụ nội bộ | ✅ PR #2 đã merge | Thêm `QUYTRINH.md` + 3 công cụ nội bộ + Video Studio/Flow/Nhật Ký AI vào `PRODUCTS.md` | 04/12/2026 |
-| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi bổ sung hoạt động chiều 07/12/2026 | 07/12/2026 |
+| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi hoạt động 08/12/2026 | 08/12/2026 |
+| Tái cơ cấu 3 phòng agent (VELTRIX) — dự án mới, bắt đầu 08/12/2026 | Kiểm kê + dọn chồng chéo giữa 3 phòng agent trên máy (A 22 vai trò chưa chạy, B VINEX+Làm Phim đang chạy thật, C film-ai-studio chưa rõ) theo đề xuất từ báo cáo Codex/ChatGPT | 🟡 đang làm, mới xong phòng B | Kiểm kê xong cả 3 phòng, vạch ra báo cáo Codex sai 2 điểm; làm 4 việc cho phòng B (vinex-master, trần an toàn, sổ bài học, sao lưu); phòng A/C chưa quyết hướng | 08/12/2026 |
 
-## Việc đang mở (cập nhật 07/12/2026)
+## Việc đang mở (cập nhật 08/12/2026)
 | Việc | Hạn | Trạng thái |
 |---|---|---|
 | Phim "Bát Đũa Chờ Con" — đăng TikTok (bản 1080×1920 + bìa + caption đã xong) | – | 🟡 chờ anh đăng |
 | Phim "Căn Nhà Chia Ba" Tập 1 — làm ảnh bìa + caption đăng TikTok | – | 🟡 phim đã ghép hoàn chỉnh (2p34), còn bìa+cap |
-| Phim "Căn Nhà Chia Ba" Tập 3 — C02–C04 chờ anh duyệt để làm C05 tiếp | – | 🟡 C01 đạt, C02–C04 đã kiểm kỹ thuật đạt, chờ duyệt qua điện thoại |
+| Phim "Căn Nhà Chia Ba" Tập 3 — đã ghép full + bìa + cap, chờ anh duyệt/đăng | – | 🟡 xong 16:19–16:46 08/12, C07 vướng bộ lọc Gemini chưa xử lý |
+| Phim "Người Hùng Đường Ray" — anh Trương đã lệnh tạm dừng, chờ anh quyết hướng tiếp | – | ⛔ dừng 14:35 08/12 |
+| Tái cơ cấu phòng agent — chờ anh chọn hướng (giữ phòng B làm chính, bỏ hẳn phòng A 22 vai trò?) rồi mới bật cầu dao `TAM-DUNG-DANG.txt` cho phòng B | – | 🟡 chờ anh quyết |
+| Dọn thêm ~5 GB mô hình Whisper dư (large-v3, medium, small.pt mồ côi, base.en, cache n8n cũ) | – | 🟡 chờ anh đồng ý xoá |
 | VINEX — lệnh múa mới cho video hộp quà Tết (muse.ai) | – | 🟡 lệnh đã viết, chưa chạy thử |
 | VoiceStudio/OmniVoice — nhân bản giọng anh Trương | – | 🟡 vướng driver card màn hình quá cũ (CUDA False); chờ anh ngồi máy bấm qua trình cài driver rồi mới ghi âm mẫu giọng |
 | HeyGen — làm video "bản sao AI" kiểu VELTRIX | – | 🟡 avatar đã tạo đúng giọng/mặt; chưa xuất được video thật (look mới đòi trả tiền) |
@@ -52,6 +57,7 @@ Mẫu mỗi việc:
 | Kịch bản "Cành Đào Của Bà" (kênh Chuyện Làng Việt) | – | ⏸ chờ anh duyệt |
 | Gộp 2 nơi ghi nhật ký (`github-backup\nhat-ky-truong` và `Pictures\NhatKy`) | – | ⏸ chưa làm |
 | Veltrix — quay đoạn người thật ngồi gõ máy cho video hậu trường Thuận Thiên; quyết có ghép nhạc nền không | – | 🟡 đang chờ anh |
+| Phòng Làm Phim — dán `phim-xuhuong.md` vào `.claude\agents`; sửa lại ranh giới hàng rào văn phòng 3D cho đúng (toà nhà Truyền thông đang lệch ra ngoài) | – | 🟡 đang sửa |
 | VINEX — chuyển phòng agent sang máy chủ chạy 24/24 | – | 🟡 công cụ đã viết (`_ChuyenSangMayChu\`), chờ anh cắm USB thực hiện |
 | VINEX — FAQ Messenger báo giá nấm 68k lệch catalogue 125k | – | ⏸ chờ anh chọn sửa FAQ hay catalogue |
 | VINEX — bảng giá lẻ `san-pham-le.md` có gồm VAT chưa | – | ⏸ chờ anh xác nhận |
@@ -61,7 +67,7 @@ Mẫu mỗi việc:
 | VINEX — mật khẩu phòng agent (`MatKhau.txt`) không đăng nhập được | – | ⏸ chờ anh gõ mật khẩu mới |
 | Sản phẩm web Làm Phim AI tự động để bán — đang ráp quy trình tự động 100% | – | 🟡 đang dò công cụ AI qua trình duyệt |
 | Phần mềm trực page bán cho khách — làm tiếp B3 (soạn câu trả lời từ sổ tay) | – | 🟡 B1+B2 xong, 34/34 bài kiểm tra qua |
-| Ổ C còn 12,5 GB, rác tạm sinh trong ngày ~9,8 GB (cache watch/codex/Temp) | – | 🟡 chờ anh đồng ý xoá |
+| Ổ C — đã dọn 4,155 MB ngày 08/12 (còn ~13,4 GB trống), còn khoản 5 GB model Whisper dư chờ quyết (xem dòng trên) | – | ✅ phần rác tạm cũ đã xoá |
 | VX-5 "Kênh Chia Sẻ AI MKT 100 Ngày" (kênh Nhật Ký AI) | hạn 30/11 đã qua | 🟡 4 video đã đăng, chờ anh chọn hướng |
 | Nghe lại `mi-skillmcp-v11-final.mp4` đã đăng — kiểm câu lạ ở giây 0 như bản v6 | – | ⏸ chưa làm |
 | Video kênh cá nhân bằng Flow `@trương` (8 clip) | – | 🟡 vướng lỗi "vi phạm chính sách" khi ép khuôn mặt |
@@ -73,6 +79,43 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 08/12/2026
+
+### Kiểm kê 3 phòng agent + bắt đầu tái cơ cấu phòng VINEX với "Master"  [🟡 Đang làm]
+- Ke hoach: kiểm chứng lại một báo cáo đề xuất tái cơ cấu "Phòng Agent VELTRIX" do Codex/ChatGPT soạn trước khi làm theo.
+- Ket qua: phát hiện có 3 phòng agent (A: 22 vai trò `C:\PhongAgent` — báo cáo Codex nhắm tới nhưng CHƯA từng chạy thật; B: 7 VINEX + 5 Làm Phim ở `Pictures\.claude` — đang chạy Page thật; C: `Documents\film-ai-studio` — chưa kiểm sâu). Báo cáo Codex sai 2 điểm đã chỉ ra cụ thể. Viết `_veltrix\KiemKe_PhongAgent_08-12-2026.md` và `_veltrix\PhuongAn_Master_PhongVINEX.md`. Đã làm cho phòng B: sao lưu (`_veltrix\sao-luu-2026-12-08\`), sổ bài học `_vinex_tam\KyNang\` (8 tệp), agent mới `vinex-master.md` (opus, tool Agent), trần an toàn `Pictures\.claude\settings.json`, hướng dẫn cầu dao `_vinex_tam\CAU-DAO_HuongDan.md` (chưa bật). Xác nhận giới hạn nền tảng: agent mới chỉ nạp khi mở phiên mới, không gọi được ngay trong phiên vừa tạo hồ sơ.
+- Viec tiep: anh Trương quyết hướng phòng A (bỏ hẳn hay điền cấu hình cho chạy thật) và phòng C; bật cầu dao cho phòng B khi anh đồng ý; thử một mục tiêu nhỏ cho `vinex-master` ở phiên mới.
+
+### Phim "Người Hùng Đường Ray" — dự án phim mới, bị dừng ngay trong ngày  [⛔ Kẹt] — dự án mới, bắt đầu 08/12/2026
+- Ke hoach: mở phim ngắn mới (ông Nhơn, cháu Phúc, bối cảnh đường ray cứu người), làm ảnh gốc + kịch bản + chạy clip đầu.
+- Ket qua: ảnh gốc K02–K19 bằng ChatGPT, kịch bản `Phim_NguoiHungDuongRay\kichban.md`, C01 chạy Gemini ĐẠT kỹ thuật; sửa lại góc máy K08 theo đúng góp ý của anh Trương (xe máy phải hướng về đường ray). C07 bị Gemini từ chối vì bộ lọc an toàn.
+- Viec tiep: anh Trương đã ra lệnh TẠM DỪNG HẲN lúc 14:35 hôm nay — chờ anh quyết có làm tiếp hay bỏ.
+
+### Phim "Căn Nhà Chia Ba" Tập 3 — ghép xong bản đầy đủ, làm nét kỹ  [✅ Xong phần ghép]
+- Ke hoach: ghép 16 clip Tập 3 đã duyệt qua điện thoại thành bản phim hoàn chỉnh.
+- Ket qua: `ghep\CanNhaChiaBa_Tap3_full.mp4` (~105 MB, 16:42) + bản làm nét tối đa `_1080_netmax` + bản xem thử nhẹ; đối chiếu nét trước/sau ở 3 mốc thời gian; bìa `AnhBia_CanNhaChiaBa_Tap3.jpg` (16:20) + `Caption_TikTok_Tap3.txt`. C07 còn vướng bộ lọc Gemini (xem dự án trên), chưa rõ có ảnh hưởng gì tới mạch phim.
+- Viec tiep: anh Trương duyệt bản ghép + bìa + cap rồi đăng TikTok.
+
+### Dọn ổ C — thu hồi 4.155 MB, sửa 2 chỗ đo sai hôm trước  [✅ Xong]
+- Ke hoach: xử lý đề xuất dọn rác tạm ~9,8 GB đã nêu từ 07/12.
+- Ket qua: xoá 16 bản Codex runtime cũ, 28 thư mục rác Chrome, cache HyperFrames, vài scratchpad cũ — thu 4.155 MB, ổ C 9,34 → 13,4 GB trống. Tự sửa 2 câu nói sai hôm 07/12: `.cache\watch` 3,6 GB là `whisperx-venv` cần GIỮ (không phải video), `.cache\huggingface` thực 5,1 GB (không phải 685 MB). Phát hiện thêm ~5 GB model Whisper dư (large-v3, medium, small.pt mồ côi, base.en, cache n8n cũ) — đã báo, CHƯA xoá.
+- Viec tiep: anh Trương quyết có xoá tiếp 5 GB model dư không.
+
+### Phần mềm "trực page" bán cho khách — demo 3 tab, thêm phần nối Facebook thật  [🟡 Đang làm]
+- Ke hoach: hoàn thiện demo B1–B2 (phỏng vấn + sổ tay), bắt đầu B3 nối thật với Facebook.
+- Ket qua: demo 3 tab (Nạp/Sổ tay/Thử) chạy ở `http://127.0.0.1:7801` (cùng Wi-Fi: `192.168.1.21:7801`), thử câu hỏi thật "tặng sếp" trả lời đúng hướng, biết gợi sản phẩm đắt hơn và hỏi tiếp giữ mạch. Thêm `SanPham_TrucPage\fb\graph.js`, `webhook.js`, `trucpage.js` + bộ test `kiemtra\*.test.js` + tài liệu `HuongDan_NoiFacebook.md`, `KeHoach_Demo.md`.
+- Viec tiep: hoàn thiện nối Facebook thật, so câu trả lời demo với câu `vinex-tuvan` đang dùng thật.
+
+### phim-kichban — buổi tự học hằng ngày lần 2, chạy trôi  [✅ Xong]
+- Ke hoach: tác vụ lịch 08:13 hằng ngày, không cần ai duyệt.
+- Ket qua: nghiên cứu 3 chủ đề (hook mở bằng chi tiết gây hỏi, kết tập kiểu cliffhanger không hụt hẫng, lời thoại tự nhiên không giảng đạo), ghi vào `KyNang_ThamKhao.md`, báo phòng chat Làm Phim. Không bị treo như lần đầu 07/12.
+- Viec tiep: áp các mẹo này vào kịch bản thật tiếp theo.
+
+### Phòng Làm Phim — thêm nhân viên đăng FB/YouTube + hệ sao/cấp bậc + văn phòng 3D mới  [🟡 Đang làm]
+- Ke hoach: thêm agent đăng phim hoàn chỉnh lên Facebook/YouTube MỚI (riêng, khác VINEX), chỉ chạy sau khi đã đăng TikTok; dựng thêm toà nhà cho các nhân viên này trong trang xem 3D của phòng.
+- Ket qua: `phim-dangfb.md`, `phim-dangyoutube.md` đã tạo (chờ lệnh "đã đăng tiktok"); `phim-xuhuong.md` (nhân viên tìm xu hướng, thứ 3) đang ở thư mục tạm, chờ dán vào `.claude\agents`. Toà nhà "Văn phòng Truyền thông" + 3 bàn + nút camera riêng đã lên hình trong `VINEX_PhongAgent\web\vanphong3d.html`; thêm hệ sao/cấp bậc `CapBac.json` chấm điểm từng nhân viên theo mốc việc (ví dụ `phim-video` được cộng sao vì dừng đúng khi Gemini chặn và vì dựng xong C11–C13).
+- Viec tiep: anh Trương dán `phim-xuhuong.md`; sửa lại ranh giới hàng rào khuôn viên 3D (toà nhà mới đang lệch ra ngoài, anh đã báo).
 
 ## 07/12/2026
 
