@@ -1,0 +1,32 @@
+===== T1-C08
+ma_clip : T1-C08
+phan : Tập 1
+dia_diem : Tiệm vàng - khu tủ kính
+nhan_vat : Cô Bảy
+mo_ta_canh : Khách bên ngoài nhìn vào qua tủ kính, Cô Bảy vội mỉm cười che giấu, rồi đóng cửa tiệm sớm.
+hanh_dong : Cô Bảy quay ra cửa, gật đầu cười gượng với khách đi qua, sau đó kéo rèm, lật bảng 'đóng cửa' sớm hơn thường ngày.
+thoai : CÔ BẢY (giọng gồng gạo, cười gượng): "Dạ, tiệm hôm nay đóng sớm ạ, cô quay lại ngày mai giúp em."
+anh_tham_chieu : K01
+trang_thai : dat
+prompt_video_san : Use the uploaded image as the FIRST FRAME. Keep all characters exactly as in this frame: same faces, hair and clothing (Co Bay: dark brown modified ao dai, reading glasses on a chain, thin gold necklace. Thanh: white long-sleeve shirt buttoned to the collar, dark trousers, thin-framed glasses. Hieu: moss-green work shirt with faint gold-dust smudges, leather work apron.). No outfit changes, no other people. Stylized 3D animation, vertical 9:16, natural daylight through the glass shopfront, warm lamp glow only on the display cases. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).
+Co Bay turns to the door, forces a smile and nods at a passerby customer, then pulls the curtain and flips the sign to 'closed' earlier than usual.
+CO BAY: "Da, tiem hom nay dong som a, co quay lai ngay mai giup em."
+Natural lip-sync in Vietnamese.
+Voices: Co Bay: warm but tired elderly voice, forced cheerfulness. No music, no subtitles, no text.
+===== T1-C09
+ma_clip : T1-C09
+phan : Tập 1
+dia_diem : Phòng khách sau tiệm
+nhan_vat : Thanh, Hiếu
+mo_ta_canh : Đêm, Thanh và Hiếu ngồi riêng trong phòng khách sau tiệm. Thanh day dứt vì đã nghi oan em, Hiếu lạnh nhạt bỏ đi.
+hanh_dong : Thanh ngồi im, tay ôm đầu. Hiếu đứng dậy, quay lưng bước ra khỏi phòng, không nói thêm lời nào.
+thoai : THANH (nhỏ, hối hận): "Anh... anh xin lỗi vì đã nghi oan em."
+HIẾU (không quay lại): "Lúc anh cần mới biết tin ai, anh chưa tin em."
+anh_tham_chieu : K06
+trang_thai : chua_lam
+prompt_video_san : Use the uploaded image as the FIRST FRAME. Keep all characters exactly as in this frame: same faces, hair and clothing (Co Bay: dark brown modified ao dai, reading glasses on a chain, thin gold necklace. Thanh: white long-sleeve shirt buttoned to the collar, dark trousers, thin-framed glasses. Hieu: moss-green work shirt with faint gold-dust smudges, leather work apron.). No outfit changes, no other people. Stylized 3D animation, vertical 9:16, evening, warm desk-lamp glow on the subject, rest of the shop neutral grey-blue, not pure black. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).
+Thanh sits still, holding his head in his hands. Hieu stands up, turns his back, walks out of the room without another word.
+THANH: "Anh... anh xin loi vi da nghi oan em."
+HIEU: "Luc anh can moi biet tin ai, anh chua tin em."
+Only the character who is speaking moves their lips; the others stay still. Natural lip-sync in Vietnamese.
+Voices: Thanh: serious man's voice, quiet, remorseful. Hieu: hot-tempered man's voice, flat and cold. No music, no subtitles, no text.

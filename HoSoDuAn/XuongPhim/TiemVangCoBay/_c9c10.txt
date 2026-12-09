@@ -1,0 +1,32 @@
+ma_clip : T1-C09
+phan : Tập 1
+dia_diem : Phòng khách sau tiệm
+nhan_vat : Thanh, Hiếu
+mo_ta_canh : Đêm, Thanh và Hiếu ngồi riêng trong phòng khách sau tiệm. Thanh day dứt vì đã nghi oan em, Hiếu lạnh nhạt bỏ đi.
+hanh_dong : Thanh ngồi im, tay ôm đầu. Hiếu đứng dậy, quay lưng bước ra khỏi phòng, không nói thêm lời nào.
+thoai : THANH (nhỏ, hối hận): "Anh... anh xin lỗi vì đã nghi oan em."
+HIẾU (không quay lại): "Lúc anh cần mới biết tin ai, anh chưa tin em."
+anh_tham_chieu : K06
+trang_thai : dat
+prompt_video_san : Use the uploaded image as the FIRST FRAME. Keep all characters exactly as in this frame: same faces, hair and clothing (Co Bay: dark brown modified ao dai, reading glasses on a chain, thin gold necklace. Thanh: white long-sleeve shirt buttoned to the collar, dark trousers, thin-framed glasses. Hieu: moss-green work shirt with faint gold-dust smudges, leather work apron.). No outfit changes, no other people. Stylized 3D animation, vertical 9:16, evening, warm desk-lamp glow on the subject, rest of the shop neutral grey-blue, not pure black. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).
+Thanh sits still, holding his head in his hands. Hieu stands up, turns his back, walks out of the room without another word.
+THANH: "Anh... anh xin loi vi da nghi oan em."
+HIEU: "Luc anh can moi biet tin ai, anh chua tin em."
+Only the character who is speaking moves their lips; the others stay still. Natural lip-sync in Vietnamese.
+Voices: Thanh: serious man's voice, quiet, remorseful. Hieu: hot-tempered man's voice, flat and cold. No music, no subtitles, no text.
+---
+ma_clip : T1-C10
+phan : Tập 1
+dia_diem : Tiệm vàng - bàn chế tác
+nhan_vat : Cô Bảy
+mo_ta_canh : Cô Bảy một mình bên bàn chế tác, lấy cuốn sổ vay giấu trong tay áo, nhìn ảnh một đứa bé trên điện thoại cũ, rơi nước mắt.
+hanh_dong : Cô Bảy ngồi xuống ghế của Hiếu, rút cuốn sổ bìa nâu từ tay áo ra, mở điện thoại nhìn ảnh đứa bé nhỏ, nước mắt lặng lẽ rơi.
+thoai : CÔ BẢY (thì thầm một mình): "Chỉ ít ngày nữa là xong rồi con... bù lại được hết, không ai phải biết."
+anh_tham_chieu : K05,K07,K09
+trang_thai : chua_lam
+prompt_video_san : Use the uploaded image as the FIRST FRAME. Keep all characters exactly as in this frame: same faces, hair and clothing (Co Bay: dark brown modified ao dai, reading glasses on a chain, thin gold necklace. Thanh: white long-sleeve shirt buttoned to the collar, dark trousers, thin-framed glasses. Hieu: moss-green work shirt with faint gold-dust smudges, leather work apron.). No outfit changes, no other people. Stylized 3D animation, vertical 9:16, evening, warm desk-lamp glow on the subject, rest of the shop neutral grey-blue, not pure black. STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).
+Co Bay sits alone at Hieu's workbench, pulls a worn brown passbook from her sleeve, opens her old phone to look at a photo of a small child, tears quietly falling.
+CO BAY: "Chi it ngay nua la xong roi con... bu lai duoc het, khong ai phai biet."
+Natural lip-sync in Vietnamese.
+Voices: Co Bay: warm but tired elderly voice, whispering to herself, breaking. No music, no subtitles, no text.
+---

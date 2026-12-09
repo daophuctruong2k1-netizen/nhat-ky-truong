@@ -15,8 +15,10 @@ Mẫu mỗi việc:
 | Phim "Bát Đũa Chờ Con" | Phim ngắn, đăng TikTok | 🟡 chờ anh đăng | Bản 1080×1920 + bìa + cap xong | – |
 | Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 3 ghép xong, chờ bìa/cap duyệt rồi đăng | Ghép full Tập 3 (16 cảnh, trừ C07 vướng bộ lọc Gemini) + làm nét nhiều bước + bìa + caption xong 16:19–16:46 | 08/12/2026 |
 | Phim "Người Hùng Đường Ray" — dự án mới, bắt đầu 08/12/2026, TẠM DỪNG cùng ngày | Phim ngắn mới (ông Nhơn, cháu Phúc, bối cảnh đường ray) | ⛔ anh Trương dừng hẳn 14:35 | Mới có C01 đạt kỹ thuật; C07 bị Gemini từ chối vì bộ lọc an toàn; anh dừng vì góc máy K08 sai logic không gian | 08/12/2026 |
+| Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình 2 tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Làm tới T1-C22, sửa C05, dựng lại C17–C19 với góc máy mới | 09/12/2026 |
+| Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026 | Đăng lại 5 phim lên kênh mới, cách nhau 1h30 | ⛔ kẹt khâu tải video lên (chặn 10 MB + chuột thật) | Tạo trang + ảnh đại diện/bìa, caption, lịch 5 bài; chờ Page Access Token / YouTube API | 09/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
-| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 08/12/2026 |
+| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 09/12/2026 |
 | Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | 🟢 chạy, đang tái cơ cấu thêm lớp Master | Kiểm kê lại phát hiện 3 phòng agent chồng chéo trên máy; thêm `vinex-master` (opus, tool Agent) nhận mục tiêu tự chia việc; thêm trần an toàn `settings.json` + sổ bài học `_vinex_tam\KyNang\`; dựng thêm văn phòng 3D "Truyền thông" cho các agent mới | 08/12/2026 |
 | VINEX — chuyển phòng agent sang máy chủ chạy 24/24 — dự án mới, bắt đầu 05/12/2026 | Tắt máy nhà vẫn dùng được app điện thoại VINEX | 🟡 đã viết công cụ, chờ anh thực hiện | Viết bộ đóng gói + cài máy chủ (`_ChuyenSangMayChu\`) và 3 điểm dễ sập cần kiểm trước | 05/12/2026 |
 | Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟢 đang dùng, thêm nhân viên mới | Thêm agent `phim-dangfb`, `phim-dangyoutube` (đăng FB/YouTube riêng sau khi đã đăng TikTok) + `phim-xuhuong` (chờ dán vào `.claude\agents`); thêm toà nhà "Văn phòng Truyền thông" + hệ sao/cấp bậc `CapBac.json` cho văn phòng 3D; toà nhà đang bị lệch ra ngoài hàng rào, đang sửa | 08/12/2026 |
@@ -79,6 +81,31 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 09/12/2026
+
+### Phim "Tiệm Vàng Cô Bảy" Tập 1  [🟡 Đang làm]
+- Ke hoach: làm đủ 24 clip Tập 1 (~4 phút), mỗi clip đạt QA thì tự cho làm clip kế.
+- Ket qua: 22 file `T1-C01…T1-C22.mp4` trong `XuongPhim\TiemVangCoBay\video\`; ảnh K01–K11 đạt; sửa T1-C05 (lỗi ông áo trắng + thoại ngắn); dựng lại ảnh + video C17–C19 với 3 góc máy mới (ảnh 1512×2688); C06–C16 đã duyệt. Bản cũ chép vào `_cu`.
+- Viec tiep: duyệt C01–C05, làm nốt C23–C24, ghép Tập 1, sang Tập 2.
+
+### Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026  [⛔ Kẹt ở bước tải video lên]
+- Ke hoach: đăng lại 5 phim (Chuyện Tết Quê Nhà, Gói Bánh Chưng Đầu Tiên, Căn Nhà Chia Ba 1-2-3) lên trang Facebook mới và kênh YouTube mới, cách nhau 1h30, bật nhãn AI.
+- Ket qua: trang FB "Chuyện Làng Việt" đã tạo (ảnh đại diện + ảnh bìa xong, agent thấy trong danh sách trang), caption + lịch 5 bài + nhãn AI chuẩn bị xong; mô tả kênh YouTube "Kỹ Sư Lười" đã đăng; 3 ảnh giao diện phần mềm trực page gửi qua điện thoại.
+- Viec tiep: chưa đăng được video nào — Facebook chỉ nhận chuột thật, công cụ gửi file ≤10 MB. Cần xong xác minh SMS ở Meta for Developers (đang bị khoá gửi mã tạm) → lấy Page Access Token (anh tự dán vào `facebook_token.txt`), hoặc YouTube Data API (0đ). Anh hỏi có tốn phí không: Graph API đăng lên Page của mình 0đ.
+
+### VINEX — lịch đăng + kho ảnh người mẫu  [🟢 đang chạy]
+- Ke hoach: lấy 3 bài mới có ảnh người mẫu từ page hãng, chèn vào lịch hôm nay.
+- Ket qua: 25 ảnh vào `_vinex_tam\VinexGifts_anh\moi_09-12\` (đủ, 0 thiếu); 6 bài ĐẠT; 3 bài mẫu mới lên lịch hôm nay (11:50 …) đã bật "Thu hút tin nhắn". Văn phòng 3D đổi bố cục khuôn viên 96×96, thêm nút Ra sân.
+- Viec tiep: anh duyệt xoá các bài lịch dùng ảnh bìa page → thay bằng ảnh khác; đổi ảnh + cap 6 ô MẪU đã lên lịch sang 6 bài ảnh người mẫu mới từ ô 16:50.
+
+### Phòng agent — 50% token gói Max / 50% API Claude $100  [✅ Xong]
+- Ket qua: cả hai phòng agent (VINEX + Làm Phim) dùng chung bộ đếm, luân phiên lệnh 1 token / lệnh 2 API…, thử 6 lượt ra 3/3.
+- Viec tiep: theo dõi mức dùng API (báo anh khi tới $20).
+
+### Dọn ổ C khẩn (ổ C chạm 0 byte)  [✅ Xong phần cấp cứu]
+- Ket qua: nhả ~8 GB (cache trình duyệt 867 MB + phần Windows tự nhả); chuyển whisper 5 GB sang D bằng junction; cài lại Antigravity do lỡ xoá.
+- Viec tiep: tìm tiến trình đang ngốn đĩa C; chuyển tiếp dữ liệu sang D (D còn ~8,7 GB).
 
 ## 08/12/2026
 

@@ -1,0 +1,9 @@
+K08 - CẬN CẢNH giấy thông báo ngân hàng - giấy niêm phong có dấu đỏ ngân hàng, ghi rõ số ngày còn lại trước khi siết tiệm
+Địa điểm: Tiệm vàng - khu két sắt
+Khung hình: vertical 9:16
+
+PROMPT (ChatGPT image):
+
+Extreme close-up shot, vertical 9:16 frame. An old-style A4 official bank notice letter resting on top of a dark moss-green metal safe, partially held up by an elderly Vietnamese woman's wrinkled hand (aged skin, thin gold bracelet on the wrist) at the edge of the frame — only the hand and forearm visible, no face, no full body. The paper is slightly aged and worn at the corners, with a dense block of generic official-looking printed text (stylized illegible paragraph lines, not real legible Vietnamese letterhead, just implied formal document texture). A large round red ink stamp/seal is pressed clearly in the lower-right area of the paper, slightly overlapping the printed text, looking like an official bank chop. Near the top of the letter, in bold larger print, a short highlighted line reads exactly "CÒN 10 NGÀY" (stylized cartoon print, clearly legible, bold). The paper has a faint fold crease down the middle from having been folded before. Background: the top surface of the dark moss-green safe, slightly blurred, with soft neutral ceiling light from above, bright enough to read the paper and seal clearly, no harsh shadow, no underexposed black areas. Mood: quiet dread, an ultimatum just discovered. No other text, no other logos anywhere on the paper besides the red seal and the "CÒN 10 NGÀY" line.
+
+3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look, cartoon illustrated paper texture, stylized print, NOT a real scanned document.

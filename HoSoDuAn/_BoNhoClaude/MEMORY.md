@@ -26,3 +26,9 @@
 - [SanPham_TrucPage](project-sanpham-trucpage.md) — phần mềm trực page bán cho khách, thiết kế đã duyệt 07/12, đang dựng demo
 - [Agent tự duyệt phim](feedback-agent-tu-duyet-phim.md) — anh uỷ quyền 08/12, phim-kiemduyet duyệt thay anh, chỉ đăng TikTok vẫn tự tay
 - [Cấm nén video](feedback-cam-nen-video.md) — gửi bản chuẩn không nén, nặng mấy anh tự tải, đừng tự ý tạo bản "xem thử" nén nhẹ
+- [API Claude $100](memory-chung/project_api_claude_100do.md) — khoá API, trần $50, BÁO anh khi dùng tới $20
+- [Chon mo hinh Gemini](../../../memory-chung/feedback_chon_mo_hinh_gemini.md) — tao video phai chon "Phan tich sau hon" (4 Neon), khong de Tu dong
+- [Kenh YouTube Ky Su Luoi](../../../memory-chung/project_kenh_youtube_ky_su_luoi.md) — kenh moi 09/12, @KySuLuoiTV, khac kenh ca nhan Truong Dep zZai
+- [Chuan do net video](../../../memory-chung/feedback_chuan_do_net_video.md) — lay clip C01 lam chuan (do sac net >= 3,2), cong thuc ESRGAN x4 + unsharp 1.6; anh dau vao Gemini phai lam net truoc
+- [CAM noi khung clip](../../../memory-chung/feedback_cam_noi_khung_clip.md) — moi canh mot anh K moi >=1530x2720; CAM trich khung clip truoc lam anh dau vao; CAM va bang hau ky
+- [Dọn ổ: hỏi trước khi xoá](feedback-khong-tu-xoa-hoi-truoc.md) — không xoá thứ Claude cần để nghe video; liệt kê cho anh quyết

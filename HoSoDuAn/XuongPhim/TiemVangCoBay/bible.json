@@ -1,0 +1,104 @@
+{
+  "ma": "TiemVangCoBay",
+  "ten": "Tiệm Vàng Cô Bảy",
+  "soTap": 2,
+  "clipMoiTap": "Tập 1: 24 clip (T1-C01..T1-C24, ~4 phút). Tập 2: 24 clip (T2-C01..T2-C24, ~4 phút). Gộp từ cấu trúc 3 tập x 16 clip cũ (08/12/2026, anh Trương quyết định) - KHÔNG cắt nội dung, chỉ đánh số lại.",
+  "tomTat": "Gia đình/drama. Cô Bảy (65) giấu hai con Thanh và Hiếu việc cầm cố gần hết vàng trong két để vay tiền mổ tim cho bé Tôm - con của Mai, con gái út ở xa. Ngân hàng sắp siết tiệm. Vật chứng: sổ vay ngân hàng giấu đáy két + hoá đơn viện phí. Deadline tính lùi dần qua 2 tập.",
+  "phongCach": {
+    "chung": "Stylized 3D animation, Pixar-cartoon style giống Chuyện Tết Quê Nhà / Căn Nhà Chia Ba (cartoon ấm, KHÔNG photoreal), bối cảnh đô thị - tiệm vàng mặt phố (khác hẳn 2 phim cũ). CẢNH BÁO (08/12/2026): 4 ảnh K01/K03/K04/K05 đầu tiên bị dựng RA QUÁ THIÊN PHOTOREALISTIC (da, vải, ánh sáng giống ảnh chụp thật) thay vì cartoon 3D - mọi prompt ảnh từ nay BẮT BUỘC ghi rõ cuối prompt: \"3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look\" để tránh lặp lại lỗi này.",
+    "anhSangChuan": "KHOÁ CHUẨN (08/12/2026, anh Trương duyệt): clip T1-C01 (video\\T1-C01.mp4) đã đạt đúng độ 'tươi' mong muốn - nhiều màu sáng rõ (vàng, đỏ, nâu, xanh rêu, vàng hoa), không nhuộm cam toàn khung. MỌI CLIP SAU phải giữ ĐÚNG tông sáng/độ tươi như clip này - agent làm video mới nên xem lại T1-C01 làm mốc so sánh trước khi chấm đạt/chưa đạt, không chỉ dựa vào mô tả chữ trong anhSangTuoi.",
+    "bienHieuTiem": "KHOÁ CỐ ĐỊNH, bắt buộc mọi prompt ảnh có tiệm vàng ghi đúng chữ này: 'TIỆM VÀNG CÔ BẢY'. TUYỆT ĐỐI không để ChatGPT tự đặt tên khác (đã từng lỗi ra 'Kim Phúc', 'Vạn Phúc', hoặc để trống chung) - luôn ghi rõ trong prompt: \"shop sign/storefront text reads exactly 'TIỆM VÀNG CÔ BẢY', no other name\".",
+    "khungHinh": "vertical 9:16",
+    "ngonNgu": "Vietnamese, miền Nam hoặc trung tính, không nhấn giọng vùng cụ thể",
+    "cameraLock": "STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).",
+    "nhieuGiong": "Khi clip có từ 2 nhân vật nói: Only the character who is speaking moves their lips; the others stay still, natural lip-sync in Vietnamese.",
+    "anhSangTuoi": [
+      "Daytime: natural daylight through the glass shopfront as the dominant light; warm lamp glow ONLY on the display cases, not washing the whole frame orange.",
+      "Add soft diffused daylight fill so shadow areas stay readable - no more than ~10-15% of the frame should read as near-black/underexposed.",
+      "Add 1-2 clean bright highlight zones (sunlit floor patch near the door, bright glass reflection) covering at least 15-20% of the frame area, so the image isn't uniformly medium-dark.",
+      "Keep ONE warm light source (display-case lamps) for mood, but add a secondary cool/neutral fill (daylight through glass, white ceiling light) so faces stay legible with natural skin tone, not fully orange-washed.",
+      "Evening/closed-shop scenes: keep practical lights (desk lamp, workbench lamp) warm and bright, but let the rest of the shop read as visible neutral grey-blue, not pure black - don't crush the shadow side of the character.",
+      "Local contrast/rim-light boost only on the subject (face, hands); background (shelves, safe, glass cases) stays softer, not pushed to the same heavy saturation as the foreground character.",
+      "STYLE LOCK: natural warm-neutral daylight grade by default - R/B ratio ≤ 1.3 cho cảnh ban ngày thường; chỉ dùng grade ấm đậm hơn (>1.5) cho 1-2 khung có mục đích kịch tính (ví dụ tiệm đóng cửa tối đèn cuối Tập 1).",
+      "Scene should read bright, vivid and fresh - like a sunny clear day, with saturated-but-varied colors across different objects (not one uniform orange cast).",
+      "Avoid muddy/dim/desaturated look - each surface (skin, clothing, wall, display cases) keeps its own true, lively color instead of being color-graded into a single warm tone."
+    ]
+  },
+  "nhanVat": {
+    "Cô Bảy": {
+      "tenPrompt": "Co Bay",
+      "vaiTro": "mẹ, 65 tuổi, chủ tiệm vàng",
+      "ngoaiHinh": "elderly Vietnamese woman, 65 years old, grey-streaked hair in a neat bun, reading glasses, thin gold chain necklace",
+      "trangPhuc": "modified ao dai (ao dai cach tan) in dark brown, reading glasses on a thin chain, thin gold necklace (chuyền vàng mảnh)",
+      "giong": "warm but tired elderly woman's voice, measured and gentle",
+      "anhHoSo": ["CoBay_toanthan.png"]
+    },
+    "Thanh": {
+      "tenPrompt": "Thanh",
+      "vaiTro": "con cả, 40 tuổi, kế toán tiệm",
+      "ngoaiHinh": "Vietnamese man, 40 years old, short neat hair, thin-framed glasses, serious expression",
+      "trangPhuc": "white long-sleeve shirt buttoned to the collar (so mi trang cai nut kin), dark trousers, thin-framed glasses",
+      "giong": "serious, practical man's voice, controlled, cracks slightly when emotional",
+      "anhHoSo": ["Thanh_toanthan.png"]
+    },
+    "Hiếu": {
+      "tenPrompt": "Hieu",
+      "vaiTro": "con thứ, 36 tuổi, thợ chế tác vàng",
+      "ngoaiHinh": "Vietnamese man, 36 years old, stocky build, short messy hair, quick-tempered expression",
+      "trangPhuc": "moss-green work shirt (ao tho xanh reu) with faint gold-dust smudges, leather work apron (tap de da)",
+      "giong": "hot-tempered young man's voice, loud when angry, softens suddenly when moved",
+      "anhHoSo": ["Hieu_toanthan.png"]
+    },
+    "Mai": {
+      "vaiTro": "con gái, 32 tuổi, bác sĩ làm xa, ít về nhà, có con nhỏ bé Tôm (mới mổ tim)",
+      "ngoaiHinh": "Vietnamese woman, 32 years old, tied-back hair, tired but gentle expression",
+      "trangPhuc": "light blue doctor's blouse (ao blouse xanh nhat)",
+      "giong": "gentle, exhausted young woman's voice, often breaks into tears on the phone",
+      "xuatHien": "KHÔNG xuất hiện trực tiếp bằng người/nhân vật 3D trong khung hình ở cả Tập 1-2, chỉ qua điện thoại/video call hoặc được nói tới (kể cả đoạn kết ấm ở cuối Tập 2). Nếu muốn cho Mai xuất hiện trực tiếp (về nhà) - cần hỏi anh Trương trước khi dựng ảnh K có mặt Mai.",
+      "anhHoSo": []
+    },
+    "Bé Tôm": {
+      "vaiTro": "con của Mai, cháu ngoại Cô Bảy, mới mổ tim",
+      "xuatHien": "KHÔNG xuất hiện trực tiếp bằng người/nhân vật 3D trong khung hình ở cả Tập 1-2 - chỉ xuất hiện qua ẢNH TĨNH/video call trên màn hình điện thoại (ảnh bé cười, bé tập đi, bé chạy nhảy) khi Mai gửi về, kể cả đoạn kết Tập 2. Nếu cần bé Tôm xuất hiện sống động hơn (người/nhân vật 3D thật), PHẢI hỏi anh Trương trước vì đây là nhân vật mới ngoài 4 nhân vật đã chốt.",
+      "anhHoSo": []
+    }
+  },
+  "diaDiem": {
+    "Tiệm vàng - khu tủ kính": {
+      "moTa": "Mặt tiền tiệm vàng mặt phố: tủ kính trưng vàng dọc theo hai bên tường, đèn vàng ấm chỉ rọi vào tủ kính; cửa kính mặt phố có rèm lưới mỏng, ánh sáng ban ngày tự nhiên hắt vào; bàn thu ngân/kế toán của Thanh gần cửa ra vào (máy tính cũ, sổ sách, máy tính tay).",
+      "anhSang": "daylight qua mặt kính + đèn vàng ấm chỉ ở tủ trưng bày, nền sáng trung tính, không nhuộm cam toàn khung",
+      "amThanh": "tiếng xe cộ ngoài phố nhỏ, chuông gió cửa, tiếng đồng hồ treo tường",
+      "anhThamChieu": ["Boicanh_TiemVang_TuKinh.png"]
+    },
+    "Tiệm vàng - khu két sắt": {
+      "moTa": "Két sắt cũ màu xanh rêu đậm ở góc trong cùng tiệm, núm xoay số to, chân đế bê tông thấp; đáy két có ngăn giấu kín nơi cất sổ vay ngân hàng.",
+      "anhSang": "đèn trần trung tính, không quá tối, đủ thấy rõ mặt két",
+      "amThanh": "tiếng két sắt kẽo kẹt khi mở, im lặng căng thẳng",
+      "anhThamChieu": ["Boicanh_TiemVang_KetSat.png"]
+    },
+    "Tiệm vàng - bàn chế tác": {
+      "moTa": "Bàn làm việc của Hiếu: đèn bàn có kính lúp gắn cần, mỏ hàn nhỏ, khay dụng cụ kim hoàn, vụn vàng lấp lánh trên mặt bàn gỗ cũ.",
+      "anhSang": "đèn bàn vàng ấm cục bộ trên tay/bàn, phần còn lại của tiệm vẫn đọc được, không tối om",
+      "amThanh": "tiếng lanh canh dụng cụ kim hoàn nhỏ",
+      "anhThamChieu": ["Boicanh_TiemVang_BanCheTac.png"]
+    },
+    "Phòng khách sau tiệm": {
+      "moTa": "Phòng khách nhỏ ngay sau tiệm, nơi cả nhà ngồi nói chuyện riêng sau khi đóng cửa: bàn gỗ tròn, vài ghế, một kệ nhỏ bày ảnh gia đình cũ, cửa thông sang khu tủ kính phía trước.",
+      "anhSang": "đèn trần trung tính ấm nhẹ, cửa sổ nhỏ có ánh đèn phố lọt vào buổi tối",
+      "amThanh": "yên tĩnh, tiếng quạt trần khe khẽ",
+      "anhThamChieu": ["Boicanh_PhongKhachSauTiem.png"]
+    }
+  },
+  "vatDung": {
+    "sổ vay ngân hàng": "cuốn sổ vay cũ, bìa nâu sờn, giấu trong ngăn đáy giả của két sắt",
+    "hoá đơn viện phí": "tập hoá đơn viện phí màu hồng nhạt, kẹp ghim, ghi tên bé Tôm - ca mổ tim",
+    "thông báo ngân hàng": "giấy thông báo niêm phong có dấu đỏ ngân hàng, ghi rõ số ngày còn lại trước khi siết tiệm",
+    "điện thoại Cô Bảy": "điện thoại cũ, dùng để gọi video với Mai, màn hình hiện ảnh bé Tôm khi Mai gửi về"
+  },
+  "deadline": "10 ngày trước khi ngân hàng niêm phong tiệm, tính lùi dần qua Tập 1 (còn 10 ngày, hé lộ bí mật cháu Tôm) → Tập 2 (siết chặt xuống còn 5 ngày giữa tập, rồi giải quyết trước hạn ở đoạn kết)",
+  "ghep": {
+    "xfade": 0.4,
+    "fade": 0.6,
+    "catLogo": "scale=822:1460,crop=720:1280:51:0"
+  }
+}

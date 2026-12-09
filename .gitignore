@@ -1,2 +1,10 @@
 _log_day.txt
 *.tmp
+
+# Khong bao gio day bi mat len GitHub
+*token*.txt
+*api_key*.txt
+*apikey*.txt
+*.key
+*MatKhau*
+*QuyenApp.json
