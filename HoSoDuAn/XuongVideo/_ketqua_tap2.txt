@@ -1,0 +1,16 @@
+Tập 2 đang dừng ở T2-C03. Chưa có ảnh K mới hay video nào được làm.
+
+Cả hai agent (phim-anh và phim-video) báo phiên này không có công cụ điều khiển Chrome, và em cũng không có. Nên không ai mở được ChatGPT hay Gemini. Em không làm giả và chưa ghi gì vào `trangthai.json`. Vì phải dựng ảnh bằng ChatGPT và làm video bằng Gemini, các bước còn lại chưa chạy được: ảnh C03–C24, video C01–C24, ghép tập, bìa và cap.
+
+**Đã có:**
+- Kịch bản 24 cảnh T2 đã nằm sẵn trong `kichban.xlsx`.
+- `K_T2C01_new.png` và `K_T2C02_new.png` qua `kiemanh.sh` exit 0 (nét 7,45 và 15,21; sáng 128,5 và 125,5).
+- Em đã viết `prompt\T2_QUYTAC.md`, gom đủ luật cho các agent.
+- Prompt ảnh C03–C08 đã soạn sẵn ở `prompt\T2-C03_anh.txt` đến `T2-C08_anh.txt`, mỗi file có câu DEEP FOCUS và cấm chữ. Chưa dựng ảnh nào từ chúng.
+- Đã gửi báo cáo dừng việc lên phòng chat bằng `baocao.js`.
+
+**Chưa có:** cột `prompt_video_san` của cả 24 cảnh T2 đang trống, nên prompt video phải soạn thêm.
+
+**Để chạy tiếp, anh Trương cần:**
+1. Mở phiên Claude Code có bật tiện ích Claude in Chrome. Trong Chrome, ChatGPT và Gemini phải đang đăng nhập.
+2. Giao lại việc này ở phiên đó. Nếu anh nói "làm tiếp từ T2-C03", em sẽ soạn prompt video, gọi phim-anh và phim-video chạy từng đợt, rồi ghép tập, làm bìa và cap.

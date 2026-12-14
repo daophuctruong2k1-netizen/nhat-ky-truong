@@ -8,3 +8,7 @@ _log_day.txt
 *.key
 *MatKhau*
 *QuyenApp.json
+
+# Khoa OAuth YouTube
+client_secret*.json
+token.json

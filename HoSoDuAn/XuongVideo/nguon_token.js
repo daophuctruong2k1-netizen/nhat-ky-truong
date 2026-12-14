@@ -13,6 +13,7 @@ const fs = require('fs');
 const path = require('path');
 
 const FILE_DEM = 'C:\\Users\\Admin\\Pictures\\XuongVideo\\_dem_nguon.json';
+const FILE_CHE_DO = 'C:/Users/Admin/Pictures/XuongVideo/_che_do_nguon.json';
 const FILE_KHOA = 'C:\\Users\\Admin\\Pictures\\XuongVideo\\api_key_claude.txt';
 
 function docKhoa() {
@@ -44,7 +45,15 @@ function chon() {
     return { env, ten: 'token', ghiChu: 'khong tim thay khoa API, dung token' };
   }
 
-  const dungApi = (d.lan % 2 === 1); // lan 0 -> token, lan 1 -> api, lan 2 -> token...
+  // Che do 100% API trong MOT NGAY (anh Truong yeu cau 10/12/2026): file _che_do_nguon.json
+  // {"api100_ngay":"2026-12-10"} -> ngay do moi lenh deu dung API; sang ngay sau tu ve 50/50.
+  let api100 = false;
+  try {
+    const cd = JSON.parse(fs.readFileSync(FILE_CHE_DO, 'utf8'));
+    const hom = new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10); // gio VN
+    api100 = (cd.api100_ngay === hom);
+  } catch (e) {}
+  const dungApi = api100 || (d.lan % 2 === 1); // lan 0 -> token, lan 1 -> api, lan 2 -> token...
   if (dungApi) {
     env.ANTHROPIC_API_KEY = khoa;
     d.lan++; d.api++; ghiDem(d);

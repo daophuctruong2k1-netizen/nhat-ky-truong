@@ -1,0 +1,29 @@
+Lam TAP 2 phim TiemVangCoBay (C:\Users\Admin\Pictures\XuongPhim\TiemVangCoBay), 24 canh T2-C01..T2-C24. TAP 1 DA XONG, da dang YouTube - khong dung vao.
+
+Da co san: anh\K_T2C01_new.png va K_T2C02_new.png. Lam tiep tu T2-C03.
+
+Goi cac agent phim-kichban, phim-anh, phim-video, phim-ghep lam dung phan cua ho; ban tu chu tri va DUYET thay anh Truong (anh uy quyen 08/12/2026).
+
+Mach truyen: cuoi Tap 1, Co Bay noi nua chung "Nguoi do tung goi me la me", Hieu tai mat van "Me, me dung noi nua" - cha be Tom la nguoi tung o trong nha, Hieu da biet tu truoc. Tap 2 phai tiep dung mach nay.
+
+ANH: moi canh mot anh K moi, PNG >= 1512x2688, net >= 6.0, sang 119-130, qua C:\Users\Admin\Pictures\XuongVideo\kiemanh.sh (exit 0).
+- Prompt PHAI co "DEEP FOCUS - razor-sharp front to back, no bokeh, as if rendered with a very small aperture".
+- Do sang lech +-10-15 moi lan tao, phai do 2-4 luot. Khung nhieu mang trang thi doi bo cuc.
+- Moi canh mot goc may khac nhau.
+- CAM de AI ve chu tieng Viet (tung ra "CO BAY", "TIEM VANG" sai dau). Can chu thi ghep bang ffmpeg drawtext.
+
+VIDEO: video\T2-C01.mp4 .. T2-C24.mp4, moi clip tu dung anh K cua canh do. 720x1280 goc Gemini, net >= 3.2, sang 115-130.
+  Net:  ffmpeg -v info -ss 1 -i FILE -frames:v 20 -vf "scale=720:1280,convolution='0 -1 0 -1 4 -1 0 -1 0':'0 -1 0 -1 4 -1 0 -1 0':'0 -1 0 -1 4 -1 0 -1 0',signalstats,metadata=print:key=lavfi.signalstats.YAVG" -f null - 2>&1 | sed -n 's/.*YAVG=\([0-9.]*\).*/\1/p'
+  Sang: bo phan convolution.
+
+GHEP: noi 24 clip, bo logo AI, xfade 0.4s, fade in/out, loudnorm, -ar 48000, xuat ghep\TiemVangCoBay_Tap2_full.mp4 ban chuan 1080x1920 crf 17. CAM NEN, khong tao ban "xem thu".
+Lam them ghep\TiemVangCoBay_Tap2_bia.png (doc 9:16, chu ghep bang drawtext) va ghep\TiemVangCoBay_Tap2_cap.txt - cap NGAN 2-3 cau moc, KHONG lo cot.
+
+LUAT BAT BUOC - doc truoc khi lam:
+  C:\Users\Admin\.claude\memory-chung\feedback_cam_noi_khung_clip.md
+  C:\Users\Admin\.claude\memory-chung\feedback_chuan_do_net_video.md
+  C:\Users\Admin\.claude\memory-chung\feedback_chon_mo_hinh_gemini.md
+  C:\Users\Admin\.claude\memory-chung\feedback_het_luot_gemini.md
+Tom tat: CAM cat khung clip lam anh dau vao. CAM va ESRGAN/unsharp tren clip. CHON MUC MO HINH CAO NHAT dung duoc, CAM de "Tu dong", KHONG nang goi 489k. Het han muc thi doi tai khoan Gemini, het ca loat thi doc gio cap lai, cho roi lam tiep, KHONG bo viec.
+
+Bao tien do ve phong chat bang: node C:\Users\Admin\Pictures\PhongAgent_LamPhim\baocao.js phim-kiemduyet "<noi dung>" sau moi 5-6 canh.

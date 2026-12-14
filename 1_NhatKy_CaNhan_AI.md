@@ -12,6 +12,49 @@ Mẫu mỗi mục:
 
 ---
 
+## 12/12/2026
+
+### [Claude Code – tab "Làm phim"] Tiệm Vàng Cô Bảy: xong Tập 2, mở Tập 3
+- Mình hỏi/giao: sáng sớm 12/12 hỏi "Xong chưa", "Tiếp tục đi"; 03:16 "Gửi lên driver đi" (Drive); 07:24 "Thế làm tiếp tập 3 đi"; rồi giao cả phòng agent tự bàn kịch bản thật cuốn người xem (hứa thưởng tăng cấp), không hỏi lại mình, họp xong thì làm ảnh luôn.
+- AI làm: đêm 11→12 làm lại 10 ảnh C01–C10 bằng ChatGPT (cả 24 ảnh một khuôn mặt), dựng 14 video C11–C24 rồi 10 clip cuối; hết lượt cả 3 tài khoản Gemini lúc ~2h, đợi cấp lại 5:11/6:06 rồi chạy tiếp. 01:24 xong bìa Tập 2; 02:01 ghép xong full Tập 2 (1080×1920, 3:50,8, 190 MB, giống Tập 1). Lên Drive thư mục TiemVangCoBay_Tap2 được bìa + cap, còn phim 190 MB không đẩy được (đường nối Drive chỉ cho ~7 MB/file). Tập 3: giao nhân viên kịch bản + nghiên cứu giữ người xem → bộ "15 luật giữ người xem" (`prompt\NghienCuu_GiuNguoiXem.md`: cảnh 1 phải là cú sốc, 20–30 giây thả một "mồi", mỗi cảnh 10 giây 2–3 ý); họp phòng do phim-kiemduyet chủ trì sửa nháp (cảnh 3 cài phong bì, mở màn Hiếu chắn cửa); ghi 24 cảnh Tập 3 vào kichban.xlsx (73 dòng); soạn 24 prompt ảnh và dựng đủ 24 ảnh K Tập 3 trên ChatGPT (42 lượt, TB 1,75 lượt/ảnh, mặt Út Dũng đạt ngay lượt đầu); sau đó agent làm video Tập 3 (tới ~C05 thì dừng).
+- Lỗi / vướng: cách soi "máy có trôi không" mấy hôm nay sai kỹ thuật (lệnh lấy khung cuối trả về khung đầu → luôn ra "không trôi"); kết luận "C03 bị đẩy máy 5–8%" là sai, đã đo lại bằng cách đúng. Hết lượt Gemini 3 tài khoản. Phim nặng không lên được Drive qua đường nối hiện có.
+- Bài học: bắt dựng cảnh 1 (định mặt nhân vật mới) cho ưng rồi mới chạy 23 cảnh còn lại; hạ chuẩn độ nét đúng mức anh dặn thì số lượt dựng giảm mạnh (Tập 2 từng ngốn 7 lượt/ảnh); kiểm tra lại bằng cách đo thật, không tin báo cáo suông.
+
+### [Claude Code – tab "Phòng agent VINEX"] Trực page chạy định kỳ
+- Lịch trực ~9 phút/lần, công tắc `truc.js` đang "NGHỈ" nên chỉ trả lời "Trực page: đang tắt.", không có tương tác của anh.
+
+### [Claude Code – phiên lịch] "Kịch bản phim – học mỗi ngày" (sáng)
+- Chạy theo lịch, không có tương tác của anh.
+
+## 13/12/2026 – 14/12/2026 (sáng)
+- Không thấy anh nhắn phiên nào; chỉ còn lịch tự chạy ("Kịch bản phim – học mỗi ngày" sáng 14/12) và agent video Tập 3 bị dừng giữa chừng khi phiên cũ kết thúc (thông báo 14/12 09:19).
+
+
+## 11/12/2026
+
+### [Claude Code – tab "Làm phim"] Tiệm Vàng Cô Bảy Tập 2: làm lại ảnh bằng ChatGPT
+- Mình hỏi/giao: "Tiếp tục làm phim đi", "thử lại cloudflare đi" (phòng agent), hỏi ChatGPT đã reset hạn mức chưa (anh nói reset rồi); anh so ảnh Gemini 1512×2688 với ảnh ChatGPT 941×1672 rồi chốt: dùng ChatGPT, bỏ Gemini cho phần ảnh; dặn "không cần nét quá", chỉ cần độ phân giải như ảnh trước, không khắt khe.
+- AI làm: agent dựng 14 ảnh T2-C11→C24 trong MỘT cuộc chat ChatGPT (mặt nhân vật đồng đều), cả 14 đạt chuẩn mới (≥941×1670, nét ≥4,3, sáng 119–130); trình 3 tấm C11/C17/C24 cho anh soi. So K_T2C03 (Gemini) với K11 (Tập 1): cô Bảy đầu to, mắt/kính phóng đại → đề xuất làm lại 10 ảnh C01–C10 bằng ChatGPT (chờ anh trả lời). Ghi bài học vào `prompt\T2_TIENDO.md` mục 6–10.
+- Lỗi / vướng: độ sáng mới là nút thắt (ChatGPT ra ảnh hơi tối 104–117), không phải độ nét; dán prompt gõ tay bị xuống dòng thành nhiều tin → dùng clipboard. Chưa duyệt ảnh thì chưa làm video.
+- Bài học: xin chỉnh sáng theo % (+10% ≈ +12 điểm, +15% ≈ +20, "much brighter" ≈ +36); quá đà thì xin "halfway between the last two versions". Chuẩn so mặt nhân vật quan trọng hơn chỉ số kỹ thuật.
+
+### [Claude Code – tab "Phòng agent VINEX"] Trực page chạy định kỳ
+- Lịch trực page chạy ~9 phút/lần, phần lớn trả lời "Trực page: đang tắt." (công tắc `truc.js` đang nghỉ), không có tương tác của anh.
+
+### [Claude Code – phiên lịch] "Kịch bản phim – học mỗi ngày" (10:02)
+- Tự chạy theo lịch, soạn chữ/đo đạc cho Tập 2 Tiệm Vàng Cô Bảy (không mở ChatGPT/Gemini), không có tương tác của anh.
+
+## 10/12/2026
+
+### [Claude Code – tab "Làm phim"] Mở phòng quan sát trên 3G, ghi caption Tập 1, đăng TikTok, dò API Facebook
+- Mình hỏi/giao: "mở phòng quan sát", "mở trên đt 3g" (xem được trên Chrome nhưng không xem trong app Claude như hôm qua → anh hỏi nguyên nhân, thử tắt mở lại/khởi động lại máy); nhờ gửi caption Tập 1 ngắn rồi sửa "dài thêm tí" (ghi cho người xem biết là mẹ); báo "đã đăng tiktok"; chuyện xác minh số điện thoại cho tài khoản nhà phát triển Facebook (nick phụ mới 1 tháng, là quản trị viên page "Chuyện Làng Việt") để lấy API đăng video ~200 MB; dặn "tất cả quy trình làm phim dùng toàn bộ API trong hôm nay, mai 50/50", "dùng tới $50 thì nhắc", hỏi tín dụng $100 miễn phí có đúng không; bảo agent tiếp tục làm Tập 2.
+- AI làm: mở lại phòng quan sát, soạn lại caption theo ý anh, thử đường Graph API với nick phụ, giao agent dựng Tập 2 Tiệm Vàng Cô Bảy (T2-C03 trở đi, Gemini rồi đổi sang ChatGPT).
+- Lỗi / vướng: xác minh SĐT Facebook vẫn chưa xong (nick chính/nick phụ nhầm lẫn, anh bực vì AI hiểu sai nick); không chắc video 200 MB đăng được qua API; Chrome vẫn phải bật.
+- Bài học: hỏi rõ nick nào trước khi làm việc với Facebook; ghi nhớ mốc nhắc khi chi API chạm $50.
+
+### [Claude Code – phiên lịch] "Kịch bản phim – học mỗi ngày" (09:02) và phiên "Nhật ký 2 luồng" 17:00 bị lỗi, nên ngày 10/12 được ghi bù hôm nay.
+
+
 ## 09/12/2026
 
 ### [Claude Code – tab "Làm phim"] Phim mới "Tiệm Vàng Cô Bảy" + mở kênh "Chuyện Làng Việt" (Facebook) và "Kỹ Sư Lười" (YouTube)

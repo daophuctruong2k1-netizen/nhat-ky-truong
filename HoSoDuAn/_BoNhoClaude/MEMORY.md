@@ -32,3 +32,6 @@
 - [Chuan do net video](../../../memory-chung/feedback_chuan_do_net_video.md) — lay clip C01 lam chuan (do sac net >= 3,2), cong thuc ESRGAN x4 + unsharp 1.6; anh dau vao Gemini phai lam net truoc
 - [CAM noi khung clip](../../../memory-chung/feedback_cam_noi_khung_clip.md) — moi canh mot anh K moi >=1530x2720; CAM trich khung clip truoc lam anh dau vao; CAM va bang hau ky
 - [Dọn ổ: hỏi trước khi xoá](feedback-khong-tu-xoa-hoi-truoc.md) — không xoá thứ Claude cần để nghe video; liệt kê cho anh quyết
+- [Het luot Gemini](../../../memory-chung/feedback_het_luot_gemini.md) — doi tai khoan, het ca 3 thi xem gio reset roi lam tiep, khong bo viec
+- [WebGL khung Claude](../../../memory-chung/feedback_webgl_khung_claude.md) — mat WebGL sau mot lan khoi dong app, tat mo lai app la xong, dung sua trang
+- [Page Chuyen Lang Viet](../../../memory-chung/project_page_chuyen_lang_viet.md) — trang FB dang phim hoat hinh AI, khac page VINEX, phim nang phai dung Graph API

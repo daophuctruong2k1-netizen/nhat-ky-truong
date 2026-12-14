@@ -1,0 +1,14 @@
+Anh Trương, em soạn xong cả 4 việc cho Tập 2 và đã báo về phòng chat. Em không mở ChatGPT hay Gemini, nên chưa có ảnh hay video nào của C03–C24.
+
+- **Prompt ảnh:** trong `prompt\` có 23 file (C01 và C03–C24), vì C02 đã đạt ảnh nên không cần prompt. C03–C10 đã có từ hôm qua và đủ chuẩn, em giữ nguyên. C11–C24 là mới. Mọi prompt đều có câu DEEP FOCUS nguyên văn và mỗi cảnh một góc máy riêng, ghi ở dòng đầu. Không prompt nào yêu cầu AI vẽ chữ. Ánh sáng ghi rõ để ra mức 119–130. Hai cảnh ngược sáng C22 và C23 giữ cửa kính ở mức sáng vừa, để khỏi cháy trắng.
+- **Prompt video:** có đủ 24 file `T2-C01..C24_video.txt`. Cả 24 file đều có STYLE LOCK và đúng câu STATIC CAMERA. Cảnh có từ 2 giọng trở lên có thêm câu "Only the character who is speaking moves their lips…". C18 có giọng Mai qua điện thoại, và C23 có giọng ngoài cửa của Dũng.
+- **Cap:** `ghep\TiemVangCoBay_Tap2_cap.txt`. Nội dung: "Còn năm ngày là tiệm bị niêm phong. / Nhưng thứ cả nhà phải trả lại, không chỉ là tiền." Kèm bốn hashtag anh dặn, không lộ cốt truyện.
+- **Kế hoạch:** `prompt\T2_KEHOACH.md` có bảng 24 cảnh và các bước dán prompt vào ChatGPT và Gemini để chạy tới 21:00.
+
+Em chưa ghi gì vào `trangthai.json` hay `kichban.xlsx`, vì chưa có ảnh nào mới.
+
+Cảnh cần soi kỹ khi chạy:
+- **C04 và C24:** tấm ảnh cũ phải ố nhoè, không thấy mặt người trong ảnh.
+- **C22 và C23:** Dũng chỉ là bóng ngược sáng, không được có mặt.
+
+Thoại trong prompt video em viết có dấu để Gemini đọc đúng thanh. Tập 1 dùng bản không dấu. Nếu clip nào đọc sai thì thử lại bằng bản không dấu.

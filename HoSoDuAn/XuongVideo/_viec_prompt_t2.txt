@@ -1,0 +1,33 @@
+Phim TiemVangCoBay, TAP 2. Thu muc: C:\Users\Admin\Pictures\XuongPhim\TiemVangCoBay
+
+VIEC NAY KHONG CAN TRINH DUYET. Chi soan chu va do dac, KHONG mo ChatGPT/Gemini.
+
+DOC TRUOC: prompt\T2_QUYTAC.md, bible.json, va kichban.xlsx (doc bang python openpyxl qua Bash).
+
+DA CO: anh\K_T2C01_new.png va K_T2C02_new.png (dat chuan, khong lam lai). Prompt T2-C01 da co o prompt\T2-C01_anh.txt.
+
+LAM 4 VIEC SAU:
+
+1. Soan prompt ANH cho canh T2-C03 den T2-C24 (22 canh), moi canh mot file prompt\T2-C<nn>_anh.txt.
+   - Moi prompt PHAI co nguyen van: "DEEP FOCUS - razor-sharp front to back, no bokeh, as if rendered with a very small aperture"
+   - Moi canh mot goc may KHAC NHAU, khong lap khung. Ghi ro goc may o dau prompt.
+   - Ta ro anh sang de do sang ra 119-130. Tranh khung co cua so hay mang trang lon.
+   - CAM yeu cau AI ve chu tieng Viet (tung ra sai dau "CO BAY", "TIEM VANG"). Can chu thi ghi chu "chu se ghep bang ffmpeg sau".
+   - Giu dung ngoai hinh/trang phuc nhan vat theo bible.json.
+
+2. Soan prompt VIDEO 10 giay cho ca 24 canh T2-C01..T2-C24, moi canh mot file prompt\T2-C<nn>_video.txt.
+   - Moi prompt co dong STYLE LOCK va STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic)
+   - Canh co tu 2 giong noi tro len thi them dong: "Only the character who is speaking moves their lips..."
+   - Ta ro anh sang, CAM chu chay len hinh.
+
+3. Viet ghep\TiemVangCoBay_Tap2_cap.txt - cap NGAN, 2-3 cau moc, KHONG lo cot truyen, kem hashtag:
+   #phimhoathinh #phimgiadinh #tiemvangcobay #phimngan
+   Mau da duyet cua Tap 1:
+     "Sang ra, ket vang cua tiem trong rong.
+      Khong co dau cay pha. Cua van khoa. Nghia la nguoi lay dang o trong nha nay."
+
+4. Viet prompt\T2_KEHOACH.md: bang 24 canh gom ma canh, goc may, dia diem, nhan vat, tom tat hanh dong, trang thai. De den 21:00 chi viec dan prompt vao ChatGPT/Gemini la chay ngay.
+
+Mach truyen: cuoi Tap 1 Co Bay noi "Nguoi do tung goi me la me", Hieu van "Me, me dung noi nua". Ut Dung la nguoi tung o trong nha, ganh toi thay Hieu; Hieu biet tu truoc. Dung chi xuat hien ngoai khung o T2-C23.
+
+Xong bao ve phong chat: node C:\Users\Admin\Pictures\PhongAgent_LamPhim\baocao.js phim-kichban "<noi dung>"

@@ -1,9 +1,9 @@
 {
   "ma": "TiemVangCoBay",
   "ten": "Tiệm Vàng Cô Bảy",
-  "soTap": 2,
-  "clipMoiTap": "Tập 1: 24 clip (T1-C01..T1-C24, ~4 phút). Tập 2: 24 clip (T2-C01..T2-C24, ~4 phút). Gộp từ cấu trúc 3 tập x 16 clip cũ (08/12/2026, anh Trương quyết định) - KHÔNG cắt nội dung, chỉ đánh số lại.",
-  "tomTat": "Gia đình/drama. Cô Bảy (65) giấu hai con Thanh và Hiếu việc cầm cố gần hết vàng trong két để vay tiền mổ tim cho bé Tôm - con của Mai, con gái út ở xa. Ngân hàng sắp siết tiệm. Vật chứng: sổ vay ngân hàng giấu đáy két + hoá đơn viện phí. Deadline tính lùi dần qua 2 tập.",
+  "soTap": 3,
+  "clipMoiTap": "Tap 1: 24 clip (T1-C01..T1-C24, ~4 phut). Tap 2: 24 clip (T2-C01..T2-C24). Tap 3: 24 clip (T3-C01..T3-C24) - ke hoach ban CHOT o prompt\\T3_KEHOACH.md (hop phong 12/12/2026).",
+  "tomTat": "Gia đình/drama. Cô Bảy (65) giấu hai con Thanh và Hiếu việc cầm cố gần hết vàng trong két để vay tiền mổ tim cho bé Tôm - con của Mai, con gái út ở xa. Ngân hàng sắp siết tiệm. Vật chứng: sổ vay ngân hàng giấu đáy két + hoá đơn viện phí. Deadline tính lùi dần qua 2 tập. TAP 3: Ut Dung tro ve xin ba ngay de 'lay lai cai ten'. Truc xuyen suot la MOT CAI TEN; cu lat o moc 50% (C12-C13): mon no 180 trieu Dung vay nong chinh la tien ca mo tim cua be Tom - con cua Dung, tuc chau ruot Co Bay. Day tap 3 (C17-C18): Dung bi vu oan mat mot khay vang LAN HAI y nhu bay nam truoc; C19 Hieu ve voi bien nhan 'lan nay toi ghi ten toi'; C22 ca nha gop du 180 trieu va Co Bay bat Dung ghi ten vao giay khai sinh cua con minh.",
   "phongCach": {
     "chung": "Stylized 3D animation, Pixar-cartoon style giống Chuyện Tết Quê Nhà / Căn Nhà Chia Ba (cartoon ấm, KHÔNG photoreal), bối cảnh đô thị - tiệm vàng mặt phố (khác hẳn 2 phim cũ). CẢNH BÁO (08/12/2026): 4 ảnh K01/K03/K04/K05 đầu tiên bị dựng RA QUÁ THIÊN PHOTOREALISTIC (da, vải, ánh sáng giống ảnh chụp thật) thay vì cartoon 3D - mọi prompt ảnh từ nay BẮT BUỘC ghi rõ cuối prompt: \"3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look\" để tránh lặp lại lỗi này.",
     "anhSangChuan": "KHOÁ CHUẨN (08/12/2026, anh Trương duyệt): clip T1-C01 (video\\T1-C01.mp4) đã đạt đúng độ 'tươi' mong muốn - nhiều màu sáng rõ (vàng, đỏ, nâu, xanh rêu, vàng hoa), không nhuộm cam toàn khung. MỌI CLIP SAU phải giữ ĐÚNG tông sáng/độ tươi như clip này - agent làm video mới nên xem lại T1-C01 làm mốc so sánh trước khi chấm đạt/chưa đạt, không chỉ dựa vào mô tả chữ trong anhSangTuoi.",
@@ -31,7 +31,9 @@
       "ngoaiHinh": "elderly Vietnamese woman, 65 years old, grey-streaked hair in a neat bun, reading glasses, thin gold chain necklace",
       "trangPhuc": "modified ao dai (ao dai cach tan) in dark brown, reading glasses on a thin chain, thin gold necklace (chuyền vàng mảnh)",
       "giong": "warm but tired elderly woman's voice, measured and gentle",
-      "anhHoSo": ["CoBay_toanthan.png"]
+      "anhHoSo": [
+        "CoBay_toanthan.png"
+      ]
     },
     "Thanh": {
       "tenPrompt": "Thanh",
@@ -39,7 +41,9 @@
       "ngoaiHinh": "Vietnamese man, 40 years old, short neat hair, thin-framed glasses, serious expression",
       "trangPhuc": "white long-sleeve shirt buttoned to the collar (so mi trang cai nut kin), dark trousers, thin-framed glasses",
       "giong": "serious, practical man's voice, controlled, cracks slightly when emotional",
-      "anhHoSo": ["Thanh_toanthan.png"]
+      "anhHoSo": [
+        "Thanh_toanthan.png"
+      ]
     },
     "Hiếu": {
       "tenPrompt": "Hieu",
@@ -47,20 +51,34 @@
       "ngoaiHinh": "Vietnamese man, 36 years old, stocky build, short messy hair, quick-tempered expression",
       "trangPhuc": "moss-green work shirt (ao tho xanh reu) with faint gold-dust smudges, leather work apron (tap de da)",
       "giong": "hot-tempered young man's voice, loud when angry, softens suddenly when moved",
-      "anhHoSo": ["Hieu_toanthan.png"]
+      "anhHoSo": [
+        "Hieu_toanthan.png"
+      ]
     },
     "Mai": {
-      "vaiTro": "con gái, 32 tuổi, bác sĩ làm xa, ít về nhà, có con nhỏ bé Tôm (mới mổ tim)",
+      "vaiTro": "con gái, 32 tuổi, bác sĩ làm xa, ít về nhà, có con nhỏ bé Tôm (mới mổ tim). VO cua Ut Dung (cuoi 3 nam, gia dinh khong ai hay), me be Tom.",
       "ngoaiHinh": "Vietnamese woman, 32 years old, tied-back hair, tired but gentle expression",
       "trangPhuc": "light blue doctor's blouse (ao blouse xanh nhat)",
       "giong": "gentle, exhausted young woman's voice, often breaks into tears on the phone",
-      "xuatHien": "KHÔNG xuất hiện trực tiếp bằng người/nhân vật 3D trong khung hình ở cả Tập 1-2, chỉ qua điện thoại/video call hoặc được nói tới (kể cả đoạn kết ấm ở cuối Tập 2). Nếu muốn cho Mai xuất hiện trực tiếp (về nhà) - cần hỏi anh Trương trước khi dựng ảnh K có mặt Mai.",
+      "xuatHien": "KHÔNG xuất hiện trực tiếp bằng người/nhân vật 3D trong khung hình ở cả Tập 1-2, chỉ qua điện thoại/video call hoặc được nói tới (kể cả đoạn kết ấm ở cuối Tập 2). Nếu muốn cho Mai xuất hiện trực tiếp (về nhà) - cần hỏi anh Trương trước khi dựng ảnh K có mặt Mai. TAP 3: VAN CHI la giong qua dien thoai (T3-C15, T3-C24) - KHONG dung 3D, KHONG dung ca bong nguoc sang. Muon Mai ve nha that thi phai hoi anh Truong truoc.",
       "anhHoSo": []
     },
     "Bé Tôm": {
       "vaiTro": "con của Mai, cháu ngoại Cô Bảy, mới mổ tim",
-      "xuatHien": "KHÔNG xuất hiện trực tiếp bằng người/nhân vật 3D trong khung hình ở cả Tập 1-2 - chỉ xuất hiện qua ẢNH TĨNH/video call trên màn hình điện thoại (ảnh bé cười, bé tập đi, bé chạy nhảy) khi Mai gửi về, kể cả đoạn kết Tập 2. Nếu cần bé Tôm xuất hiện sống động hơn (người/nhân vật 3D thật), PHẢI hỏi anh Trương trước vì đây là nhân vật mới ngoài 4 nhân vật đã chốt.",
+      "xuatHien": "KHÔNG xuất hiện trực tiếp bằng người/nhân vật 3D trong khung hình ở cả Tập 1-2 - chỉ xuất hiện qua ẢNH TĨNH/video call trên màn hình điện thoại (ảnh bé cười, bé tập đi, bé chạy nhảy) khi Mai gửi về, kể cả đoạn kết Tập 2. Nếu cần bé Tôm xuất hiện sống động hơn (người/nhân vật 3D thật), PHẢI hỏi anh Trương trước vì đây là nhân vật mới ngoài 4 nhân vật đã chốt. TAP 3: chi la ANH TINH tren man hinh dien thoai (T3-C12: anh mot dua be deo vong tay benh vien). La CON RUOT cua Ut Dung - cu lat cua Tap 3. ~2 tuoi (Dung va Mai cuoi 3 nam).",
       "anhHoSo": []
+    },
+    "Út Dũng": {
+      "tenPrompt": "Ut Dung",
+      "vaiTro": "con nuoi Co Bay, 30 tuoi, cha be Tom - CHONG cua Mai (cuoi 3 nam, khong cho ai hay). Mo coi, Co Bay nhat ve nuoi tu nam 15 tuoi, o trong nha 6 nam, hoc nghe che tac cung Hieu, goi Co Bay la 'me', goi Hieu la 'anh Hai', goi Thanh la 'anh Ba'. Bay nam truoc dung ra nhan toi thay Hieu vu mat mot luong vang roi di khoi nha trong dem, mang tieng trom.",
+      "xuatHien": "TAP 2: TUYET DOI KHONG dung thanh nhan vat 3D thay mat - chi anh gia dinh cu bi gap, loi ke, giong Mai, BONG NGUOI NGUOC SANG sau cua kinh, giong ngoai cua (T2-C23). TU TAP 3 (anh Truong duyet 12/12/2026): DUOC PHEP thay mat. Anh T3-C01 (anh\\K_T3C01_new.png) la anh DUNG MAT CHUAN - phai dat va soi ky truoc khi dung 23 canh con lai, moi prompt anh/video sau do deu dinh kem anh nay de giu mat. Vet theo 2 cm ben cam TRAI phai thay duoc.",
+      "giong": "giong nam 30 tuoi, tram, diem, hoi khan, noi cham va nhan nhin, cau ngan - KHAC ro giong Thanh (nghiem, kiem soat) va Hieu (nong, to). KHONG BAO GIO lon tieng trong ca Tap 3, ke ca o T3-C14 khi bi Hieu mang.",
+      "anhHoSo": [
+        "K_T3C01_new.png"
+      ],
+      "ngoaiHinh": "Vietnamese man, 30 years old, lean and wiry build, slightly taller than Hieu, short black hair cropped close on the sides and a bit longer on top, slightly sunburnt skin tone, high cheekbones, calm tired eyes with faint dark circles, a thin pale scar about 2 cm long on the LEFT side of his chin, no glasses, no beard, small old burn marks on the back of his right hand from goldsmith work.",
+      "trangPhuc": "plain dark navy-blue short-sleeve work shirt, sleeves folded once, tucked loosely into faded grey canvas trousers, worn brown leather belt, scuffed dark brown work boots, a thin plain steel watch on the left wrist (no gold on him at all - deliberate), canvas duffel bag only in T3-C01/C02 and T3-C17.",
+      "cam": "khong cho Dung deo vang; khong cho mac ao tho xanh reu + tap de da (bo cua Hieu); khong de Dung va Hieu mac giong nhau trong cung khung; KHONG gan khoi GLASSES LOCK cho Dung (anh khong deo kinh) de tranh Gemini ve them kinh."
     }
   },
   "diaDiem": {
@@ -68,37 +86,75 @@
       "moTa": "Mặt tiền tiệm vàng mặt phố: tủ kính trưng vàng dọc theo hai bên tường, đèn vàng ấm chỉ rọi vào tủ kính; cửa kính mặt phố có rèm lưới mỏng, ánh sáng ban ngày tự nhiên hắt vào; bàn thu ngân/kế toán của Thanh gần cửa ra vào (máy tính cũ, sổ sách, máy tính tay).",
       "anhSang": "daylight qua mặt kính + đèn vàng ấm chỉ ở tủ trưng bày, nền sáng trung tính, không nhuộm cam toàn khung",
       "amThanh": "tiếng xe cộ ngoài phố nhỏ, chuông gió cửa, tiếng đồng hồ treo tường",
-      "anhThamChieu": ["Boicanh_TiemVang_TuKinh.png"]
+      "anhThamChieu": [
+        "Boicanh_TiemVang_TuKinh.png"
+      ]
     },
     "Tiệm vàng - khu két sắt": {
       "moTa": "Két sắt cũ màu xanh rêu đậm ở góc trong cùng tiệm, núm xoay số to, chân đế bê tông thấp; đáy két có ngăn giấu kín nơi cất sổ vay ngân hàng.",
       "anhSang": "đèn trần trung tính, không quá tối, đủ thấy rõ mặt két",
       "amThanh": "tiếng két sắt kẽo kẹt khi mở, im lặng căng thẳng",
-      "anhThamChieu": ["Boicanh_TiemVang_KetSat.png"]
+      "anhThamChieu": [
+        "Boicanh_TiemVang_KetSat.png"
+      ]
     },
     "Tiệm vàng - bàn chế tác": {
       "moTa": "Bàn làm việc của Hiếu: đèn bàn có kính lúp gắn cần, mỏ hàn nhỏ, khay dụng cụ kim hoàn, vụn vàng lấp lánh trên mặt bàn gỗ cũ.",
       "anhSang": "đèn bàn vàng ấm cục bộ trên tay/bàn, phần còn lại của tiệm vẫn đọc được, không tối om",
       "amThanh": "tiếng lanh canh dụng cụ kim hoàn nhỏ",
-      "anhThamChieu": ["Boicanh_TiemVang_BanCheTac.png"]
+      "anhThamChieu": [
+        "Boicanh_TiemVang_BanCheTac.png"
+      ]
     },
     "Phòng khách sau tiệm": {
       "moTa": "Phòng khách nhỏ ngay sau tiệm, nơi cả nhà ngồi nói chuyện riêng sau khi đóng cửa: bàn gỗ tròn, vài ghế, một kệ nhỏ bày ảnh gia đình cũ, cửa thông sang khu tủ kính phía trước.",
       "anhSang": "đèn trần trung tính ấm nhẹ, cửa sổ nhỏ có ánh đèn phố lọt vào buổi tối",
       "amThanh": "yên tĩnh, tiếng quạt trần khe khẽ",
-      "anhThamChieu": ["Boicanh_PhongKhachSauTiem.png"]
+      "anhThamChieu": [
+        "Boicanh_PhongKhachSauTiem.png"
+      ]
+    },
+    "Phòng cũ của Dũng": {
+      "moTa": "Buong nho sau phong khach, CUNG NHA voi phong khach (cung mau tuong, cung gach bong terracotta): giuong don sat tuong, mot cua so nho cao, ke go treo tuong bay hop thiec va lo oc vit, cua go cu, doi dep nhua cu duoi gam giuong. Bay nam ba khong cho ai don. T3-C06: phong DA BI DON TRONG - giuong khong khan, hop do nghe kim hoan cu xep trong thung do ban. T3-C17: Dung dat chia khoa phong len mat giuong roi di.",
+      "anhSang": "ban ngay, vet nang cheo tu cua so cao roi tren giuong, co hat bui lo lung TINH (static fine dust motes, no glowing particles); sang deu 119-130, khong goc toi",
+      "amThanh": "rat yen tinh, tieng xe ngoai pho rat xa",
+      "anhThamChieu": [],
+      "luuY": "BOI CANH MOI tu Tap 3 (anh Truong duyet 12/12/2026), chi dung o T3-C06 va T3-C17. Chua co anh ref -> dung K_T2C24_new.png (phong khach) de lay tong tuong/gach cho khop nha, va ghi trong prompt: 'a small back bedroom in the SAME house as the attached living room, same wall colour and same terracotta floor tiles'. Goc may BAT BUOC o BEN TRONG phong (trung canh ngang mat cheo tu phia chan giuong); khung cua chi duoc la vien hep o mep - dung ngoai cua nhin vao la Gemini dolly in. Tuong/giuong/san toan mang tron -> BAT BUOC khoi FOREGROUND DETAIL. Hop do nghe chi khac MOT chu cai 'D' hoac vet khac mon khong doc noi - KHONG chu tieng Viet. Tam lich tren tuong DE TRONG KHONG CHU."
     }
   },
   "vatDung": {
     "sổ vay ngân hàng": "cuốn sổ vay cũ, bìa nâu sờn, giấu trong ngăn đáy giả của két sắt",
     "hoá đơn viện phí": "tập hoá đơn viện phí màu hồng nhạt, kẹp ghim, ghi tên bé Tôm - ca mổ tim",
     "thông báo ngân hàng": "giấy thông báo niêm phong có dấu đỏ ngân hàng, ghi rõ số ngày còn lại trước khi siết tiệm",
-    "điện thoại Cô Bảy": "điện thoại cũ, dùng để gọi video với Mai, màn hình hiện ảnh bé Tôm khi Mai gửi về"
+    "điện thoại Cô Bảy": "điện thoại cũ, dùng để gọi video với Mai, màn hình hiện ảnh bé Tôm khi Mai gửi về",
+    "phong bi cua Dung": "phong bi giay nau cu, Dung dat len ban Thanh o T3-C03 ('trong do co mot cai ten'); mo o T3-C16 ra giay khai sinh be Tom, dong ten cha DE TRONG; T3-C22 Co Bay day to giay + cay but sang Dung",
+    "boc vai mot luong vang": "boc vai nau nho goi mot luong vang, Dung mang ve tra lai (T3-C04, T3-C05)",
+    "hop do nghe cua Dung": "hop do nghe kim hoan cu, chi khac MOT chu cai 'D' mo (T3-C06) - khong chu tieng Viet",
+    "soi day chuyen dau tay": "soi day chuyen dau tay hai anh em lam hoi hoc nghe, Dung dat vao tay Hieu o T3-C23",
+    "bien nhan ban khay vang": "to bien nhan Hieu mang ve o T3-C19 - chi thay net luon khong doc duoc + mot dau moc tron do"
   },
-  "deadline": "10 ngày trước khi ngân hàng niêm phong tiệm, tính lùi dần qua Tập 1 (còn 10 ngày, hé lộ bí mật cháu Tôm) → Tập 2 (siết chặt xuống còn 5 ngày giữa tập, rồi giải quyết trước hạn ở đoạn kết)",
+  "deadline": "Tap 1-2: 10 ngay truoc khi ngan hang niem phong tiem, tinh lui dan (Tap 1 con 10 ngay -> Tap 2 con 5 ngay giua tap -> tra xong truoc han o doan ket). TAP 3 la DEADLINE MOI, khong lien quan ngan hang: chu no doi 180 trieu, 'con ba ngay' (neu ro o T3-C02 va T3-C11), roi RUT HAN thanh 'hom nay' o T3-C21; tra du o T3-C22.",
   "ghep": {
     "xfade": 0.4,
     "fade": 0.6,
     "catLogo": "scale=822:1460,crop=720:1280:51:0"
-  }
+  },
+  "chuTrenManHinh": {
+    "quyetDinh": "CHOT 12/12/2026 (hop phong, anh Truong uy quyen): CO chen chu len phim tu Tap 3 - thay luat cu 'khong chen chu len phim'. Ly do: khan gia TikTok xem 3 giay dau o che do tat tieng, khong co chu hook la mat nguoi xem truoc khi nghe duoc cau thoai nao.",
+    "cachLam": "100% ffmpeg drawtext o HAU KY, tren ban sao <clip>_chu.mp4, KHONG ghi de ban goc Gemini. TUYET DOI KHONG bat Gemini/ChatGPT ve chu (da co loi that 'CO BAY', 'TIEM VANG'; chu do AI ve con rung/doi net trong 10 giay va sai thi phai dung lai ca clip, ton luot han muc).",
+    "font": "C:/Windows/Fonts/arialbd.ttf (Arial Bold, du dau tieng Viet). Du phong segoeuib.ttf",
+    "vungCam": "khung 720x1280: y > 1024 (20% duoi) va x > 612 (15% phai) bi giao dien TikTok che. Khong dat chu che mat nhan vat - mo anh K xem dau nhan vat o dau truoc khi chot toa do y.",
+    "baLop": "(1) chu hook 1 dong o canh C01, y 180-330, co 46-52 px, hien giay 0-3; (2) phu de thoai ca 24 canh, theo cum 3-6 chu, co 34-38 px, x 60-600, baseline y 880-960, khong hieu ung nhay tung chu; (3) chu thong diep + cau hoi cho binh luan o canh C24, vung y 180-330, hien tu giay 5 toi het.",
+    "aiLam": "phim-ghep, sau khi clip duoc duyet"
+  },
+  "luatBoCucTap3": [
+    "2 mat ro + 1 mang vai: moi khung toi da 2 khuon mat nhin ro; nguoi thu 3/4 chi la mang vai/gay tien canh hoac lung o nen sau.",
+    "Khong canh can goc thap nao; khong goc cao chuc xuong qua 25 do (nhom nay lam T2-C07 troi 4 luot).",
+    "Nhan vat KHONG nhap khung giua clip - Gemini se pan theo = may troi.",
+    "Khong bokeh, khong 'mo phia sau' - choi voi DEEP FOCUS bat buoc cua anh K.",
+    "Khong cham tay vao tay (bat tay, gianh tay, chan tay) - ChatGPT ra ngon tay dinh/thua.",
+    "Khong chu tieng Viet trong khung: giay to chi thay net luon khong doc duoc + dau moc tron do; man hinh dien thoai chi co anh dai dien tron + nut xanh/do.",
+    "Chu no (T3-C21, T3-C23): pure dark backlit silhouette, no facial features, never resolves into a visible face - va DUNG YEN, khong buoc toi may.",
+    "FOREGROUND DETAIL bat buoc cho moi canh co mang tron lon (ket sat, tuong phong cu, can don)."
+  ]
 }

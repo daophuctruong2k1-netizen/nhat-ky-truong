@@ -15,8 +15,8 @@ Mẫu mỗi việc:
 | Phim "Bát Đũa Chờ Con" | Phim ngắn, đăng TikTok | 🟡 chờ anh đăng | Bản 1080×1920 + bìa + cap xong | – |
 | Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 3 ghép xong, chờ bìa/cap duyệt rồi đăng | Ghép full Tập 3 (16 cảnh, trừ C07 vướng bộ lọc Gemini) + làm nét nhiều bước + bìa + caption xong 16:19–16:46 | 08/12/2026 |
 | Phim "Người Hùng Đường Ray" — dự án mới, bắt đầu 08/12/2026, TẠM DỪNG cùng ngày | Phim ngắn mới (ông Nhơn, cháu Phúc, bối cảnh đường ray) | ⛔ anh Trương dừng hẳn 14:35 | Mới có C01 đạt kỹ thuật; C07 bị Gemini từ chối vì bộ lọc an toàn; anh dừng vì góc máy K08 sai logic không gian | 08/12/2026 |
-| Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình 2 tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Làm tới T1-C22, sửa C05, dựng lại C17–C19 với góc máy mới | 09/12/2026 |
-| Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026 | Đăng lại 5 phim lên kênh mới, cách nhau 1h30 | ⛔ kẹt khâu tải video lên (chặn 10 MB + chuột thật) | Tạo trang + ảnh đại diện/bìa, caption, lịch 5 bài; chờ Page Access Token / YouTube API | 09/12/2026 |
+| Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình nhiều tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Tập 1 đã đăng TikTok 10/12; Tập 2 ghép xong full + bìa + cap (12/12); Tập 3: kịch bản + 24/24 ảnh xong, video mới ~C05/24 | 12/12/2026 |
+| Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026 | Đăng lại 5 phim lên kênh mới, cách nhau 1h30 | ⛔ kẹt khâu tải video lên (chặn 10 MB + chuột thật) | Tạo trang + ảnh đại diện/bìa, caption, lịch 5 bài; chờ Page Access Token / YouTube API (10/12 vẫn vướng xác minh SĐT Facebook) | 10/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
 | VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 09/12/2026 |
 | Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | 🟢 chạy, đang tái cơ cấu thêm lớp Master | Kiểm kê lại phát hiện 3 phòng agent chồng chéo trên máy; thêm `vinex-master` (opus, tool Agent) nhận mục tiêu tự chia việc; thêm trần an toàn `settings.json` + sổ bài học `_vinex_tam\KyNang\`; dựng thêm văn phòng 3D "Truyền thông" cho các agent mới | 08/12/2026 |
@@ -34,7 +34,8 @@ Mẫu mỗi việc:
 | Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi hoạt động 08/12/2026 | 08/12/2026 |
 | Tái cơ cấu 3 phòng agent (VELTRIX) — dự án mới, bắt đầu 08/12/2026 | Kiểm kê + dọn chồng chéo giữa 3 phòng agent trên máy (A 22 vai trò chưa chạy, B VINEX+Làm Phim đang chạy thật, C film-ai-studio chưa rõ) theo đề xuất từ báo cáo Codex/ChatGPT | 🟡 đang làm, mới xong phòng B | Kiểm kê xong cả 3 phòng, vạch ra báo cáo Codex sai 2 điểm; làm 4 việc cho phòng B (vinex-master, trần an toàn, sổ bài học, sao lưu); phòng A/C chưa quyết hướng | 08/12/2026 |
 
-## Việc đang mở (cập nhật 08/12/2026)
+## Việc đang mở (cập nhật 14/12/2026)
+| Phim "Tiệm Vàng Cô Bảy" Tập 3 — làm tiếp video C06→C24, rồi ghép + bìa; Tập 2 chờ anh đăng TikTok | – | 🟡 xong 24/24 ảnh T3, video ~5/24 (12/12) |
 | Việc | Hạn | Trạng thái |
 |---|---|---|
 | Phim "Bát Đũa Chờ Con" — đăng TikTok (bản 1080×1920 + bìa + caption đã xong) | – | 🟡 chờ anh đăng |
@@ -81,6 +82,37 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 12/12/2026
+
+**Phim "Tiệm Vàng Cô Bảy"**
+- Hôm nay làm thêm: Tập 2 đủ 24/24 clip → ghép full `ghep\TiemVangCoBay_Tap2_full.mp4` (1080×1920, 3:50,8, 190 MB) + bìa + cap; ✅ Tập 2 xong. Lên Drive thư mục TiemVangCoBay_Tap2 được bìa + cap (phim lớn không đẩy được). Tập 3 (mạch mới: Út Dũng trở về, phong bì, nợ 180 triệu, bé Tôm là con Dũng): kịch bản 24 cảnh vào `kichban.xlsx`, bộ "15 luật giữ người xem" (`prompt\NghienCuu_GiuNguoiXem.md`), 24/24 ảnh K đạt (ChatGPT), cap Tập 3 `ghep\TiemVangCoBay_Tap3_cap.txt`, video mới tới ~C05. 🟡
+- Đang vướng: hết lượt Gemini 3 tài khoản mỗi đợt (cấp lại ~5–6h sáng); agent video Tập 3 bị dừng giữa chừng; phim 190 MB chưa đưa lên Drive được; anh chưa báo đã đăng Tập 2 lên TikTok.
+- Việc tiếp: chạy tiếp video Tập 3 C06→C24 (Gemini, chọn "Phân tích sâu hơn"), ghép + bìa; anh đăng Tập 2 TikTok.
+- Ghi chú kỹ thuật: cách soi máy trôi bằng khung cuối cũ sai → dùng cách đo mới.
+
+**VINEX / trực page**: lịch trực chạy định kỳ, công tắc nghỉ, không có tin khách mới.
+
+## 13/12 – 14/12/2026
+Không có hoạt động mới của anh được ghi nhận (chỉ lịch tự chạy).
+
+
+## 11/12/2026
+
+**Phim "Tiệm Vàng Cô Bảy" (Tập 2)**
+- Hôm nay làm thêm: 14 ảnh T2-C11→C24 dựng bằng ChatGPT (một cuộc chat), đạt chuẩn ≥941×1670, nét ≥4,3, sáng 119–130, trong `XuongPhim\TiemVangCoBay\anh\`; bài học ghi ở `prompt\T2_TIENDO.md`. ✅
+- Đang vướng: 10 ảnh C01–C10 (Gemini) mặt cô Bảy sai tỉ lệ so với Tập 1; chờ anh duyệt loạt C11–C24 và quyết có làm lại C01–C10 không (đã ghi `ChoDuyet.json`).
+- Việc tiếp: làm lại C01–C10 bằng ChatGPT nếu anh gật, rồi mới làm video (chưa duyệt chưa làm).
+
+**VINEX / trực page**: lịch trực chạy định kỳ, công tắc đang nghỉ, chưa có tin khách mới.
+
+## 10/12/2026
+
+**Phim "Tiệm Vàng Cô Bảy"**: Tập 1 đã đăng TikTok (anh báo 03:09); giao agent dựng Tập 2 từ T2-C03 (C01–C02 có sẵn); anh yêu cầu chạy toàn bộ bằng API hôm nay, nhắc khi chi tới $50. Vướng: đổi công cụ giữa chừng Gemini → ChatGPT. Tiếp: dựng đủ ảnh Tập 2.
+
+**Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube)**: tiếp tục tìm đường đăng video nặng (~200 MB). Vướng: xác minh SĐT tài khoản nhà phát triển Facebook chưa xong; thử nick phụ. Tiếp: lấy Page Access Token / YouTube Data API.
+
+**Phòng agent Làm Phim / quan sát**: mở lại phòng quan sát qua 3G, xem được trên Chrome, app Claude không xem như hôm trước (đang tìm nguyên nhân).
 
 ## 09/12/2026
 

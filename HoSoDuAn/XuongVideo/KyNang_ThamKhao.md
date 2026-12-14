@@ -914,3 +914,86 @@ Hai cái = **20,6 GB**, đúng bằng chỗ "mất tích". `pagefile` phình r�
 **Xoá junction phải dùng `rmdir`, KHÔNG dùng `rm -rf`** — `rm -rf` đi xuyên junction và xoá luôn nội dung thật bên ổ đích.
 
 **Bài học về xin phép:** em xoá Antigravity 917 MB rồi anh Trương mới nhắn "không xoá antigravity". May là `AppData\Roaming\Antigravity` (198 MB cài đặt + lịch sử) và bản cài `antigravity-updater\pending\Antigravity-x64.exe` còn trên máy nên cài lại là về như cũ. **Từ nay: trình bảng rồi ĐỢI trả lời, đừng vừa trình vừa xoá.**
+
+## 09/12/2026 — VIẾT KỊCH BẢN (phim-kichban): chốt cao trào + kết Tập 1 "Tiệm Vàng Cô Bảy" (C23, C24)
+
+**Research trước khi viết (WebSearch, làm ĐÚNG thứ tự lần này):** microdrama/short-drama series.
+- Hook quan trọng hơn cliffhanger: khán giả lướt trong vài giây đầu thì không bao giờ thấy điểm treo → câu đầu clip phải là câu gắt nhất, không "dạo đầu".
+- Đỉnh căng nên nằm ở khoảng 70-90% thời lượng tập, 4-5 giây cuối mới cắt treo.
+- Với phim gia đình, kiểu treo hiệu quả nhất là **treo ngay TRƯỚC khi bí mật được nói ra**, không phải treo kiểu "nhân vật có sống sót không".
+- Cú treo phải sinh HỆ QUẢ và buộc nhân vật chọn, tránh twist ngẫu nhiên / trì hoãn rẻ tiền.
+
+**Bài học riêng rút ra khi sửa C23-C24 (lỗi thật, đáng nhớ):**
+1. **Viết lại một cảnh giữa chuỗi thì PHẢI rà các cảnh sau nó ngay trong cùng buổi.** C22 được viết lại sáng 09/12 nhưng C23, C24 để nguyên bản cũ → C23 còn xoay quanh "cuốn sổ" đã bị bỏ, C24 "tiết lộ" lại đúng thông tin đã lộ từ C19 (bé Tôm mổ tim) → cao trào kết tập thành câu nhắc lại, mất sạch lực. Quy tắc mới: sửa cảnh N xong, đọc ngay N+1, N+2 và ghi "còn nợ" nếu chưa kịp sửa.
+2. **Đừng để một "tiết lộ" nổ hai lần.** Mỗi thông tin chỉ được dùng làm cú lật ĐÚNG MỘT LẦN; muốn kết tập mạnh thì phải chừa sẵn một tầng thông tin chưa ai nói (ở đây: danh tính cha đứa bé).
+3. **Cú lật kết tập hay nhất không nằm ở câu tiết lộ mà ở PHẢN ỨNG.** Mẹ nói nửa chừng ("Người đó từng gọi mẹ là mẹ") rồi để nhân vật vốn đang gặng hỏi quay ngoắt sang van xin "mẹ đừng nói nữa" → khán giả tự suy ra nhân vật đó đã biết từ trước. Mạnh hơn hẳn việc gào thẳng tên ra, lại không khoá cứng cốt Tập 2.
+4. **Góc máy là việc của người viết kịch bản, không đẩy hết cho phim-anh.** C17-C22 bị giữ một kiểu khung suốt 6 clip → mặt nhân vật nhỏ, nhìn nhoè. Từ nay mỗi dòng kịch bản ghi thẳng cú máy vào ô `mo_ta_canh` và đổi kiểu khung ít nhất 2-3 cảnh một lần (cận đôi nhìn ngang ↔ qua vai ↔ trung chính diện lấy một người làm tâm).
+5. **Luật 2 giọng/clip giải quyết luôn bài toán khung:** muốn cận mặt thì để người thứ ba nhoè ở nền và câm suốt clip — vừa đúng luật C21, vừa có cớ kỹ thuật để siết khung lại.
+6. **Né chữ dễ rơi dấu khi lồng tiếng:** bài học C18 ("gọi mẹ bằng bà" → Gemini đọc thành "bằng ba") nên câu cao trào C24 viết "Người đó từng gọi mẹ là mẹ", bỏ hẳn chữ "bằng".
+7. **Đổi địa điểm phải có động cơ.** Dòng cũ cho C23 sang "khu két sắt" trong lúc ba người đang cãi nhau giữa tiệm — không ai có lý do bỏ đi chỗ khác; giữ nguyên địa điểm, đổi CÚ MÁY mới là cách làm mới hình mà không gãy mạch.
+
+## Viết kịch bản / caption — bài học 10/12/2026 (Tiệm Vàng Cô Bảy Tập 1)
+- Caption TikTok: TikTok chỉ hiện 1-2 dòng đầu, nên câu mở phải tự đứng được một mình. Hook mạnh nhất là **đảo vai thủ phạm**: "Két vàng của tiệm trống rỗng. Và người lấy sạch nó chính là mẹ." — vừa gây tò mò vừa không spoil.
+- Hook phụ dùng **đồng hồ đếm ngược** ("10 ngày nữa ngân hàng niêm phong") — hiệu quả với drama có deadline.
+- Nguyên tắc chống spoil: bí mật nào đã lộ TRONG tập (bé Tôm mổ tim, lộ từ C19) thì được dùng làm mồi; bí mật treo sang tập sau (danh tính cha bé Tôm, câu "Người đó từng gọi mẹ là mẹ") thì chỉ nhắc dưới dạng câu hỏi chưa trả lời, tuyệt đối không trích thoại.
+- Hashtag 5-8 cái, tiếng Việt, 1 cái là tên phim để gom series. Nhồi 20 cái không tăng reach, chỉ làm cap rối.
+- Lỗi khiến cap nhạt: kể lại trình tự cảnh. Thay bằng 3 nhịp: ai làm chuyện kỳ lạ → hậu quả giữa người trong nhà → câu hỏi còn treo.
+
+## 10/12/2026 - Ghép Tập 1 Tiệm Vàng Cô Bảy (24 clip)
+- ffmpeg 9.0 ĐÃ BỎ `-filter_complex_script` → dùng `-/filter_complex <file>`. (Đã thử, chạy được.)
+- Clip nguồn không đồng nhất: T1-C02/C03/C04 là 1440x2560, 21 clip còn lại 720x1280. Công thức crop logo cố định `scale=822:1460,crop=720:1280:51:0` chỉ đúng cho 720x1280 → viết lại theo tỉ lệ: `crop=iw*0.875912:ih*0.875912:iw*0.0620438:0` rồi scale về đích. Dùng được cho mọi độ phân giải.
+- Logo Gemini (ngôi sao 4 cánh) nằm ở y≈1135-1185 trên khung 720x1280 → crop bỏ phần dưới y>1121 là cắt sạch, biên an toàn chỉ ~14px. Phải soi contact sheet dải đáy của TẤT CẢ clip trước khi áp công thức.
+- Âm thanh clip Gemini lệch nhau (10.0267s vs 9.984s) trong khi hình đều 10.000s → phải ép từng track audio về đúng 10s (`atrim=0:10,apad=whole_dur=10,atrim=0:10`) trước khi acrossfade, nếu không tiếng trôi ~0.5s ở cuối phim 24 clip.
+- `select='gt(scene,0.2)'` KHÔNG dò ra mối nối xfade (chuyển mềm, điểm scene thấp) → kiểm mối nối bằng cách đo YAVG quanh mốc nối (phát hiện nháy đen) + trích khung mắt thường, đừng tin số cảnh dò được.
+
+## Viết kịch bản — bài học 10/12/2026 (Tiệm Vàng Cô Bảy, viết lại Tập 2)
+
+- **Bản kế hoạch viết trước khi quay luôn lệch mạch với bản thực tế đã chốt.** Tập 2 cũ còn đang "mới kể ra bí mật bé Tôm" trong khi Tập 1 thật đã lộ hết từ C19. Luật mới: trước khi viết tập sau, ĐỌC NGUYÊN VĂN 5 dòng cuối của tập trước trong kichban.xlsx, không đọc bản tóm tắt.
+- **Hook tập sau = trả ngay cái tên/câu hỏi tập trước treo.** Tập 1 kết ở "Người đó từng gọi mẹ là mẹ" → T2-C01 cho luôn cái tên trong 3 giây đầu rồi lập tức dựng nút mới ("Con biết lâu rồi mẹ"). Đừng dành cái tên tới giữa tập — khán giả lướt mất trước khi tới đó.
+- **Nút thắt mới phải LẬT LẠI nhân vật đã quen, không thêm nhân vật.** Cách rẻ nhất để có chiều sâu mà không phải xin duyệt nhân vật 3D mới: đổi vai thủ phạm sang người đang ở trong khung (Hiếu mới là kẻ lấy vàng). Vừa hợp lý hoá mọi hành vi cũ của anh ta, vừa 0đ nhân vật mới.
+- **Hai cú lật tốt hơn một.** Cú 1 giữa tập (Hiếu là thủ phạm), cú 2 ngay sau đó (mẹ đã biết từ đầu) — cú 2 biến bi kịch của một người thành bi kịch của cả nhà, nhịp không tụt sau cú 1.
+- **Nhân vật bị khoá không được dựng 3D vẫn lộ danh tính được bằng 4 cách:** ảnh cũ bị gấp đôi trong khung ảnh gia đình, giọng qua điện thoại, bóng ngược sáng ngoài cửa kính, lời người khác kể. Cách "ảnh gấp đôi" hay nhất vì vừa giấu mặt hợp lý vừa là cử chỉ kết phim (mở nếp gấp ra, đặt lại lên kệ).
+- **Kết bằng CỬ CHỈ NHỎ, không bằng lời tuyên bố.** Nghiên cứu phim ngắn hoạt hình: "a small gesture can be more powerful than a dramatic reveal". Chốt ở tay mẹ vuốt phẳng nếp gấp tấm ảnh, không chốt ở câu thoại dài.
+- **Đếm lùi deadline phải hiện ra số cụ thể ở 4 mốc** (10 → 7 → 5 → còn dư 1 ngày), mỗi mốc gắn một cảnh riêng. Nếu chỉ nói "sắp hết hạn" thì không ai thấy căng.
+- **Ghi cú máy vào từng dòng kịch bản, không để phần ảnh tự quyết.** Xoay vòng 8 cú máy (cận đơn / qua vai / trung-cận chính diện / góc cao nhìn xuống bàn / góc thấp hếch lên / qua tủ kính / cận đôi nhìn ngang / từ sau lưng), không lặp ở 2 cảnh liền nhau — sửa đúng lỗi đoạn sau Tập 1 giữ một góc rộng tĩnh suốt nên mặt nhỏ, nhìn nhoè.
+- **Luật thoại đã kiểm lại lần nữa:** 14-22 từ, 2-3 câu, mỗi câu ghi mốc giây, tối đa 2 giọng/clip (người thứ 3 ghi rõ "im lặng trong khung"). Clip đinh thì cố ý để câu cuối cực ngắn (T2-C12 chốt bằng đúng một chữ "Em.").
+
+## 12/12/2026 - Ghép Tập 2 "Tiệm Vàng Cô Bảy" (24 clip)
+- **Đồng bộ 2 tập: soi ffprobe bản tập trước rồi mới ghép tập sau.** Tập 1 xuất 1080x1920 (nguồn chỉ 720x1280) nên tập 2 phải phóng lên y hệt, nếu cứ theo công thức mặc định 720x1280 thì hai tập lệch khổ. Đo thêm độ to tiếng bằng `ebur128` (Tập 1: -16,7 LUFS / -1,2 dBTP) để chọn đúng `loudnorm=I=-16:TP=-1.5:LRA=11`. Đã thử, khớp: tập 2 ra -16,1 LUFS / -1,4 dBTP, cùng 230,79 giây.
+- Chuỗi bỏ logo + phóng: `scale=822:1460,crop=720:1280:51:0,scale=1080:1920:flags=lanczos`.
+- Tiếng gốc Gemini dài 10,026667s còn hình 10,000s → `atrim=0:10` từng clip trước khi `acrossfade`, nhờ vậy tiếng và hình kết thúc cùng lúc (231,44 → 230,8 giây), không phải dựa vào `-shortest`.
+- **ffmpeg 9.0 bỏ `-filter_complex_script`** → dùng `-/filter_complex <file>`. Với 24 clip thì nên ghi bộ lọc ra file, dòng lệnh quá dài trên Windows.
+- **`drawtext` trên máy này segfault** (thiếu fontconfig) → làm contact sheet thì bỏ chữ, chỉ `scale`+`pad`+`tile=6x4`, đánh số theo vị trí ô.
+- Khi `silencedetect` báo đoạn câm, đo lại chính clip gốc trước khi kết luận lỗi ghép — lần này 2 đoạn câm ~1,4s là khoảng lặng có sẵn trong T2-C19.
+
+## Viết kịch bản phim ngắn - bài học 12/12/2026 (Tập 3 Tiệm Vàng Cô Bảy)
+- **Hook cảnh 1 mạnh nhất không phải "điều khán giả chờ xảy ra", mà là "nó xảy ra kèm một cú bẻ".** Khán giả chờ hai tập để Dũng bước vào nhà; cho anh bước vào NHƯNG câu đầu tiên là "con xin ở một tuần thôi" → vừa trả nợ chờ đợi, vừa mở vòng lặp mới trong 10 giây.
+- **Lộ mặt nhân vật bí ẩn phải để dành làm hook, không rải giữa tập.** Hai tập giấu mặt (chỉ bóng + giọng) khiến cảnh lộ mặt tự có giá trị, không cần thoại to.
+- **Nhịp thong thả = xen cảnh gần như không thoại.** Anh Trương từng phàn nàn kịch bản quá nhanh. Cách chữa: cứ 3-4 cảnh có thoại thì chèn 1 cảnh chỉ hành động (mở cửa phòng cũ, lau hộp đồ nghề, hai anh em đưa dụng cụ cho nhau) - khán giả kịp thở và kịp hiểu.
+- **Mỗi cảnh một ý, thoại tối đa 2 câu ngắn.** Nhồi 2 thông tin vào một clip 10 giây là lý do khán giả không theo kịp.
+- **Bí mật lớn nhất nên đặt ở cảnh 15-16, không ở cuối.** Để còn 8 cảnh cho phản ứng và hoà giải; đặt ở cuối thì thành thông báo, không thành drama.
+- **Nhân vật mới cần hồ sơ ngoại hình viết hẳn ra TRƯỚC khi dựng ảnh đầu tiên**, kèm điểm nhận dạng duy nhất (vết thẹo trên cằm, đồng hồ thép - không đeo vàng) và danh sách CẤM (không mặc trùng bộ của nhân vật cũ).
+- **Chống máy trôi ngay từ bước kịch bản:** không xếp cảnh cận/góc thấp có vật lớn chiếm khung (bài học 21 Tập 2). Tập 3 chỉ có 1 cận đơn và 2 cảnh cao nhìn xuống mặt bàn.
+
+## Viết kịch bản - bài học 12/12/2026 (soi lại nháp Tập 3 "Tiệm Vàng Cô Bảy")
+- **Lỗi nặng nhất của bản nháp: hoà giải quá sớm.** Ba cảnh ấm liền nhau ở mốc 2:40-3:20 (anh em làm lành, xin đi làm xa, trao chìa khoá) làm xẹp hết cao trào phía sau. Luật: trước cảnh C21 KHÔNG được có cảnh nào kết bằng sự yên ổn.
+- **Cú lật mạnh nhất phải nằm đúng mốc 50% (C12-C13 của 24 cảnh).** Nháp đặt ở C15 (58%) → 8 cảnh sau chỉ còn phản ứng, không còn mồi. Kéo lên C12 thì phải lắp lại 8 cảnh sau bằng: bị vu oan lần hai, người bỏ đi rồi quay về với bằng chứng, hạn nợ bị rút ngắn.
+- **Một món nợ dùng được HAI lần nếu đổi nghĩa.** Lần 1 (C10-C11) = vết đen của nhân vật; lần 2 (C12-C13) = hoá ra là tiền cứu người trong nhà → cùng con số mà lật được quan hệ, không cần thêm tình tiết mới.
+- **Lời hứa cuối phim nên là MỘT ĐỒ VẬT có thể mở ra, nêu ở C03** ("trong phong bì này có một cái tên"). Mở hé ở C16 (dòng tên để trống) rồi trả hẳn ở C22 (viết tên vào). Hai lớp, không cần nhân vật giải thích.
+- **Thay "nghe trộm ngoài cửa" bằng hành động.** Nhân vật nghe lỏm rồi nói một câu tổng kết ý nghĩa = vừa thụ động vừa dạy đời (phạm 2 luật). Cho họ bước vào khung, cầm lấy đồ vật, hỏi một câu 5 chữ.
+- **Vòng lặp cảnh cuối khớp cảnh đầu bằng cách ĐẢO HƯỚNG:** C01 người bước VÀO cửa, C24 cùng góc cùng khung cửa nhưng người bước RA. Giữ được vòng lặp mà không phải dựng nhân vật mới trong khung (khoá bible).
+- **Chuỗi số phải cộng trừ được:** 180 triệu nợ → còn thiếu 60 → góp đủ 180; hạn ba ngày → rút còn "hôm nay". Khán giả theo được đồng hồ thì không lướt.
+
+## 12/12/2026 — VIẾT KỊCH BẢN (phim-kichban): ghi 24 cảnh Tập 3 "Tiệm Vàng Cô Bảy" vào kichban.xlsx
+
+**Bài học mới rút ra khi chuyển bản chốt họp phòng thành dòng Excel:**
+
+1. **Một "trục đồ vật + một câu chữ" xuyên tập là cách giật tít rẻ nhất.** Tập 3 chạy trục "MỘT CÁI TÊN": C01 "em về lấy lại cái tên" → C03 phong bì "trong đó có một cái tên" → C16 dòng tên cha để TRỐNG trên giấy khai sinh của chính con mình → C19 "lần này tôi ghi tên tôi" → C22 bà đẩy giấy + bút "giờ ghi tên con vô đây". Khán giả không cần nhớ cốt truyện, chỉ cần nhớ một chữ. Bản nháp trước đó bị chấm 7/24 đạt đúng vì **C03 không cài lời hứa nào nên cao trào C22 không trả được gì** — từ nay: cảnh ở mốc ~12% phim phải cài một lời hứa cụ thể, cảnh cao trào phải trả đúng lời hứa đó, không trả bằng thứ khác.
+2. **Cùng một con số dùng hai lần với hai nghĩa trái ngược thì đỡ phải bịa thêm nút thắt.** Món nợ 180 triệu: ở C10-C11 là vết đen ("nó lại mang nợ về nhà"), ở C12-C13 đổi nghĩa thành tiền ca mổ tim của cháu ruột. Nhờ vậy cảnh cả nhà góp đủ tiền ở C22 không thành ban ơn.
+3. **Vu oan LẦN HAI mạnh hơn hoà giải sớm.** Bản nháp đặt hoà giải ở phút ~2:50 làm xẹp 6 cảnh cuối; bản chốt đổi thành C18 "mất một khay vàng" + Thanh quay nhìn Dũng — đúng cái oan bảy năm trước lặp lại. Luật chung: **không được hoà giải trước 80% thời lượng.**
+4. **Vòng lặp đảo hướng ở cảnh kết.** C01 nhân vật bước VÀO, C24 bước RA; dùng ĐÚNG góc máy C01. Khán giả nhận ra khung hình quen → cảm giác trọn vòng mà không cần thêm thoại.
+5. **Ngân sách thoại phải đo từ clip thật, không đoán.** Clip Gemini 10,03 giây, trừ ~2 giây vào/ra nhịp → **tối đa 18-20 chữ cho CẢ clip, mỗi câu dưới 12 chữ**. Mọi câu dài hơn đều bị cắt giữa chữ hoặc nhân vật nói nhanh như đọc. Lỗi hay gặp: nhét 3 ý vào một clip (ca C15 bản nháp) và viết câu dạy đời 13 chữ (C13 bản nháp).
+6. **Lỗi nhạt lặp lại nhiều nhất: nhân vật ĐỨNG GIẢI THÍCH thay vì hành động.** Sửa bằng cách đổi lời kể thành một động tác có đồ vật: thay vì Dũng kể hoàn cảnh, cho anh mở điện thoại đưa ảnh đứa bé đeo vòng tay bệnh viện (C12). Mỗi cảnh CHỈ MỘT Ý.
+7. **Chuỗi nhịp lặng nối nhau là chỗ người xem lướt.** Bản nháp có 2 chuỗi 3 cảnh ấm/lặng liền nhau (hơn 30 giây không mồi mới). Bản chốt chỉ để **đúng MỘT nhịp lặng cả tập (C17, tĩnh tối đa 3 giây, không thoại)**, các cảnh còn lại luôn có ít nhất một mồi hoặc một bước leo thang.
+8. **Phân bố bối cảnh là việc của người viết kịch bản, không phải việc của người dựng ảnh.** 5 cảnh đầu bản nháp đều ở cùng một chỗ với cùng nhóm người → phải chuyển C04/C05 sang Két sắt. Luật: không để hai cảnh liên tiếp trùng cả địa điểm + người + tình thế.
+9. **Khi ghi vào kichban.xlsx:** đọc lại header thực tế (`ma_clip, phan, dia_diem, nhan_vat, mo_ta_canh, hanh_dong, thoai, anh_tham_chieu, trang_thai, prompt_video_san`), tên `dia_diem` phải TRÙNG CHÍNH XÁC khoá trong `bible.json.diaDiem` (nếu không, bot/web dò bối cảnh ra rỗng). Sao lưu `.bak_<việc>` trước khi ghi, kiểm tra không có file khoá `~$kichban.xlsx` (Excel đang mở), và sau khi ghi phải so lại toàn bộ dòng cũ với bản sao lưu bằng openpyxl values_only để chứng minh không sửa dòng tập trước. Cột `prompt_video_san` để TRỐNG như Tập 2 — prompt nằm ở `prompt\*.txt` do phim-video soạn, nhồi vào Excel sẽ lệch bản.
