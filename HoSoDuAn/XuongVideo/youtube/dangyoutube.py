@@ -34,7 +34,12 @@ PHAM_VI = ["https://www.googleapis.com/auth/youtube.upload",
            "https://www.googleapis.com/auth/youtube"]
 
 
-def lay_dich_vu():
+def lay_dich_vu(kenh=None):
+    """kenh=None -> token.json (Ky Su Luoi).
+    kenh='naycochuyengi' -> token_naycochuyengi.json."""
+    global FILE_TOKEN
+    if kenh:
+        FILE_TOKEN = os.path.join(GOC, "token_%s.json" % kenh)
     cred = None
     if os.path.exists(FILE_TOKEN):
         cred = Credentials.from_authorized_user_file(FILE_TOKEN, PHAM_VI)
@@ -61,7 +66,7 @@ def dang(duong_dan, tt):
         print("KHONG CO FILE: " + duong_dan)
         sys.exit(1)
 
-    yt = lay_dich_vu()
+    yt = lay_dich_vu(tt.get("kenh"))
 
     than = {
         "snippet": {

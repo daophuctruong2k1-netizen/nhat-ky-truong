@@ -15,8 +15,12 @@ Mẫu mỗi việc:
 | Phim "Bát Đũa Chờ Con" | Phim ngắn, đăng TikTok | 🟡 chờ anh đăng | Bản 1080×1920 + bìa + cap xong | – |
 | Phim "Căn Nhà Chia Ba" | Phim ngắn nhiều tập | 🟡 Tập 3 ghép xong, chờ bìa/cap duyệt rồi đăng | Ghép full Tập 3 (16 cảnh, trừ C07 vướng bộ lọc Gemini) + làm nét nhiều bước + bìa + caption xong 16:19–16:46 | 08/12/2026 |
 | Phim "Người Hùng Đường Ray" — dự án mới, bắt đầu 08/12/2026, TẠM DỪNG cùng ngày | Phim ngắn mới (ông Nhơn, cháu Phúc, bối cảnh đường ray) | ⛔ anh Trương dừng hẳn 14:35 | Mới có C01 đạt kỹ thuật; C07 bị Gemini từ chối vì bộ lọc an toàn; anh dừng vì góc máy K08 sai logic không gian | 08/12/2026 |
-| Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình nhiều tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Tập 1 đã đăng TikTok 10/12; Tập 2 ghép xong full + bìa + cap (12/12); Tập 3: kịch bản + 24/24 ảnh xong, video mới ~C05/24 | 12/12/2026 |
+| Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình nhiều tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Tập 1 đã đăng TikTok 10/12; Tập 2 ghép xong full + bìa + cap (12/12); Tập 3: 24/24 ảnh, video 19/24 (14/12), đợi Gemini hồi lượt | 14/12/2026 |
 | Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026 | Đăng lại 5 phim lên kênh mới, cách nhau 1h30 | ⛔ kẹt khâu tải video lên (chặn 10 MB + chuột thật) | Tạo trang + ảnh đại diện/bìa, caption, lịch 5 bài; chờ Page Access Token / YouTube API (10/12 vẫn vướng xác minh SĐT Facebook) | 10/12/2026 |
+| Phim "Người Ngoài" — dự án mới, bắt đầu 14/12/2026 | Phim tranh chấp đất bố mẹ để lại (học kênh "Chồng ơi là chồng") | 🟡 Tập 1 xong bản tạm, anh chê nhân vật/thoại → gác lại | Đủ 18 clip + ghép full (92 MB) + cap TikTok; chỉ đăng tạm TikTok, không YouTube | 15/12/2026 |
+| Phim "Sổ Tang" — dự án mới, bắt đầu 15/12/2026 | Phim drama gia đình (anh cả giữ sổ tiền phúng điếu của em út) | 🟢 đang chạy | 8 agent quét drama hot → chọn kịch bản; kịch bản 20 cảnh ~3p20, 16 ảnh K, bắt đầu dựng clip | 15/12/2026 |
+| Kênh "Nay Có Chuyện Gì" (kể chuyện tin chính thống) — dự án mới, bắt đầu 15/12/2026 | Kênh TikTok + YouTube kể chuyện đa chủ đề, giọng OmniVoice nam miền Bắc | 🟢 đang chạy | Video 1 "Hậu cung nhà Thanh" xong (bản ngang 17 MB + bản YouTube 22,5 MB) + bìa + ảnh đại diện/bìa kênh; kênh YouTube đang tạo | 15/12/2026 |
+| Kho Web — dự án mới, bắt đầu 15/12/2026 | Cất các trang web đã làm để sau mở lại hoặc sửa thành web khác | ✅ dùng được | `Pictures\KhoWeb` + `MoWeb.bat`; trang 1: Cà Phê Mộc 9 trang chạy thật | 15/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
 | VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 09/12/2026 |
 | Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | 🟢 chạy, đang tái cơ cấu thêm lớp Master | Kiểm kê lại phát hiện 3 phòng agent chồng chéo trên máy; thêm `vinex-master` (opus, tool Agent) nhận mục tiêu tự chia việc; thêm trần an toàn `settings.json` + sổ bài học `_vinex_tam\KyNang\`; dựng thêm văn phòng 3D "Truyền thông" cho các agent mới | 08/12/2026 |
@@ -31,10 +35,18 @@ Mẫu mỗi việc:
 | VoiceStudio/OmniVoice (nhân bản giọng, lồng tiếng) | Thử công cụ TTS/lồng tiếng chạy qua MCP trên máy | 🟡 vướng driver cũ | Nhân dịp dọn ổ C: thu hồi 4.155 MB (Codex cũ, rác Chrome, cache), sửa 2 chỗ đo nhầm dung lượng hôm 07/12; còn chờ anh ngồi máy bấm qua trình cài driver rồi ghi âm mẫu giọng | 08/12/2026 |
 | Veltrix — video "hậu trường dựng web" cho khách (kênh TikTok "LƯỜI") — dự án mới, bắt đầu 05/12/2026 | Video kiểu @hieulab3 quảng bá dịch vụ làm web Veltrix | 🟢 đang chạy | Bản v17 cho Thuận Thiên Shop đã đăng lên TikTok, cap mời khách nhắn tin làm web | 07/12/2026 |
 | Danh mục công cụ Veltrix (GitHub `veltrix-technology/veltrix-tool-catalog`) — dự án mới, bắt đầu 04/12/2026 | Công ty Veltrix Technology theo dõi danh mục công cụ nội bộ | ✅ PR #2 đã merge | Thêm `QUYTRINH.md` + 3 công cụ nội bộ + Video Studio/Flow/Nhật Ký AI vào `PRODUCTS.md` | 04/12/2026 |
-| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi hoạt động 08/12/2026 | 08/12/2026 |
+| Video "dựng web cà phê" kênh Kỹ Sư Lười/LƯỜI — dự án mới, bắt đầu 14/12/2026 | Video quảng bá dịch vụ làm web | 🟡 xong video, chờ anh xem/đăng | Video 1:49 + bìa + bản Desktop | 14/12/2026 |
+| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi hoạt động 15/12/2026 | 15/12/2026 |
 | Tái cơ cấu 3 phòng agent (VELTRIX) — dự án mới, bắt đầu 08/12/2026 | Kiểm kê + dọn chồng chéo giữa 3 phòng agent trên máy (A 22 vai trò chưa chạy, B VINEX+Làm Phim đang chạy thật, C film-ai-studio chưa rõ) theo đề xuất từ báo cáo Codex/ChatGPT | 🟡 đang làm, mới xong phòng B | Kiểm kê xong cả 3 phòng, vạch ra báo cáo Codex sai 2 điểm; làm 4 việc cho phòng B (vinex-master, trần an toàn, sổ bài học, sao lưu); phòng A/C chưa quyết hướng | 08/12/2026 |
 
-## Việc đang mở (cập nhật 14/12/2026)
+## Việc đang mở (cập nhật 15/12/2026)
+| Facebook Chuyện Làng Việt — tìm đường đăng video (API lỗi ProcessingFailedError), kiểm bài bằng nick ngoài | – | 🟡 vướng |
+| Phim "Người Ngoài" Tập 1 — anh đăng tạm TikTok; làm lại tạo hình nhân vật khi quay lại truyện này | – | 🟡 gác lại 15/12 |
+| Phim "Sổ Tang" Tập 1 — chạy thử C01 + C05 nghe rõ mới làm tiếp; xong 12 clip thì gửi anh xem | – | 🟢 đang chạy |
+| Kênh "Nay Có Chuyện Gì" — tạo xong kênh YouTube rồi đăng tạm video "Hậu cung nhà Thanh" (TikTok + YouTube) | – | 🟡 kênh đang tạo |
+| Ổ C — chờ anh quyết có chuyển `pagefile.sys` (15,2 GB) sang ổ D không | – | 🟡 chờ anh quyết |
+| VINEX trực page — anh đã tắt, chỉ bật lại khi anh bảo; sửa cho lượt trực NGHỈ không gửi thông báo | – | ⏸ anh tắt 15/12 |
+| Video web cà phê Kỹ Sư Lười — anh xem file lớn trên máy, đăng TikTok | – | 🟡 |
 | Phim "Tiệm Vàng Cô Bảy" Tập 3 — làm tiếp video C06→C24, rồi ghép + bìa; Tập 2 chờ anh đăng TikTok | – | 🟡 xong 24/24 ảnh T3, video ~5/24 (12/12) |
 | Việc | Hạn | Trạng thái |
 |---|---|---|
@@ -83,6 +95,67 @@ Mẫu mỗi việc:
 
 ---
 
+## 15/12/2026
+
+### Phim "Người Ngoài" (Tập 1)  [🟡 xong bản tạm, gác lại]
+- Kế hoạch: chạy nốt Tập 1 (kịch bản 18 cảnh đóng hôm 14/12) → ảnh K → clip → ghép → cap → anh xem.
+- Kết quả: **18/18 clip** `T1-C01…T1-C18`; ghép `XuongPhim\NguoiNgoai\ghep\NguoiNgoai_Tap1_full.mp4` (92 MB, 14:36); soi kỹ thuật từng clip trong `_qc\` (contact sheet, khung đầu/giữa/cuối, ảnh khẩu hình); cap thường + `NguoiNgoai_Tap1_cap_tiktok.txt`. Anh Trương xem rồi chê **nhân vật nhìn chưa nét, chưa rõ ràng, thoại chưa hay** → chốt **đăng tạm TikTok, không đăng YouTube**. Bài học ghi vào `memory-chung\feedback_anh_sang_va_phan_dien.md`.
+- Đang vướng: tạo hình nhân vật và thoại chưa đạt; anh bảo "mấy hôm nữa rồi quay lại câu chuyện này".
+- Việc tiếp: anh đăng tạm TikTok; khi quay lại thì dựng lại tạo hình nhân vật trước, duyệt mặt xong mới chạy clip.
+
+### Phim "Sổ Tang" — dự án mới, bắt đầu 15/12/2026  [🟢 đang chạy]
+- Kế hoạch: anh bảo đổi truyện → cho **tất cả agent lên mạng xã hội tìm drama đang hot, có chiều sâu tranh luận, gây sốc/ức chế/tò mò**, về họp, trình 2 kịch bản hay nhất kèm phân tích "thiếu gì, làm sao hay hơn".
+- Kết quả: 8 agent đi quét + họp phòng → trình 2 kịch bản, anh chọn **"Sổ Tang"** (tên hai nghĩa: sổ ghi tiền phúng điếu / sổ ghi nợ của một nhà). Lập `XuongPhim\SoTang`: `bible.json`, `KichBan_Tap1.md` **20 cảnh ≈ 3 phút 20** với định mức chữ/cảnh (27–31 chữ, tối đa 2 giọng, 3–4 lượt nói, thoại dứt trước giây 9,3), hai script tự sinh prompt ảnh/video, `chuanhoa_anh.py`; **16 ảnh K** (K01–K15 + bảng tổng quan K01–K12), bắt đầu dựng clip. Căn cứ độ dài: 8 video AI gia đình ăn khách nhất đo ngày 15/12 (100K–739K view) đều dài 11–21 phút.
+- Đang vướng: chưa đo được Gemini chịu bao nhiêu chữ trong 10 giây trước khi nói líu — phải chạy thử C01 (30 chữ, 1 giọng) và C05 (31 chữ, 2 giọng) trước.
+- Việc tiếp: chạy C01 + C05 nghe rõ mới làm 11 cảnh còn lại; **xong 12 clip thì gửi anh xem** (anh yêu cầu).
+
+### Kênh "Nay Có Chuyện Gì" (kể chuyện tin chính thống) — dự án mới, bắt đầu 15/12/2026  [🟢 đang chạy]
+- Kế hoạch: làm kênh TikTok + YouTube kể chuyện/giải thích đa chủ đề, **bắt buộc dùng thông tin chính thống**, giọng đọc nam miền Bắc bằng OmniVoice, tư liệu minh hoạ miễn phí.
+- Kết quả: lấy 2 bộ mã nguồn mở GitHub về `D:\gh-video` (`anything2explainer`, `Automated-Video-Generator`); chạy OmniVoice ra giọng nam chốt (`lam\giong_doc_hau_cung.mp3`); video đầu tiên **"Hậu cung nhà Thanh — lương phi tần"** tra từ thư tịch gốc: `dung\HauCungNhaThanh.mp4` (17 MB) + bản ngang cho YouTube `YouTube_HauCungNhaThanh.mp4` (22,5 MB); `lam\DangBai.md` (5 tiêu đề, mô tả, mốc thời gian), `lam\NguonTuLieu.md`; bìa video `biavideo2.png` + `biavideo_tiktok.png`; ảnh đại diện + ảnh bìa kênh cho TikTok và YouTube (`kenh2_*`). Ghi 3 hồ sơ mới trong `memory-chung`: kênh kể chuyện chính thống, thị trường & 5 rủi ro pháp lý, nguồn tư liệu miễn phí.
+- Đang vướng: **kênh YouTube đang trong lúc tạo, chưa xác nhận xong** (anh gửi ảnh tài khoản Gmail để dùng, đang chờ API).
+- Việc tiếp: tạo xong kênh YouTube → đăng tạm video "Hậu cung nhà Thanh" lên cả TikTok và YouTube (chỉ làm bản ngang, anh chốt không làm bản dọc).
+
+### Video "Quá trình làm 1 trang bán hàng" (kênh Kỹ Sư Lười / LƯỜI)  [✅ đã đăng]
+- Kế hoạch: dựng video tua nhanh quá trình làm trang web cà phê, có người thật tách nền, đăng TikTok rồi YouTube.
+- Kết quả: `_quay\LamWeb_CaPhe_KySuLuoi.mp4` rồi bản chèn nhạc anh gửi `LamWeb_CaPhe_CoNhac.mp4` (49 MB); tách nền người thật (`tachnen.py`, thử u2net và isnet), xoá chip góc màn hình (`xoachip.py`), bìa chọn góc mặt; cap ngắn + hashtag theo bản "cái 2" anh chọn; **đã đăng TikTok và YouTube** (xoá bản không nhạc, đăng lại bản có nhạc).
+- Đang vướng: không còn.
+- Việc tiếp: theo dõi lượt xem; nếu có khách nhắn thì chuyển sang tư vấn làm web.
+
+### Kho Web (nơi cất các trang web đã làm) — dự án mới, bắt đầu 15/12/2026  [✅ dùng được]
+- Kế hoạch: anh muốn "lưu cái web này vào kho web để sau cần thì vào".
+- Kết quả: `Pictures\KhoWeb\` + `MoWeb.bat` (gõ số trang là trình duyệt tự mở) + `DOC_TRUOC.md`. Trang số 1: **Cà Phê Mộc** (`01_CaPheMoc`) — 9 trang chạy thật (chủ, giới thiệu, cửa hàng có lọc + chia trang, chi tiết sản phẩm, giỏ hàng, thanh toán, hoàn tất, tin tức, liên hệ), mã giảm giá thử MOC10 / TET50.
+- Đang vướng: không.
+- Việc tiếp: mỗi web làm xong thì cất thêm vào kho, đánh số tiếp.
+
+### Dọn ổ đĩa  [✅ xong phần ảnh khung hình]
+- Kế hoạch: anh hỏi "sao ổ D đầy nhanh thế" rồi bảo "dọn 9,4 GB ảnh khung hình đi" trên ổ C.
+- Kết quả: xoá **9.105 MB = 28.059 tấm ảnh khung hình** trong 17 thư mục (khung quay trang cà phê và phim Lụa); ổ C từ **3.080 → 12.185 MB trống**; quét lại cả ổ C xác nhận không còn dãy khung hình nào. Truy ra 4 GB "mất" trên ổ D là `D:\gh-video` tạo trong ngày (mô hình OmniVoice 3,1 GB + Chromium 215 MB) — không có chương trình nào ăn trộm chỗ. Chỉ ra `pagefile.sys` đã phình lên **15.207 MB** (sáng 10.233 MB) vì RAM 16 GB chạy cùng lúc Claude 22 tiến trình + Chrome 20 + Zalo + ChatGPT + KlingAI + Edge.
+- Đang vướng: **tự sửa 2 con số nói sai** — `D:\VoiceStudio` chỉ 1.243 MB chứ không phải 5.826 MB (robocopy chưa chạy xong, đếm 38.464 file rồi suy ra thay vì đo); và "VoiceStudio không đang cài" là sai, mô hình OmniVoice đã tải 3,1 GB. Giữ nguyên VoiceStudio 5.826 MB + whisperx-venv 3.722 MB theo lệnh anh.
+- Việc tiếp: chờ anh quyết có chuyển `pagefile.sys` sang ổ D không (lấy lại ~15 GB ổ C).
+
+### OmniVoice (nhân bản giọng)  [🟡 có giọng, đang làm biểu cảm]
+- Kế hoạch: anh hỏi "có giọng mẫu chưa", "có cách nào cho nó biểu cảm hơn không".
+- Kết quả: thu và thử nhiều bản trong `_thugiong\` (`bc_0…bc_4.mp3` biểu cảm, `lang_0…3`, `nam.mp3`, `nu.mp3`, `phang.mp3`) kèm script `bieucam.py`, `taogiong.py`, `kiemtra_giong.py`, `ghepbc.py`; giọng nam chốt đã dùng thật cho video "Hậu cung nhà Thanh". Quy trình giọng đọc ghi ở `D:\gh-video\lam\LenhGiongDoc.md`.
+- Đang vướng: anh dặn "t đang cài omini voi, đừng đụng vào" — phần cài đặt anh tự làm.
+- Việc tiếp: tăng biểu cảm cho giọng đọc video tiếp theo.
+
+### VINEX — trực page  [⏸ anh tắt]
+- Kế hoạch: trực page theo lịch, mở phòng quan sát 3D qua 3G.
+- Kết quả: mở được phòng quan sát qua 3G; các lượt trực đều đọc công tắc `truc.js`, không có tin khách mới.
+- Đang vướng: anh Trương **tắt trực** vì báo về quá dày ("thông báo nhiều thế"), chỉ bật lại khi anh bảo.
+- Việc tiếp: chờ anh bảo trực lại; sửa cho lượt trực ở trạng thái NGHỈ không gửi thông báo.
+
+### Facebook "Chuyện Làng Việt" — đăng phim  [⛔ vẫn kẹt]
+- Kế hoạch: anh hỏi "đăng page chưa", "t vào page có thấy đâu", bắt tìm nguyên nhân và "đăng ngay, không đăng hẹn giờ nữa", "bao giờ được thì mới thôi".
+- Kết quả: chưa thông. Đường API báo đăng xong nhưng bài không hiện với người ngoài; đường Chrome thì video nặng không tải lên được (anh nhắc "video nặng k đăng qua đấy được").
+- Đang vướng: cả 2 đường đều tắc.
+- Việc tiếp: tiếp tục tìm cách đăng video nặng (đã có khoá vĩnh viễn ở `XuongVideo\facebook\khoa.json`).
+
+### Quy tắc làm việc mới  [✅ đã ghi]
+- Kế hoạch: anh dặn "tiết kiệm token sẽ áp dụng cho tất cả" và tự dùng skill không cần nhắc.
+- Kết quả: thêm 2 mục vào `C:\Users\Admin\.claude\CLAUDE.md` — danh sách skill tự gọi (graphify, playwright-cli, gsap-*, superpowers, watch/nghe-video, theme-factory, web-design-guidelines) và bộ quy tắc tiết kiệm token (tra bản đồ graphify trước, đọc cấu trúc trang thay vì chụp màn hình, chỉ đọc đúng đoạn cần, giao agent phụ việc tìm rộng).
+- Việc tiếp: áp dụng mọi phiên.
+
 ## 12/12/2026
 
 **Phim "Tiệm Vàng Cô Bảy"**
@@ -93,9 +166,27 @@ Mẫu mỗi việc:
 
 **VINEX / trực page**: lịch trực chạy định kỳ, công tắc nghỉ, không có tin khách mới.
 
-## 13/12 – 14/12/2026
-Không có hoạt động mới của anh được ghi nhận (chỉ lịch tự chạy).
+## 14/12/2026
+(13/12: không có hoạt động của anh, chỉ lịch tự chạy.)
 
+**Phim "Tiệm Vàng Cô Bảy" + kênh FB "Chuyện Làng Việt"**
+- Hôm nay làm thêm: Tập 2 chép sang Downloads để anh đẩy Drive + cap; anh báo đã đăng TikTok. Đã có 3 bài Reels trên trang (Tiệm Vàng Tập 1–2, Bát Đũa Chờ Con, trạng thái published) nhưng nick khác chưa xem được. Tập 3 Tiệm Vàng 19/24 clip (đợi Gemini hồi lượt). 🟡
+- Đang vướng: đăng lại 7 phim qua API cả 7 lỗi `ProcessingFailedError`; người ngoài không xem được bài; Gemini hết lượt từng tài khoản (hồi 13:06 / 14:05; anh thêm 1 Gmail mới 14:21).
+- Việc tiếp: canh giờ Gemini hồi lượt làm tiếp C20→C24 Tập 3; tìm đường đăng video lên trang (API bị chặn); kiểm bằng nick ngoài.
+
+**Phim mới "Người Ngoài" — dự án mới, bắt đầu 14/12/2026**
+- Mục tiêu: phim tranh chấp đất bố mẹ để lại (học từ kênh "Chồng ơi là chồng", 12 video bóc thoại). Hôm nay làm thêm: `XuongVideo\CongThuc_KichBan_GaySot.md`, hồ sơ `XuongPhim\NguoiNgoai` (bible, kichban 18 cảnh, `TomTat_ChoAnhDuyet.md`); luật mới cho phòng: trình anh 2 hướng mạnh nhất trong ≥5 hướng. 🟡
+- Đang vướng: kịch bản đang sửa theo 3 ý anh (xây rào, bố mẹ chia đất, cô vợ trả hận). Việc tiếp: đóng kịch bản → ảnh K → 17 clip Tập 1 → ghép → chép sang Downloads.
+
+**VINEX / page Facebook**
+- Hôm nay làm thêm: đủ 32 bài đã lên lịch 14–20/12 (mỗi ngày 5 bài từ 15/12, 1 bài lẻ khung giữa; 2 video 16/12, 18/12); soi 27 cap, sửa 6 cap sai thông tin; 3 bài lẻ thừa chuyển về Bản nháp. ✅
+- Đang vướng: danh sách thừa 6 dòng nháp/"Không đăng được" (xoá tay); video không bật được "Thu hút tin nhắn". Việc tiếp: soát lại bài lên đúng giờ.
+
+**Kênh "LƯỜI"/Kỹ Sư Lười — video dựng web cà phê**
+- Hôm nay làm thêm: web cà phê 9 trang, video `LamWeb_CaPhe_KySuLuoi.mp4` (1:49) + bìa né vùng cấm TikTok + `Desktop\LamWeb_CaPhe_TikTok.mp4` (1:54). 🟡
+- Đang vướng: file >30 MB, anh báo chưa xem được trên app. Việc tiếp: anh đăng TikTok.
+
+**Dọn ổ đĩa**: C 6,9→7,96 GB, D 5,3→8,5 GB trống (xoá rác đã đối chiếu, không đụng nhật ký/whisper).
 
 ## 11/12/2026
 

@@ -35,3 +35,6 @@
 - [Het luot Gemini](../../../memory-chung/feedback_het_luot_gemini.md) — doi tai khoan, het ca 3 thi xem gio reset roi lam tiep, khong bo viec
 - [WebGL khung Claude](../../../memory-chung/feedback_webgl_khung_claude.md) — mat WebGL sau mot lan khoi dong app, tat mo lai app la xong, dung sua trang
 - [Page Chuyen Lang Viet](../../../memory-chung/project_page_chuyen_lang_viet.md) — trang FB dang phim hoat hinh AI, khac page VINEX, phim nang phai dung Graph API
+- [Khoá Facebook Chuyện Làng Việt](project-facebook-chuyen-lang-viet.md) — khoá vĩnh viễn ở XuongVideo\facebook\khoa.json, lấy 14/12/2026
+- [YouTube doi tron bo](feedback-youtube-doi-tron-bo.md) — xong het cac tap moi dang 1 video tron bo, TikTok van dang tung tap
+- [FB Chuyen Lang Viet an bai](project-fb-chuyen-lang-viet-an-bai.md) — bai dang khong hien voi nguoi ngoai, dang dieu tra, CHUA XONG

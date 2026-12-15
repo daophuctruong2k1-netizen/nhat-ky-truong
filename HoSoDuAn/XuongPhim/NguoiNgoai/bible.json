@@ -1,0 +1,316 @@
+{
+  "ma": "NguoiNgoai",
+  "ten": "Người Ngoài",
+  "deTai": "Tranh chấp đất bố mẹ để lại (anh Trương chốt 14/12/2026 — không bàn lại).",
+  "soTap": 5,
+  "clipMoiTap": "18 cảnh x 10 giây = 173,2 giây/tập sau khi nối xfade 0,4s (18x10 - 17x0,4). Mỗi tập chia 2 KHỐI 9 cảnh: khối A = C01-C09 (0-90s), khối B = C10-C18 (90-180s). Mỗi khối là một vòng đè->bùng trọn vẹn và tự cắt được thành 1 bản TikTok 90 giây mà KHÔNG tốn thêm clip Gemini nào. Tập 1: cảnh T1-C13 LẶP NGUYÊN VĂN T1-C01 (cold open kiểu K2 Quốc Khánh Media) nên chỉ chạy 17 clip. Cả bộ: 90 cảnh, 89 clip phải chạy.",
+  "tomTat": "Hanh (36) o nha nuoi me nam mot cho chin nam cho toi luc me mat. Anh ca Dung (46) lam an tren thanh pho, chin nam chi gui tien ve, nay dat vo la Tuyet ve doi ban manh dat mat duong cua bo me, tuyen bo truoc ca xom rang 'con gai di lay chong roi thi la nguoi ngoai'. Hanh khong doi dat; co chi muon duoc goi dung la con cua me minh. NHUNG Hanh KHONG trong sach: bay nam truoc co da tu y ban manh vuon sau nha va giau ca nha (lo ra o T1-C03 qua mieng ba hang xom, va co KHONG chiu noi ban cho ai).",
+  "ketPhim": "Tap 5, giua cuoc hop chia dat sang thu hai (co can bo dia chinh, ba hang xom, hang xom) - dung nhung nguoi da nghe Dung goi em gai la nguoi ngoai - Hanh KHONG to mot cau. Co dua to giay ban vuon cho can bo. Dung doc ngay thang tren giay va nhan ra no trung dung cai ngay bay nam truoc anh duoc 'me cuu' khoi mon no dau tien: HAI GIAY MAT ANH CUNG LAI. Thang cu (con Dung, 7 tuoi, KHONG co ten rieng) hoi Hanh mot cau ngay tho lam ca ban im: 'Co oi, nguoi ngoai la gi ha co?' - va TUYET DOI khong nhan vat nao binh luan ve cau nay. Hanh mo mat sau bia cuon vo thu chin, roi lay HOP BANH THIEC tu duoi gam giuong me dat len ban: so tien Dung gui ve suot chin nam, me khong tieu mot dong, dung bang manh vuon Hanh da ban. Hanh KHONG nhan lai manh vuon va KHONG lay dat mat duong: co day ca hop tien sang cho Dung - dung so anh dang can de tra no lan hai - va chi giu lai can buong me nam. DUNG: 'Chin nam anh goi em la nguoi ngoai. Hoa ra trong cai nha nay, anh moi la khach.' Dung o lai gio me lan dau sau chin nam. CANH CUOI: 11 giay KHONG AI NOI, hai anh em cung phoi chieu cua me ra san nang; roi Hanh noi dung cau co da noi o T1-C02, gio doi nghia vi co hai nguoi cung lam: 'Quen tay roi.' Het. KHONG mot chu dao ly, KHONG cam on khan gia.",
+  "doVatXuyenSuot": {
+    "chin cuon vo ghi thuoc": "CHÍN cuốn vở học sinh, bìa xanh bạc màu, Hạnh ghi từng viên thuốc mẹ uống mỗi ngày trong chín năm. Đây là đồ vật mang cả tình cảm mà cả phim KHÔNG AI NÓI CHỮ 'THƯƠNG' — học đúng bịch đậu phộng của V4 (@chongoilachongvar) và cái bánh kem của K4. Xuất hiện 3 nhịp: T1-C10 (nhắc tới) -> T1-C15 (mở cuốn thứ chín, tờ giấy rơi xuống úp mặt, cô không nhặt) -> T5 (đặt lên bàn họp cạnh sổ đỏ). CU LAT 2: mat sau bia cuon thu chin co net chu run cua me - cuon vo khong chi la so thuoc, no la loi thu toi cua nguoi me da giau ca hai con.",
+    "cuon so do": "Cuốn sổ đỏ bìa đỏ, ô 'người sử dụng đất' CHỈ có tên bố mẹ. Đặt cạnh chín cuốn vở = thủ thuật 'hai con số đứng cạnh nhau, không bình luận' (V2: 10 triệu cạnh 400 triệu).",
+    "to giay diem chi": "To giay viet tay, goc duoi co dau van tay diem chi DO cua me. Kep trong cuon vo thu chin. KHAN GIA SE TUONG LA DI CHUC - that ra la GIAY BAN MANH VUON do chinh Hanh ban (cu lat 1). CAM de doc duoc chu tieng Viet trong khung - chi thay net luon + dau van tay tron do.",
+    "hop banh thiec": "Hop banh thiec cu dat DUOI GAM GIUONG me. Nam ro trong khung tu T1-C05 nhung TUYET DOI khong nhan vat nao nhac toi, khong may nao nhan manh. Day la mam cua CU LAT 2 - ben trong la toan bo so tien Dung gui ve chin nam, me khong tieu mot dong. Gat o T5.",
+    "soi day ranh": "Soi day nylon TRANG cang giua hai coc tre, vat ngang san gach - 'chu chia doi' nam san tren mat dat. Cang o T1-C06, BI DICH NUA MET trong dem (T1-C12, chinh TUYET lam), buc tuong T2 xay dung tren duong day da dich. Coc moc: 'a square-sectioned freshly sawn PALE BARE WOOD stake about 40 cm long, flat sawn top, NO paint, NO writing; a short strip of WHITE cloth tied just below the top'. Dai vai TRANG khong phai day do (doc quyen mang am ruc + cong diem sang). CHO BI DICH doc bang VI TRI: phai thay VET VUA TRANG CON SOT + CAI LO CU RONG tren nen gach, cach cho cam hien tai nua met. Khong co cai lo cu thi khan gia khong doc duoc gi.",
+    "buc tuong gach": "Buc tuong gach ngan doi san, xay cuoi Tap 2. La DO VAT THAY LOI noi ho 'anh em tu mat' ma KHONG AI PHAI THOT RA. CAM TUYET DOI: (a) moi cau thoai nhac chu 'tinh', 'anh em', 'ruot thit', 'mau mu', hoac noi ra y nghia buc tuong - mot cau kieu 'Anh xay tuong ngan ca tinh anh em' la giet ca tap; (b) Hanh dung xem luc xay, Hanh khoc nhin tuong - co o trong buong voi cuon vo, chinh SU VANG MAT moi dau vi co KHONG MOT LAN bao ho dung lai; (c) pha tuong, khoet cua so, tuong nut/do o bat ky tap nao. Giu du ba lenh cam thi buc tuong chi la gach - va chinh vi chi la gach nen no moi dau. CANH KET CA BO: khong ai pha tuong, Dung vat tam chieu cua me LEN MAT TREN buc tuong cho an nang, Hanh vuot phang - dung dong tac tay co lam o T1-C02. Buc tuong xay de chia, gio la thu DO tam chieu cua me len nang. Mau that: K1 cai vali [00:11] 'Ma tu y lay do cua con bo vo vali roi duoi con di vay sao?' -> [36:40] chinh me chong don vali ra di - do vat DOI CHU, khong bi pha; va K4 [28:45] 'Banh hom nay chau da bot ngot di de hop voi nguoi lon tuoi day.'",
+    "ban do thua": "'a pale off-white A3 cadastral map sheet, slightly creased, showing ONLY thin grey line-work of rectangular plot polygons and one faint red boundary line; the few marks on it are blurred illegible grey smudges. ABSOLUTELY NO readable letters, NO numbers, NO Vietnamese words, NO stamp with text, NO title block, NO handwriting, NO logo.' MON RUI RO NHAT ca phim vi ban chat no day chu so - phai nhac rieng o MOI prompt. Mat gan-trang nen trong canh can do vat no la TAI SAN cho nguong %>200.",
+    "to giay chia dat": "To giay viet tay me chia dat chin nam truoc (T1-C13), co dau diem chi. Chi thay net luon khong doc duoc + dau van tay tron do. Day la GOC cua ca cau chuyen."
+  },
+  "cauNhacLaiDoiNghia": {
+    "cum tu": "NGƯỜI NGOÀI (và chữ 'chín năm', 'cái nhà này')",
+    "lan1": "T1-C04 — DŨNG nói với ông trưởng xóm, Hạnh đứng rót nước ngay đó: 'Con gái đi lấy chồng rồi thì là người ngoài, chú tính cho đúng.'",
+    "lan2": "T4 — CHỊ TUYẾT nói với bà hàng xóm, lặp lại nguyên cụm 'người ngoài'.",
+    "lan3": "T5 — THẰNG CU (7 tuổi) hỏi Hạnh: 'Cô ơi, người ngoài là gì hả cô?' TUYỆT ĐỐI không nhân vật nào bình luận về câu này (đúng Luật 7 của @chongoilachongvar: lần cuối đặt vào miệng đứa trẻ, không ai giải thích).",
+    "lan4_ban_an": "T5 — DŨNG: 'Chín năm anh gọi em là người ngoài. Hoá ra trong cái nhà này, anh mới là khách.' Giữ nguyên chữ 'chín năm', 'người ngoài', 'cái nhà này' — đúng mẫu K1 Đời Lầm Drama [03:34] -> [32:07] (607.217 lượt)."
+  },
+  "phongCach": {
+    "chung": "Stylized 3D animation, PIXAR-CARTOON style (cartoon ấm, KHÔNG photoreal). BẮT BUỘC ghi nguyên văn ở CUỐI mọi prompt ảnh: \"3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look\". Lý do: 4 ảnh đầu của Tiệm Vàng Cô Bảy (K01/K03/K04/K05) đã ra quá thiên photoreal và phải dựng lại. GHI CHÚ QUAN TRỌNG (14/12/2026): kênh mẫu @chongoilachongvar cũng là hoạt hình 3D kiểu Pixar, ĐÚNG dòng mình đang làm — họ không hơn mình về công nghệ, họ hơn ở THOẠI.",
+    "khungHinh": "vertical 9:16. Nhân vật chiếm NỬA TRÊN khung, chừa khoảng trống nửa dưới cho phụ đề (đúng cách dựng của @chongoilachongvar). Ảnh K tối thiểu 1530x2720, đúng tỉ lệ 9:16 — ảnh nhỏ hơn hoặc lệch tỉ lệ KHÔNG được dùng làm đầu vào Gemini (Tiệm Vàng: 55/87 ảnh chỉ 941x1672, 2 ảnh lệch hẳn tỉ lệ).",
+    "cameraLock": "STATIC CAMERA: locked-off wide shot, no zoom, no camera movement, no cuts (not photorealistic).",
+    "nhieuGiong": "Khi clip có từ 2 nhân vật nói: ONLY <tên người đang nói>'s lips move and visibly open/close; <tên những người kia>'s mouths stay fully closed, no hand gestures. PHẢI GỌI ĐÍCH DANH từng người — ghi chung chung 'only the speaker' đã hỏng thật ở Căn Nhà Chia Ba C10.",
+    "ngonNgu": "Vietnamese, giọng miền Nam nhẹ hoặc trung tính",
+    "coCanh": "KHOÁ MỚI (phim-kiemduyet chốt 14/12/2026, ĐÈ luật 'góc rộng mặc định' cũ): khoảng MỘT NỬA số cảnh mỗi tập là CẬN MẶT hoặc CẬN ĐỒ VẬT. Hai lý do có bằng chứng: (1) kênh mẫu @chongoilachongvar cùng dòng hoạt hình 3D dọc dùng cận mặt ở khoảng một nửa số khung, và gần như mọi câu đau đều quay cận; (2) phim-video đo trên 72 clip Tiệm Vàng: clip CẬN ĐƠN ngang tầm mắt (T2-C01) ĐẠT ngay lượt đầu và là clip TĨNH NHẤT cả bộ (số đo trôi 2,3 so với ~4 của các clip đã duyệt). Tập 1 đạt 9/18 cảnh cận = 50%. Cảnh KẾT của mỗi tập là cảnh RỘNG thấy trọn người. (SỬA 14/12: luật cũ bắt cả cảnh MỞ phải rộng, mâu thuẫn với T1-C01 đang là cận mặt - phim-kichban nhặt được lỗi này. Giữ C01 cận vì hook mạnh hơn và kênh mẫu mở bằng cận mặt ngay.)",
+    "quyCachCanMat": [
+      "Máy NGANG TẦM MẮT. CẤM góc thấp hếch lên (T2-C07 Tiệm Vàng tốn 4 lượt). Góc cao tối đa 25 độ.",
+      "Mặt chiếm 1/3-1/2 khung, ĐÚNG 1 khuôn mặt rõ; người thứ hai chỉ được là vai/gáy ở mép khung và CÂM cả clip.",
+      "1 giọng duy nhất trong clip cận. Không giọng ngoài khung, không giọng điện thoại.",
+      "Bắt buộc có 2 cạnh cứng chạm mép khung (khung cửa, mép tủ, mép bàn, cột) để Gemini có mốc bám.",
+      "Không bokeh, không bắn xuyên mặt kính (T2-C16 làm lại vẫn trôi, không chữa được).",
+      "Chạy cảnh cận ĐẦU TIÊN của Tập 1 trước và đo ngay. Trôi thì hạ xuống cỡ đã chứng minh an toàn: trung-cận qua vai, ngang mắt, 2 mặt rõ (trong 72 clip chưa lần nào phải làm lại vì trôi)."
+    ],
+    "anhSangTuoi": [
+      "LUẬT GỐC — SÁNG BẰNG BỐI CẢNH, KHÔNG BẰNG ĐÈN: every frame must contain a large WHITE or CREAM surface (whitewashed wall, lime-washed wall, white curtain, white-tiled surface) filling at least 20% of the frame, plus a pale floor (pale red-orange brick yard, pale cement, pale wood). The room is bright because the walls and floor bounce daylight back — do NOT add lighting effects to compensate for a dark set.",
+      "Visible daylight source in frame or just off it (open wooden door, large window, open yard) as the ONE dominant key light. Shadows soft and shallow, near-zero hard cast shadows.",
+      "ONE warm accent only, and it belongs to the PROTAGONIST's side of the frame: her dusty-pink blouse / a bowl of ripe oranges / yellow chrysanthemums on the altar / a thin warm lamp in the mother's room. NEVER a warm wash over the whole frame.",
+      "Antagonist characters get NO warm accent: dark floral purple-navy, black, wine-red, polished blue-grey only.",
+      "Reduce overall colour saturation: average HSV saturation must read ~40-70 on a 0-255 scale. Skin, white walls, white shirts and rice must read TRUE NEUTRAL-WARM, never uniformly orange-tinted.",
+      "R/B ratio target <= 1.3 for all normal daytime scenes. Only 1-2 deliberately dramatic frames in the whole episode may go above 1.5.",
+      "At least 15-20% of the frame must read as clean bright highlight (blue sky, sunlit brick yard, white wall, bright doorway), and no more than 10% may read as near-black/underexposed.",
+      "Night scenes: practical lights (the mother's bedside lamp, kitchen bulb) warm and bright, white walls still legible, and the window/door reads visible NAVY-BLUE night sky — never pure black. Do not crush the shadow side of a face.",
+      "Scene should read bright, vivid and fresh — like a sunny clear morning — with saturated-but-VARIED colours across different objects (green herb leaves, pink blouse, yellow flowers, white wall, blue sky), never one uniform orange cast. Avoid muddy/dim/desaturated look: each surface keeps its own true lively colour.",
+      "CẤM BỐI CẢNH TỐI: cấm gỗ nâu sẫm làm bề mặt lớn, cấm đồng/đồng thau, cấm nhà sàn, cấm cả dàn nhân vật mặc màu tối cùng lúc. Dẫn chứng: K6 Vũ Trụ Phim AI làm nhà sàn gỗ nâu sẫm + cả dàn mặc chàm-xám = 42.151 lượt, THẤP NHẤT bảng 6 kênh; K1 Đời Lầm Drama nhà tường trắng sàn nhạt cửa mở ra nắng = 607.217 lượt, CAO NHẤT bảng. Và chính kênh mẫu @chongoilachongvar: video cũ nhất (V1) tối om, video MỚI NHẤT (V6) rất sáng — kênh đang tự chuyển sang sáng.",
+      "KIỂM TRA BẰNG SỐ TRƯỚC KHI DUYỆT: đo ảnh K bằng PIL/numpy. Đạt = bright 125-150, bão hoà TB <= 70, %điểm ảnh >200 >= 12%, %điểm ảnh <40 <= 10%, R/B <= 1.3. Mốc: cảnh sáng của kênh tham khảo đạt bão hoà 30-56 và R/B 0,97-1,18. TIỆM VÀNG TRƯỢT ở bão hoà 113-118 và R/B 1,72 trên CẢ 18 ảnh đã đo, dù bible đã ghi luật R/B <= 1,3 — LUẬT KHÔNG ĐO THÌ KHÔNG CÓ TÁC DỤNG. Bắt buộc đo trước khi mắt nhìn."
+    ],
+    "nuCuoi": "Hạnh (chính diện) PHẢI cười ít nhất 1 lần trong 40 giây đầu mỗi tập, đúng lúc đang làm một việc tử tế, và ngay TRƯỚC câu mắng/câu khinh đầu tiên. Ở Tập 1 là cảnh C02 (phơi chiếu của mẹ). Bà hàng xóm được cười hiền. Dũng và Tuyết CHỈ được cười mỉa/cười khẩy nửa miệng, cấm nụ cười hở răng. Dẫn chứng: K3 Phim Ngắn Hằng Ngày (243.839 lượt) là phim DUY NHẤT trong 6 phim có người cười trong 40 giây đầu, và nụ cười đó làm câu mắng của mẹ chồng đau hơn hẳn; 5 phim không ai cười đều nặng nề hơn.",
+    "bieuCam": "Biểu cảm đẩy mạnh hơn đời thật: lông mày kéo cao, miệng mở to khi quát, nước mắt vẽ thành dòng rõ trên má. Lý do: phải ĐỌC ĐƯỢC trên màn hình điện thoại 5 inch (đúng cách @chongoilachongvar dựng)."
+  },
+  "nhanVat": {
+    "Hạnh": {
+      "tenPrompt": "Hanh",
+      "vaiTro": "NHÂN VẬT CHÍNH. Con gái út, 36 tuổi. Ở nhà nuôi mẹ nằm một chỗ chín năm cho tới lúc mẹ mất. Đã lấy chồng trong xóm, chồng đi làm xa, không xuất hiện trong khung.",
+      "ngoaiHinh": "Vietnamese woman, 36 years old, hair tied in a low ponytail, no make-up, slightly tired eyes, plain face, no jewellery except a thin plain wedding band",
+      "trangPhuc": "soft dusty-pink short-sleeve blouse, dark grey loose trousers, plastic sandals, a pale cream cloth apron when working in the kitchen",
+      "mauChuDao": "HỒNG PHẤN (dusty pink) — mảng ấm rực duy nhất của phim, luôn ở nửa khung phía cô",
+      "vatDiKem": "chồng CHÍN CUỐN VỞ ghi thuốc (bìa xanh bạc màu)",
+      "giong": "giọng nữ 36 tuổi, trầm, nhỏ, nói chậm, câu ngắn, KHÔNG BAO GIỜ lớn tiếng trong cả bộ — kể cả ở cảnh bị đuổi vào buồng sau. Người yếu thế nói VÒNG, càng lễ phép càng cay (Luật 5 @chongoilachongvar).",
+      "anhHoSo": []
+    },
+    "Dũng": {
+      "tenPrompt": "Dung",
+      "vaiTro": "KẺ ÁC, CÓ MẶT CÓ TÊN. Anh cả, 46 tuổi, làm ăn trên thành phố, chín năm chỉ gửi tiền về, nay về đòi bán đất. Lý do đáng thương của anh (làm ăn thua lỗ, nợ) CHỈ được lộ ở Tập 4 — tuyệt đối không sớm hơn.",
+      "ngoaiHinh": "Vietnamese man, 46 years old, neat short hair combed back, slightly heavy build, clean-shaven, gold watch on left wrist",
+      "trangPhuc": "polished blue-grey short-sleeve shirt tucked in, dark trousers, leather shoes (NOT sandals — he is the only one in shoes, marking him as the one who no longer lives here), gold watch",
+      "mauChuDao": "XANH XÁM BÓNG (polished blue-grey) — không bao giờ được mảng ấm sáng",
+      "vatDiKem": "cuốn SỔ ĐỎ bìa đỏ + chùm chìa khoá ô tô",
+      "giong": "giọng nam 46 tuổi, to, dứt khoát, cộc. Kẻ mạnh NÓI THẲNG (Luật 5).",
+      "anhHoSo": []
+    },
+    "Tuyết": {
+      "tenPrompt": "Tuyet",
+      "vaiTro": "Vợ Dũng, 44 tuổi. Phản diện phụ — người nói những câu 'người nghe thứ ba' tàn nhẫn nhất mà không quát một tiếng.",
+      "ngoaiHinh": "Vietnamese woman, 44 years old, short permed hair, thin gold necklace, reading glasses pushed up on her head",
+      "trangPhuc": "dark purple-navy floral blouse (small flowers on a dark ground), plain black trousers, low heels",
+      "mauChuDao": "TÍM THAN HOA (dark floral purple-navy)",
+      "vatDiKem": "cái túi xách da đặt trên bàn (có túi = chị không coi đây là nhà mình)",
+      "giong": "giọng nữ 44 tuổi, êm, ngọt, không bao giờ to tiếng — càng ngọt càng độc",
+      "anhHoSo": []
+    },
+    "Mẹ": {
+      "vaiTro": "Mẹ ruột của Hạnh và Dũng, ĐÃ MẤT trước khi phim bắt đầu. KHÔNG xuất hiện bằng nhân vật 3D ở Tập 1-4. Chỉ qua: ảnh thờ trên bàn thờ, chín cuốn vở ghi thuốc, tờ giấy điểm chỉ, hộp bánh thiếc dưới gầm giường, căn buồng để nguyên. Muốn cho Mẹ xuất hiện bằng cảnh hồi tưởng 3D thì PHẢI hỏi anh Trương trước.",
+      "anhHoSo": []
+    }
+  },
+  "nhanVatKhongTen": "Tu nhan vat thu 4 tro di TUYET DOI KHONG co ten rieng (luat B5 - Tiem Vang Tap 3 co 7 cai ten trong 4 phut, khan gia luot chi nho noi 2). Danh sach duoc phep: 'ba hang xom' (nguoi buot mieng lam lo chuyen ban vuon, va la nguoi lan tay cho me hoi lam chung minh thu), 'can bo dia chinh', 'thang cu' (con Dung, 7 tuoi - doc cau nhac lai lan 3 o Tap 5), 'hang xom' (dang nguoi o nen sau, khong mat ro). DA BO 'ong truong xom': nguoi thu doan mu vong 1 bat ngay duoc rang nhan vat nay = 'nhan chung se phan xu o hoi cuoi' -> lam phim de doan. Vai tro lam chung chuyen sang 'ba hang xom' (dan da hon) va 'can bo dia chinh' (thu tuc, khong phan xu dao duc). Tong cong ca bo DUNG 3 ten rieng: Hanh, Dung, Tuyet.",
+  "diaDiem": {
+    "Sân gạch trước nhà": {
+      "moTa": "Front yard of a single-storey Vietnamese village house: pale red-orange brick paving, a low WHITEWASHED wall, a green metal gate at the back, two pots of bright green leaves, a plain bamboo drying rack at the right edge with a sleeping mat airing on it. The wooden front door of the house stands OPEN. Clear blue sky visible at the top of the 9:16 frame. No dark wood furniture, no brass, no heavy carving. The yard is ONE single undivided space: NO wall, NO fence, NO partition anywhere in the yard - the only wall is the low whitewashed boundary wall at the far edge. The bamboo drying rack with the mother's sleeping mat stands at the RIGHT edge on the HOUSE side, and the sunlit open patch of brick is also on the right/house side. The road-fronting half of the yard is the LEFT half, towards the green metal gate.",
+      "anhSang": "Full open morning daylight, the highest-key location of the film. At least 25% of the frame must read as bright highlight (blue sky, whitewashed wall, sunlit brick).",
+      "amThanh": "tiếng gà, tiếng xe máy ngoài ngõ rất xa, tiếng chổi quét sân, tiếng gió lùa qua giàn phơi",
+      "mangAmRuc": "chieu coi mau vang rom phoi tren gia + ao hong phan cua Hanh",
+      "anhThamChieu": [],
+      "luuY": "KHOA HUONG NANG CA PHIM: nang vao tu MEP PHAI khung, bong do chech sang trai-vao trong san. Moi canh san o moi tap deu theo dung huong nay, khong duoc lat. KHOA TRUC CHIA DAT: soi day ranh (T1-C06) va buc tuong (T2) deu chay theo truc tu tru cong BEN TRAI vao trong san, cat lay NUA MAT DUONG (nua trai) ve phia Dung. Gian phoi chieu cua me va mang san nang PHAI con lai ben nua cua Hanh - neu khong thi canh ket ca bo (hai anh em cung phoi chieu, 11 giay cam) het cho dien. Trang thai nay chi dung cho Tap 1."
+    },
+    "Gian giữa - bàn thờ mẹ": {
+      "moTa": "Main room of the house: lime-WASHED WHITE walls (a large unbroken white wall area), pale cement floor, a plain light-wood table with four stools in the middle, and the mother's altar against the back wall — one framed portrait of an elderly woman, a plain porcelain incense bowl, a vase of YELLOW chrysanthemums. The open front door on one side lets a bright patch of daylight onto the floor. No dark lacquered altar, no gold carving, no red cloth.",
+      "anhSang": "Daylight through the open door as the ONE key light, bouncing off the white walls. Soft shallow shadows. No lamp on during daytime.",
+      "amThanh": "rất yên tĩnh, tiếng quạt trần khe khẽ, tiếng xe ngoài ngõ xa",
+      "mangAmRuc": "cúc vàng trên bàn thờ",
+      "anhThamChieu": []
+    },
+    "Buồng mẹ": {
+      "moTa": "The mother's small back bedroom, kept exactly as it was: WHITE lime-washed walls, a single wooden bed against the wall with cream bedding folded neatly, one high small window with a thin white curtain, a small bedside table with a warm lamp, and a low wooden chest of drawers. In the open top drawer: a stack of NINE pale blue school exercise books. Pale cement floor. SAME house as the main room — same wall colour, same floor.",
+      "anhSang": "Ban ngày: a diagonal shaft of daylight from the high window falling on the bed, with STATIC fine dust motes (static fine dust motes, no glowing particles); even brightness 125-140, no dark corners. Ban đêm: the bedside lamp warm and bright, white walls still legible, the window reading visible NAVY-BLUE.",
+      "amThanh": "rất yên tĩnh, tiếng đồng hồ, tiếng xe rất xa",
+      "mangAmRuc": "chụp đèn ngủ cam nhạt",
+      "luuY": "Góc máy BẮT BUỘC ở BÊN TRONG buồng (trung cảnh ngang mặt, chéo từ phía chân giường); khung cửa chỉ được là viền hẹp ở mép — đứng ngoài cửa nhìn vào là Gemini dolly in.",
+      "anhThamChieu": []
+    },
+    "Bếp": {
+      "moTa": "Small kitchen joined to the main room: WHITE-tiled splashback behind the stove, white-painted upper shelf, pale grey concrete countertop, a light-wood table with two stools, a large window above the sink with a thin white voile curtain, green herb pots on the sill, a stainless rice cooker and kettle. No soot, no dark wood, no hanging brass pots.",
+      "anhSang": "Daylight through the window above the sink as key; white tile and white shelving bounce it back across the whole room.",
+      "amThanh": "tiếng nước chảy, tiếng đũa bát lách cách, tiếng nồi cơm điện bật nút",
+      "mangAmRuc": "tạp dề kem của Hạnh + rổ cam vàng trên bàn",
+      "anhThamChieu": []
+    },
+    "Ngõ xóm trước cổng": {
+      "moTa": "The lane outside the green metal gate: pale concrete lane, whitewashed low walls of neighbouring houses, bougainvillea over one wall, bright open sky. Two or three neighbours standing and watching from the lane. Bright midday sun.",
+      "anhSang": "Full open daylight, bright and flat, near-zero hard shadows.",
+      "amThanh": "tiếng xe máy, tiếng chó sủa xa, tiếng người xì xào",
+      "mangAmRuc": "hoa giấy hồng trên tường",
+      "luuY": "Đây là bối cảnh của cảnh 'mượn cả xóm làm toà án' (T1-C14) và cuộc họp chia đất ở Tập 5.",
+      "anhThamChieu": []
+    },
+    "San gach - dang xay tuong": {
+      "moTa": "The SAME front yard, now a building site on its LEFT half: a shallow trench cut through the pale red-orange brick paving on a dead-straight line from the left gate pillar inwards, and a LOW new wall only FOUR courses of brick high (about knee height, roughly 35 cm) rising out of it, mortar joints still light wet-grey. A neat chest-high stack of PALE red-orange solid clay bricks sits to the left; a pale grey plastic bucket of light grey mortar and a plain steel trowel with a bare wood handle rest on the bricks. A bricklayer in a pale grey work shirt and a faded wide-brim hat crouches with his BACK to camera. The whitewashed house wall and the OPEN wooden front door are untouched on the right; the bamboo drying rack with the straw-yellow sleeping mat still stands at the right edge. Clear blue sky fills the top of the 9:16 frame. The new wall is so low it blocks nothing. No dark wood, no brass.",
+      "anhSang": "Full open morning daylight, highest-key location of the film, key light from the RIGHT frame edge. At least 25% of the frame reads as bright highlight (blue sky, whitewashed wall, sunlit brick). The knee-high wall throws only a short soft shadow.",
+      "amThanh": "tieng bay go vao gach deu deu, tieng vua trut xuong xo, tieng ga, tieng xe may ngoai ngo rat xa - KHONG tieng may cat, KHONG khoan",
+      "mangAmRuc": "chieu coi mau vang rom tren gian phoi + ao hong phan cua Hanh (gach do KHONG tinh la mang am ruc)",
+      "nguong": "bright 130-150 | bao hoa <=65 | %>200 >=15% | %<40 <=8% | R/B <=1,25",
+      "luuY": "Gach do TRAN <= 25% dien tich khung. Tho ho LUON quay lung hoac cui, chi thay vai + ban tay cam bay, CAM ca clip, KHONG BAO GIO la mot trong 2 mat ro. KHOA SO HANG GACH: dung 4 hang, ghi thang con so vao moi prompt, neu khong moi khung se ra mot chieu cao khac. Bay cam up sat mat gach, KHONG gio ngang mat (ra ngon tay dinh). CAM moi tiep xuc tay-cham-tay.",
+      "anhThamChieu": [
+        "Boicanh_San_Tuong_A.png"
+      ]
+    },
+    "San gach - tuong xay xong": {
+      "moTa": "The SAME front yard, now cut in two by a finished wall running dead straight from the left gate pillar inwards: about 1.6 m tall (14 courses), its top edge clearly BELOW the roofline of the house and below the middle of the 9:16 frame. The side facing the house has been SKIM-RENDERED in PALE GREY CEMENT, smooth and light, almost as pale as the whitewashed house wall; only a narrow band of bare pale red-orange brick is still visible along the top two courses. The wall ends short of the right edge of the yard, so the house side keeps its pale brick paving, the OPEN wooden front door and the bamboo drying rack with the straw-yellow sleeping mat. Clear blue sky fills the whole top of the frame above the wall. On the brick paving a LONG HARD-EDGED BAND OF SHADOW cast by the wall runs across the yard towards the house. NO gate, NO door, NO opening anywhere in the wall.",
+      "anhSang": "Full open daylight from the RIGHT frame edge. Blue sky + pale grey rendered wall + whitewashed house wall together must still read at least 25% bright highlight. The wall's cast shadow is the ONLY dark element and must read mid-grey, luminance 60-90, NEVER near-black. Faces must never sit inside that shadow band.",
+      "amThanh": "tieng ga, tieng xe may ngoai ngo xa, tieng gio lua qua gian phoi - IM hon truoc vi tuong chan (im lang nay la mot phan cua canh)",
+      "mangAmRuc": "chieu coi vang rom + ao hong phan cua Hanh, ca hai BAT BUOC nam ben nua san cua Hanh, cung phia voi mang nang",
+      "nguong": "bright 120-145 | bao hoa <=75 | %>200 >=10% | %<40 <=12% | R/B <=1,35",
+      "luuY": "Mang gach do tran <= 15% khung sau khi trat. Dinh tuong <= 45% chieu cao khung, CAM quay tu duoi hech len. Vet bong do chiem 12-18% khung. KHOA CHIEU CAO: 14 hang gach / 1,6 m, ghi con so vao moi prompt. Neu do ra R/B > 1,35 thi nguyen nhan gan nhu chac chan la gach do chiem qua 15% khung - sua bang cach TANG MANG TRAT, khong phai ha bao hoa ca anh. Y NGHIA: Dung trat mat nhan ve phia anh ta, de lai mat gach tho cho phia Hanh - chi tiet tan nhan, KHONG mot cau thoai nao noi ve no.",
+      "anhThamChieu": [
+        "Boicanh_San_Tuong_B.png"
+      ]
+    },
+    "Buong me - sau khi bi chan cua so": {
+      "moTa": "The SAME small back bedroom, unchanged in every object: WHITE lime-washed walls, the single wooden bed with cream bedding folded neatly, the small bedside table with its warm lamp, the low wooden chest of drawers with the stack of NINE pale blue school exercise books in the open top drawer, pale cement floor. ONE thing has changed: the high small window is now blocked from OUTSIDE by the flat PALE GREY rendered back of the new wall, filling the window opening as a plain featureless light-grey rectangle - no sky, no light through it, the thin white curtain hanging limp and perfectly still. The bedroom DOOR to the main room now stands fully OPEN and is the only daylight source, throwing a bright patch of daylight across the floor from the left. The bedside lamp is SWITCHED ON in the middle of the day.",
+      "anhSang": "Two soft sources: the open door (key, from the left) plus the bedside lamp. The diagonal shaft of daylight on the bed is GONE - the bed lies in flat even shade with NO dust motes. White walls stay fully legible, NO black corners anywhere.",
+      "amThanh": "yen hon han: tieng dong ho, tieng cong tac den, va KHONG con tieng xe ngoai ngo (truoc nghe qua cua so) - mat tieng do chinh la cach bao cua so da bi bit",
+      "mangAmRuc": "chup den ngu cam nhat (nay sang hon vi bat giua ban ngay)",
+      "nguong": "Toan khung: bright 115-135 | bao hoa <=70 | %>200 >=8% | %<40 <=12% | R/B <=1,30. DO THEM 2 VUNG BAT BUOC (day moi la bang chung 'tuong chan sang' bang so): vung GIUONG tu 150-170 tut xuong 70-100 (khong duoc <40); o CUA SO bi bit 95-125, bao hoa <=20 (xam nhat phang) - neu o cua so do ra <60 la anh HONG, lam lai ngay. Trung binh toan khung chi duoc phep tut 10-15 diem.",
+      "luuY": "Goc may van BAT BUOC o BEN TRONG buong, trung canh ngang mat, cheo tu phia chan giuong. CAM lam toi ca phong: cai toi la CUC BO o vung giuong va o cua so. CAM bui lo lung, CAM tia sang xuyen - vet nang da mat la diem cot loi. Cua so bi bit phai la XAM NHAT PHANG, TUYET DOI khong phai o den: o den la dung cai bay K6 (42.151 luot, thap nhat bang).",
+      "anhThamChieu": [
+        "Boicanh_Buongme_BiChan.png"
+      ]
+    }
+  },
+  "luatBoCuc": [
+    "2 mặt rõ + 1 mảng vai: mỗi khung tối đa 2 khuôn mặt nhìn rõ; người thứ 3/4 chỉ là mảng vai tiền cảnh hoặc lưng ở nền sau. Khung 9:16 không chứa nổi 3 mặt rõ. NHƯNG: '2 mặt rõ' KHÔNG có nghĩa là phải vào trung cảnh — cảnh mở và cảnh kết mỗi tập vẫn là RỘNG thấy trọn người, chấp nhận mặt nhỏ hơn (K1 Đời Lầm mở bằng toàn thân và vẫn là phim 607K).",
+    "Khung ĐƯỢC PHÉP có mảng tường trắng trơn lớn — đó là chủ ý của phong cách này. Chống máy trôi bằng MỘT vật đứng im có cạnh rõ ở mép khung (khung cửa, mép tủ, cột, chậu cây), KHÔNG bằng cách rải đồ đạc kín tiền cảnh. (ĐÃ SỬA so với Tiệm Vàng: luật 'FOREGROUND DETAIL bắt buộc' cũ đẻ ra cái bàn chế tác lộn xộn đẩy bão hoà lên 141,8 và hút mắt khỏi mặt nhân vật.)",
+    "Không bokeh, deep focus — NHƯNG hậu cảnh phải TRỐNG (tường trắng, rèm, cửa mở), không phải nét-mà-chật.",
+    "Không cận góc thấp hếch lên; góc cao tối đa 25 độ (T2-C07 Tiệm Vàng trôi 4 lượt).",
+    "Không bắn xuyên mặt kính (T2-C16 làm lại vẫn trôi).",
+    "Không chạm tay vào tay (bắt tay, giành tay, chặn tay) — đây là LUẬT ẢNH, lỗi ChatGPT ra ngón tay dính/thừa, không phải lỗi video.",
+    "CẤM mọi chữ tiếng Việt trong khung: sổ đỏ / tờ giấy điểm chỉ / cuốn vở chỉ thấy nét lượn không đọc được + dấu vân tay tròn đỏ; màn hình điện thoại chỉ có ảnh đại diện tròn và nút xanh/đỏ. Chữ hook và phụ đề làm 100% bằng ffmpeg drawtext ở hậu kỳ, trên bản sao, không ghi đè bản gốc.",
+    "CẤM trẻ em đeo vàng/trang sức trong khung (Gemini đã từ chối 1 lượt ở Tiệm Vàng vì ảnh trẻ em đeo vòng vàng).",
+    "Nhân vật nhập/ra khung giữa clip: KHUYẾN NGHỊ tránh, KHÔNG cấm cứng. phim-video rà 72 clip không tìm được ca nào làm lại vì lỗi này; trái lại T3-C01 (bước vào) và T3-C24 (bước ra) đều đạt, C24 đạt ngay lượt đầu. Đừng để luật này trói tay đúng cảnh hook mạnh nhất.",
+    "Khung dọc 9:16 dễ hỏng nhất ở: (a) toàn thân 2 người đứng cạnh nhau (chân bị cắt hoặc người bị bóp gầy) -> đặt 2 người so le trước-sau, một ngồi một đứng; (b) cảnh bàn nhìn ngang (mặt bàn chiếm hết nửa dưới) -> nâng góc nhìn ngang tầm ngực người ngồi, không nhìn chúc xuống mặt bàn.",
+    "Mỗi địa điểm phải có MỘT ảnh bối cảnh chuẩn (Boicanh_*.png) dựng trước, duyệt bằng SỐ ĐO, rồi mới dựng cảnh — và ảnh đó đính kèm vào mọi prompt sau của địa điểm đó."
+  ],
+  "luatVideo": [
+    "ĐÃ CHỨNG MINH — Giọng ngoài khung / qua điện thoại / sau cửa là nguyên nhân làm lại SỐ 1 (T3-C21 Tiệm Vàng 4 lượt, T3-C22 2 lượt). Cách chữa đã đạt lượt đầu (T3-C24): ghi khung giờ cấm cụ thể trong prompt — 'từ 1,5s đến 5,0s giọng phát ra từ ngoài khung, KHÔNG nhân vật nào trong khung mở miệng, môi khép kín hoàn toàn'. TỐI ĐA 1 cảnh có giọng ngoài khung mỗi tập.",
+    "ĐÃ CHỨNG MINH — Tối đa 2 giọng/clip, tối đa 2 khuôn mặt rõ. 3 giọng = CẤM, lip-sync sai ngay.",
+    "ĐÃ CHỨNG MINH — Gemini TỪ CHỐI thoại đòi nợ / doạ dẫm / bạo lực: ~5/33 lượt Tập 3 Tiệm Vàng = 15% hạn mức đốt vào việc bị từ chối. Phim này có tranh chấp đất + anh cả vỡ nợ (Tập 4) nên PHẢI: làm dịu lời đe doạ, thêm 'fictional animated short film' đầu lệnh, cấm cảnh xô đẩy/đánh nhau. Dặn ngay ở bước viết thoại, không đợi lúc gửi lệnh mới sửa.",
+    "ĐÃ CHỨNG MINH — Lệnh phải GỘP THÀNH 1 DÒNG DUY NHẤT trước khi gõ (thay xuống dòng bằng dấu cách), rồi bấm rõ vào nút gửi. Gốc rễ vụ tốn gấp 4-5 lượt cho 1 clip ngày 05/12.",
+    "ĐÃ CHỨNG MINH — Không để Gemini vẽ chữ tiếng Việt (biển hiệu Tiệm Vàng ra sai tên nhiều lần; T1-C11 Gemini tự chèn phụ đề lên hình, mất 1 lượt).",
+    "Chọn mô hình: thử 'Phân tích sâu hơn' (Neon) trước; lỗi 2 lượt thì chuyển 'Trợ giúp hằng ngày' (Hydrogen), KHÔNG gửi lại Neon lần thứ 3 (12/12 mất 6 lượt vì lỗi máy chủ liên tiếp).",
+    "KHÔNG TIN cảnh báo máy trôi ngưỡng 0,5 trong xuong.js: phim-video đo 24 clip T3 đã duyệt ra khoảng 2,1-22,4, tức ngưỡng 0,5 gắn cờ 100% clip đã đạt -> vô dụng. Vẫn phải so khung đầu/cuối bằng mắt."
+  ],
+  "nganSachThoai": {
+    "moiClip10Giay": "14-18 chữ cho CẢ clip, không bao giờ quá 20. Đo thật: clip Gemini dài 10,03s, khoảng nói dùng được 0,5s-9,6s, tốc độ nói rõ 3,2-3,5 chữ/giây.",
+    "daChungMinhHong": "T1-C14 Tiệm Vàng bản đầu 1 câu 2 vế ~25-30 chữ -> Gemini líu, nghe ra 'Giận hổng dạng nà nồng...'. Ngược lại rút còn 13 chữ 1 câu -> nói hết ở giây 7-8, 2-3 giây cuối nhân vật đứng đơ, anh Trương bắt lỗi 'clip im quá'.",
+    "khuonDat": "2-3 câu, mỗi câu 5-9 chữ, GHI THẲNG MỐC GIÂY vào prompt. Mẫu đạt lượt đầu (T2-C01): 0,5-3,2s / 3,9-6,4s / 7,0-9,6s, 17 chữ, 2 giọng.",
+    "canDai": "Mỗi tập được 2-3 cảnh 'một câu dài' 12-14 chữ, MỘT giọng duy nhất, không ai khác nói trong clip, nói từ 1,0-7,5s rồi 2 giây cử chỉ im lặng. Đặt đúng vào cảnh buộc tội và cảnh lật.",
+    "luatCung": "Một câu thoại KHÔNG ĐƯỢC vắt qua hai clip. Gemini không nối câu giữa hai lần sinh, và bản ngắn TikTok sẽ cắt đứt giữa câu."
+  },
+  "luatThoai": {
+    "nguon": "XuongVideo\\HocThoai_ChongOiLaChong.md (kênh @chongoilachongvar — CÙNG dòng hoạt hình 3D Pixar với phim mình, 6 video 1,5-3,5 triệu lượt) + XuongVideo\\HocThoai_CacKenhKhac.md (6 kênh YouTube Việt, 42K-607K lượt).",
+    "1_cau_dau": "Giây 0 phải có người nói, nói thẳng vào GIỮA một chuyện đang xảy ra. Câu đầu là MỆNH LỆNH hoặc CÂU HỎI, <=10 chữ, và đặt vào miệng KẺ GÂY RA bi kịch — không phải người chịu. Mẫu: K1 [00:01] 'Cô xách đồ ra khỏi nhà tôi ngay.' (607.217 lượt) đối lại K6 [00:03] 'Con chào bố mẹ ạ.' (42.151 lượt).",
+    "2_do_dai": "Trung bình 8-12 chữ/câu, ít nhất 4/10 câu dưới 10 chữ. Đếm trên 211 đoạn thật của kênh mẫu: trung bình chung 11,9; nhưng video CAO NHẤT kênh (V1, 3,5 triệu, 1:29) chỉ 7,5 chữ/câu và 84% câu dưới 10 chữ. Câu dài CHỈ được phép ở hai chỗ: nhân vật đang liệt kê để tố cáo, hoặc câu khép lại phim.",
+    "3_do_chenh": "Mỗi cảnh BẮT BUỘC có một câu <=4 chữ đứng NGAY SAU câu dài nhất cảnh đó. Mẫu K5 [11:22]->[11:24]: 'Con đi làm cả ngày chưa có hạt cơm nào vào bụng đâu, mẹ.' (13 chữ) -> 'Đói thì nhịn.' (3 chữ). Thoại ngắn ĐỀU là phim ít xem nhất (K6: 7,0 chữ/câu nhưng không có độ chênh = 42K lượt).",
+    "4_co_may_gay_dau": "ĐOẠN DÀI (liệt kê/bào chữa/quát) -> IM LẶNG 1,5-4 GIÂY -> CÂU 4-7 CHỮ. Dùng ít nhất một lần mỗi tập. Mẫu V6: 20 giây vợ liệt kê một ngày từ 5 giờ sáng -> 'Rồi anh về. Xỉn.' -> lặng 1,3s -> 'Em lau chỗ anh ói.' KHOẢNG IM LẶNG PHẢI GHI RÕ MỐC GIÂY trong kịch bản để người làm video biết chừa chỗ.",
+    "5_im_lang": "Im lặng luôn đặt NGAY SAU câu đau, KHÔNG đặt trước (không có khoảng lặng 'lấy đà'). Khoảng lặng dài nhất dành cho cảnh KẾT. Im lặng = nhân vật đang nghe lén hoặc đang nuốt. V6 có hơn 110 giây lặng trên 475 giây = gần 1/4 phim không ai nói — phim mình gần như không có cái này.",
+    "6_ke_manh_noi_thang": "Kẻ có quyền nói THẲNG, cộc, cụt. Người yếu thế nói VÒNG — càng lễ phép càng cay. CẤM cho người yếu chửi thẳng. Mẫu V2 [20-23]: '10 triệu cứu cháu nội ông bà thì nhà làm gì có tiền. Còn 400 triệu cho anh Hai làm ăn thì có ngay trong ngày.' — không một chữ 'thiên vị', chỉ đặt hai con số cạnh nhau.",
+    "7_do_vat_thay_loi": "Không bao giờ nói thẳng chủ đề. Mỗi tập chọn MỘT đồ vật, cho nó xuất hiện 3 lần, lần cuối là lần đau nhất. Mẫu V4 bịch đậu phộng: 'Đậu phộng má rang hồi khuya' (108s) -> 'con Lan bỏ quên bịch đậu phộng rồi' (133s) -> 'ba con chạy theo xe đưa bịch đậu phộng, té ngoài đầu lộ' (192s) — ông ba chết vì bịch đậu phộng, và CẢ PHIM KHÔNG AI NÓI CHỮ 'THƯƠNG'.",
+    "8_nhac_lai_doi_nghia": "Chọn một câu/cụm từ và cho nó quay lại với nghĩa ngược. Lần đầu vô hại, lần cuối là bản án. TỐT NHẤT lần cuối đặt vào miệng ĐỨA TRẺ, và KHÔNG nhân vật nào bình luận về nó. Mẫu V6 chữ 'lát nữa': lần 1 cái bóng đèn, lần 2 đêm con co giật, lần 3 đứa bé tự sửa 'Lát nữa con... à không, con lấy liền nè.'",
+    "9_nguoi_nghe_thu_ba": "Câu đau nhất phải nói TRƯỚC MẶT người thứ ba — nhục trước mặt người ngoài đau gấp đôi nhục riêng. Và câu đau nhất KHÔNG BAO GIỜ là câu to tiếng; cả 6 câu đau nhất của kênh mẫu đều nói giọng bình thường. Mẫu mạnh nhất K4 [11:26]: bà ngoại nói với KHÁCH HÀNG trong lúc cháu ruột đang bưng trà đứng ngay đó — 'Nó ở dưới quê mới lên, xin phụ việc ở tiệm vàng của tôi ấy mà.' Không một tiếng quát nào.",
+    "10_cam_ke_lai": "CẤM câu kể lại chuyện hai bên đã biết. Thử bằng câu hỏi: bỏ câu này đi thì NGƯỜI NGHE TRONG PHIM có mất gì không? Nếu chỉ KHÁN GIẢ mất thông tin -> CẮT. Mẫu SAI đừng học (V3 [9], bà mẹ tự nói một mình cho khán giả nghe): 'Hôm nay má mua được miếng thịt ngon quá, con bé ăn chắc mừng lắm!'",
+    "11_ket_phim": "Kết bằng HÀNH ĐỘNG CÂM hoặc một câu BỎ LỬNG. TUYỆT ĐỐI không bằng lời khuyên, không 'cảm ơn quý khán giả'. Cảnh cuối nên có 5-12 giây không ai nói. Hai kiểu kết hay nhất: (a) cảnh đời thường mang nghĩa bóng — K4 [28:45] 'Bánh hôm nay cháu đã bớt ngọt đi để hợp với người lớn tuổi đấy.'; (b) một câu của nhân vật mang cả chủ đề — K1 [43:59] 'Căn nhà quý thiệt, mà sự bình yên của con còn quý hơn.' Kiểu YẾU NHẤT (cấm dùng): giảng đạo + cảm ơn khán giả (K3 243K và K6 42K đều dùng kiểu này).",
+    "12_xung_ho": "Đổi xưng hô là vũ khí, dùng đúng MỘT lần mỗi phim. Hoặc ngược lại — cố tình KHÔNG đổi để tỏ ra đã nguội hẳn (V6: vợ xưng 'em' suốt 7 phút, nói những câu nặng nhất mà vẫn lễ phép, chính sự lễ phép đó làm nó lạnh và đáng sợ). Phim này: Hạnh xưng 'em/con' suốt cả bộ, KHÔNG đổi. Dũng đổi từ 'em' sang 'cô' ở T1-C01 — đó là khoảnh khắc khai trừ em gái khỏi nhà, đặt trước cả lúc đuổi."
+  },
+  "haiBan": {
+    "youtube": "MỘT video TRỌN BỘ, ghép thẳng 90 cảnh theo thứ tự mã cảnh = 864,4 giây (~14 phút 24). KHÔNG đăng tập rời. Số liệu: Góc Khuất Gia Đình trọn bộ 1-3 = 292.000 lượt / tập 4 riêng = 93.000 / tập 5 riêng = 48.000; Quốc Khánh Media bản full 63 phút = 362.445 lượt / tập lẻ 3-5 phút = 108/101/414/910 lượt (chênh gần 1.000 lần).",
+    "tiktok": "10 bản 90 giây — mỗi tập cắt thành 2 khối 9 cảnh, mỗi khối là một vòng đè->bùng trọn vẹn và kết bằng một mồi riêng. KHÔNG tốn thêm một clip Gemini nào. Bản ngắn mở thẳng cao trào: nhấc câu mạnh nhất của khối lên đầu (lặp 1 clip), đúng thủ thuật cold open của K2 Quốc Khánh Media [00:00]<->[05:03] (362.445 lượt).",
+    "tieuDeYouTube": "TRỌN BỘ | NGƯỜI NGOÀI | Nuôi mẹ chín năm, ngày chia đất mới biết mình là khách trong nhà mình — Phim AI, Bi Kịch Gia Đình. (Công thức đã chứng minh: [nhãn trọn bộ] | [tên phim] | [câu lật có CẶP ĐỐI NGHỊCH]. Cặp đối nghịch ở đây: con <-> khách, chín năm <-> một ngày.)",
+    "dieuKienKyThuat": [
+      "Mỗi clip TRỌN CÂU ở cả hai đầu. Không câu nào vắt qua ranh giới clip, không tiếng động/nhạc nào bắt đầu ở clip này kết ở clip kia. Vi phạm là bản ngắn cắt giữa chữ.",
+      "9 cảnh của mỗi khối phải TỰ HIỂU ĐƯỢC: không cảnh nào dựa vào thông tin chỉ nói ở cảnh thuộc khối kia. Cần thì nhét lại thông tin đó vào một câu <=4 chữ trong chính khối ấy.",
+      "Mỗi clip giữ MỘT bản gốc sạch duy nhất trong video\\_master\\: đã crop logo Gemini, đã phóng 1080x1920, CHƯA có chữ, chưa phụ đề, chưa loudnorm. Chuỗi: scale=822:1460,crop=720:1280:51:0,scale=1080:1920:flags=lanczos",
+      "Ép tiếng từng clip về đúng 10,000s ngay ở bản master (atrim=0:10,apad=whole_dur=10) vì tiếng Gemini dài 10,0267s — không làm thì bản 18 clip trôi tiếng ~0,5s ở cuối và hai bản lệch nhau.",
+      "Loudnorm và fade làm ở bước ghép cuối của TỪNG bản, không làm trên clip lẻ. Chuẩn: loudnorm=I=-16:TP=-1.5:LRA=11",
+      "Chữ trên hình luôn là lớp hậu kỳ, và HAI BẢN CẦN HAI BỘ TOẠ ĐỘ: TikTok che y>1024 (20% dưới) và x>612 (15% phải) trên khung 720x1280; YouTube bị thanh thời lượng ở đáy. Lưu thành file .ass/tham số drawtext riêng cho từng bản, KHÔNG BAO GIỜ nung vào master."
+    ]
+  },
+  "chuTrenManHinh": {
+    "quyetDinh": "CÓ chèn chữ lên phim. Lý do: khán giả TikTok xem 3 giây đầu ở chế độ tắt tiếng.",
+    "cachLam": "100% ffmpeg drawtext ở HẬU KỲ, trên bản sao <clip>_chu.mp4, KHÔNG ghi đè bản gốc Gemini. TUYỆT ĐỐI KHÔNG bắt Gemini/ChatGPT vẽ chữ.",
+    "font": "C:/Windows/Fonts/arialbd.ttf (Arial Bold, đủ dấu tiếng Việt). Dự phòng segoeuib.ttf",
+    "vungCam": "khung 720x1280: y > 1024 (20% dưới) và x > 612 (15% phải) bị giao diện TikTok che. Không đặt chữ che mặt nhân vật — mở ảnh K xem đầu nhân vật ở đâu trước khi chốt toạ độ y.",
+    "baLop": "(1) chữ hook 1 dòng ở cảnh C01, y 180-330, cỡ 46-52 px, hiện giây 0-3, TỐI ĐA 8 CHỮ; (2) phụ đề thoại cả 18 cảnh, theo cụm 3-6 chữ, cỡ 34-38 px, x 60-600, baseline y 880-960, không hiệu ứng nhảy từng chữ; (3) chữ câu hỏi cho bình luận ở cảnh C18, vùng y 180-330.",
+    "aiLam": "phim-ghep, sau khi clip được duyệt"
+  },
+  "ghep": {
+    "xfade": 0.4,
+    "fade": 0.6,
+    "catLogo": "scale=822:1460,crop=720:1280:51:0"
+  },
+  "sanXuat": {
+    "tongCanh": 90,
+    "clipPhaiChay": 90,
+    "heSoLamLai": 1.4,
+    "tongLuotGemini": 125,
+    "nangSuatDoDuoc": "3 tài khoản Gemini, ~26-28 lượt gửi/ngày (đo thật 14/12/2026: 19 clip đạt + 9 lượt hỏng = 28 lượt). Một tài khoản ~8-9 lượt/ngày. Hạn mức cấp lại theo khung giờ lẻ (mốc thật: 0:11, 1:06, 2:05, 5:11, 13:06, 14:05, 16:30, 18:06), mỗi lần cấp lại chỉ ~3 lượt -> phải canh giờ 3-4 đợt/ngày.",
+    "soNgay": "~5 ngày chạy video + 3-5 ngày làm ảnh K (đan xen được) + ghép 5 tập = 10-12 ngày lịch cả bộ.",
+    "chotChan": "CHỐT CHẶN BẮT BUỘC: chạy TẬP 1 trước (17 clip = ~24 lượt = đúng 1 ngày), ghép, đăng, đo 48 giờ (% còn lại ở giây 3, giây rụng nặng nhất). Giây 3 giữ >=70% -> mới chạy 72 clip còn lại. Rụng >30% trong 3 giây đầu = LỖI HOOK, sửa C01, chưa mất 4 tập. Lý do: không hồ sơ phim nào của mình có số retention thật -> đừng nướng 10 ngày vào một giả định chưa đo bao giờ.",
+    "ghiChu": "DA BO cold-open lap lai (T1-C13 truoc day dung lai file clip T1-C01) de lay cho cho CANH GOC 'bo me chia dat' - canh quan trong nhat phim. Gia: +1 clip. Tong 90 cảnh = 90 clip, van duoi tran 95 anh Truong dat."
+  },
+  "khacTiemVangChoNao": [
+    "Co MOT ke ac ro mat co ten (Dung) - bo han ton chi 'khong ai hoan toan sai' da lam Tiem Vang va Can Nha Chia Ba that bai.",
+    "Nhan vat chinh KHONG trong sach: Hanh da ban len dat gia dinh va noi doi anh suot bay nam. Tiem Vang cho nhan vat chinh hoan hao tuyet doi nen khong co gi de to mo.",
+    "CO HAI CU LAT LON duoc gieo mam tu Tap 1, da qua 3 vong phep kiem doan mu (tu tin nguoi thu tut tu 7/10 xuong 6/10). Tiem Vang: xem 3 canh dau la doan duoc ca phim.",
+    "3 ten rieng ca bo (Hanh, Dung, Tuyet) thay vi 7 ten trong 4 phut.",
+    "18 canh/tap (173 giay) thay vi 24 canh/tap (231 giay) - mat do bien co gap ruoi.",
+    "50% canh la can mat/can do vat thay vi toan trung canh deu mot co.",
+    "Boi canh chon SANG tu goc (tuong voi trang, san gach nhat, cua mo ra nang, troi xanh) thay vi tiem vang tu no toi va tu no cam (do duoc R/B 1,72 tren ca 18 anh).",
+    "Co khoang IM LANG ghi ro moc giay o 11/18 canh (~18% thoi luong) - Tiem Vang gan nhu khong co.",
+    "Co do vat xuyen suot mang ca tinh cam ma khong ai noi chu 'thuong' (chin cuon vo ghi thuoc).",
+    "Cum tu nhac lai doi nghia 4 lan, lan ap chot dat vao mieng dua tre va khong ai binh luan.",
+    "Ket bang hanh dong cam 11 giay + cau vong lai cau thoai o canh 2, khong giang dao ly."
+  ],
+  "trangThaiDuyet": "CHỜ ANH TRƯƠNG DUYỆT bản tóm tắt (TomTat_ChoAnhDuyet.md). CHƯA làm ảnh, CHƯA chạy Gemini, CHƯA đổi _dangchon.json.",
+  "haiCuLat": {
+    "vi_sao_bat_buoc": "Anh Truong yeu cau dien bien kich tinh, khan gia KHONG doan truoc duoc. Tiem Vang Co Bay hong nang nhat o day: xem 3 canh dau la doan duoc ca phim. Phong da chay PHEP KIEM DOAN MU 3 VONG tren chinh 3 canh dau (giao cho mot agent chua doc kich ban, chi dua 30 giay thoai, hoi 'phim nay ket the nao'). Vong 1: doan TRUNG cai ket, tu tin 7/10, bat duoc ca an du 'an khe tra vang' va vai tro phan xu cua ong truong xom. Vong 2: van 7/10 va bi cham 'DE DOAN HON' vi ca 3 canh dau cung bien ho mot luan diem. Vong 3 (ban hien tai): tu tin tut con 6/10 va nguoi thu noi 'CO, muon xem tiep' + liet ke 4 cau hoi chua duoc tra loi. Lo duy nhat con lai o vong 3 (doan 'ban vuon de tra tien thuoc cho me') da duoc bit bang mot cau thoai o T1-C06.",
+    "cuLat1": {
+      "o_dau": "Giua Tap 3",
+      "khan_gia_dang_chac_chan": "To giay viet tay co dau van tay diem chi DO, kep trong cuon vo thu chin (thay o T1-C05) la DI CHUC me de manh dat lai cho Hanh. Nguoi thu doan mu vong 1 goi dung y cai nay, xep no la kha nang so 1.",
+      "su_that": "KHONG phai di chuc. Do la GIAY BAN MANH VUON do chinh Hanh ban bay nam truoc, me diem chi lam chung. Co ban KHONG phai de chua benh cho me (thuoc thang Dung lo du - khoa bang cau thoai T1-C06) ma de GUI TIEN CHU CHINH DUNG, hoi anh vo no lan dau. ME BAT HANH GIAU va noi doi Dung rang do la 'tien me danh dum' - bay nam qua Dung tin minh duoc ME cuu. VA DAY LA CHO DAU NHAT: nguoi MUA manh vuon chinh la EM TRAI CUA TUYET ('nguoi em ben nha chi dau', KHONG co ten rieng). Tuyet BIET tu dau, va bay nam qua co ta giu to giay do nhu mot con bai.",
+      "lat_cai_gi": "Lat ca hai dau: nguoi tuong la nan nhan (Hanh) hoa ra da noi doi anh minh suot bay nam; nguoi tuong la ke ac (Dung) hoa ra da duoc chinh em gai cuu ma khong biet. Va to giay hoa ra khong noi dieu ai cung nghi.",
+      "gieo_o_canh": [
+        "T1-C03 ba hang xom buot mieng 'co Hanh ban tu nam kia roi', Hanh im 2,8 giay khong chiu noi ban cho ai",
+        "T1-C05 to giay diem chi tho ra; tay Hanh DUNG LAI mot nhip roi dong ngan keo lai - co BIET no la gi",
+        "T1-C06 Dung: 'thuoc thang cua me anh lo du' - bit duong doan dong co cao thuong",
+        "T1-C09 ngon tay Dung dung o o dien tich roi LUOT QUA - anh chua biet vuon da ban",
+        "T1-C15 to giay roi UP MAT, Hanh KHONG nhat",
+        "T1-C16 Hanh: 'Ba dung doc' - neu la di chuc cho co thi viec gi co phai so?"
+      ],
+      "gat_o_canh": "T3 (doc to giay truoc mat sai nguoi) va T5 (doi chieu ngay thang voi ngay Dung duoc 'me cuu')"
+    },
+    "cuLat2": {
+      "o_dau": "Tap 5, giua cuoc hop chia dat",
+      "khan_gia_dang_chac_chan": "Chin cuon vo la SO GHI THUOC - bang chung cong cham soc chin nam cua Hanh. Va cau cua Dung 'Chin nam anh gui tien ve deu' la cong lao that.",
+      "su_that": "Mat sau bia cuon vo thu chin co net chu run cua me, ghi vao nhung dem cuoi. Chin nam Dung gui tien ve KHONG phai nuoi me - me khong tieu mot dong nao, ba cat nguyen trong HOP BANH THIEC duoi gam giuong (da nam ro trong khung o T1-C05, khong ai nhac toi mot chu) de TRA LAI cho Hanh dung bang manh vuon co da ban. Tuc la chin nam qua Dung tuong minh nuoi me, that ra anh dang TRA NO cho em gai ma khong biet. Me giau ca hai con va chet truoc khi kip noi.",
+      "lat_cai_gi": "Lat dung cau khan gia tin chac nhat ('Toi gui tien deu', noi tu T1-C03 va T1-C06), va lat dung do vat khan gia tuong da hieu (chin cuon vo). Khong bia them nhan vat, khong tai nan bat ngo - moi thu deu da nam trong khung tu Tap 1.",
+      "gieo_o_canh": [
+        "T1-C05 HOP BANH THIEC duoi gam giuong, ro net trong khung, KHONG AI NHAC TOI",
+        "T1-C06 cau 'Chin nam anh gui tien ve deu' - cau bi lat nguoc",
+        "T1-C10 'Chin cuon.'",
+        "T1-C11 'Dem nao toi cung thay den buong ba cu sang toi gan sang' / 'Me so toi' - that ra den sang vi ME NGOI GHI",
+        "T1-C12 'Sao co khong dua may cuon vo ra cho ca xom coi?' / 'Coi de lam gi.'",
+        "T1-C18 Dung cam DUNG cuon vo co chu me o MAT SAU BIA va KHONG lat ra - nguoi xem lai se 'a ra the'"
+      ],
+      "gat_o_canh": "T5"
+    },
+    "luat_cai_cam": "Moi cu lat phai duoc gieo mam it nhat 2 canh truoc do, bang mot chi tiet nho khong ai de y, va chi tiet do phai la thu khan gia DA NHIN THAY tu dau ma hieu sai. CAM lat bang cach bia them nhan vat moi hay tai nan bat ngo. Cot gieo_gat trong kichban.xlsx ghi ro canh nao gieo, canh nao gat - kiem truoc khi soan prompt anh.",
+    "moi_tap_ket_o_dau": "Moi tap ket o cho vua HE RA mot dieu moi, khong phai cho giai quyet xong. T1 he ra: co chu cua me o mot cho Dung chua tim. T2 he ra: co nguoi thu ba biet chuyen ban vuon. T3 he ra: ngay thang tren to giay. T4 he ra: trong nha con mot cho chua ai mo. T5 tra het.",
+    "cuLat3_TUYET": {
+      "o_dau": "Tap 4 - cu lat LON NHAT ca bo, lon hon ca hai cu lat kia",
+      "khan_gia_dang_chac_chan": "Dung tham, Dung la ke ac. Khan gia nghi Dung suot ba tap dau.",
+      "su_that": "TUYET moi la ke dung sau tat ca. Dung chi la nguoi BI DAY - anh cung la nan nhan. Dong co that cua Tuyet la MOT MOI HAN RIENG: ngay ra mat, truoc mat ho hang, me chong che co khong mon dang ho doi. Tuyet nho suot. Dang ghet NHUNG HIEU DUOC, khong ac vo co.",
+      "cach_co_ta_lam": "CO TA KHONG BAO GIO RA MAT - day moi la cho hay. Khong quat, khong doi. Co noi nho ben tai chong, nhac kheo truoc mat hang xom, de mot to giay dung cho, goi mot cuoc dien thoai. Nguoi ngoai nhin vao chi thay hai anh em cai nhau. Dung LUAT 9 NGUOI NGHE THU BA: noi voi nguoi nay nhung nham vao nguoi dung canh. Ca Tap 1 Tuyet chi co 3 cau thoai, tong 19 chu.",
+      "noi_vao_viec_chia_dat": "Day la cho BA TUYEN GAP NHAU: me chia LECH khong phai vi khong thuong con gai, ma vi ME NHIN THAY CON DAU. Me day phan mat duong cho Dung de Tuyet hai long ma buong tha Hanh, roi lang le cat tien trong hop banh thiec tra lai cho con gai. Cau 'Con gai thiet chut cung khong sao' tuong la loi thuong, hoa ra la la chan - va cung la cau Tuyet dung suot chin nam de noi Hanh khong co phan.",
+      "gieo_o_canh": [
+        "T1-C03 Tuyet dang rot nuoc, DUNG TAY lai mot nhip roi rot tiep (co ta biet cau hoi nay se duoc hoi - chinh co mom)",
+        "T1-C06 Tuyet chi noi DUNG 2 CHU 'Chia doi.' nhung la nguoi cam dau kia soi day",
+        "T1-C07 Tuyet noi cau khai tru, nhung bang giong NGOT, khong quat",
+        "T1-C12 soi day bi dich nua met trong dem - CHINH TUYET lam, khong phai Dung (khan gia se nghi Dung)",
+        "T1-C13 trong khoang lang, TUYET KHE GAT DAU MOT CAI, mot minh, khong ai thay - hanh dong quan trong nhat tap"
+      ],
+      "gat_o_canh": "T4, va tron ven o T5"
+    }
+  },
+  "phepKiemDoanTruoc": "BAT BUOC truoc khi chot bat ky tap nao: dua 3 canh dau cho mot agent CHUA doc kich ban, hoi 'theo may phim nay ket the nao' + 'tu tin may phan'. Tu tin >= 7/10 hoac doan trung cai ket = KICH BAN HONG, viet lai. Dat = <= 6/10 VA nguoi thu noi muon xem tiep VA liet ke duoc cau hoi chua tra loi. Da chay 3 vong cho Tap 1 (ket qua ghi trong prompt\\BienBanHop_14-12-2026.md).",
+  "tenPhim_baNghia": "Ten 'NGUOI NGOAI' gio mang DUNG BA nghia, va la mot cau nhac lai doi nghia chay qua ba nhan vat: (1) HANH - con gai di lay chong roi thi la nguoi ngoai (T1-C04, mieng Dung); (2) TUYET - con dau bi me chong che khong mon dang ho doi, tuc la nguoi ngoai, va chinh moi han do la dong co cua ca bo (gat T4); (3) DUNG - 'Hoa ra trong cai nha nay, anh moi la khach' (T5). Giu nguyen ten phim, no manh hon han luc dau.",
+  "goc_cau_chuyen": "CHINH VIEC BO ME CHIA DAT MOI LA NGUYEN NHAN LAM ANH EM SUT ME (anh Truong chot 14/12/2026). Khong phai anh em tu nhien tham roi cai nhau. Thay duoc luc chia o T1-C13 (hoi tuong chin nam truoc, me con song, to giay viet tay). Me chia LECH va co ly do giau kin. VET NUT LON DAN THEO THOI GIAN - luc chia thi IM, sau do moi nut: it ve, it goi, gio khong du mat, roi toi luc doi ban dat la nut han. CAU DAU NHAT LA CAU CUA ME, khong phai cua anh em: 'Con gai thiet chut cung khong sao.' - tuong la thuong, hoa ra la mam cua moi chuyen (dung kieu 'loi khen bi lat thanh ban an' da hoc o V6).",
+  "khungPhaNguong": "CHI DUOC PHEP DUNG 2 KHUNG pha nguong trong ca 90 canh, va CAM hai khung pha dung lien nhau: (A) dung luc vien gach cuoi bit not o cua so buong me (T2, quay tu ben trong buong, can do vat): bright 100-115, %>200 >=5%, %<40 <=20%, bao hoa <=70, R/B <=1,25; (B) canh dem soi day bi dich: bright 95-120, bao hoa <=70, %>200 >=5%, %<40 <=18%, R/B <=1,25 (troi phai doc ra NAVY, cam lam bang den pin quet trong toi). Vi sao van an toan: dung dai 'canh am/kich tinh' do duoc cua kenh tham khao (bright 92-126, video 188K luot); moi cai la MOT khung trong 90; tuong voi trang van >=20% khung nen khong roi vao kieu 'ca khung duc deu' cua K6.",
+  "luatAmCuaMachTuong": "LUAT CUNG, khong phai khuyen nghi: MOI canh thuoc mach tuong BAT BUOC co it nhat mot mo-tip AM cua Hanh nam trong nua khung phia co - chieu me tren gian phoi, ro cam tren ban, hoac chinh cai ao hong phan. KHONG co mo-tip am thi KHONG DUYET, ke ca khi ca 5 chi so deu dat. Ly do: mach moi them vao toan do thu tuc lanh (thuoc day, coc, ban do, xo vua, bay, can bo dia chinh) - sau canh lien tiep toan xam-be-xi mang thi SO DO VAN DAT MA PHIM VAN NGUOI, dung kieu nguoi cua K6 chi khac la nguoi bang mau xam thay vi nau sam. Dan chung: K3 (243.839 luot) la phim DUY NHAT trong 6 phim co nguoi cuoi trong 40 giay dau, va chinh nu cuoi do lam cau mang dau hon - thu am khong phai de trang tri, no la cai can co de cai lanh co cho ma cat vao."
+}

@@ -12,6 +12,41 @@ Mẫu mỗi mục:
 
 ---
 
+## 15/12/2026
+
+### [Claude Code – tab "Làm phim"] Người Ngoài Tập 1 xong nhưng bị chê → đổi hẳn sang phim mới "Sổ Tang"
+- Mình hỏi/giao: sáng "tiếp tục công việc đi", "làm phim đến đâu rồi", "oke tự làm đi"; hỏi bộ này bao nhiêu tập mấy phút; chốt **YouTube đợi xong trọn bộ mới đăng** ("chứ mỗi video có mấy ô đăng k có view"), TikTok vẫn đăng từng tập; giục "nhanh lên"; hỏi hạn mức 3 tài khoản Gemini mấy giờ hồi; hỏi "m đăng lên page chuyện làng việt chưa", "t vào page có thấy đâu", "không tìm hiểu nguyên nhân đi", "đăng ngay đi k đăng hẹn giờ nữa", "trên in chome chứ", nhắc "m lại quên à video nặng k đăng qua đấy được" và bắt "nhớ vào đầu đi, xử lý cái này đi bao giờ được thì mới thôi"; bảo "còn 2 tập chưa đăng đăng dần đi", "tập 3 để 5h rồi đăng"; xem xong Người Ngoài thì chê thẳng: **nhân vật nhìn chưa nét, chưa rõ ràng, thoại chưa hay**, "làm rồi thì đăng tạm thôi không youtobe"; giao làm sao để người xem tò mò xem tiếp, **hình tượng nhân vật phải tươi sáng, mặt phản diện phải nhìn ra phản diện**; thêm ý "có em gái nhưng em gái cũng khổ"; bảo "tranh luận anh em có chiều sâu một chút, cãi nhau vì đất cát"; rồi quyết **"thôi đổi sang câu chuyện khác đi, mấy hôm nữa rồi quay lại câu chuyện này"**; giao "lên tất cả trang mạng xã hội tìm các câu chuyện drama đang hot có chiều sâu, gây sốc hoặc ức chế, vui buồn tò mò, rồi bàn luận cho tôi 2 kịch bản hay nhất, biến tấu xem nó thiếu cái gì làm cho hay hơn" — **"cho tất cả các agent cùng đi tìm xong về bàn"**; chọn **"Sổ Tang"**; hỏi "có nhiều thoại không", "nhiều thoại hơn tí", "làm gì thì làm tôi cần thoại có chiều sâu"; chốt "1 tập 3–4 phút cũng được"; "xong 12 clip thì gửi t xem".
+- AI làm: chạy nốt Người Ngoài Tập 1 — 18 clip `T1-C01…C18`, ghép `XuongPhim\NguoiNgoai\ghep\NguoiNgoai_Tap1_full.mp4` (92 MB, xong 14:36), soi kỹ thuật từng clip (thư mục `_qc\C02…` có contact sheet, khung đầu/giữa/cuối, ảnh khẩu hình), viết cap thường + `cap_tiktok.txt`. Sau khi anh chê thì ghi luôn bài học vào `memory-chung\feedback_anh_sang_va_phan_dien.md` (ảnh phải tươi sáng 132–140, phản diện phải nhìn ra là phản diện). Đổi hướng: phóng 8 agent đi quét mạng xã hội tìm drama ăn khách, về họp, trình 2 kịch bản → anh chọn "Sổ Tang". Lập `XuongPhim\SoTang` (bible.json, `KichBan_Tap1.md` 20 cảnh ≈ 3 phút 20, script tự sinh prompt ảnh/video), dựng 16 ảnh K + bảng tổng quan K01–K12, bắt đầu chạy clip. Phim "Bố Con Nghề" (`XuongPhim\BoConNghe`) được ghi `DANG_GAC_LAI.md` để nhường chỗ.
+- Lỗi / vướng: **Facebook "Chuyện Làng Việt" vẫn chưa thông** — API báo đăng xong nhưng anh vào page không thấy; đường Chrome thì video nặng không tải lên được. Người Ngoài làm xong mới biết nhân vật chưa đạt → mất cả loạt 18 clip cho một bản chỉ "đăng tạm".
+- Bài học: **duyệt tạo hình nhân vật trước khi chạy cả tập**, không để xong 18 clip mới phát hiện mặt chưa rõ; đo số liệu thật trước khi chốt độ dài (8 video AI gia đình ăn khách nhất đo ngày 15/12 dài 11–21 phút, nên ép xuống 2 phút là tự trói); phản diện phải nhận ra bằng hình khối (vai nhọn, cằm nhọn, đứng trong bóng hiên) chứ không bằng lời thoại.
+
+### [Claude Code – tab mới "Nay Có Chuyện Gì"] Dựng kênh kể chuyện tin chính thống, giọng đọc OmniVoice
+- Mình hỏi/giao: gửi một link TikTok mẫu rồi hỏi "dạng như này bạn làm được không", "vẽ được như vậy không"; mách **"trên github có rất nhiều cách làm dạng video này, bạn lên tìm và lấy về đi cho nhanh"** → "lấy đi"; đính chính "làm giọng đọc cho video chứ không phải nghe"; thấy 2 giọng trong bản thử, hỏi giọng lấy ở đâu; bắt **dùng OmniVoice chứ không phải Gemini** ("tôi có omini voi, bạn sử dụng omini voi đi", "Omini voi chứ k phải gemini", "omini voi tải rồi mà"); yêu cầu **giọng nam miền Bắc có cảm xúc như người thật**, "giọng này nghe ngang quá, làm thử 20 giây", "1 giọng nam 20 giây làm khoảng 3–4 giọng nghe thử trước", rồi "lấy giọng này đi"; chốt nội dung: **kể chuyện đa chủ đề mọi người quan tâm nhưng không biết, thông tin phải chính thống, chuẩn**; "đi tìm hiểu các kênh dạng video giống vậy, dạng nào được nhiều quan tâm nhất thì làm trước 1 video"; "thu thập tất cả tài liệu hoặc minh hoạ miễn phí về làm"; báo "lỗi chữ" kèm ảnh, hỏi "có câu thanh tra phân tích hay cái gì phân tích ý"; chốt **"cứ làm bản ngang thôi, đăng cả YouTube lẫn TikTok", "k cần làm bản dọc"**; đặt tên kênh **"Nay Có Chuyện Gì"**; bảo "video này đăng tạm đã"; nhắc "có app chat đấy, m điều khiển app chat đi", "m ghi prompt câu lệnh ra, không gửi t câu lệnh để t làm", "t bảo làm ảnh bìa cơ mà", "m điều khiển chat làm ảnh bìa đi", "ảnh bìa và ảnh đại diện kênh TikTok và YouTube nữa"; sửa "chữ 'nay có chuyện gì' nhỏ chút, nó đè vào mấy chỗ kia rồi"; "oke tạo kênh youtobe đi", "lấy tk gmail đã đăng nhập", "dùng tk này này" (gửi ảnh), "có api chưa", "Chạy đi".
+- AI làm: lấy 2 bộ mã nguồn mở trên GitHub về `D:\gh-video` (`anything2explainer`, `Automated-Video-Generator`) làm khung dựng video giải thích; cài và chạy OmniVoice (mô hình 3,1 GB tải lúc 10:56–10:58), thử nhiều giọng nam rồi chốt một giọng, xuất `lam\giong_doc_hau_cung.mp3` (2,3 MB); viết kịch bản video đầu tiên **"Hậu cung nhà Thanh — lương phi tần"** tra từ thư tịch gốc (`lam\NguonTuLieu.md`, `lam\DangBai.md` có 5 tiêu đề + mô tả + mốc thời gian); dựng `dung\HauCungNhaThanh.mp4` (17 MB) và bản `YouTube_HauCungNhaThanh.mp4` (22,5 MB); làm bìa video (`biavideo2.png`, `biavideo_tiktok.png`), ảnh đại diện + ảnh bìa kênh cho cả TikTok và YouTube (`kenh2_daidien.png`, `kenh2_anhbia.png`, `kenh2_daidien_tiktok.png`); ghi 3 file ghi nhớ mới: `project_kenh_ke_chuyen_chinh_thong.md`, `project_kenh_thi_truong_va_rui_ro.md`, `reference_nguon_tu_lieu_mien_phi.md`.
+- Lỗi / vướng: bản thử đầu ra 2 giọng trong khi anh chỉ muốn 1; chữ tiêu đề trên bìa bị đè lên phần khác, phải thu nhỏ; đến cuối ngày **kênh YouTube vẫn đang trong lúc tạo**, chưa xác nhận xong.
+- Bài học: anh đã tải sẵn công cụ gì thì dùng đúng cái đó (OmniVoice), đừng tự đổi sang thứ khác; thử 3–4 giọng ngắn 20 giây cho anh chọn nhanh hơn là tự chốt rồi làm cả video.
+
+### [Claude Code – tab "MKT kênh LƯỜI"] Video "quá trình làm 1 trang bán hàng" + lập Kho Web
+- Mình hỏi/giao: gửi link TikTok mẫu; nhắc "đâu tôi bảo là dùng video kia, oke rồi lấy skill tôi bảo đi"; dặn **"tiết kiệm token sẽ áp dụng cho tất cả nhé"**; "video thứ 2 thiếu cái này" (gửi ảnh); gửi file quay màn hình và bản `.mov` người thật, bảo "tua nhanh, tách nền, xoá tiếng", "tua nhanh bằng video cafe thôi"; "xong gửi t nhé", "sắp xong chưa"; "gửi t cap với ảnh bìa", "chọn góc mặt đẹp tí", "cap ngắn thôi", "văn người thật vào"; chốt tiêu đề **"Quá trình làm 1 trang bán hàng"**, "bỏ 1p53 giây đi, cap chỉ cần quá trình làm 1 trang bán hàng thôi", "Ai cần nhắn mình", "ghi lại cap cho hay xíu", "hashtag", "cái 2"; "đã đăng, cho lên youtobe đi"; **"tôi muốn lưu cái web này vào kho web để sau cần thì vào"**, "nhầm rồi xoá đi"; "phải có nhạc cơ, t có nhạc trên tiktok để t gửi", "xoá bài vừa đăng thôi nhé", rồi gửi bản đã chèn nhạc.
+- AI làm: dựng video từ bản quay trang cà phê — tua nhanh, tách nền người thật (`_quay\tachnen.py`, thử 2 mô hình u2net / isnet), xoá chip góc màn hình (`_quay\xoachip.py`), xuất `LamWeb_CaPhe_KySuLuoi.mp4` rồi bản `LamWeb_CaPhe_CoNhac.mp4` (49 MB) sau khi anh gửi nhạc; làm bìa chọn góc mặt; viết lại cap ngắn + hashtag; đăng TikTok và YouTube, xoá bản không nhạc theo lệnh anh. Lập **Kho Web** mới: `Pictures\KhoWeb\01_CaPheMoc` (9 trang chạy thật: trang chủ, cửa hàng có lọc/chia trang, chi tiết sản phẩm, giỏ hàng, thanh toán, hoàn tất, tin tức, liên hệ; mã giảm giá thử MOC10 / TET50) + `MoWeb.bat` mở bằng cách gõ số + `DOC_TRUOC.md`.
+- Lỗi / vướng: đăng nhầm bản chưa có nhạc → phải xoá bài đăng lại; cap bản đầu còn dài, phải rút.
+- Bài học: hỏi anh có nhạc riêng không **trước khi** đăng, vì xoá bài rồi đăng lại là mất lượt hiển thị ban đầu.
+
+### [Claude Code – tab "Omini voi"] Giọng mẫu, biểu cảm và dọn ổ đĩa
+- Mình hỏi/giao: "o mini voi giờ có giọng mẫu chưa", "giọng oke rồi, có cách nào cho nó biểu cảm hơn không"; "sao ổ d đầy nhanh thế", "nó chỉ là bộ nhớ tạm thôi chứ gì", "còn cái 9g, xong cái kia thì t bảo", "giữ lại", dặn rõ **"t đang cài omini voi, đừng đụng vào nhé"**; chiều bảo "dọn 9,4 GB ảnh khung hình đi", "ổ c".
+- AI làm: thu giọng mẫu và thử biểu cảm (`_thugiong\` — các bản `bc_0…bc_4.mp3`, `lang_*`, `nam.mp3`, `nu.mp3`, `phang.mp3` cùng script `bieucam.py`, `taogiong.py`, `kiemtra_giong.py`); dọn ổ C: **xoá 9.105 MB = 28.059 tấm ảnh khung hình** trong 17 thư mục (khung quay trang cà phê và phim Lụa), ổ C từ 3.080 lên **12.185 MB trống**; quét lại cả ổ C xác nhận không còn dãy khung hình nào; chỉ ra `pagefile.sys` đã phình lên 15.207 MB (sáng còn 10.233 MB) do RAM 16 GB mà chạy cùng lúc Claude 22 tiến trình + Chrome 20 + Zalo + ChatGPT + KlingAI + Edge; truy ra chỗ 4 GB "mất" trên ổ D là thư mục `D:\gh-video` tạo trong ngày (mô hình OmniVoice 3,1 GB + Chromium 215 MB).
+- Lỗi / vướng: **tự nhận sai 2 lần trong ngày** — (1) báo robocopy chép xong `D:\VoiceStudio` 5,8 GB, thực tế mới chép 1.243 MB vì đếm số file (38.464) rồi suy ra thay vì đo dung lượng; (2) khẳng định "VoiceStudio không hề đang cài" trong khi mô hình OmniVoice đã tải về 3,1 GB — anh nói đúng ngay từ đầu.
+- Bài học: đúng cái bài học tự ghi hôm 07/12 mà lại mắc lại — **không tin con số file, phải đo dung lượng**. Thứ anh dặn "đừng đụng" (VoiceStudio, whisperx-venv) thì không xoá dù chiếm 9 GB.
+
+### [Claude Code – tab "Dự án Vinex" / "Phòng agent VINEX"] Trực page và phòng quan sát 3G
+- Mình hỏi/giao: "mở phòng quan sát 3g"; sau mấy lượt trực tự động thì bảo **"tôi tắt thì đợi bao giờ tôi bảo trực, thông báo nhiều thế"**.
+- AI làm: mở phòng quan sát 3D qua đường 3G; lịch trực page chạy ~9 phút/lần đọc công tắc `truc.js`, không có tin khách mới.
+- Lỗi / vướng: lịch trực báo về quá dày làm anh khó chịu → anh tắt hẳn, chỉ bật lại khi anh bảo.
+- Bài học: công tắc "DANG NGHI" phải thật sự im lặng, không gửi thông báo mỗi lượt.
+
+### [Claude Code – mọi phiên] Hai quy tắc mới anh đặt trong ngày
+- Anh dặn **"tiết kiệm token sẽ áp dụng cho tất cả"** và **tự dùng skill không cần anh nhắc** → đã ghi thành hai mục mới trong `C:\Users\Admin\.claude\CLAUDE.md` (tra bản đồ graphify trước khi quét mã nguồn, đọc cấu trúc trang thay vì chụp màn hình liên tục, chỉ đọc đúng đoạn cần, việc tìm rộng giao agent phụ; và danh sách skill tự gọi: graphify, playwright-cli, gsap-*, superpowers, watch/nghe-video, theme-factory…).
+
 ## 12/12/2026
 
 ### [Claude Code – tab "Làm phim"] Tiệm Vàng Cô Bảy: xong Tập 2, mở Tập 3
@@ -26,9 +61,37 @@ Mẫu mỗi mục:
 ### [Claude Code – phiên lịch] "Kịch bản phim – học mỗi ngày" (sáng)
 - Chạy theo lịch, không có tương tác của anh.
 
-## 13/12/2026 – 14/12/2026 (sáng)
-- Không thấy anh nhắn phiên nào; chỉ còn lịch tự chạy ("Kịch bản phim – học mỗi ngày" sáng 14/12) và agent video Tập 3 bị dừng giữa chừng khi phiên cũ kết thúc (thông báo 14/12 09:19).
+## 14/12/2026
 
+(13/12: không thấy anh nhắn phiên nào, chỉ có lịch tự chạy.)
+
+### [Claude Code – tab "Làm phim"] Đăng lại phim lên Facebook "Chuyện Làng Việt" + học kịch bản gây sốt + phim mới "Người Ngoài"
+- Mình hỏi/giao: sáng sớm giao chuyển Tập 2 sang Downloads để đẩy Drive, "bảo phòng agent tiếp tục", cap Tập 2, báo "đã đăng" TikTok; bảo đăng các tập chưa đăng cách 30 phút/tập, đúng thứ tự từ Bát Đũa Chờ Con (Tiệm Vàng Cô Bảy đăng cuối "để rút kinh nghiệm"); hỏi "đăng page Chuyện Làng Việt chưa", rồi phàn nàn xem bằng nick khác/điện thoại không thấy bài; bảo xoá bài, đăng lại cách 2 tiếng; giao nhân viên video canh giờ Gemini hồi lượt rồi làm tiếp tới đủ 24 clip Tập 3; 12h57 giao các agent học kênh "Chồng ơi là chồng" (link TikTok anh gửi) để phim sau cuốn hơn; chốt đề tài "tranh chấp đất bố mẹ để lại" và bổ sung ý (xây rào ngăn đôi đất, bố mẹ chia đất là gốc, cô vợ trả hận); cuối ngày hỏi "làm phim đến đâu rồi".
+- AI làm: mở phòng quan sát 3D qua 3G; kiểm Facebook báo 3 phim (Tiệm Vàng Tập 1–2, Bát Đũa) "published/complete/công khai" nhưng nick khác không thấy → anh bảo xoá tay; đăng lại 7 phim qua API thì cả 7 lỗi `ProcessingFailedError` (Facebook chặn đường API tải video) — nhân viên đăng FB dừng; Tập 3 Tiệm Vàng 19/24 clip, đợi Gemini hồi lượt (13:06 / 14:05) và anh đăng thêm tài khoản Gmail mới lúc 14h21. Quét cả 240 video kênh mẫu: lúc đầu kết luận "AI ảnh thật" (sai, sau tải 6 video xem lại là hoạt hình 3D Pixar), nhóm YouTube bóc 6 kênh Việt (644 dòng thoại), viết `XuongVideo\CongThuc_KichBan_GaySot.md`. Họp phòng agent → phim mới "NGƯỜI NGOÀI" (thư mục `XuongPhim\NguoiNgoai`, 18 cảnh); anh chê kịch bản phẳng → họp sửa lại 3 ý của anh; AI nhận lỗi, đặt luật mới: không bao giờ trình 1 phương án, phải đẻ ≥5 hướng truyện, tự loại, trình 2 cái mạnh nhất. Giao chạy một mạch: kịch bản → ảnh K → clip Tập 1 (17 clip) → ghép → chép sang Downloads.
+- Lỗi / vướng: Facebook không cho tải video qua API; người ngoài chưa xem được 3 bài đã đăng; AI từng đoán sai kênh mẫu và nhầm "Tập 3 chưa chạy clip nào"; nhân viên video bị hệ thống gắn cờ cảnh báo giữa chừng; anh bực vì làm chậm ("từ sáng đến giờ chưa làm gì").
+- Bài học: không kết luận từ một tấm bìa, phải xem video thật; đăng thứ tự cũ → mới, phim mới nhất đứng cuối; phòng phải trình ≥5 hướng truyện thay vì một; chuyện bài "đăng rồi" phải kiểm bằng góc nhìn người ngoài, không chỉ nick quản trị.
+
+### [Claude Code – tab "Phòng agent VINEX"] Lên lịch Facebook 14–20/12
+- Mình hỏi/giao: "xong việc chưa", "làm đi nhanh lên từ sáng làm gì", "lấy trong kho chộn vào", "mẫu có cần đấy thôi bàn nhau cân đối mà đăng", "bàn nhau mà tự quyết đi, cái nào không hợp lý tôi sẽ báo".
+- AI làm: chuyển 3 bài lẻ thừa về Bản nháp (nút Xoá bị Facebook từ chối); soạn 14 bài hộp/video/lẻ, kiểm duyệt đạt; Facebook báo lỗi tải ảnh lúc đầu, sau lên được: 11 bài ảnh, 2 video (V2 16/12 16:45, V1 18/12 16:55), 13 ô lấp bằng bộ hộp cũ trong kho; hoán giờ 15/12 cho mỗi ngày có đúng 1 bài lẻ ở khung giữa; nhân viên kiểm duyệt soi 27 cap → 6 bài sai thông tin, sửa bằng "Nhân bản bài viết". Cuối: danh sách Đã lên lịch đủ 32 bài cho 14–20/12 (thừa 6 dòng nháp).
+- Lỗi / vướng: nhân viên từ chối chạy vì "không thấy câu duyệt trực tiếp của anh" (phải chuyển nguyên văn lời anh); nút "Chỉnh sửa" làm mất ảnh; video không có nút "Thu hút tin nhắn" (Facebook khoá ở luồng thước phim).
+- Bài học: giao việc cho nhân viên phải trích nguyên văn lời anh duyệt; sửa cap bài đã lên lịch → dùng "Nhân bản bài viết".
+
+### [Claude Code – tab "MKT kênh LƯỜI"] Video "dựng web cà phê" cho kênh Kỹ Sư Lười
+- Mình hỏi/giao: bấm hết web mẫu rồi dựng lại, thử từng nút rồi mới quay, con trỏ chuột hiện; tăng tốc; thông tin thanh toán phải là "Kỹ Sư Lười"; ghép video đầu; làm bìa tránh vùng cấm TikTok. Cuối: bực vì file ~36–43 MB không xem được ("tôi đang dùng máy tính mà không xem được").
+- AI làm: web cà phê 9 trang chạy thật (`_web_tam\caphe\`), quay đoạn dạo trang 1:09 (2,3×), ghép `LamWeb_CaPhe_KySuLuoi.mp4` (1:49, 1080×1920), bìa `Bia_LamWeb_CaPhe.jpg` né vùng cấm (trên 180 px, dưới 540 px), bản `Desktop\LamWeb_CaPhe_TikTok.mp4` (1:54).
+- Lỗi / vướng: app chặn gửi file >30 MB sang Remote Control; AI từng hiểu nhầm anh đang dùng điện thoại và đi giảm dung lượng; anh chưa xác nhận xem được file; anh chửi (bực).
+- Bài học: file video lớn thì đặt thẳng ở Desktop và nói đường dẫn; đừng tự nén (anh đã cấm).
+
+### [Claude Code – tab dọn ổ đĩa] Dọn ổ C và D
+- Mình hỏi/giao: "dọn dẹp ổ C và ổ D", "nhật ký tạm thời không xoá", "thùng rác ổ C là sao", hỏi Ngủ đông là gì, giữ video đã đăng YouTube trong Downloads, hỏi ổ D có gì.
+- AI làm: xoá bản copy whisper dở dang 3,1 GB (D), file tạm cũ 704 MB, cache Chrome/Edge; Downloads xoá 90 clip thô đã có bản trong Pictures (368 MB) + 1 file 100 MB đã đối chiếu mã hạch; giữ 20 clip thô chỉ có một bản; Ổ C 6,9→7,96 GB, Ổ D 5,3→8,5 GB; D:\Videos_tuC chỉ 6 file, không đụng video quay thật.
+- Bài học: nhật ký/whisper `.cache` là thứ anh dặn không xoá.
+
+### [Claude Code – tab "Omini voi"] có hoạt động ~14h30 (không đọc được nội dung chi tiết)
+
+### [Claude Code – phiên lịch] "Kịch bản phim – học mỗi ngày" (sáng)
+- Chạy theo lịch, không có tương tác của anh.
 
 ## 11/12/2026
 

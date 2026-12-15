@@ -1,0 +1,233 @@
+{
+  "ma": "BoConNghe",
+  "ten": "Bố Còn Nghe",
+  "deTai": "Hai anh em trai tranh chấp mảnh đất của bố, trong khi người bố nằm liệt vẫn nghe được hết mọi câu (anh Trương chốt 15/12/2026).",
+  "soTap": 1,
+  "clipMoiTap": "9 cảnh x 10 giây = 86,8 giây/tập sau khi nối xfade 0,4s (9x10 - 8x0,4). Một tập = một vòng hook -> hai cú lật -> bùng giữa -> câu hỏi cuối, cắt thẳng ra bản TikTok 90 giây.",
+  "tomTat": "Hùng (42) ở quê nuôi bố liệt bốn năm. Em trai Tâm (36) làm cán bộ địa chính huyện, biết trước đường tránh sẽ chạy qua mảnh đất nên về đòi chia đôi, chỉ mặt anh trước cả xóm. Hai anh em cãi nhau ngay giữa sân, cùng tin rằng bố nằm bốn năm không còn nghe được gì. Khán giả biết từ giây 28 rằng bố nghe hết từng chữ. Hùng cũng có vết: đã cắm sổ đỏ vay ngân hàng — nhưng là để chạy thuốc cho bố, và chưa từng nói với em. THÊM 15/12/2026 (anh Trương): còn một người em gái út — NHÀI (33), lấy chồng xa, nghèo, về chăm bố/chịu tang mà không được chia một mét đất nào. Cô không tranh, không ác; cô là người khổ. Hai anh chia nhau mảnh đất ngay trước mặt cô như thể cô không có ở đó.",
+  "ketPhim": "Cận mắt ông Toàn. Mắt ông đảo ra cái cọc gỗ Tâm vừa đóng giữa sân, rồi dừng hẳn ở cái tủ gỗ đầu giường. Cắt đen ngay lúc mắt dừng. Không ai trong phim biết bố nghe được.",
+  "tenPhim_baNghia": "Bố Còn Nghe — (1) bố còn nghe được, hai con tưởng không; (2) bố nghe hết mọi câu hai con nói sau lưng; (3) bố còn đang chờ nghe một câu mà chưa ai nói.",
+  "doVatXuyenSuot": {
+    "chậu nước ấm": "Chậu nhôm nước ấm + khăn mặt Hùng dùng lau người cho bố. Xuất hiện C01 (trên tay Hùng khi bị chỉ mặt), C02 (còn trên tay), C08 (vắt khăn). Đồ vật chứng minh ai là người nuôi bố, không cần một câu kể công nào.",
+    "tờ bản đồ quy hoạch gấp tư": "Tờ giấy trắng ngà gấp tư, chỉ thấy nét vẽ thửa đất và nét đường kẻ đậm cắt chéo, KHÔNG đọc được chữ. Tâm đút vào túi ngực áo sơ mi ở C05 — bằng chứng động cơ, khán giả thấy rõ trước khi Tâm thừa nhận.",
+    "cuốn sổ đỏ": "Bìa đỏ gáy mềm, cũ, góc sờn. KHÔNG xuất hiện trong khung ở Tập 1 — chỉ được nhắc bằng miệng (C01, C06, C09). Lý do giữ khuất: nó nằm trong cái tủ gỗ đầu giường, là mồi chính.",
+    "cái tủ gỗ đầu giường": "Tủ gỗ thấp 3 ngăn kéo, gỗ sáng màu mật ong (KHÔNG nâu sẫm), đặt sát đầu phản của ông Toàn, mặt tủ có một chiếc ca nhôm và một lọ dầu nhỏ. BẮT BUỘC nằm rõ trong khung từ C08 trở đi và KHÔNG nhân vật nào nhắc tới nó, không ai chạm vào nó. Mắt ông Toàn dừng ở đây là khung cuối phim.",
+    "cái cọc gỗ": "Cọc gỗ vuông dài hơn gang tay, đầu vát nhọn, đóng xuống đúng giữa sân gạch ở C07. Từ C07 trở đi cái cọc luôn còn trong khung sân — vết thương nhìn thấy được.",
+    "thước dây cuộn": "Thước dây cuộn vỏ nhựa vàng của cán bộ địa chính. Tâm mang theo người, căng ra ở C07. Đồ nghề = đây là người đi đo đất nhà mình bằng nghiệp vụ nhà nước.",
+    "phản gỗ + chiếu cói": "Phản gỗ mộc sáng màu, KHÔNG nệm, KHÔNG chăn dày — chỉ trải một chiếc chiếu cói vàng rơm và một chiếc chăn mỏng kẻ vắt ngang chân. Nghèo nhưng sạch sẽ, tinh tươm."
+  },
+  "cauNhacLaiDoiNghia": {
+    "cụm từ": "\"bố có nghe được đâu\"",
+    "lan1": "C02 — Tâm nói để gạt phắt lời can của Hùng. Lúc này cả hai anh em cùng tin là thật.",
+    "lan2": "C03 — ngay sau câu đó, máy cắt vào cận mặt ông Toàn, mắt mở, một giọt nước mắt chảy ngang thái dương. Câu nói bị lật ngay trong 2 giây. Đây là cú lật 1.",
+    "lan3": "C09 — giọng Tâm ngoài khung gọi điện 'anh lo chữ ký giúp em', ngay trên cận mắt ông Toàn đang nghe. Cùng một sự tự tin ấy, giờ đã thành tội."
+  },
+  "phongCach": {
+    "chung": "Stylized 3D animation, PIXAR-CARTOON style (cartoon ấm, KHÔNG photoreal). BẮT BUỘC ghi nguyên văn ở CUỐI mọi prompt ảnh: \"3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look\".",
+    "khungHinh": "vertical 9:16. Nhân vật chiếm NỬA TRÊN khung, chừa khoảng trống nửa dưới cho phụ đề. Ảnh K tối thiểu 1530x2720, đúng tỉ lệ 9:16 — ảnh nhỏ hơn hoặc lệch tỉ lệ KHÔNG được dùng làm đầu vào Gemini.",
+    "cameraLock": "STATIC CAMERA: locked-off shot, no zoom, no camera movement, no cuts (not photorealistic).",
+    "nhieuGiong": "Khi clip có từ 2 nhân vật nói: ONLY <tên người đang nói>'s lips move and visibly open/close; <tên những người kia>'s mouths stay fully closed, no hand gestures. PHẢI GỌI ĐÍCH DANH từng người.",
+    "ngonNgu": "Vietnamese, giọng miền Bắc trung tính (nhà quê đồng bằng Bắc Bộ)",
+    "coCanh": "Khoảng một nửa số cảnh là CẬN MẶT hoặc CẬN ĐỒ VẬT. Tập 1 có 4 cảnh cận mặt (C02 Hùng, C03 ông Toàn, C04 Tâm, C09 mắt ông Toàn) + 1 cận đồ vật (C05 tờ bản đồ vào túi ngực). Cảnh mở C01 là trung-rộng thấy trọn hai người để dựng ngay thế đối đầu; cảnh C07 rộng thấy trọn sân vì cái cọc phải nằm trong khung.",
+    "quyCachCanMat": [
+      "Máy NGANG TẦM MẮT. CẤM góc thấp hếch lên. Góc cao tối đa 25 độ. Cảnh cận ông Toàn nằm: máy ngang tầm mặt ông, chéo từ phía vai, KHÔNG nhìn thẳng từ trên trần xuống.",
+      "Mặt chiếm 1/3-1/2 khung, ĐÚNG 1 khuôn mặt rõ; người thứ hai chỉ được là vai/gáy ở mép khung và CÂM cả clip.",
+      "1 giọng duy nhất trong clip cận, trừ C03 và C09 (giọng ngoài khung — xem luatVideo, tối đa 2 cảnh cả tập).",
+      "Bắt buộc có 2 cạnh cứng chạm mép khung (khung cửa, mép tủ, mép phản, cột hiên) để Gemini có mốc bám.",
+      "Không bokeh, không bắn xuyên mặt kính."
+    ],
+    "anhSangTuoi": [
+      "KHOÁ ĐỘ SÁNG MỚI (anh Trương chốt 15/12/2026, ĐÈ mốc cũ 122-127 vì ảnh ra xỉn): độ sáng trung bình ảnh K phải nằm trong 132-140 trên thang 0-255. Ghi thẳng khoảng này vào câu lệnh ChatGPT NGAY TỪ LẦN ĐẦU, không nhắc dần từng lần.",
+      "SÁNG BẰNG BỐI CẢNH, KHÔNG BẰNG ĐÈN: every frame must contain a large WHITE or CREAM surface (lime-washed wall, white curtain, whitewashed boundary wall) filling at least 20% of the frame, plus a pale floor (pale red-orange brick yard, pale cement, pale wood). Do NOT add lighting effects to compensate for a dark set.",
+      "Visible daylight source in frame or just off it (open wooden door, window, open yard) as the ONE dominant key light. Shadows soft and shallow, near-zero hard cast shadows.",
+      "Tăng bão hoà màu NHẸ so với phim cũ, nắng rõ hơn, tường và sân sáng hơn. Vẫn CẤM: ngả vàng cam toàn cục, cháy trắng, bệt đen.",
+      "ONE warm accent only, thuộc về phe CHÍNH DIỆN: chậu nhôm nước ấm của Hùng / chiếu cói vàng rơm trên phản bố / khăn mặt nâu nhạt / chậu lá xanh ngoài sân.",
+      "TÂM (phản diện) KHÔNG có mảng ấm nào: sơ mi xanh đen, kính gọng kim loại mảnh, đồng hồ kim loại, giày da tối — tông lạnh hẳn so với Hùng.",
+      "Bão hoà HSV trung bình <= 70 trên thang 0-255. Da, tường trắng, sơ mi phải đọc ra TRUE NEUTRAL-WARM, không ám cam đồng loạt.",
+      "R/B <= 1.3 cho mọi cảnh ban ngày. Tối đa 1-2 khung cả tập được vượt 1.5.",
+      "Ít nhất 15-20% khung phải là vùng sáng sạch (trời xanh, sân gạch nắng, tường trắng, khung cửa sáng), tối đa 10% là vùng gần đen.",
+      "Cảnh đêm (C08, C09): bóng đèn sợi đốt trong buồng ấm và SÁNG, tường vôi trắng vẫn đọc được, khung cửa sổ đọc ra XANH NAVY — không bao giờ đen tuyền. Không bệt tối nửa mặt. Đêm cũng phải đạt độ sáng trung bình 132-140.",
+      "CẤM BỐI CẢNH TỐI: cấm gỗ nâu sẫm làm bề mặt lớn, cấm đồng/đồng thau, cấm cả dàn nhân vật mặc màu tối cùng lúc.",
+      "KIỂM TRA BẰNG SỐ TRƯỚC KHI DUYỆT: đo ảnh K bằng PIL/numpy. Đạt = sáng 132-140, bão hoà TB <= 70, %điểm ảnh >200 >= 12%, %điểm ảnh <40 <= 10%, R/B <= 1.3. LUẬT KHÔNG ĐO THÌ KHÔNG CÓ TÁC DỤNG — bắt buộc đo trước khi mắt nhìn."
+    ],
+    "nuCuoi": "Hùng (chính diện) được cười hiền một lần duy nhất, ở C08 khi lau tay cho bố — nụ cười mệt, khép miệng, trong buồng tối lúc không ai nhìn. Bà hàng xóm được cười hiền. TÂM CHỈ được cười mỉa / cười khẩy nửa miệng, nụ cười KHÔNG tới mắt, cấm nụ cười hở răng.",
+    "bieuCam": "Biểu cảm đẩy mạnh hơn đời thật: lông mày kéo cao, miệng mở to khi quát, nước mắt vẽ thành DÒNG RÕ trên má (giọt nước mắt C03 phải nhìn thấy được trên điện thoại 5 inch)."
+  },
+  "nhanVat": {
+    "Hùng": {
+      "tenPrompt": "Hung",
+      "vaiTro": "Anh cả, 42 tuổi. CHÍNH DIỆN. Ở quê nuôi bố liệt bốn năm. Không đòi đất, chỉ không chịu nổi việc em cãi nhau ngay cạnh giường bố. Có vết: đã cắm sổ đỏ vay ngân hàng để chạy thuốc cho bố, chưa nói với em.",
+      "ngoaiHinh": "Vietnamese man, 42 years old, SQUARE kind face with soft rounded jaw, broad shoulders, sun-tanned skin, thick straight eyebrows set LOW and level, wide-set calm eyes, short plain black hair slightly damp at the temples, no glasses",
+      "trangPhuc": "faded light-blue short-sleeve-rolled work shirt (sleeves rolled to the elbow, collar open, fabric visibly washed-out), old pale grey-brown cloth trousers, plastic sandals",
+      "mauChuDao": "XANH BẠC MÀU ẤM (faded warm light blue)",
+      "vatDiKem": "chậu nhôm nước ấm + khăn mặt nâu nhạt vắt trên vai",
+      "giong": "giọng nam 42 tuổi, trầm, chậm, mệt, không bao giờ quát trước",
+      "anhHoSo": []
+    },
+    "Tâm": {
+      "tenPrompt": "Tam",
+      "vaiTro": "Em trai, 36 tuổi, cán bộ địa chính huyện. PHẢN DIỆN CHÍNH — PHẢI NHÌN RA NGAY TRONG 3 GIÂY. Biết trước quy hoạch đường tránh nên về đòi chia đôi đất. Bốn năm bố nằm liệt, về được vài lần.",
+      "ngoaiHinh": "Vietnamese man, 36 years old, ANTAGONIST — must read as the villain at first glance: sharply UPWARD-SLANTED angular eyebrows, POINTED narrow chin, THIN tight lips, NARROW half-lidded cold eyes, high flat cheekbones, hair combed flat and neat with a hard side part, thin metal-rimmed glasses, clean-shaven, pale indoor skin (clearly paler than Hung). Expression: a half-mouth smirk that NEVER reaches the eyes. Posture: closed and compact, shoulders drawn in, chin TILTED UP so he looks DOWN at whoever he talks to.",
+      "trangPhuc": "dark navy-black short-sleeve dress shirt tucked in (sơ vin) with a thin dark belt, pressed dark grey trousers, metal wristwatch on the left wrist, dark polished leather shoes",
+      "mauChuDao": "XANH ĐEN LẠNH (dark navy-black, metal grey) — tông lạnh hẳn, KHÔNG một mảng ấm nào",
+      "vatDiKem": "thước dây cuộn vỏ nhựa vàng, tờ bản đồ quy hoạch gấp tư trong túi ngực, điện thoại",
+      "giong": "giọng nam 36 tuổi, đều, rõ chữ, kiểu người quen đọc văn bản — càng bình tĩnh càng độc",
+      "anhHoSo": []
+    },
+    "Ông Toàn": {
+      "tenPrompt": "Ong Toan",
+      "vaiTro": "Bố, 74 tuổi, nằm liệt trên phản bốn năm, không nói được, MẮT CÒN TỈNH HOÀN TOÀN. Nhân vật duy nhất biết hết. Không nói một chữ nào cả tập.",
+      "ngoaiHinh": "Vietnamese elderly man, 74 years old, lying flat on his back, very thin, sparse short WHITE hair, deeply lined face, sunken cheeks, large CLEAR OPEN eyes that are fully alert and tracking (eyes must read AWAKE and understanding, never vacant), mouth slightly open but still, one hand resting on his chest",
+      "trangPhuc": "clean cream-white cotton pyjama shirt, thin kẻ-striped blanket folded over his legs only",
+      "mauChuDao": "TRẮNG KEM SẠCH (clean cream-white)",
+      "vatDiKem": "phản gỗ mộc sáng màu trải chiếu cói vàng rơm (KHÔNG nệm, KHÔNG chăn dày), cái tủ gỗ đầu giường, ca nhôm, lọ dầu",
+      "giong": "KHÔNG THOẠI. Diễn hoàn toàn bằng mắt và một ngón tay.",
+      "anhHoSo": []
+    },
+    "Nhài": {
+      "tenPrompt": "Nhai",
+      "vaiTro": "Em gái út, 33 tuổi, đã lấy chồng xa, nhà nghèo. Về chịu tang/chăm bố mà KHÔNG được chia một mét đất nào — theo lệ 'con gái đi lấy chồng rồi thì là người ngoài'. CÔ LÀ NGƯỜI KHỔ, KHÔNG PHẢI NGƯỜI ÁC: không tranh, không cãi to, không đòi phần; nỗi đau của cô là bị gạt ra khỏi cuộc chia, không phải mất tiền. Nhìn vào phải thấy ngay một người vất vả.",
+      "ngoaiHinh": "Vietnamese woman, 33 years old but looks older than her age, THIN and worn (gầy, vai mỏng, cổ tay nhỏ), hollow tired cheeks with faint dark circles under the eyes, sun-darkened skin, chapped lips, work-roughened hands with short bare nails, plain long black hair tied back flat with a cheap black elastic, NO jewellery at all (no earrings, no necklace, no ring, no watch), no makeup. Expression: quiet and patient, eyes often lowered; when she is hurt she does not shout, her chin trembles and she looks away.",
+      "trangPhuc": "faded plain grey-green long-sleeve shirt, visibly old and washed-out with one small clumsy repair stitch at the cuff, plain dark cotton trousers slightly too short, worn plastic sandals. KHÔNG trang sức, KHÔNG túi xách — chỉ một cái túi vải bạc màu đeo chéo hoặc một bọc đồ buộc bằng khăn.",
+      "mauChuDao": "XÁM XANH BẠC MÀU (faded washed-out grey-green) — không tối lạnh như Tâm, không ấm như Hùng; màu của người mờ đi giữa khung",
+      "vatDiKem": "cái bọc đồ buộc khăn / túi vải bạc màu (người ở xa về, không có chỗ của mình trong nhà này)",
+      "giong": "giọng nữ 33 tuổi, nhỏ, khàn nhẹ, nói ngắn, hay bỏ lửng câu; chưa bao giờ to tiếng",
+      "luatDung": "Nhài KHÔNG bao giờ đứng giữa khung khi hai anh cãi nhau — cô đứng ở MÉP khung, sau lưng hoặc chếch phía sau, tay ôm bọc đồ. Vị trí của cô trong khung chính là chỗ của cô trong nhà. Cấm cho Nhài quát, cấm cho Nhài giành giật; cấm cho cô một mảng màu ấm.",
+      "anhHoSo": []
+    },
+    "Liên": {
+      "tenPrompt": "Lien",
+      "vaiTro": "Vợ Hùng, 38 tuổi. Người nói hộ câu mà Hùng không nói nổi (C07).",
+      "ngoaiHinh": "Vietnamese woman, 38 years old, round kind face, hair tied back in a low bun, no makeup, slight build",
+      "trangPhuc": "dusty-rose short-sleeve blouse, dark cotton trousers, plastic sandals",
+      "mauChuDao": "HỒNG PHẤN BẠC (dusty rose)",
+      "vatDiKem": "cái rổ nhựa hoặc khăn lau cầm tay",
+      "giong": "giọng nữ 38 tuổi, nhỏ, run khi tức",
+      "anhHoSo": []
+    },
+    "Bà hàng xóm": {
+      "tenPrompt": "Ba hang xom",
+      "vaiTro": "Hàng xóm ~60 tuổi. Người buột miệng làm lộ việc Hùng cắm sổ đỏ (C06) — cú lật 2. Không ác, chỉ nhiều chuyện.",
+      "ngoaiHinh": "Vietnamese woman about 60, short grey-black hair, round face, kind open smile, reading glasses",
+      "trangPhuc": "light brown floral pyjama-style house set, plastic sandals",
+      "mauChuDao": "NÂU HOA NHẠT",
+      "vatDiKem": "cái quạt nan cầm tay",
+      "giong": "giọng bà 60, to, hồn nhiên, không ác ý",
+      "anhHoSo": []
+    }
+  },
+  "nhanVatKhongTen": "Nhóm 2-3 người hàng xóm đứng NGOÀI cổng sắt nhìn vào ở C01 và C07: chỉ là dáng người mờ phía sau song cổng, KHÔNG mặt rõ, KHÔNG thoại. Họ là 'cái nhìn của xóm' — lý do câu nhục mạ của Tâm đau gấp đôi.",
+  "diaDiem": {
+    "Sân gạch trước nhà": {
+      "moTa": "Front yard of a single-storey Vietnamese village house (nhà cấp bốn): pale red-orange brick paving, LIME-WASHED WHITE house wall with an open wooden front door and one window with a pale blue wooden shutter, a green-painted METAL GATE with vertical bars in the low whitewashed boundary wall at the back-left, two pots of bright green leaves beside the door, a plastic stool near the door. Clear blue sky at the top of the 9:16 frame. No dark wood furniture, no brass, no heavy carving. The yard is ONE single undivided space.",
+      "anhSang": "Full open late-morning daylight, the highest-key location of the film. At least 25% of the frame must read as bright highlight (blue sky, whitewashed wall, sunlit brick). Average brightness 132-140.",
+      "amThanh": "tiếng gà, tiếng xe máy rất xa ngoài ngõ, tiếng gió",
+      "mangAmRuc": "chậu nhôm nước ấm của Hùng + hai chậu lá xanh + sân gạch đỏ nhạt có nắng",
+      "anhThamChieu": [],
+      "luuY": "KHOÁ HƯỚNG NẮNG CẢ PHIM: nắng vào từ MÉP PHẢI khung, bóng đổ chếch sang trái-vào trong sân. Mọi cảnh sân đều theo đúng hướng này, KHÔNG được lật. Cổng sắt xanh luôn ở NỬA TRÁI phía sau; cửa nhà gỗ mở luôn ở NỬA PHẢI. Cái cọc gỗ C07 đóng đúng GIỮA sân, trên trục từ trụ cổng bên trái vào trong sân."
+    },
+    "Sân gạch - sau khi đóng cọc": {
+      "moTa": "Cùng cái sân trên, KHÔNG đổi gì, CHỈ THÊM: một cái cọc gỗ vuông đầu vát nhọn đóng xuống đúng giữa sân gạch, nhô lên khoảng một gang tay, và một đoạn thước dây nhựa vàng còn nằm duỗi trên mặt gạch bên cạnh.",
+      "anhSang": "Như trên. Average brightness 132-140.",
+      "amThanh": "như trên",
+      "mangAmRuc": "như trên",
+      "nguong": "Trạng thái này dùng từ C07 trở đi. Trước C07 TUYỆT ĐỐI không có cọc, không có thước dây trên sân.",
+      "anhThamChieu": [],
+      "luuY": "Cái cọc phải nhìn thấy được rõ trong mọi khung sân sau C07, kể cả khung đêm C09 nhìn ra sân."
+    },
+    "Buồng trong - buồng ông Toàn": {
+      "moTa": "The father's small back room: WHITE lime-washed walls, a plain light-wood PHẢN (low wooden plank bed, NO mattress, NO thick quilt) against the wall with a single straw-yellow sleeping mat (chiếu cói) and a thin striped blanket folded over the legs, one window with a thin white curtain, and a LOW WOODEN CHEST OF DRAWERS (tủ gỗ, 3 drawers, honey-pale wood, NOT dark brown) standing right at the HEAD of the phản, with an aluminium cup and a small bottle of balm on top. Pale cement floor. SAME house as the yard — same lime-washed wall colour.",
+      "anhSang": "Ban ngày: a soft shaft of daylight from the window falling across the phản, STATIC fine dust motes (no glowing particles), even brightness 132-140, no dark corners. Ban đêm: a bare warm bulb overhead, warm AND BRIGHT, white walls still fully legible, the window reads visible NAVY-BLUE night sky, never pure black; average brightness still 132-140.",
+      "amThanh": "rất yên tĩnh, tiếng dép ngoài sân, tiếng cãi vọng vào từ ngoài sân (C03), tiếng côn trùng đêm (C08-C09)",
+      "mangAmRuc": "chiếu cói vàng rơm + ánh bóng đèn sợi đốt",
+      "anhThamChieu": [],
+      "luuY": "Góc máy BẮT BUỘC ở BÊN TRONG buồng (ngang tầm mặt ông Toàn, chéo từ phía vai hoặc phía chân phản); khung cửa chỉ được là viền hẹp ở mép — đứng ngoài cửa nhìn vào là Gemini dolly in. CÁI TỦ GỖ ĐẦU GIƯỜNG bắt buộc nằm rõ trong khung từ C08 trở đi và KHÔNG ai nhắc tới nó, không ai chạm vào nó."
+    }
+  },
+  "luatBoCuc": [
+    "KHÔNG ĐỂ 3 CẢNH LIÊN TIẾP CÙNG CỠ. Bảng cỡ đã khoá Tập 1: C01 trung-rộng · C02 cận mặt · C03 cận mặt · C04 cận mặt (ba cận liền nhưng KHÁC HẲN nhau về người, hướng và nền: Hùng nhìn thẳng nền sân sáng / ông Toàn nằm ngang nền tường vôi / Tâm chếch cao nền cổng sắt) · C05 cận đồ vật · C06 trung · C07 rộng · C08 trung-cận · C09 đại cận mắt.",
+    "Ít nhất 3 cảnh cận mặt mỗi tập — Tập 1 có 4 (C02, C03, C04) cộng đại cận mắt C09.",
+    "2 mặt rõ + 1 mảng vai: mỗi khung tối đa 2 khuôn mặt nhìn rõ; người thứ 3/4 chỉ là mảng vai tiền cảnh, lưng ở nền sau, hoặc dáng người sau song cổng.",
+    "Khung ĐƯỢC PHÉP có mảng tường trắng trơn lớn — đó là chủ ý của phong cách này. Chống máy trôi bằng MỘT vật đứng im có cạnh rõ ở mép khung (khung cửa, mép tủ, trụ cổng, mép phản), KHÔNG bằng cách rải đồ đạc kín tiền cảnh.",
+    "Không bokeh, deep focus — nhưng hậu cảnh phải TRỐNG (tường vôi trắng, rèm, cửa mở, trời).",
+    "Không cận góc thấp hếch lên; góc cao tối đa 25 độ.",
+    "Không chạm tay vào tay (bắt tay, giành tay, chặn tay) — luật ẢNH, ChatGPT ra ngón tay dính/thừa.",
+    "CẤM mọi chữ tiếng Việt trong khung: tờ bản đồ quy hoạch chỉ thấy nét thửa và nét đường kẻ đậm, KHÔNG đọc được chữ; màn hình điện thoại C09 chỉ có ảnh đại diện tròn và nút xanh/đỏ. Chữ hook và phụ đề làm 100% bằng ffmpeg drawtext ở hậu kỳ, trên bản sao.",
+    "CẤM cảnh xô đẩy, đánh nhau, túm áo — Tâm chỉ được CHỈ TAY, cách Hùng ít nhất một sải tay.",
+    "Khung dọc 9:16 dễ hỏng ở toàn thân 2 người đứng cạnh nhau -> đặt 2 người so le trước-sau, một cao một thấp, hoặc một ngồi một đứng.",
+    "Mỗi địa điểm phải có MỘT ảnh bối cảnh chuẩn dựng trước, duyệt bằng SỐ ĐO, rồi mới dựng cảnh — ảnh đó đính kèm vào mọi prompt sau của địa điểm đó."
+  ],
+  "luatVideo": [
+    "Giọng ngoài khung / qua điện thoại là nguyên nhân làm lại SỐ 1. Tập này có ĐÚNG 2 cảnh dùng (C03, C09) vì cả hai đều là cú lật, không bỏ được. Bắt buộc ghi khung giờ cấm cụ thể: 'từ 1,5s đến 8,0s giọng phát ra từ ngoài khung, KHÔNG nhân vật nào trong khung mở miệng, môi khép kín hoàn toàn'.",
+    "Tối đa 2 giọng/clip, tối đa 2 khuôn mặt rõ. 3 giọng = CẤM.",
+    "Gemini TỪ CHỐI thoại đe doạ / bạo lực: phải làm dịu lời, thêm 'fictional animated short film' đầu lệnh, cấm cảnh xô đẩy. Phim này là tranh chấp đất + chỉ mặt nhau nên dặn ngay ở bước viết thoại.",
+    "Lệnh phải GỘP THÀNH 1 DÒNG DUY NHẤT trước khi gõ (thay xuống dòng bằng dấu cách), rồi bấm rõ vào nút gửi.",
+    "Không để Gemini vẽ chữ tiếng Việt, không để nó tự chèn phụ đề lên hình.",
+    "Chọn mô hình: thử 'Phân tích sâu hơn' (Neon) trước; lỗi 2 lượt thì chuyển 'Trợ giúp hằng ngày' (Hydrogen), KHÔNG gửi lại Neon lần thứ 3.",
+    "CẤM TUYỆT ĐỐI trích khung clip trước làm ảnh đầu vào. Mỗi cảnh một ảnh K mới trong anh\\. Mọi ảnh phải qua kiemanh.sh trước khi tải lên Gemini.",
+    "Nhân vật không đi lùi: mô tả hướng đi/quay rõ ràng. Nêu rõ trạng thái đứng/ngồi ở đầu và cuối mỗi hành động."
+  ],
+  "nganSachThoai": {
+    "moiClip10Giay": "15-20 chữ thoại mỗi cảnh, mỗi câu DƯỚI 12 chữ.",
+    "imLang": "Cả tập chỉ có ĐÚNG 2 giây lặng, nằm ở C08 (Hùng vắt khăn trước khi nói). Không cảnh nào khác được im.",
+    "luatCung": "Không ai kể lại chuyện quá khứ bằng lời. Vết của Hùng lộ qua MIỆNG NGƯỜI THỨ BA (bà hàng xóm, C06), động cơ của Tâm lộ qua ĐỒ VẬT (tờ bản đồ vào túi, C05)."
+  },
+  "luatThoai": {
+    "nguon": "KichBan_Tap1.md là nguồn chuẩn duy nhất của thoại. Không agent nào được tự đổi lời thoại.",
+    "1_cau_dau": "Câu đầu phim là lời buộc tội 10 chữ của Tâm — biết ngay là anh em ruột giành đất.",
+    "2_do_dai": "Mỗi câu dưới 12 chữ. Cắt hết chữ đệm.",
+    "3_nguoi_nghe_thu_ba": "Câu đau nhất luôn được nói khi có người thứ ba nghe thấy (hàng xóm ngoài cổng, vợ Hùng, và nhất là ông Toàn).",
+    "4_do_vat_thay_loi": "Tờ bản đồ, cái cọc, chậu nước ấm nói thay lời. Thấy là hiểu, không cần giải thích.",
+    "5_cam_ke_lai": "Cấm nhân vật kể lại cho nhau nghe thứ cả hai đã biết.",
+    "6_ket_phim": "Giây cuối là một CÂU HỎI, không phải một lời giải thích: mắt bố dừng ở cái tủ.",
+    "7_xung_ho": "Tâm gọi Hùng là 'anh', Hùng gọi Tâm là 'chú'. Hai anh gọi Nhài là 'cô'/'dì', Nhài gọi cả hai là 'anh'. Giữ đúng, không đổi."
+  },
+  "haiCuLat": {
+    "vi_sao_bat_buoc": "Hai phim trước hỏng vì 'ai cũng có lý', không ai để ghét và không có gì để chờ. Tập này đặt cú lật 1 ở giây 28 và cú lật 2 ở giây 50-60, bùng giữa ở giây 65.",
+    "cuLat1": {
+      "o_dau": "C03, giây 28",
+      "khan_gia_dang_chac_chan": "Ông bố nằm liệt bốn năm, không nghe được gì — vì chính Tâm vừa nói thế ở C02 và Hùng không cãi lại.",
+      "su_that": "Ông nghe được hết từng chữ.",
+      "lat_cai_gi": "Lật toàn bộ quan hệ giữa khán giả và phim: từ giây 28, mỗi câu hai anh em nói đều có một người thứ ba đang nghe mà họ không biết.",
+      "gat_o_canh": "C09 — mắt ông đảo ra cái cọc rồi dừng ở cái tủ."
+    },
+    "cuLat2": {
+      "o_dau": "C06, giây 50-60",
+      "khan_gia_dang_chac_chan": "Hùng trong sạch hoàn toàn, chỉ là người anh hiền bị em bắt nạt.",
+      "su_that": "Hùng đã cắm sổ đỏ vay ngân hàng mà không nói với em.",
+      "lat_cai_gi": "Phe chính diện cũng có vết — phim thôi một chiều, Tâm bỗng có một câu để nói.",
+      "gat_o_canh": "C08 — hoá ra Hùng cắm sổ để chạy thuốc cho bố, và chưa từng nói với ai."
+    },
+    "moi_con_mo": [
+      "Trong cái tủ gỗ đầu giường có gì?",
+      "Tâm định nhờ ai ký giả chữ ký của ai?",
+      "Bố nghe được — bao giờ thì có người biết?"
+    ]
+  },
+  "chuTrenManHinh": {
+    "quyetDinh": "Có chữ hook + phụ đề, làm 100% ở hậu kỳ bằng ffmpeg drawtext, trên BẢN SAO, không ghi đè bản gốc.",
+    "vungCam": "Không đặt chữ đè lên mặt nhân vật. Phụ đề nằm ở nửa dưới khung — vì thế mọi ảnh K phải chừa trống nửa dưới.",
+    "font": "font không chân, đậm, viền đen mảnh, chữ trắng."
+  },
+  "ghep": {
+    "xfade": 0.4,
+    "fade": 0.6,
+    "catLogo": "scale=822:1460,crop=720:1280:51:0 (bỏ logo Gemini bằng crop + phóng lại, KHÔNG dùng delogo)"
+  },
+  "sanXuat": {
+    "tongCanh": 9,
+    "clipPhaiChay": 9,
+    "ghiChu": "Ảnh K01-K09 làm trước, đo số đạt hết rồi mới trình anh Trương. KHÔNG tự chuyển sang bước video khi ảnh chưa được duyệt."
+  },
+  "trangThaiDuyet": "Bible viết 15/12/2026 bởi phim-anh. CẬP NHẬT cùng ngày: anh Trương yêu cầu thêm nhân vật em gái út (Nhài, 33) — đã khoá ngoại hình trong nhanVat. KỊCH BẢN 9 CẢNH ĐANG ĐƯỢC VIẾT LẠI: mọi mục gắn với số cảnh cụ thể (phongCach.coCanh, luatBoCuc bảng cỡ, cauNhacLaiDoiNghia, haiCuLat, doVatXuyenSuot mốc cảnh, nganSachThoai.imLang) CHỜ bản kịch bản mới rồi cập nhật lại. CHƯA dựng ảnh K nào — phim-anh đã dừng theo lệnh.",
+  "canCapNhatSauKhiCoKichBanMoi": [
+    "phongCach.coCanh — bảng cỡ cảnh",
+    "luatBoCuc — bảng cỡ 9 cảnh và luật không 3 cảnh liên tiếp cùng cỡ",
+    "cauNhacLaiDoiNghia — mốc cảnh",
+    "haiCuLat — vị trí cú lật, có thể thêm cú lật của Nhài",
+    "doVatXuyenSuot — mốc cảnh xuất hiện của từng đồ vật",
+    "nganSachThoai.imLang — cảnh im lặng",
+    "luatThoai.7_xung_ho — thêm cách xưng hô với em gái (Nhài gọi hai anh là anh, hai anh gọi Nhài là cô/dì)",
+    "Thêm vật đi kèm riêng của Nhài vào doVatXuyenSuot nếu kịch bản mới dùng"
+  ]
+}

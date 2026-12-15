@@ -997,3 +997,194 @@ Hai cái = **20,6 GB**, đúng bằng chỗ "mất tích". `pagefile` phình r�
 7. **Chuỗi nhịp lặng nối nhau là chỗ người xem lướt.** Bản nháp có 2 chuỗi 3 cảnh ấm/lặng liền nhau (hơn 30 giây không mồi mới). Bản chốt chỉ để **đúng MỘT nhịp lặng cả tập (C17, tĩnh tối đa 3 giây, không thoại)**, các cảnh còn lại luôn có ít nhất một mồi hoặc một bước leo thang.
 8. **Phân bố bối cảnh là việc của người viết kịch bản, không phải việc của người dựng ảnh.** 5 cảnh đầu bản nháp đều ở cùng một chỗ với cùng nhóm người → phải chuyển C04/C05 sang Két sắt. Luật: không để hai cảnh liên tiếp trùng cả địa điểm + người + tình thế.
 9. **Khi ghi vào kichban.xlsx:** đọc lại header thực tế (`ma_clip, phan, dia_diem, nhan_vat, mo_ta_canh, hanh_dong, thoai, anh_tham_chieu, trang_thai, prompt_video_san`), tên `dia_diem` phải TRÙNG CHÍNH XÁC khoá trong `bible.json.diaDiem` (nếu không, bot/web dò bối cảnh ra rỗng). Sao lưu `.bak_<việc>` trước khi ghi, kiểm tra không có file khoá `~$kichban.xlsx` (Excel đang mở), và sau khi ghi phải so lại toàn bộ dòng cũ với bản sao lưu bằng openpyxl values_only để chứng minh không sửa dòng tập trước. Cột `prompt_video_san` để TRỐNG như Tập 2 — prompt nằm ở `prompt\*.txt` do phim-video soạn, nhồi vào Excel sẽ lệch bản.
+
+## 14/12/2026 — ĐĂNG LOẠT NHIỀU PHIM LÊN TRANG
+
+**Lỗi đã mắc:** đăng loạt 7 phim lên page Chuyện Làng Việt, xếp phim MỚI NHẤT
+(Tiệm Vàng Cô Bảy) lên đầu. Anh Trương muốn ngược lại: phim CŨ NHẤT đăng trước,
+phim mới nhất đăng CUỐI. Lúc anh nhắc thì 2 tập Tiệm Vàng đã lên, không rút lại được
+(rút xuống đăng lại là mất hết lượt xem đã có).
+
+**LUẬT TỪ NAY — đăng loạt nhiều phim lên trang:**
+1. Thứ tự mặc định: **phim CŨ NHẤT trước, phim MỚI NHẤT cuối cùng** (theo ngày làm xong,
+   không theo ngày ghép file). Khán giả mới vào trang đi từ phim cũ lên, phim mới nhất
+   nằm trên cùng dòng thời gian.
+2. Trong một bộ nhiều tập thì vẫn giữ Tập 1 → 2 → 3, không đảo.
+3. **Trình bảng thứ tự cho anh Trương xem TRƯỚC khi bấm tải lên**, không phải sau khi
+   đã hẹn giờ xong. Đảo lịch thì dễ, nhưng bài đã lên rồi thì chịu.
+4. Hẹn giờ cách nhau đúng khoảng anh yêu cầu (lần này 30 phút); dùng
+   `published=false` + `scheduled_publish_time` của Graph API, không ngồi chờ.
+5. Mốc hẹn phải cách hiện tại ít nhất 10 phút, nếu không Facebook từ chối.
+
+## 14/12/2026 — chuyển kho mô hình whisper sang ổ D bằng junction (làm được, có quy trình)
+
+Chuyển `C:\Users\Admin\.cache\huggingface` (5.093 MB, 31 file) sang `D:\cache\huggingface`. Ổ C: 8.423 → 13.378 MB. **Skill `nghe-video` chạy y nguyên, không sửa một dòng nào.**
+
+**Quy trình 4 bước, mỗi bước một chốt chặn:**
+1. `robocopy "C:\...\.cache\huggingface" "D:\cache\huggingface" /E /R:1 /W:1` — **chưa xoá gì**
+2. Băm md5 **từng file** hai bên, `diff` hai danh sách → khớp hết mới đi tiếp (bài học 07/12: máy reset giữa lúc copy làm file 2,7 GB đủ MB nhưng nội dung hỏng)
+3. `rmdir /s /q` bản ở C rồi `mklink /J` — **viết trong file `.bat` rồi `cmd //c <đường dẫn bat>`**, gọi thẳng từ Git Bash luôn lỗi "filename, directory name, or volume label syntax is incorrect"
+4. Chạy thử `nghe.py` trên một đoạn 20 giây → có chữ ra là xong
+
+**Bẫy khi kiểm tra:** sau khi tạo junction, `find <đường dẫn>` trong Git Bash báo **0 file** — tưởng hỏng nhưng không phải, Git Bash coi junction là symlink và không đi xuyên. Dùng `find -L` (thấy đủ 31 file) hoặc so md5 một file đọc qua hai đường dẫn.
+
+**Xoá junction phải dùng `rmdir`, KHÔNG `rm -rf`** — `rm -rf` đi xuyên sang ổ đích xoá luôn dữ liệu thật.
+
+**Lỗi có sẵn, không phải do chuyển ổ:** `av` 19.0.2 không khớp `faster_whisper` 1.2.1 → gọi `model.transcribe(<đường dẫn file>)` báo `TypeError: open() got an unexpected keyword argument 'metadata_errors'`. `nghe.py` đã vòng qua bằng cách đọc tiếng bằng ffmpeg rồi đưa mảng numpy vào. Đừng "sửa" lỗi này, skill đã xử lý rồi.
+
+**Còn chuyển được cùng cách:** `.cache\watch\whisperx-venv` ~3,6 GB và `AppData\Roaming\VoiceStudio` ~5,7 GB.
+
+### 14/12/2026 — Xào video quảng cáo VINEX (hộp đỏ) thành 2 bản ngang/dọc
+- Cắt theo số khung (`trim=start_frame/end_frame`) thay vì giây: ranh giới cảnh chính xác, tổng khung giữ đúng để nhạc gốc vẫn khớp cảnh chữ + logo cuối.
+- Video quảng cáo có chuyển cảnh mềm (loé sáng, tan cảnh 3–5 khung, whip blur). Dò `scene>0.25` chỉ ra điểm cắt thô; phải xem từng khung quanh điểm cắt. Khi đảo thứ tự, cảnh bắt đầu bằng tan cảnh từ cảnh trước (vd hạt điều tan từ cà phê) sẽ lộ "bóng ma" 0,1s → bỏ vài khung đầu.
+- Không đặt cảnh loé sáng hai lần trong một bản (nhìn như lỗi).
+- 1080p H.264 preset slow: crf 18 ra 17,8 MB/15s; muốn dưới 10 MB phải lên crf 24 (ngang) / crf 20 (dọc có nền mờ, vì nền mờ nén rất nhẹ).
+- Nền mờ cho bản dọc: thu nhỏ trước rồi mới boxblur (`scale=-2:480,crop=270:480,boxblur=12:2,scale=1080:1920`) — nhanh gấp nhiều lần làm mờ ở 4K.
+
+## 14/12/2026 — VINEX: gom 5 link chính hãng + xào video (vinex-master)
+- yt-dlp tải reel Facebook công khai không cần cookie; bản gốc là AV1 → phải chuyển H.264 trước khi đăng/đưa vào CapCut cũ.
+- Giữ dưới 10 MB cho Business Suite: bản ngang 1920×1080 15s phải lên crf 24; bản dọc (khung ngang giữa + nền mờ) crf 20 là đủ.
+- Real-ESRGAN x4 làm méo chữ nhỏ trên nhãn ("WINE OF CHILE" → "CHULE") — với ảnh có chữ nhãn dùng LANCZOS + unsharp thay ESRGAN.
+- Video xào vẫn giữ nhạc gốc của reel hãng → có thể bị Facebook gắn cờ bản quyền; nếu bị thì thay nhạc thư viện.
+
+## 14/12/2026 — VIẾT KỊCH BẢN: vì sao phim mình chưa hút người xem (phim-kichban)
+
+Anh Trương nhận xét phim đợt này chưa thu hút. Mổ xẻ lại phim đã làm (`Phim_CanNhaChiaBa`, `Phim_VeNhaLaCoTet`, `TiemVangCoBay` T1–T3) rồi đối chiếu công thức 短剧 đang gây sốt. **Chi tiết đầy đủ + khung kịch bản mẫu: `XuongVideo\CongThuc_KichBan_GaySot.md`.**
+
+**Chẩn đoán — mình viết phim ngắn nghệ thuật, không phải đoản kịch:**
+- **Không có ai để ghét nên không có gì để hả hê.** `KichBan_CanNhaChiaBa.md` ghi thẳng tôn chỉ "không ai hoàn toàn sai" — đó chính là lý do người ta lướt. Đoản kịch sống bằng nhịp **đè → bùng (压→爆)**; phim mình chỉ có đè.
+- **Hook là câu đố trinh thám, không phải đòn vào mặt.** "Két vàng trống rỗng, cửa vẫn khoá" không có nạn nhân cụ thể trong 3 giây để khán giả bênh. Phải mở bằng lời buộc tội ≤10 chữ: "Trong nhà này chỉ có mày là ăn cắp."
+- **Clip chết đúng chỗ rụng nặng nhất.** `CanNhaChiaBa` C02 (giây 10–20) và C07 (giây 60–70) đều không thoại, nhân vật nhặt rau/đứng dậy.
+- **Luật có rồi mà kịch bản vẫn phạm.** C03 "Mái nhà này năm ngoái tôi lợp lại. Hai mươi triệu." = hai anh em kể nhau nghe chuyện cả hai đã biết, đúng luật 8 mình tự cấm. → Vấn đề là **thiếu bước chấm điểm lại trước khi soạn prompt ảnh**, không phải thiếu luật. Đã làm bảng 8 câu tự chấm (mục B17).
+- **Loãng gấp đôi.** 24 cảnh × 10s = 4 phút nhưng mỗi cảnh chỉ 1 nhịp thoại 18–20 chữ. Đoản kịch nhồi chừng đó biến cố vào 90 giây.
+- **Kết trọn vẹn = không có lý do xem tập sau.** Tờ giấy úp mặt không ai mở là câu hỏi triết lý, không phải cliffhanger. Phải **cắt ngay TRƯỚC khoảnh khắc lộ**.
+- **7 cái tên trong 4 phút** (T3 TiemVangCoBay) — khán giả lướt nhớ nổi 2.
+- **Caption kể hết phim.** `TiemVangCoBay_Tap3_cap.txt` nói luôn cả món nợ, cả vụ mất vàng lần hai, cả "số tiền đó cứu ai".
+- **Không có số đo.** Không hồ sơ phim nào chép retention từ TikTok Studio → sửa mò.
+
+**Đổi khuôn từ phim sau:**
+- **9 cảnh × 10 giây = 90 giây/tập**, bộ 6–10 tập (bỏ khuôn 24 cảnh/4 phút). Lợi phụ: 9 clip Gemini/tập thay vì 24, đỡ 2/3 lượt chạy.
+- Nhịp bắt buộc: đòn (C01) → giá + con số (C02) → **khán giả biết bí mật trước nhân vật** (C03) → đè (C04) → bùng nhỏ (C05) → lật giữa (C06) → đáy + nhịp lặng ≤3s (C07) → **đánh mặt trước mặt đúng kẻ đã khinh mình** (C08) → cắt trước lộ + chữ câu hỏi (C09).
+- **Cú lật 1 phải xong trước giây 30**, sau đó ~30 giây một cú lật.
+- **Gỡ mâu thuẫn máy tĩnh bằng cỡ cảnh:** vẫn `STATIC CAMERA` mọi clip, nhưng bắt buộc ≥3 cảnh **cận mặt** mỗi tập (đặt ở cảnh buộc tội, cảnh lật, cảnh đánh mặt); cấm 3 cảnh liên tiếp cùng cỡ. *(Phỏng đoán chưa thử: cận tĩnh có thể còn dễ cho Gemini hơn cảnh rộng nhiều người — ít thứ trong khung để trôi.)*
+- **Đăng thử riêng clip C01 trước**, hook giữ được người mới chạy 8 clip còn lại.
+- **Mỗi tập chép 3 số vào `TienDo.md`:** % xem hết, % còn lại ở giây 3, giây rụng nhiều nhất. Rụng >30% trong 3 giây đầu = lỗi hook.
+- Caption chỉ 3 dòng: tội bị gán → một con số/thời hạn → câu hỏi bình luận. **Cấm kể cú lật và cái kết.**
+
+**Lưu ý độ tin cậy:** chỉ "3 giây đầu phải rõ nội dung" là khuyến nghị chính thức của TikTok. "Lật mỗi 30 giây", "tập 60–90 giây", "bộ 3–10 tập" đều là kinh nghiệm nghề từ blog nền tảng và giáo trình 短剧, chưa có khảo sát — phải tự đo lại.
+
+## 14/12/2026 - GHEP XONG LA CHEP SANG DOWNLOADS (anh Truong yeu cau)
+
+Moi lan ghep xong mot phan hoac mot tap, CHEP NGAY ban hoan chinh sang `C:\Users\Admin\Downloads\` roi moi bao cao. Khong doi anh nhac.
+
+Ly do: phim 150-200 MB khong gui thang vao dien thoai duoc (gioi han 30 MB). Anh Truong tu vao Downloads lay file de xem, de dang TikTok, hoac de day len Drive.
+
+1. Chep file ghep sang Downloads, giu nguyen ten.
+2. Doi chieu ma hach sha256sum hai ben phai TRUNG moi coi la xong - may tung reset giua luc chep lam file ben dich hong ma dung luong van du.
+3. Bao cao ghi ro: da chep sang Downloads, ma hach khop.
+
+CAM nen, cam tao ban "xem thu" nhe de gui thay.
+
+## 14/12/2026 — Dựng web mô phỏng theo mẫu + quay "đàn con trỏ"
+
+**Đã thử, tốt:**
+- `swarm.js` của tiện ích Chrome `swarm-cursors` (github.com/DhvanilPatel/swarm-cursors) chạy được như một thẻ `<script>` thường, KHÔNG cần cài tiện ích. Cả file 3.894 dòng chỉ gọi `chrome.runtime` một lần và có bọc `typeof`. Nạp vào trang là tự chạy, điều khiển qua `window.__swarmRebuild.app.view.root.querySelector('[data-a="tour"]').click()`.
+- Quay bằng CDP `Page.startScreencast` (jpeg 88) rồi ghép bằng concat demuxer có `duration` theo `metadata.timestamp` từng khung → mượt, không giật. Hơn hẳn chụp `captureScreenshot` trong vòng lặp.
+- Dừng quay tự động: poll `scrollTop + innerHeight >= scrollHeight - 12` và `app.engine.backlog() === 0`, đủ 4 giây liền thì dừng. 73 giây thay vì cắt tay.
+- Muốn mô phỏng một web mẫu cho giống: phải BẤM HẾT vào bên trong (thêm hàng vào giỏ rồi mới mở trang giỏ và trang thanh toán), vì trang giỏ rỗng không cho thấy gì. Lần đầu xem trang trống nên tưởng web mẫu sơ sài.
+
+**Lỗi đã vấp:**
+- Form có `required` mà quên `novalidate` thì trình duyệt chặn submit, hàm kiểm tra của mình không chạy → tưởng đã kiểm tra mà thật ra chưa.
+- Ảnh `loading="lazy"` nằm dưới màn hình báo `naturalWidth = 0`, dễ nhầm là ảnh hỏng. Phải cuộn tới rồi mới kết luận.
+- Unsplash trả file 29 byte khi mã ảnh sai — phải kiểm tra dung lượng sau mỗi lần tải, không tin lệnh chạy xong là xong.
+
+---
+## 14/12/2026 — Học thoại từ kênh @chongoilachongvar (đã thử, có kết quả)
+- Tài liệu đầy đủ: `XuongVideo\HocThoai_ChongOiLaChong.md` (nghe thật 6 video top, bóc nguyên văn, 10 luật viết thoại).
+- **Đính chính:** kênh mẫu này là hoạt hình 3D Pixar, KHÔNG phải photoreal — cùng dòng với phim mình. Họ hơn ở thoại, không hơn ở công nghệ.
+- **Công thức gây đau của họ:** ĐOẠN DÀI (liệt kê/bào chữa) → IM LẶNG 1,5–4 giây → CÂU 4–7 CHỮ.
+- **Số chuẩn:** trung bình 8–12 chữ/câu, ít nhất 4/10 câu dưới 10 chữ. Video đỉnh (3,5 tr view) trung bình chỉ 7,5 chữ/câu.
+- Mỗi tập chọn MỘT đồ vật nói thay lời, cho xuất hiện 3 lần, lần cuối đau nhất.
+- Cảnh kết nên có 5–12 giây không ai nói.
+- **Bẫy kỹ thuật đã gặp:** chạy nhiều `nghe.py` mô hình `medium` song song trên máy 16 GB sẽ lỗi `mkl_malloc: failed to allocate memory`. Chạy LẦN LƯỢT từng file một. Đã sửa `_nghe-video\nghe_chi_tiet.py` để ghi dần từng câu ra file `.dang_chay`, lỗi giữa chừng không mất kết quả.
+
+**Bổ sung 14/12 (quay video demo web):**
+- Muốn người xem thấy rõ mình bấm vào đâu thì phải tự vẽ con trỏ: headless Chrome KHÔNG vẽ chuột vào ảnh chụp. Cắm một `div` cố định hình mũi tên + vòng sóng khi bấm, rồi `el.click()` thật. Con trỏ phải gắn vào `document.documentElement` (không phải `body`) để không bị trang xoá khi đổi nội dung.
+- Sau mỗi lần chuyển trang phải chờ `readyState === 'complete'` RỒI chờ `scrollHeight` đứng yên 3 lần liên tiếp mới đo chiều cao. Đo sớm thì ra số bậy (trang tin tức báo 0px) và cảnh cuộn bị hụt.
+- Nội dung do JS dựng + ảnh `loading="lazy"`: trước khi quay phải kéo nhanh một lượt cho ảnh tải hết rồi mới về đầu trang, nếu không giữa video ảnh mới hiện ra từng cái.
+- Tăng tốc bằng `setpts=PTS/N` sau khi quay thì rẻ và sắc nét hơn quay lại. Anh Trương chốt: đoạn dựng 1,8× — đoạn dạo trang 2,3×.
+
+## 15/12/2026 — Tự học kịch bản: vòng lặp mở xếp chồng, kết tập "mối đe doạ + đồng hồ", rào cản mô-típ gia đình
+
+Nguồn: Deloitte TMT 2026 (short-form series), bài ZipX/DEV về cliffhanger, Clipchamp + Socialync (open loops), CapCut (looping hook), báo Việt (znews, VTC) về phim ngắn gia đình. Phần lớn là blog tiếp thị, số liệu "tăng 240%" là của nhà bán công cụ, chưa kiểm chứng — chỉ lấy ý, phải tự đo.
+
+1. **Vòng lặp mở XẾP CHỒNG (không dùng một cái duy nhất).** Mở câu hỏi 1 ở hook, chưa đóng thì mở câu hỏi 2, đóng câu 1 rồi mới mở câu 3. *Áp dụng:* trong 9 cảnh/tập, ghi bảng "câu hỏi đang mở" cho từng cảnh; không cảnh nào được để bảng trống. Ví dụ hook "ai lấy vàng?" (C01) → C03 mở thêm "vì sao bà im?" → C06 trả lời câu 1 nhưng mở "tờ giấy là gì?". Cảnh nào bảng trống = cảnh chết, cắt hoặc gộp.
+2. **Cấm câu "xem đến cuối nhé"** — dùng lặp lại sẽ thành tín hiệu bị bỏ qua; phần thưởng phải thật ở cuối. Caption cũng không được thay video trả lời vòng lặp.
+3. **Kết tập: "mối đe doạ sắp tới + đồng hồ" tốt hơn cliffhanger rẻ.** Bài ZipX: cú treo rẻ (cửa mở ra, ai đó hét) dễ bị khán giả nhận ra là mẹo. Thay bằng: có hậu quả cụ thể + hạn chót ("ngày mai 8 giờ tiệm bị niêm phong"). Phù hợp với quy tắc cũ "cắt ngay TRƯỚC khoảnh khắc lộ" nhưng thêm một con số thời hạn vào chữ cuối clip C09.
+4. **Hook lặp vòng (looping):** cảnh cuối tập gần giống khung C01 (cùng đồ vật/cùng câu) để người xem xem lại tạo thêm lượt xem. *Chưa thử*; thử ở Tập 1 phim mới: C09 kết bằng đúng đồ vật xuất hiện ở C01 nhưng đổi ý nghĩa.
+5. **Mô-típ Việt đang bán chạy:** mẹ chồng–nàng dâu, đánh ghen, trả thù, đảo ngược địa vị. Cùng nhịp "đè → bùng" đã ghi 14/12. Cẩn thận: báo chí chê mô-típ giật gân thái quá; giữ "hả hê" nhưng không dùng ngoại tình/bạo lực nặng (rủi ro bị gỡ video, và phim mình là gia đình). Thay bằng hả hê kiểu "bị khinh rồi được công nhận".
+6. **Cắt khó hơn viết** (careerlink): sau khi viết xong, bỏ 20% chữ. Khớp luật thoại 7,5 chữ/câu đã học 14/12.
+
+*Việc kế tiếp để thử thật:* bảng "câu hỏi đang mở" thêm vào bảng 8 câu tự chấm (mục B17) trước khi soạn prompt ảnh.
+
+## 15/12/2026 — dọn ổ C: hai lần suýt xoá nhầm, và nguyên nhân thật của "đầy nhanh"
+
+**Ổ C đầy nhanh KHÔNG phải vì pagefile** (em đã kết luận sai một lần). Quét file mới/sửa trong 24 giờ mới ra đúng:
+
+| Thư mục | Tăng trong 24h |
+|---|---|
+| `Pictures\_web_tam` | **5.400 MB** (16.811 jpg + 4.839 png) |
+| `Downloads` 3 bản `.mov` giống hệt | 1.335 MB |
+| `Pictures\_quay` | 1.048 MB (3.392 jpg + 3.390 png) |
+| `.claude\projects` | 1.050 MB |
+
+**Gốc rễ: quy trình tách video thành khung hình.** Mỗi giây video = 24–30 tấm ảnh. Hai thư mục đang giữ **28.432 tấm**. Dựng xong không ai dọn → mỗi lần làm phim mất vài GB.
+**Việc cần làm:** dựng xong phim thì xoá ảnh khung hình, GIỮ lại mp4 + html (đó là thành phẩm, không phải rác).
+
+**Lệnh đúng để tìm nguyên nhân** (nhanh hơn `du` toàn ổ rất nhiều):
+`find /c/Users/Admin -maxdepth 6 -type f -newermt '-24 hours' -printf '%s\t%p\n' | awk gộp theo thư mục`
+
+**Suýt xoá nhầm lần 1 — `_web_tam` KHÔNG phải thư mục tạm** dù tên là "tạm". Bên trong có thành phẩm: `caphe\LamWeb_CaPhe_TikTok.mp4` 40 MB, `HauTruong_ThuanThien_TikTok.mp4`, các trang `caphe\index.html`, `phim_lua\lua.html`. **Luôn liệt kê mp4/html trước khi xoá thư mục có chữ "tam"/"tmp".**
+
+**Suýt xoá nhầm lần 2 — `C:\ProgramData\LGHUB`.** Định xoá cả 1.755 MB, mở `current.json` ra mới thấy `buildId: 659357` là **bản đang chạy**. Chỉ `depots\634242` (574 MB, bản cũ) và `cache` (444 MB) bỏ được. Xoá cả thư mục là hỏng phần mềm chuột Logitech. **Phần mềm có nhiều bản trong `depots`: đọc `current.json` trước.**
+
+**Giới hạn quyền:** `C:\ProgramData\LGHUB` và một số thư mục trên ổ D bị Windows / cơ chế an toàn chặn xoá — phải để anh Trương tự chạy bằng quyền quản trị.
+
+**Lỗi của em:** bắt đầu robocopy VoiceStudio sang D rồi dừng giữa chừng → để lại bản copy dở 1,4 GB / 38.464 file trên ổ D. Lần sau đừng copy thư mục mà ứng dụng có thể đang ghi, và dừng copy thì phải dọn ngay.
+
+### 15/12/2026 (bổ sung) — kiểm tra mô hình AI đã tải hay chưa: ĐỪNG nhìn thư mục app
+
+Em kết luận sai "VoiceStudio không hề đang cài OmniVoice" vì chỉ nhìn `VoiceStudio\runtime\project\omnivoice\models` thấy trống (3 file .py, 1 MB). **Thực ra mô hình đã tải xong 3,1 GB từ 10:56 sáng** — nó nằm ở kho HuggingFace riêng, không nằm trong thư mục app:
+
+- `D:\gh-video\hf\hub\models--k2-fsa--OmniVoice\snapshots\<hash>\model.safetensors` — 2.336 MB
+- `...\audio_tokenizer\model.safetensors` — 768 MB
+
+**Cách kiểm tra đúng** một mô hình HuggingFace đã có chưa:
+`find /c /d -maxdepth 6 -type d -name 'models--*' 2>/dev/null`
+hoặc tìm file `.safetensors` / `.bin` từ 100 MB trở lên, thay vì nhìn thư mục `models` của ứng dụng.
+
+Biến môi trường `HF_HOME` / `HF_HUB_CACHE` quyết định kho nằm ở đâu — ở máy này có ít nhất 2 kho: `C:\Users\Admin\.cache\huggingface` (đã nối sang `D:\cache`) và `D:\gh-video\hf`.
+
+**Cũng sai lần này:** đếm 38.464 file trong `D:\VoiceStudio` rồi kết luận robocopy đã chép xong 5.826 MB. Đo ra chỉ **1.243 MB** — app toàn file nhỏ, các .dll nặng chưa chép. **Đo dung lượng, đừng đếm số file.**
+
+**`D:\gh-video` là việc anh Trương đang làm (15/12) — không dọn.**
+
+---
+
+## 15/12/2026 — Bài học mở đầu phim (đã xem 8 video AI 100K–739K view trên YouTube)
+
+Nguồn: `XuongVideo\HocMoDau_PhimAI_15-12-2026.md` (đã xem thật bằng skill `watch`, engine Gemini).
+
+**Lỗi đã mắc (Người Ngoài Tập 1):** 30 giây đầu có 3 nhân vật không ai biết là ai, câu thoại đầu là lời sai việc *"Đưa cuốn sổ đỏ đây"*, không có từ chỉ vai vế, không nêu vấn đề, có 2 cú chuyển cảnh mập mờ. Người xem bình luận *"lằng nhằng không đầu không đuôi"*. **Đã kiểm chứng bằng video thật, chắc chắn.**
+
+**Cách sửa (đo được trên 8 video top view):**
+1. Câu thoại số 1 phải chứa từ chỉ vai vế — 5/8 video làm vậy, 6/8 khán giả biết ai là ai trong 10 giây đầu.
+2. Câu thoại số 1 là lời mắng/đuổi/cấm/tố, không phải lời sai việc — 6/8 video. 0/8 mở bằng kiểu "đưa cái này cho anh".
+3. Vấn đề nói thành lời trước giây 10 — 5/8 nói xong trong 7 giây, 8/8 trong 17 giây.
+4. Giọng dẫn chuyện đặt ở giây 8–15 (đóng khung năm + làng + câu hỏi của phim), KHÔNG đặt ở giây 0 — 4/5 video có dẫn chuyện làm đúng vậy.
+5. Không cần phụ đề cháy hình — 0/8 video dùng. Đừng lấy chữ vá chỗ kịch bản hở.
+6. Không chồng hình trong 30 giây đầu nếu không phải hồi tưởng — 0/8 video dùng, cả 2 phim của xưởng đều dính.
+
+**Đã làm tốt:** Tiệm Vàng Cô Bảy Tập 1 mở bằng *"Mẹ ơi, két sắt trống rồi."* — có vai vế ở giây 1, nêu vấn đề ở giây 1, biển hiệu "TIỆM VÀNG CÔ BẢY" cho biết luôn nghề và nơi chốn. Lấy đây làm chuẩn mở đầu cho các tập sau.
+
+**Ghi chú công cụ:** skill `watch` với `gemini-3.7-flash` và `gemini-3.8-flash` đang trả HTTP 503 liên tục; đặt `WATCH_GEMINI_MODEL=gemini-3.5-flash` thì chạy được. Chi phí 0đ.
