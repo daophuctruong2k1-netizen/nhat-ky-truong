@@ -1,0 +1,1418 @@
+{
+ "ten": "thi-nghiem-cuoi-som-cuoi-muon",
+ "giong": "Hải Đăng",
+ "ghi_chu": "Cau chuyen mo phong, nhan vat hu cau. Khong phai so lieu thong ke.",
+ "canh": [
+  {
+   "id": "001",
+   "loi": "Hai mươi người cùng tốt nghiệp một ngày, lương như nhau, túi rỗng như nhau.",
+   "boi_canh": "giang_duong",
+   "tu": "CÙNG VẠCH XUẤT PHÁT",
+   "moc": "NĂM 23 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 20,
+   "dien": [],
+   "co": "xa"
+  },
+  {
+   "id": "002",
+   "loi": "Mười người cưới luôn. Mười người nói để sau.",
+   "boi_canh": "giang_duong",
+   "tu": "10 CƯỚI · 10 ĐỢI",
+   "moc": "NĂM 23 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 20,
+   "dien": [],
+   "co": "xa"
+  },
+  {
+   "id": "003",
+   "loi": "Hai mươi bảy năm sau, ai hạnh phúc hơn?",
+   "boi_canh": "giang_duong",
+   "tu": "27 NĂM SAU",
+   "moc": "",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 20,
+   "dien": [],
+   "co": "xa"
+  },
+  {
+   "id": "004",
+   "loi": "Phe cưới sớm có Nam và Thuý, yêu nhau từ năm hai đại học.",
+   "boi_canh": "phong_tro",
+   "tu": "NAM · THUÝ",
+   "moc": "PHE CƯỚI SỚM",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "nam_tay"
+    ],
+    [
+     "thuy",
+     "nam_tay"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "005",
+   "loi": "Có Dũng, cưới vì mẹ giục, cưới người mình chưa kịp hiểu.",
+   "boi_canh": "phong_tro",
+   "tu": "DŨNG",
+   "moc": "PHE CƯỚI SỚM",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "met_moi"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "006",
+   "loi": "Phe cưới muộn có Bảo, mua vé máy bay nhiều hơn mua đồ trong nhà.",
+   "boi_canh": "san_bay",
+   "tu": "BẢO",
+   "moc": "PHE CƯỚI MUỘN",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "keo_vali"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "007",
+   "loi": "Có Quyên, nói sẽ cưới khi nào tự nuôi được mình đã.",
+   "boi_canh": "van_phong",
+   "tu": "QUYÊN",
+   "moc": "PHE CƯỚI MUỘN",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "lam_viec"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "008",
+   "loi": "Và có Tú, người sau này sẽ cưới vì sợ.",
+   "boi_canh": "van_phong",
+   "tu": "TÚ",
+   "moc": "PHE CƯỚI MUỘN",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "tu",
+     "dung"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "009",
+   "loi": "Năm hai mươi bốn, Nam bế con lần đầu, hai tay cứng đờ không dám thở mạnh.",
+   "boi_canh": "benh_vien",
+   "tu": "LẦN ĐẦU LÀM BỐ",
+   "moc": "24 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "be_con"
+    ],
+    [
+     "thuy",
+     "met_moi"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "010",
+   "loi": "Ba tháng sau, hai vợ chồng chưa đêm nào ngủ trọn bốn tiếng.",
+   "boi_canh": "phong_tro",
+   "tu": "KHÔNG NGỦ ĐỦ",
+   "moc": "24 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "met_moi"
+    ],
+    [
+     "thuy",
+     "ru_con"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "011",
+   "loi": "Con sốt lúc hai giờ sáng. Tháng ấy rút sạch khoản để dành.",
+   "boi_canh": "benh_vien",
+   "tu": "RÚT SẠCH",
+   "moc": "24 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "thuy",
+     "ru_con"
+    ],
+    [
+     "nam",
+     "met_moi"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "012",
+   "loi": "Nhưng có tiếng gọi bố đầu tiên. Có bước chân đầu tiên.",
+   "boi_canh": "phong_tro",
+   "tu": "TIẾNG GỌI ĐẦU TIÊN",
+   "moc": "25 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "vui_mung"
+    ],
+    [
+     "thuy",
+     "vui_mung"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "013",
+   "loi": "Đổi lại, nửa tháng lương đi vào sữa và tã.",
+   "boi_canh": "phong_tro",
+   "tu": "NỬA THÁNG LƯƠNG",
+   "moc": "25 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "thuy",
+     "met_moi"
+    ],
+    [
+     "nam",
+     "tho_doc"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "014",
+   "loi": "Bên kia, Bảo đi mười hai nước, tiền để dành gấp ba bạn cùng khoá.",
+   "boi_canh": "san_bay",
+   "tu": "ĐI 12 NƯỚC",
+   "moc": "26 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "keo_vali"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "015",
+   "loi": "Nhưng chuyến nào cũng một mình, vì bạn bè đã bận con.",
+   "boi_canh": "san_bay",
+   "tu": "MỘT MÌNH",
+   "moc": "26 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "mot_minh"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "016",
+   "loi": "Quyên lên trưởng phòng năm hai mươi tám, trẻ nhất công ty.",
+   "boi_canh": "van_phong",
+   "tu": "TRƯỞNG PHÒNG",
+   "moc": "28 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "vui_mung"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "017",
+   "loi": "Tết về, cả họ chỉ hỏi một câu: bao giờ cưới. Mẹ không nói gì, chỉ thở dài.",
+   "boi_canh": "bua_com",
+   "tu": "BAO GIỜ CƯỚI?",
+   "moc": "28 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 6,
+   "dien": [
+    [
+     "quyen",
+     "met_moi"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "018",
+   "loi": "Dũng thì tối nào cũng có người chờ cơm.",
+   "boi_canh": "bua_com",
+   "tu": "CÓ NGƯỜI CHỜ CƠM",
+   "moc": "29 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "dung"
+    ],
+    [
+     "thuy",
+     "lam_viec"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "019",
+   "loi": "Cũng chính mâm cơm đó, hai vợ chồng cãi nhau vì tiền.",
+   "boi_canh": "bua_com",
+   "tu": "CÃI NHAU VÌ TIỀN",
+   "moc": "29 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "cai_nhau"
+    ],
+    [
+     "thuy",
+     "cai_nhau"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "020",
+   "loi": "Mốc ba mươi tuổi. Tiền bạc và tự do: phe cưới muộn thắng.",
+   "boi_canh": "bang_diem",
+   "tu": "TỰ DO: MUỘN THẮNG",
+   "moc": "MỐC 30 TUỔI",
+   "diem_som": "62",
+   "diem_muon": "68",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "021",
+   "loi": "Con cái và gia đình: phe cưới sớm thắng.",
+   "boi_canh": "bang_diem",
+   "tu": "GIA ĐÌNH: SỚM THẮNG",
+   "moc": "MỐC 30 TUỔI",
+   "diem_som": "62",
+   "diem_muon": "68",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "022",
+   "loi": "Điểm hạnh phúc: cưới muộn sáu mươi tám, cưới sớm sáu mươi hai.",
+   "boi_canh": "bang_diem",
+   "tu": "68 — 62",
+   "moc": "MỐC 30 TUỔI",
+   "diem_som": "62",
+   "diem_muon": "68",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "023",
+   "loi": "Một bên mệt nhưng không cô đơn. Một bên tự do nhưng về nhà không có ai.",
+   "boi_canh": "bang_diem",
+   "tu": "",
+   "moc": "MỐC 30 TUỔI",
+   "diem_som": "62",
+   "diem_muon": "68",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "024",
+   "loi": "Nếu là bạn, bạn chọn bên nào?",
+   "boi_canh": "bang_diem",
+   "tu": "BẠN CHỌN BÊN NÀO?",
+   "moc": "",
+   "diem_som": "62",
+   "diem_muon": "68",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "025",
+   "loi": "Năm ba mươi mốt, con Nam vào lớp một. Thuý đi làm lại.",
+   "boi_canh": "truong_hoc",
+   "tu": "VÀO LỚP MỘT",
+   "moc": "31 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "kem_con"
+    ],
+    [
+     "thuy",
+     "buoc_di"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "026",
+   "loi": "Nhà có hai đồng lương. Nhưng sáng đưa con, chiều đón con, tối kèm con học.",
+   "boi_canh": "truong_hoc",
+   "tu": "HAI ĐỒNG LƯƠNG",
+   "moc": "31 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "thuy",
+     "met_moi"
+    ],
+    [
+     "nam",
+     "met_moi"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "027",
+   "loi": "Hai vợ chồng gần như không còn lúc nào nói chuyện với nhau.",
+   "boi_canh": "nha_rieng",
+   "tu": "KHÔNG CÒN GÌ ĐỂ NÓI",
+   "moc": "32 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "mot_minh"
+    ],
+    [
+     "thuy",
+     "mot_minh"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "028",
+   "loi": "Ai cũng khen vợ Dũng hiền, con Dũng ngoan.",
+   "boi_canh": "nha_rieng",
+   "tu": "AI CŨNG KHEN",
+   "moc": "32 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "029",
+   "loi": "Năm ba mươi ba, Dũng ly hôn. Mười năm sống chung, vẫn là hai người lạ.",
+   "boi_canh": "toa_an",
+   "tu": "LY HÔN",
+   "moc": "33 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "ky_giay"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "030",
+   "loi": "Cùng năm đó, phe cưới muộn bắt đầu cưới.",
+   "boi_canh": "dam_cuoi",
+   "tu": "BẮT ĐẦU CƯỚI",
+   "moc": "33 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "om_nhau"
+    ],
+    [
+     "tu",
+     "om_nhau"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "031",
+   "loi": "Quyên chọn rất kỹ. Cưới khi đã có nhà, có xe, có nghề trong tay.",
+   "boi_canh": "dam_cuoi",
+   "tu": "CHỌN RẤT KỸ",
+   "moc": "33 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "vui_mung"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "032",
+   "loi": "Nhưng sống một mình mười năm, đến chuyện xếp bát trong bếp cũng phải học nhường nhau.",
+   "boi_canh": "nha_rieng",
+   "tu": "HỌC NHƯỜNG NHAU",
+   "moc": "34 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "cai_nhau"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "033",
+   "loi": "Tú thì khác. Bạn bè đều có con, Tú sợ mình già.",
+   "boi_canh": "dam_cuoi",
+   "tu": "SỢ MÌNH GIÀ",
+   "moc": "34 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "tu",
+     "met_moi"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "034",
+   "loi": "Quen ba tháng là cưới.",
+   "boi_canh": "dam_cuoi",
+   "tu": "QUEN 3 THÁNG",
+   "moc": "34 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "tu",
+     "om_nhau"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "035",
+   "loi": "Bảo cưới năm ba mươi lăm. Hai năm vẫn chưa có tin vui.",
+   "boi_canh": "benh_vien",
+   "tu": "CHƯA CÓ TIN VUI",
+   "moc": "35 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "mot_minh"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "036",
+   "loi": "Phải đi khám, phải chạy chữa. Ba mươi bảy tuổi mới có con đầu lòng.",
+   "boi_canh": "benh_vien",
+   "tu": "37 MỚI CÓ CON",
+   "moc": "37 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "tho_doc"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "037",
+   "loi": "Bảo làm bố khi đã chín chắn, kiên nhẫn hơn hẳn hồi hai mươi lăm.",
+   "boi_canh": "nha_rieng",
+   "tu": "CHÍN CHẮN HƠN",
+   "moc": "37 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "be_con"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "038",
+   "loi": "Nhưng thức đêm ở tuổi ba mươi bảy mệt hơn nhiều. Sáng nào cũng đau lưng.",
+   "boi_canh": "nha_rieng",
+   "tu": "ĐAU LƯNG",
+   "moc": "37 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "met_moi"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "039",
+   "loi": "Mốc ba mươi tám. Cưới muộn sáu mươi sáu, cưới sớm sáu mươi bốn.",
+   "boi_canh": "bang_diem",
+   "tu": "66 — 64",
+   "moc": "MỐC 38 TUỔI",
+   "diem_som": "64",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "040",
+   "loi": "Chỉ còn cách nhau hai điểm.",
+   "boi_canh": "bang_diem",
+   "tu": "CÁCH 2 ĐIỂM",
+   "moc": "MỐC 38 TUỔI",
+   "diem_som": "64",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "041",
+   "loi": "Phần sau, bạn đoán phe nào vươn lên?",
+   "boi_canh": "bang_diem",
+   "tu": "PHE NÀO VƯƠN LÊN?",
+   "moc": "",
+   "diem_som": "64",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "042",
+   "loi": "Năm bốn mươi mốt, con Nam đậu đại học. Cả họ ăn mừng.",
+   "boi_canh": "nha_rieng",
+   "tu": "ĐẬU ĐẠI HỌC",
+   "moc": "41 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "vui_mung"
+    ],
+    [
+     "thuy",
+     "vui_mung"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "043",
+   "loi": "Nhưng học phí cộng tiền trọ trên thành phố, tháng nào cũng phải gửi lên.",
+   "boi_canh": "nha_rieng",
+   "tu": "THÁNG NÀO CŨNG GỬI",
+   "moc": "41 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "tho_doc"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "044",
+   "loi": "Hai vợ chồng lại thắt lưng buộc bụng thêm một lần nữa.",
+   "boi_canh": "bua_com",
+   "tu": "THẮT LƯNG BUỘC BỤNG",
+   "moc": "41 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "met_moi"
+    ],
+    [
+     "thuy",
+     "met_moi"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "045",
+   "loi": "Lần đầu tiên sau mười tám năm, Nam và Thuý đi chơi chỉ có hai người.",
+   "boi_canh": "cong_vien",
+   "tu": "SAU 18 NĂM",
+   "moc": "42 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "nam_tay"
+    ],
+    [
+     "thuy",
+     "nam_tay"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "046",
+   "loi": "Bốn mươi hai tuổi vẫn còn khoẻ, cuối tuần còn đá bóng với con trai.",
+   "boi_canh": "cong_vien",
+   "tu": "CÒN ĐÁ BÓNG",
+   "moc": "42 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "buoc_di"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "047",
+   "loi": "Về đến nhà, phòng con trống, Thuý vẫn quen tay nấu cơm cho ba người.",
+   "boi_canh": "bua_com",
+   "tu": "VẪN NẤU CHO BA NGƯỜI",
+   "moc": "42 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "thuy",
+     "mot_minh"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "048",
+   "loi": "Bên phe cưới muộn, Quyên bị kẹp giữa hai đầu.",
+   "boi_canh": "nha_rieng",
+   "tu": "KẸP GIỮA HAI ĐẦU",
+   "moc": "43 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "met_moi"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "049",
+   "loi": "Con mới học lớp ba, vừa được giải vẽ tranh. Bố mẹ Quyên đã ngoài bảy mươi, bắt đầu hay ốm.",
+   "boi_canh": "benh_vien",
+   "tu": "CON LỚP 3 · BỐ MẸ NGOÀI 70",
+   "moc": "43 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "kem_con"
+    ],
+    [
+     "tu",
+     "tho_doc"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "050",
+   "loi": "Sáng đưa con đi học, trưa vào viện thăm bố, chiều lại đi đón con.",
+   "boi_canh": "benh_vien",
+   "tu": "MỘT NGÀY BA CHẶNG",
+   "moc": "43 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "buoc_di"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "051",
+   "loi": "Bảo có nhà riêng, con học trường tốt. Nhưng bốn mươi ba tuổi bế con không nổi nữa.",
+   "boi_canh": "nha_rieng",
+   "tu": "BẾ CON KHÔNG NỔI",
+   "moc": "43 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "met_moi"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "052",
+   "loi": "Đá bóng với con mười phút đã thở dốc.",
+   "boi_canh": "cong_vien",
+   "tu": "10 PHÚT ĐÃ THỞ DỐC",
+   "moc": "43 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "tho_doc"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "053",
+   "loi": "Còn Tú, người cưới vội vì sợ già, năm bốn mươi ba thì ly hôn.",
+   "boi_canh": "toa_an",
+   "tu": "LY HÔN",
+   "moc": "43 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "tu",
+     "ky_giay"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "054",
+   "loi": "Mốc bốn mươi lăm. Phe cưới sớm bắt đầu được tự do, nhưng đã có ba cặp đổ vỡ.",
+   "boi_canh": "bang_diem",
+   "tu": "3 CẶP ĐỔ VỠ",
+   "moc": "MỐC 45 TUỔI",
+   "diem_som": "66",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "055",
+   "loi": "Phe cưới muộn ít đổ vỡ hơn, nhưng đang gánh cả con nhỏ lẫn bố mẹ già.",
+   "boi_canh": "bang_diem",
+   "tu": "GÁNH CẢ HAI ĐẦU",
+   "moc": "MỐC 45 TUỔI",
+   "diem_som": "66",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "056",
+   "loi": "Điểm hạnh phúc: sáu mươi sáu đều. Hoà.",
+   "boi_canh": "bang_diem",
+   "tu": "66 — 66 HOÀ",
+   "moc": "MỐC 45 TUỔI",
+   "diem_som": "66",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "057",
+   "loi": "Chỉ còn năm năm cuối. Bạn nghĩ ai sẽ hạnh phúc hơn?",
+   "boi_canh": "bang_diem",
+   "tu": "CÒN 5 NĂM CUỐI",
+   "moc": "",
+   "diem_som": "66",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "058",
+   "loi": "Năm bốn mươi tám, Nam lên chức ông nội.",
+   "boi_canh": "nha_rieng",
+   "tu": "LÊN CHỨC ÔNG",
+   "moc": "48 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "be_con"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "059",
+   "loi": "Tết năm năm mươi tuổi, nhà đủ con, đủ dâu, đủ cháu. Ba thế hệ quây một mâm.",
+   "boi_canh": "bua_com",
+   "tu": "BA THẾ HỆ MỘT MÂM",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 8,
+   "dien": [
+    [
+     "nam",
+     "nang_ly"
+    ],
+    [
+     "thuy",
+     "vui_mung"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "060",
+   "loi": "Nhưng con cái lại nhờ ông bà trông cháu. Vừa được tự do mấy năm, Thuý lại thức đêm.",
+   "boi_canh": "nha_rieng",
+   "tu": "LẠI THỨC ĐÊM",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "thuy",
+     "ru_con"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "061",
+   "loi": "Dũng ly hôn từ lâu, con đã lớn. Bốn mươi bảy tuổi, Dũng đi học vẽ.",
+   "boi_canh": "cong_vien",
+   "tu": "ĐI HỌC VẼ",
+   "moc": "47 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "vui_mung"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "062",
+   "loi": "Đi du lịch, sống cho mình. Nhưng có những đêm Dũng tự hỏi: giá như hồi đó đừng cưới vội.",
+   "boi_canh": "cong_vien",
+   "tu": "GIÁ NHƯ ĐỪNG VỘI",
+   "moc": "47 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "dung",
+     "mot_minh"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "063",
+   "loi": "Con Bảo vào cấp ba, cao bằng bố. Đúng tuổi học phí cao nhất.",
+   "boi_canh": "truong_hoc",
+   "tu": "HỌC PHÍ CAO NHẤT",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "kem_con"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "064",
+   "loi": "Bạn bè cùng tuổi đã tính nghỉ ngơi. Bảo còn phải đi làm thêm mười năm nữa.",
+   "boi_canh": "van_phong",
+   "tu": "THÊM 10 NĂM NỮA",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "bao",
+     "lam_viec"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "065",
+   "loi": "Quyên có một tuổi trẻ không hối tiếc, lại cưới đúng người.",
+   "boi_canh": "cong_vien",
+   "tu": "KHÔNG HỐI TIẾC",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "nam_tay"
+    ],
+    [
+     "tu",
+     "nam_tay"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "066",
+   "loi": "Tối nào hai vợ chồng cũng nắm tay đi dạo.",
+   "boi_canh": "cong_vien",
+   "tu": "NẮM TAY ĐI DẠO",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "nam_tay"
+    ],
+    [
+     "tu",
+     "nam_tay"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "067",
+   "loi": "Nhưng Quyên biết, ngày con cưới vợ thì mình đã gần bảy mươi.",
+   "boi_canh": "cong_vien",
+   "tu": "KHI ĐÓ ĐÃ GẦN 70",
+   "moc": "50 TUỔI",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "mot_minh"
+    ]
+   ],
+   "co": "gan"
+  },
+  {
+   "id": "068",
+   "loi": "Mốc năm mươi tuổi. Cưới sớm sáu mươi bảy, cưới muộn sáu mươi sáu.",
+   "boi_canh": "bang_diem",
+   "tu": "67 — 66",
+   "moc": "MỐC 50 TUỔI",
+   "diem_som": "67",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "069",
+   "loi": "Hai mươi bảy năm, hơn nhau đúng một điểm.",
+   "boi_canh": "bang_diem",
+   "tu": "HƠN NHAU 1 ĐIỂM",
+   "moc": "MỐC 50 TUỔI",
+   "diem_som": "67",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "070",
+   "loi": "Nhưng nhìn vào từng người thì khác hẳn.",
+   "boi_canh": "bang_diem",
+   "tu": "TỪNG NGƯỜI KHÁC HẲN",
+   "moc": "",
+   "diem_som": "67",
+   "diem_muon": "66",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "dung"
+    ],
+    [
+     "quyen",
+     "dung"
+    ]
+   ],
+   "co": "xa"
+  },
+  {
+   "id": "071",
+   "loi": "Người hạnh phúc nhất phe cưới sớm là Nam và Thuý. Yêu nhau từ thời sinh viên, cùng đi qua những năm nghèo nhất.",
+   "boi_canh": "ket",
+   "tu": "NAM · THUÝ",
+   "moc": "HẠNH PHÚC NHẤT",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "nam",
+     "om_nhau"
+    ],
+    [
+     "thuy",
+     "om_nhau"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "072",
+   "loi": "Người hạnh phúc nhất phe cưới muộn là Quyên. Sống trọn tuổi trẻ, đợi gặp đúng người mới cưới.",
+   "boi_canh": "ket",
+   "tu": "QUYÊN",
+   "moc": "HẠNH PHÚC NHẤT",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "quyen",
+     "vui_mung"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "073",
+   "loi": "Người kém hạnh phúc nhất là Tú. Cưới vội năm ba mươi tư chỉ vì sợ mình đã lớn tuổi.",
+   "boi_canh": "ket",
+   "tu": "TÚ",
+   "moc": "KÉM NHẤT",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "tu",
+     "ngoi_guc"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "074",
+   "loi": "Năm mươi tuổi, Tú sống một mình, cuối tuần mới được gặp con.",
+   "boi_canh": "ket",
+   "tu": "SỐNG MỘT MÌNH",
+   "moc": "KÉM NHẤT",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 0,
+   "dien": [
+    [
+     "tu",
+     "mot_minh"
+    ]
+   ],
+   "co": "vua"
+  },
+  {
+   "id": "075",
+   "loi": "Cưới sớm hay cưới muộn không quan trọng bằng cưới đúng người.",
+   "boi_canh": "ket",
+   "tu": "CƯỚI ĐÚNG NGƯỜI",
+   "moc": "",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 20,
+   "dien": [],
+   "co": "xa"
+  },
+  {
+   "id": "076",
+   "loi": "Nếu được chọn lại, bạn cưới năm bao nhiêu tuổi?",
+   "boi_canh": "ket",
+   "tu": "BẠN CHỌN TUỔI NÀO?",
+   "moc": "",
+   "diem_som": "",
+   "diem_muon": "",
+   "dam": 20,
+   "dien": [],
+   "co": "xa"
+  }
+ ]
+}

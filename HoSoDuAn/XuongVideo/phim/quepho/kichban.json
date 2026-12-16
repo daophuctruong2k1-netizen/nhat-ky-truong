@@ -1,0 +1,1721 @@
+[
+ {
+  "so": 1,
+  "chu": "Một ngôi làng ven sông. Hai trăm người cùng tuổi hai mươi, cùng học hết lớp mười hai.",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 2,
+  "chu": "Một trăm người có đất của cha mẹ, nhưng không có nghề nào trong tay.",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 3,
+  "chu": "Một trăm người có nghề học được, nhưng lên thành phố thì không có một mét vuông nào.",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 4,
+  "chu": "Xã dựng một tấm bảng gỗ ở đầu cầu: AI ĐI THÌ ĐI, AI Ở THÌ Ở. HAI MƯƠI NĂM SAU GẶP LẠI.",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 5,
+  "chu": "Không ai được giúp bên kia. Không ai được quay đầu giữa chừng.",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 6,
+  "chu": "Mỗi năm hệ thống chấm cho mỗi phe một điểm sống còn từ không đến một trăm.",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 7,
+  "chu": "Hai mươi năm sau, bên nào còn ngủ được tới sáng?",
+  "nam": 0,
+  "chuong": "LUẬT CHƠI",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": true,
+  "the": ""
+ },
+ {
+  "so": 8,
+  "chu": "Phe thành phố xuống xe lúc bốn giờ sáng. Chín mươi hai người thuê chung mười hai phòng.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "thanh_pho",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 9,
+  "chu": "Tám người chưa xin được việc, ăn mì gói đến ngày thứ mười một.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "thanh_pho",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 10,
+  "chu": "Phe ở quê thì không phải tìm chỗ ngủ. Nhà có sẵn, gạo có sẵn, rau sau vườn có sẵn.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 11,
+  "chu": "Ở làng người ta nói: đi hay ở không quyết định, bám hay bỏ mới quyết định. Chưa ai hiểu câu đó.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 12,
+  "chu": "Hạnh Tạp Hoá mở lại cái quán của mẹ, bán từ gói muối đến cuộn chỉ.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [
+   "hanh"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "HẠNH TẠP HOÁ"
+ },
+ {
+  "so": 13,
+  "chu": "Sơn Ao Tôm vay ba mươi triệu đào ao, đi chân đất, dép tổ ong vá tới ba chỗ.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 14,
+  "chu": "Cô Lài về trường làng dạy lớp ba, lương ba triệu hai.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": null,
+  "dien": [
+   "lai"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "CÔ LÀI"
+ },
+ {
+  "so": 15,
+  "chu": "Điểm năm thứ nhất: phe quê bảy mươi tư, phe phố ba mươi mốt.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 16,
+  "chu": "Nếu dừng ở đây, ở quê thắng đậm. Nhưng còn mười chín năm nữa.",
+  "nam": 1,
+  "chuong": "NĂM THỨ NHẤT",
+  "canh": "lang_que",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 17,
+  "chu": "Thành phố bắt đầu chia người. Ba mươi bảy người đã có bảo hiểm, hai mươi hai người vẫn thời vụ.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "thanh_pho",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 18,
+  "chu": "Kiên Kho Hàng quản mười hai người bốc hàng, lương mười bốn triệu.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "thanh_pho",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [
+   "kien"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "KIÊN KHO HÀNG"
+ },
+ {
+  "so": 19,
+  "chu": "Trang nghỉ bán thuê, dọn ra vỉa hè bán hàng của mình. Tháng đầu lỗ bốn triệu.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "thanh_pho",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 20,
+  "chu": "Và chín người bắt xe về làng giữa đêm, không nói với ai một tiếng.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "thanh_pho",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 21,
+  "chu": "Chín người này, hai mươi năm sau mới là câu trả lời thật của phim. Nhưng chưa tới lúc.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "thanh_pho",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 22,
+  "chu": "Ở quê, ao tôm của Sơn trúng lứa đầu, lãi tám mươi triệu. Cả làng kéo đến xem.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "ven_song",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 23,
+  "chu": "Sơn vay thêm, đào ba ao nữa. Dép tổ ong vẫn ba chỗ vá.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "ven_song",
+  "diem": [
+   74,
+   31
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 24,
+  "chu": "Điểm năm thứ ba: quê bảy mươi sáu, phố bốn mươi tám.",
+  "nam": 3,
+  "chuong": "CHÍN NGƯỜI BỎ CUỘC",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 25,
+  "chu": "Theo bạn, năm thứ bảy phe nào gãy trước?",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": true,
+  "the": ""
+ },
+ {
+  "so": 26,
+  "chu": "Phe ở quê. Và gãy không phải vì lười.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 27,
+  "chu": "Con sông đổi dòng. Nước mặn lấn vào. Ba ao tôm của Sơn chết trắng trong bốn ngày.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 28,
+  "chu": "Sơn mất tám trăm triệu, trong đó sáu trăm là tiền vay ngân hàng.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 29,
+  "chu": "Mười bốn hộ nuôi tôm khác cùng chết ao. Họ mất ít tiền hơn Sơn, vì không ai dám vay nhiều như Sơn.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 30,
+  "chu": "Nhưng cả mười bốn hộ đều mất cái nghề duy nhất họ biết làm.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 31,
+  "chu": "Đất thì vẫn còn đó. Đất mặn không trồng được gì.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "ven_song",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 32,
+  "chu": "Ở thành phố, Trang mở cửa hàng thứ hai, thuê bốn nhân viên.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "thanh_pho",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 33,
+  "chu": "Phe phố cũng có người gãy. Đạt làm công trình, ngã giàn giáo tầng ba, gãy hai đốt sống.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "thanh_pho",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [
+   "dat"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "ĐẠT ĐẦU CẦU"
+ },
+ {
+  "so": 34,
+  "chu": "Công ty trả bốn mươi triệu rồi thôi việc. Đạt về quê bằng xe cứu thương, ngồi xe lăn từ đó.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "thanh_pho",
+  "diem": [
+   76,
+   48
+  ],
+  "dien": [
+   "dat"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "ĐẠT ĐẦU CẦU"
+ },
+ {
+  "so": 35,
+  "chu": "Điểm năm thứ bảy: quê bốn mươi mốt, phố sáu mươi chín.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "thanh_pho",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 36,
+  "chu": "Hai mươi tám điểm. Phe ở quê vừa mất tất cả những gì họ dẫn trước.",
+  "nam": 7,
+  "chuong": "SÔNG ĐỔI DÒNG",
+  "canh": "thanh_pho",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 37,
+  "chu": "Sơn ba mươi tuổi, nợ sáu trăm triệu, ao mặn, không nghề nào khác.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 38,
+  "chu": "Ngân hàng tới nhà ba lần. Vợ Sơn đi làm công nhân ở khu công nghiệp cách nhà hai mươi cây.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 39,
+  "chu": "Sơn không bán đất. Sơn ra bờ ao ngồi, nhìn nước mặn, mỗi ngày.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 40,
+  "chu": "Rồi Sơn bắt đầu thử. Bỏ muối vào xô, đổ nước ngọt, đo độ mặn bằng cái trứng gà nổi hay chìm.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 41,
+  "chu": "Ba năm liền Sơn thử mười chín thứ. Mười tám thứ chết.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 42,
+  "chu": "Thứ thứ mười chín sống được: cây chuối nước mặn, giống của bên Trà Vinh.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 43,
+  "chu": "Chuối không đáng tiền. Một buồng bán được tám mươi nghìn.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 44,
+  "chu": "Nhưng lá chuối thì xanh, to, dai, và mọc quanh năm trên đất mà không ai trồng được gì.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 45,
+  "chu": "Sơn trồng kín bốn ao. Cả làng bảo thằng đó điên, trồng chuối để bán lá.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   41,
+   69
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 46,
+  "chu": "Điểm năm thứ mười: quê bốn mươi lăm, phố bảy mươi mốt.",
+  "nam": 10,
+  "chuong": "SƠN KHÔNG CHỊU BỎ",
+  "canh": "ven_song",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 47,
+  "chu": "Năm thứ mười hai, làng có sóng bốn G. Hạnh bốn mươi tuổi, học quay video bán hàng.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [
+   "hanh"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "HẠNH TẠP HOÁ"
+ },
+ {
+  "so": 48,
+  "chu": "Ba tháng đầu mỗi video được hai trăm lượt xem. Hạnh định bỏ.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [
+   "hanh"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "HẠNH TẠP HOÁ"
+ },
+ {
+  "so": 49,
+  "chu": "Tháng thứ tư, Hạnh quay cảnh gói bánh tét. Video được chín mươi nghìn lượt.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [
+   "hanh"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "HẠNH TẠP HOÁ"
+ },
+ {
+  "so": 50,
+  "chu": "Đơn hàng từ bốn mươi tỉnh đổ về cái quán tạp hoá ngày xưa.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 51,
+  "chu": "Nhưng gói bánh tét cần lá chuối. Mà lá chuối chợ thì héo trong một ngày đường.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 52,
+  "chu": "Lá còn xanh duy nhất trong vùng là lá chuối nước mặn, trồng trên bốn cái ao chết của Sơn.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 53,
+  "chu": "Người cả làng bảo điên, giờ là người duy nhất có thứ Hạnh cần.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [
+   "hanh"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "HẠNH TẠP HOÁ"
+ },
+ {
+  "so": 54,
+  "chu": "Hạnh thuê sáu hộ chết ao gói bánh. Sơn bán lá, mỗi tháng bảy triệu, trả nợ ba triệu.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   45,
+   71
+  ],
+  "dien": [
+   "hanh",
+   "son"
+  ],
+  "dam": 0,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 55,
+  "chu": "Điểm năm thứ mười hai: quê sáu mươi hai, phố bảy mươi.",
+  "nam": 12,
+  "chuong": "KẺ GỤC CỨU NGƯỜI ĐỨNG",
+  "canh": "lang_que",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 56,
+  "chu": "Trang có năm cửa hàng, doanh thu một tỉ tư một tháng.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 57,
+  "chu": "Trang ba mươi lăm tuổi, chưa có con, ngủ bốn tiếng một đêm, uống thuốc dạ dày hằng ngày.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 58,
+  "chu": "Kiên lấy vợ cùng quê, hai đứa con, thuê căn hộ chín triệu một tháng.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [
+   "kien"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "KIÊN KHO HÀNG"
+ },
+ {
+  "so": 59,
+  "chu": "Bố Kiên ốm ở quê. Kiên về được hai ngày rồi phải lên lại.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [
+   "kien"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "KIÊN KHO HÀNG"
+ },
+ {
+  "so": 60,
+  "chu": "Năm thứ mười bảy bố Kiên mất. Kiên nhận tin lúc đang họp. Về đến nhà thì đã liệm xong.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [
+   "kien"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "KIÊN KHO HÀNG"
+ },
+ {
+  "so": 61,
+  "chu": "Trong một trăm người lên phố, bốn mươi ba người từng lỡ đám tang của người thân. Ở làng, con số đó là bốn.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 62,
+  "chu": "Đi hay ở không quyết định. Bám hay bỏ mới quyết định. Giờ thì cả hai phe đều hiểu.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   62,
+   70
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 63,
+  "chu": "Điểm năm thứ mười lăm: quê sáu mươi tám, phố sáu mươi bảy.",
+  "nam": 15,
+  "chuong": "CÁI GIÁ CỦA PHE PHỐ",
+  "canh": "thanh_pho",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 64,
+  "chu": "Vợ Sơn bị u tuyến giáp. Bệnh viện huyện không mổ được.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "thanh_pho",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 65,
+  "chu": "Hai vợ chồng đi xe khách sáu tiếng lên thành phố, nằm hành lang hai đêm chờ giường.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "thanh_pho",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 66,
+  "chu": "Người xếp được chỗ cho họ là Trang, bạn cùng lớp mười hai, giờ quen giám đốc bệnh viện.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "thanh_pho",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 67,
+  "chu": "Luật chơi cấm giúp nhau. Trang vẫn gọi điện.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "thanh_pho",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 68,
+  "chu": "Hệ thống trừ Trang năm điểm. Trang nói: để tao trừ.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "thanh_pho",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 69,
+  "chu": "Đạt ngồi xe lăn, mở tiệm sửa xe máy ngay đầu cầu.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "dat"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "ĐẠT ĐẦU CẦU"
+ },
+ {
+  "so": 70,
+  "chu": "Biển hiệu của Đạt là tấm bảng gỗ năm xưa, đã mục, lật mặt sau sơn lại.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "dat",
+   "son"
+  ],
+  "dam": 0,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 71,
+  "chu": "Tiệm của Đạt là chỗ cả hai phe đều ghé: một bên vá xe, một bên gửi xe trước khi lên thành phố.",
+  "nam": 17,
+  "chuong": "TRANG PHÁ LUẬT",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [
+   "dat"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "ĐẠT ĐẦU CẦU"
+ },
+ {
+  "so": 72,
+  "chu": "Bạn đoán trong hai trăm người, ai là người ngủ ngon nhất?",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": true,
+  "the": ""
+ },
+ {
+  "so": 73,
+  "chu": "Rằm tháng giêng năm thứ hai mươi, hai trăm người hẹn nhau về làng.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 74,
+  "chu": "Về được một trăm bảy mươi tư người.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 75,
+  "chu": "Mười một người đã mất: sáu tai nạn, ba bệnh, hai không ai biết.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 76,
+  "chu": "Mười lăm người không về, không ai liên lạc được.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 77,
+  "chu": "Họ ngồi kín sân đình, hai phe lẫn vào nhau, không còn phân biệt được ai bên nào.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 78,
+  "chu": "Hệ thống đọc bảng tổng kết.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 14,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 79,
+  "chu": "Tiền: phe phố hơn hai mươi tám điểm. Tài sản trung bình một tỉ hai, gấp hai phẩy sáu lần phe quê.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 80,
+  "chu": "Nhưng mười chín người phe phố đang nợ ngân hàng trên năm trăm triệu.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 81,
+  "chu": "Nhà: chín mươi mốt người phe quê có nhà không phải trả góp.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 82,
+  "chu": "Sức khoẻ: phe quê hơn mười hai điểm. Giấc ngủ: phe quê hơn hai mươi ba điểm.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 83,
+  "chu": "Người thân bên cạnh lúc ốm: phe quê hơn ba mươi mốt điểm.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   68,
+   67
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 84,
+  "chu": "Điểm sống còn cuối cùng: phe ở quê sáu mươi chín, phe lên phố sáu mươi tám.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 85,
+  "chu": "Chênh nhau đúng một điểm, sau hai mươi năm.",
+  "nam": 20,
+  "chuong": "GẶP LẠI",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 86,
+  "chu": "Người giàu nhất là Trang, phe thành phố. Một tỉ tư một tháng.",
+  "nam": 20,
+  "chuong": "AI THẮNG AI THUA",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 87,
+  "chu": "Người khoẻ nhất là cô Lài, phe ở quê, hai mươi năm chưa nằm viện một ngày.",
+  "nam": 20,
+  "chuong": "AI THẮNG AI THUA",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "lai"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "CÔ LÀI"
+ },
+ {
+  "so": 88,
+  "chu": "Người ngủ ngon nhất là Đạt, người ngồi xe lăn.",
+  "nam": 20,
+  "chuong": "AI THẮNG AI THUA",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "dat"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "ĐẠT ĐẦU CẦU"
+ },
+ {
+  "so": 89,
+  "chu": "Đạt nói: tao mất cái chân, nhưng tao có cái cầu, ngày nào cũng có người ghé.",
+  "nam": 20,
+  "chuong": "AI THẮNG AI THUA",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "dat"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "ĐẠT ĐẦU CẦU"
+ },
+ {
+  "so": 90,
+  "chu": "Còn Sơn? Sơn bốn mươi tuổi, hết nợ năm thứ mười tám, có bốn ao chuối và một đôi dép tổ ong vá tới năm chỗ.",
+  "nam": 20,
+  "chuong": "AI THẮNG AI THUA",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 91,
+  "chu": "Sơn không giàu nhất. Nhưng cả hai phe đều phải mua lá của Sơn.",
+  "nam": 20,
+  "chuong": "AI THẮNG AI THUA",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 92,
+  "chu": "Còn chín người bỏ cuộc năm thứ ba thì sao?",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 93,
+  "chu": "Họ về quá muộn để giữ được đất, quá sớm để học được nghề.",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 94,
+  "chu": "Ruộng đã chia cho anh em. Nghề ở phố mới làm ba năm, chưa đủ để ai thuê.",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 95,
+  "chu": "Hai mươi năm sau, cả chín người vẫn đi làm thuê. Không đất, không nghề, không nhà riêng.",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 96,
+  "chu": "Điểm trung bình của chín người đó: ba mươi tư.",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 97,
+  "chu": "Thấp hơn phe thấp nhất tới ba mươi tư điểm.",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 98,
+  "chu": "Họ không thuộc phe nào cả. Họ là phe thứ ba: phe quay về giữa đường.",
+  "nam": 20,
+  "chuong": "CHÍN NGƯỜI",
+  "canh": "ruong",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 99,
+  "chu": "Sơn ở lại quê, mất tám trăm triệu, ba năm thử mười chín thứ, cuối cùng sống được.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "son"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "SƠN AO TÔM"
+ },
+ {
+  "so": 100,
+  "chu": "Trang lên phố, hai mươi năm, giàu nhất làng.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 101,
+  "chu": "Cô Lài ở quê hai mươi năm, khoẻ nhất làng.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "lai"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "CÔ LÀI"
+ },
+ {
+  "so": 102,
+  "chu": "Chín người đi được ba năm rồi về, không được gì cả.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 103,
+  "chu": "Cái chênh thật sự không nằm giữa đi và ở. Chỉ có một điểm.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 104,
+  "chu": "Nó nằm giữa người bám tới cùng và người quay về giữa đường. Ba mươi tư điểm.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 105,
+  "chu": "À, còn năm điểm Trang bị trừ vì gọi điện xin giường bệnh.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [
+   "trang"
+  ],
+  "dam": 4,
+  "cau_hoi": false,
+  "the": "TRANG"
+ },
+ {
+  "so": 106,
+  "chu": "Hệ thống ghi: vi phạm luật chơi, giữ được một mạng người. Trả lại.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   68
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 107,
+  "chu": "Nên thật ra hai phe hoà nhau. Sáu mươi chín đều.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 108,
+  "chu": "Đi hay ở không quyết định. Bám hay bỏ mới quyết định.",
+  "nam": 20,
+  "chuong": "BÀI HỌC",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ },
+ {
+  "so": 109,
+  "chu": "Nếu bạn là một trong hai trăm người đó, bạn bước qua cầu hay bạn quay lưng lại?",
+  "nam": 20,
+  "chuong": "KẾT",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": true,
+  "the": ""
+ },
+ {
+  "so": 110,
+  "chu": "Và bạn trụ được mấy năm?",
+  "nam": 20,
+  "chuong": "KẾT",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": true,
+  "the": ""
+ },
+ {
+  "so": 111,
+  "chu": "Viết xuống bình luận. Đừng là người thứ mười.",
+  "nam": 20,
+  "chuong": "KẾT",
+  "canh": "lang_que",
+  "diem": [
+   69,
+   69
+  ],
+  "dien": [],
+  "dam": 9,
+  "cau_hoi": false,
+  "the": ""
+ }
+]

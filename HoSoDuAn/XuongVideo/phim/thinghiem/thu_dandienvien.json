@@ -1,0 +1,50 @@
+{
+  "a": {
+    "ma": "a",
+    "ten": "a",
+    "gioi": "nam",
+    "tuoi": "tre",
+    "nghe": "vanphong",
+    "ao": "#eef2f6",
+    "quan": "#39465c",
+    "toc": "#2f2218",
+    "kieu_toc": "ngan",
+    "da": "#e0b088",
+    "rau": false,
+    "kinh": false,
+    "khuyen": false,
+    "phu_kien": []
+  },
+  "b": {
+    "ma": "b",
+    "ten": "b",
+    "gioi": "nu",
+    "tuoi": "tre",
+    "nghe": "vanphong",
+    "ao": "#dfe7ef",
+    "quan": "#39465c",
+    "toc": "#241a12",
+    "kieu_toc": "bui",
+    "da": "#d6a97f",
+    "rau": false,
+    "kinh": false,
+    "khuyen": true,
+    "phu_kien": []
+  },
+  "c": {
+    "ma": "c",
+    "ten": "c",
+    "gioi": "nu",
+    "tuoi": "gia",
+    "nghe": "nongdan",
+    "ao": "#6b4a32",
+    "quan": "#4a5a3c",
+    "toc": "#b9b4ae",
+    "kieu_toc": "bui",
+    "da": "#e8bd96",
+    "rau": false,
+    "kinh": false,
+    "khuyen": true,
+    "phu_kien": []
+  }
+}

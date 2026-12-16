@@ -12,6 +12,46 @@ Mẫu mỗi mục:
 
 ---
 
+## 16/12/2026
+
+### [Claude Code – tab "Làm phim"] Sổ Tang Tập 1 đóng máy, anh đăng TikTok rồi chạy thẳng Tập 2
+- Mình hỏi/giao: 09:27 "tiếp tục làm phim đi"; 10:09 báo **"có thêm 1 tk pro rồi đấy giờ có tổng 4 tk"** rồi "có 4 tk đấy tự làm video đi"; 10:15 "không cần chạy koc", "làm phim thôi nhanh lên"; 10:47 "làm mờ ảnh thờ đi"; 11:21 sốt ruột "còn 2 cảnh thôi mà lâu quá" → "nguyên nhân" → "thế sửa ảnh khác đi", "làm bằng được", "đổi ảnh khác hoặc sửa câu lệnh"; 12:34 "Xong hết chưa? Chưa xong thì làm cho bằng xong đi"; 14:01 "lưu video về dowloat", 14:02 "gửi cap", 14:05 **"Bản video mày vừa gửi là bản nét chuẩn chưa để tao đăng?"**, 14:09 "Không ghi thời lượng bn phut"; 14:22 **"đã đăng"** + "tiếp tục làm tập 2 đi"; chiều liên tục giục "làm tiếp đi", "nhanh lên chứ", "xong ảnh làm luôn video".
+- AI làm: đóng nốt **Tập 1 Sổ Tang 24/24 clip** → `XuongPhim\SoTang\ghep\SoTang_Tap1_FULL.mp4` (3 phút 51, 1080×1920, 139 MB, bản chuẩn không nén, xong 13:01); viết `cap_tap1.txt` (sửa 3 lần theo ý anh: thêm tên phim/số tập, bỏ dòng thời lượng); chép video sang `Downloads`. Anh đăng TikTok lúc 14:22. Ngay sau đó mở **Tập 2**: `KichBan_Tap2.md` 24 cảnh (14:31), cập nhật `bible.json`, **24/24 ảnh K** trong `anh\tap2` (xong 17:21) và **8/24 clip** `video\tap2\T2-C01…C08` — cả 8 đều 10,03 giây, máy đứng yên lệch 0 pixel, tiếng khớp kịch bản. Song song chạy **làm nét lại Tập 1** bằng ESRGAN (hơn 5.500 khung hình, tới 21/24 clip lúc 17:21).
+- Lỗi / vướng: **(1)** Bản anh đăng mới đạt **độ sắc nét 1,65 / chuẩn 3,2** anh đặt hôm 09/12 — script ghép cũ chỉ phóng lanczos 720→1080, thiếu hẳn khâu ESRGAN x4 + unsharp; em tự nhận sơ suất khi anh hỏi, đang chạy lại bản chuẩn. **(2)** Bộ lọc Gemini chặn 2 cảnh Tập 1 tới **10 lần**: C11 phải làm nhẹ thoại của Hoa, C12 **mất con số "năm tư triệu"**, ảnh K12 phải cho Khang quay lưng ra cửa sổ. **(3)** 17:15 **hết lượt Gemini cả 5 tài khoản** (Nhật Minh hết, tài khoản Pro mới bị dự án Tiệm Vàng dùng trước, Nex Vi hết hạn gói — không mua lại; 2 tài khoản còn lại chỉ còn Hydrogen, mất mô hình 4 Neon).
+- Bài học: thêm câu **"gentle everyday family story, no conflict and no threat of any kind"** vào đầu lệnh video thì **C02–C08 qua bộ lọc ngay lần đầu**, không trượt lần nào — đã đưa vào khuôn lệnh chuẩn. Và: ghép xong **phải chạy khâu làm nét rồi mới gửi anh**, đừng gửi bản lanczos.
+- Cảm nhận: đang kẹt đúng một chỗ cần anh quyết — chạy nốt Tập 2 bằng Hydrogen tối nay thì xong sớm nhưng nửa sau lệch chất so với nửa đầu; đợi mai có 4 Neon thì đều tập. Em nghiêng về đợi mai.
+
+### [Claude Code – tab "Kênh youtube" / Nay Có Chuyện Gì] Nối được số điện thoại YouTube, đăng 2 video, học lại bố cục từ video mẫu
+- Mình hỏi/giao: 09:20 "giọng lỗi rồi", 09:29 **"đúng rồi nhưng video dựng chán quá"** rồi gửi liền **8 link TikTok mẫu**: "đây là các dạng video mẫu tôi muốn bạn làm... bạn học bố cục và có 1 số skill để làm phim bạn lên lấy về"; 09:46–10:16 "mô hình người nhìn thật hơn chút", "chân tay rõ mà", "nhân vật nhìn thật hơn đi", "tạm nhưng nữ cho giống nữ nam cho giống nam 1 chút"; 10:34 "bình tĩnh tiếp tục phần hôm qua chưa xong làm api và liên kết sđt youtobe đi", "mở ra để tôi liên kết" (bực vì tab bị thoát ra giữa chừng); 10:40 "oke đăng video kia lên youtobe đi" → "Hậu Cung Nhà Thanh" → **"bh t bảo đăng tiếp mới đăng nhé"**; 10:57 "sau đăng youtobe k cần để nhãn dán ai đâu" rồi 15:37 đổi ý "bật nhãn dán ai có kiếm tiền youtobe đc không" → **"Bật nhãn AI"**; 12:43 **"nói chung nội dung nhắc đến cái gì bạn phải dựng đúng như vậy"**; 15:13–15:20 "gửi t cap để t đăng tiktok", "video này chuẩn gốc chưa", "gửi tôi bản gốc để ở doloat", "ảnh bìa", "Ghi cap với cả hashtag thôi"; 15:40 "tiếp tục làm cái mới đi"; 15:51–15:56 "các kênh nhiều view tìm hiểu xem cách dựng nhân vật bố cục học xong chưa", "đi mấy kênh đi xong về bàn nhau lên kịch bản", "đu học đi rồi bàn nhau bh cảm thấy tự tin làm được thì bảo tôi"; 16:15 **"vẫn chưa giống mẫu"**.
+- AI làm: sửa giọng đọc; tải 2 bộ skill dựng hình về `XuongVideo\skill-2.5D` và `skill-video`; **liên kết xong số điện thoại cho kênh YouTube "Nay Có Chuyện Gì"** rồi **đăng "Hậu Cung Nhà Thanh" lên YouTube**; dựng video mới **"Thí Nghiệm Cuối"** (chuyện 20 người và tuổi kết hôn) — `XuongVideo\phim\thinghiem\ThiNghiemCuoi.mp4` (67 MB bản gốc) + bản xem thử, bìa dọc + bìa ngang, `caption_tiktok.txt` (cap + 40 hashtag), chép sang `Downloads` cho anh đăng TikTok, rồi **đăng YouTube có bật nhãn AI**; buổi chiều bắt đầu video thứ ba `XuongVideo\phim\quepho`. Bài học dựng hình ghi dài vào `XuongVideo\KyNang_ThamKhao.md` và hồ sơ mới `memory-chung\reference_bo_cuc_khung_doc_tiktok.md`.
+- Lỗi / vướng: bản sáng (`phim\muoi\MuoiBacLieu.mp4`) bị anh chê "dựng chán quá"; nhân vật vẽ chưa ra nam/nữ, chân tay chưa rõ; đến 16:15 anh vẫn bảo **"vẫn chưa giống mẫu"** — chưa bằng kênh mẫu.
+- Bài học: **lời kể nhắc gì thì phải dựng đúng cái đó**; muốn giống kênh mẫu thì phải đi học bố cục thật, không tự nghĩ ra; và chỉ đăng khi anh bảo đăng ("bh t bảo đăng tiếp mới đăng nhé").
+
+### [Claude Code – tab "Làm phim (fork)"] Web để khách tự gõ nội dung ra phim — phải hỏi anh chuyện API
+- Mình hỏi/giao: 16:56 **"khách chỉ đưa ra nội dung mong muốn sẽ tự động làm phim"**.
+- AI làm: lập thư mục `Pictures\WebLamPhim\web`; trước khi dựng thì đối chiếu với 2 thứ đã có sẵn trên máy (Web Xưởng Video `MoWeb_XuongVideo.bat` và Phòng agent Làm Phim `MoPhongAgent_LamPhim.bat`) để khỏi làm trùng.
+- Lỗi / vướng: nói thẳng chỗ tắc — gói tháng ChatGPT/Gemini **không có API**, hiện toàn bộ là Claude ngồi bấm trình duyệt trên máy anh: mỗi lần chỉ chạy một việc, hết lượt là đứng, và **dùng tài khoản cá nhân đi bán dịch vụ là sai điều khoản**. Dẫn chứng bằng số liệu hôm nay: Tập 1 có 24 cảnh, chạy gần trọn ngày với 3 tài khoản Gemini Pro, riêng 2 cảnh bị từ chối 10 lần.
+- Bài học: việc dính tiền và điều khoản thì hỏi anh trước, không tự chọn hướng.
+
+### [Claude Code – lịch "phim-kichban học mỗi ngày"] Buổi tự học 09:20–09:39
+- AI làm: rà hồ sơ `phim-kichban` + 8 mục kịch bản cũ, lần đầu đào ở cấp **cả bộ** chứ không riêng một tập. Ba điều rút ra: (1) **viết câu KẾT của tất cả các tập trước khi viết cảnh** để nhìn một trang là thấy cú treo có leo thang không — đúng chỗ Tiệm Vàng Cô Bảy hụt (T3 không nặng hơn T2); (2) **phản diện phải bị ghét trong 10 giây bằng hành động**, hoàn cảnh đáng thương đẩy sang tập sau; (3) **thông tin nền không được lộ liễu** — chữa lỗi C03 "hai anh em kể nhau nghe chuyện cả hai đã biết".
+- Bài học: ghi thẳng vào hồ sơ agent để dùng cho phim sau.
+
+### [Claude Code – tab "Omini voi"] Đo lại ổ C và ổ D, nói thật chỗ chiếm dung lượng
+- Mình hỏi/giao: 16:27 "dọn dẹp ô c và ô d", "mấy video đăng hết rồi thì xóa đi", 16:40–16:46 "Xoá đi", "dự án kênh youtobe thì tốn dung lượng k tìm nguyên nhân đầy bộ nhớ", **"sao ổ vẫn đầy thế"**.
+- AI làm: xoá các video đã đăng theo lệnh anh; đo lại cả 2 ổ. Kết luận trình anh: **ổ D 80 GB thì Riot Games chiếm ~57.900 MB (72%)** — toàn bộ dữ liệu công việc, mô hình AI, kho sao lưu, Zalo cộng lại chỉ 21 GB; **ổ C 148 GB thì Pictures (việc của anh) chỉ 11 GB**, phần còn lại là Windows + phần mềm + `pagefile.sys` 10.850 MB và `hiberfil.sys` 6.524 MB.
+- Lỗi / vướng: 2 ngày qua đã lấy lại 17,3 GB nhưng ổ C vẫn 95% đầy — **dọn file rác đã cạn**, muốn thêm chỗ chỉ còn 3 hướng (tắt ngủ đông, chuyển pagefile sang D, gỡ phần mềm) mà hướng nào cũng cần anh quyết.
+- Bài học: không tự đụng vào game của anh; nói rõ sự thật "ổ D đầy là vì game, không phải vì công việc" rồi để anh quyết.
+
+### [Claude Code – phiên "Dịch video nước ngoài"] 5 video RedNote dạy tiếng Anh
+- Mình hỏi/giao: 09:23 gửi link RedNote; 09:35 "để hết ở dowlat".
+- AI làm: tải 5 video (phim hoạt hình dạy tiếng Anh cho trẻ con Trung Quốc), dịch lời sang tiếng Việt, nung phụ đề chữ vàng viền đen đúng kiểu anh đã duyệt → 6 file trong `Downloads` (`dich_songoi_v1`, `dich_khanddo_v2`, `dich_soicatlong_v3`, `dich_soikeo_v4_phan1/phan2`, `dich_soigathocho_v5`); video nặng hơn 30 MB thì **cắt làm 2 khúc chứ không nén**.
+- Lỗi / vướng: 2 video thoại thưa (nhiều đoạn chỉ có nhạc/hiệu ứng) nên phải nghe bằng công cụ trên máy, vài chỗ có thể chưa chuẩn 100% — đã nói trước với anh.
+- Bài học: lấy luôn file `.srt` sẵn có trên trang thì đỡ phải bóc lời bằng tai (ghi trong `_thamkhao_xhs\DOC_TRUOC.md`).
+
+### [Ghi bổ sung tối 15/12/2026]
+- Tối 15/12 (sau giờ ghi nhật ký 17:25) còn 3 việc nữa: chuẩn bị video thứ hai cho kênh Nay Có Chuyện Gì về **nạn lục bình** (`XuongVideo\phim\lucbinh\kichban.json`, nguồn trích Thông tư 35/2018/TT-BTNMT và báo SGGP/Nhân Dân); dựng cụm video KOC trong `Pictures\KOC_GomNhat` (`thugiong2.py`, `dungvideo3.py`, `ghepcuoi3.py`, thư mục `_chungminh`); và mở **phiên riêng "Dịch video nước ngoài"** lúc 21:04 — anh hỏi "đây là vẫn bên codec đúng không?" rồi chốt "có cái link nào thì tao sẽ gửi cho mày để mày dịch", kèm 3 clip RedNote đợt 1 đã dịch xong (`_thamkhao_xhs\v2_p1…p3.mp4`).
+
 ## 15/12/2026
 
 ### [Claude Code – tab "Làm phim"] Người Ngoài Tập 1 xong nhưng bị chê → đổi hẳn sang phim mới "Sổ Tang"

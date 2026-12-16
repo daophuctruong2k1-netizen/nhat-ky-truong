@@ -1,0 +1,31 @@
+{
+  "ten": "luc-binh",
+  "giong": "Hải Đăng",
+  "ghichu_nguon": [
+    "Thong tu 35/2018/TT-BTNMT, Phu luc 1, muc E Thuc vat, dong 1: 'Beo tay (beo Luc binh, beo Nhat Ban) - Eichhornia crassipes'. Hieu luc 11/02/2019.",
+    "Vinh Long: hon 70 kenh rach bi phu lap, 5 xa/phuong - SGGP 30/05/2026.",
+    "Dong Thap: pha cho may xoi 30 phut di chua duoc 200m - Bao Nhan Dan 31/05/2026.",
+    "Dong Thap: nong dan ban lua thap hon 200-300 d/kg vi ghe khong vao duoc - SGGP 30/05/2026.",
+    "Tien Giang va Long An chi hang ty dong diet luc binh, hieu qua chua cao - SGGP.",
+    "Cao Lanh (Dong Thap): tren 30 to hop tac, xap xi 1.000 lao dong - VnBusiness 31/7/2021.",
+    "Phoi 5-6 nang; 10 kg tuoi = 1 kg kho - VnBusiness 16/7/2020.",
+    "Gia kho 15.000-17.000 d/kg (Dai Doan Ket 02/03/2025) den 24.000-25.000 d/kg (Bao Nong nghiep va Moi truong 13/04/2026).",
+    "Hau Giang 7/2012: xa phun thuoc diet luc binh tren song Cai Lon trong khi khoang 150 ho tu trong luc binh, phai ky cam ket chi trong trong 5-10m tu bo - TTXVN/VietnamPlus.",
+    "CAM: khong duoc noi 'luc binh mang ve X trieu USD'. Hai quan khong co ma rieng cho luc binh, chi co nhom 'may, tre, coi va tham' 733,2 trieu USD nam 2023.",
+    "CAM dung: con so 6 trieu USD cua Artex, va 25.653 m kenh o TP.HCM - khong xac minh duoc bai goc."
+  ],
+  "canh": [
+    { "id": "01", "loi": "Nhà nước xếp nó vào danh sách loài xâm hại.", "tu": "XÂM HẠI", "canh": "song_phu_beo" },
+    { "id": "02", "loi": "Còn người Mỹ thì gọi nó là giỏ nội thất.", "tu": "GIỎ MỸ", "canh": "gio_xuatkhau" },
+    { "id": "03", "loi": "Hai cây bèo, ba tháng sau thành cả nghìn cây.", "tu": "BA THÁNG", "canh": "hai_cay_beo" },
+    { "id": "04", "loi": "Riêng Vĩnh Long, hơn bảy mươi con kênh bị phủ lấp.", "tu": "70 CON KÊNH", "canh": "kenh_lap" },
+    { "id": "05", "loi": "Phà chở máy xới, nửa tiếng đi chưa nổi hai trăm mét.", "tu": "200 MÉT", "canh": "pha_ket" },
+    { "id": "06", "loi": "Nông dân Đồng Tháp bán lúa rẻ hơn hai, ba trăm đồng một ký.", "tu": "LÚA RẺ", "canh": "bao_lua" },
+    { "id": "07", "loi": "Tiền Giang với Long An chi hàng tỷ đồng để diệt bèo.", "tu": "HÀNG TỶ", "canh": "xa_lan" },
+    { "id": "08", "loi": "Bèo vẫn mọc. Nhưng ở Cao Lãnh, người ta đi cắt nó về phơi.", "tu": "CẮT VỀ PHƠI", "canh": "cat_beo" },
+    { "id": "09", "loi": "Phơi năm sáu nắng, mười ký tươi còn lại một ký khô.", "tu": "10 CÒN 1", "canh": "san_phoi" },
+    { "id": "10", "loi": "Một ký khô bán được mười lăm tới hai lăm nghìn đồng.", "tu": "25 NGHÌN", "canh": "can_ban" },
+    { "id": "11", "loi": "Gần một nghìn người ở Cao Lãnh sống bằng nghề này.", "tu": "1000 NGƯỜI", "canh": "nhom_dan" },
+    { "id": "12", "loi": "Năm hai nghìn không trăm mười hai, xã phun thuốc diệt bèo, trong lúc một trăm năm mươi hộ đang trồng nó, thế là...", "tu": "VỪA DIỆT VỪA TRỒNG", "canh": "diet_va_trong" }
+  ]
+}

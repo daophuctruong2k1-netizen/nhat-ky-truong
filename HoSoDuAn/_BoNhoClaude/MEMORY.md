@@ -24,7 +24,7 @@
 - [Công cụ làm nét Real-ESRGAN](reference-cong-cu-lam-net-esrgan.md) — D:\vinex-ai\esrgan, bản duy nhất trên máy, đừng xoá
 - [Phòng Agent dạy AI](project-phong-agent-day-ai.md) — 22 agent chạy ẩn ở C:\PhongAgent, tự đăng 100%, trần an toàn trong chot-quota.py
 - [SanPham_TrucPage](project-sanpham-trucpage.md) — phần mềm trực page bán cho khách, thiết kế đã duyệt 07/12, đang dựng demo
-- [Agent tự duyệt phim](feedback-agent-tu-duyet-phim.md) — anh uỷ quyền 08/12, phim-kiemduyet duyệt thay anh, chỉ đăng TikTok vẫn tự tay
+- [Agent tự duyệt phim](feedback-agent-tu-duyet-phim.md) — uỷ quyền 08/12, nhắc lại 15/12: tự duyệt hết, chỉ gửi anh khi xong trọn tập
 - [Cấm nén video](feedback-cam-nen-video.md) — gửi bản chuẩn không nén, nặng mấy anh tự tải, đừng tự ý tạo bản "xem thử" nén nhẹ
 - [API Claude $100](memory-chung/project_api_claude_100do.md) — khoá API, trần $50, BÁO anh khi dùng tới $20
 - [Chon mo hinh Gemini](../../../memory-chung/feedback_chon_mo_hinh_gemini.md) — tao video phai chon "Phan tich sau hon" (4 Neon), khong de Tu dong
@@ -38,3 +38,4 @@
 - [Khoá Facebook Chuyện Làng Việt](project-facebook-chuyen-lang-viet.md) — khoá vĩnh viễn ở XuongVideo\facebook\khoa.json, lấy 14/12/2026
 - [YouTube doi tron bo](feedback-youtube-doi-tron-bo.md) — xong het cac tap moi dang 1 video tron bo, TikTok van dang tung tap
 - [FB Chuyen Lang Viet an bai](project-fb-chuyen-lang-viet-an-bai.md) — bai dang khong hien voi nguoi ngoai, dang dieu tra, CHUA XONG
+- [Dịch video nước ngoài](project-dich-video-nuoc-ngoai.md) — việc vặt tạm, tải video về lồng phụ đề Việt, KHÔNG phải dự án, không dính kênh Kỹ Sư Lười

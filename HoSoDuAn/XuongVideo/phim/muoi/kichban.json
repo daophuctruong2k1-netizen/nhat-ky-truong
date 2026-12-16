@@ -1,0 +1,19 @@
+{
+  "ten": "muoi-bac-lieu",
+  "giong": "Hải Đăng",
+  "canh": [
+    { "id": "01", "loi": "Trời càng nắng gắt, diêm dân càng được mùa.", "tu": "NẮNG GẮT", "canh": "ruong_nang" },
+    { "id": "02", "loi": "Mà càng được mùa, hạt muối lại càng rẻ.", "tu": "CÀNG RẺ", "canh": "dong_muoi" },
+    { "id": "03", "loi": "Ruộng muối không cần phân, cũng không cần giống.", "tu": "KHÔNG PHÂN", "canh": "o_ruong" },
+    { "id": "04", "loi": "Chỉ cần nắng, và gió chướng.", "tu": "GIÓ CHƯỚNG", "canh": "gio" },
+    { "id": "05", "loi": "Nước biển dẫn vào, phơi hết tháng này sang tháng khác.", "tu": "PHƠI", "canh": "cong_nuoc" },
+    { "id": "06", "loi": "Muối kết tinh thành hạt, ông cầm cào ra gom.", "tu": "CÀO MUỐI", "canh": "cao_muoi" },
+    { "id": "07", "loi": "Gánh về kho, hai thúng trĩu vai.", "tu": "TRĨU VAI", "canh": "ganh" },
+    { "id": "08", "loi": "Da tróc vì mặn, mắt mờ vì nắng dội xuống ruộng.", "tu": "DA TRÓC", "canh": "can_mat" },
+    { "id": "09", "loi": "Được mùa, thương lái liền ép giá.", "tu": "ÉP GIÁ", "canh": "thuong_lai" },
+    { "id": "10", "loi": "Muối ngoại nhập về còn rẻ hơn nữa.", "tu": "NHẬP KHẨU", "canh": "bao_nhap" },
+    { "id": "11", "loi": "Năm hai nghìn không trăm hai mươi, nghề muối Bạc Liêu thành di sản quốc gia.", "tu": "DI SẢN", "canh": "bang_disan" },
+    { "id": "12", "loi": "Hạt muối giờ đi làm muối spa, muối ăn kiêng.", "tu": "MUỐI SPA", "canh": "lo_spa" },
+    { "id": "13", "loi": "Năm hai nghìn không trăm hai lăm, hội muối đầu tiên mở ra, thế là...", "tu": "HỘI MUỐI", "canh": "le_hoi" }
+  ]
+}

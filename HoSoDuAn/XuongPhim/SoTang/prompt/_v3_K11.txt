@@ -1,0 +1,9 @@
+CANH K11 (BAN v3 — SUA DE GO CHAN GEMINI "real people")
+Cach lam: dua ANH K11 v2 lam anh goc, bao ChatGPT giu nguyen 100% bo cuc, CHI doi mot diem.
+Diem doi (theo chi dao anh Truong): LAM MO HAN ANH THO tren ban tho — khong con nhin ra mat nguoi.
+
+=== LENH DAN VAO CHATGPT (1 DONG, kem anh K11 ban truoc) ===
+New direction from the director: regenerate your last image keeping everything identical (same man, same pose and expression, same ink-blue shirt with the black band on his left sleeve, same ledger with the torn saw-tooth page stubs, same open palm entering from the right without touching, same bright doorway on the left, same altar with candles, incense bowl, fruit and yellow chrysanthemums, same white mourning cloth, same wooden table edge along the bottom, same lighting and colours), and change ONLY the depth of field: use a SHALLOW DEPTH OF FIELD so the man and the ledger in the foreground stay perfectly SHARP while the whole altar area behind him goes SOFT AND OUT OF FOCUS. In particular, the framed portrait on the altar wall is heavily out of focus and blurred, no facial features discernible, only a soft grey shape inside a wooden frame - no readable face, no recognisable person, just a blurred smudge. Let a wisp of incense smoke drift across that frame as well. Everything else stays exactly as it is. Vertical 9:16 portrait, at least 1530x2720, no text, no letters, no numbers, no watermark, no logo.
+
+=== HAU KY ===
+Real-ESRGAN x4 -> chuanhoa_anh.py -> 1530x2720, sang 138.0, sat 66.9, R/B 1.24
