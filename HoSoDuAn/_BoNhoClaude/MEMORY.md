@@ -37,5 +37,6 @@
 - [Page Chuyen Lang Viet](../../../memory-chung/project_page_chuyen_lang_viet.md) — trang FB dang phim hoat hinh AI, khac page VINEX, phim nang phai dung Graph API
 - [Khoá Facebook Chuyện Làng Việt](project-facebook-chuyen-lang-viet.md) — khoá vĩnh viễn ở XuongVideo\facebook\khoa.json, lấy 14/12/2026
 - [YouTube doi tron bo](feedback-youtube-doi-tron-bo.md) — xong het cac tap moi dang 1 video tron bo, TikTok van dang tung tap
-- [FB Chuyen Lang Viet an bai](project-fb-chuyen-lang-viet-an-bai.md) — bai dang khong hien voi nguoi ngoai, dang dieu tra, CHUA XONG
+- [FB Chuyện Làng Việt](project-fb-chuyen-lang-viet-an-bai.md) — đăng qua API không có view, phải đăng tay; đang làm hồ sơ kiếm tiền
 - [Dịch video nước ngoài](project-dich-video-nuoc-ngoai.md) — việc vặt tạm, tải video về lồng phụ đề Việt, KHÔNG phải dự án, không dính kênh Kỹ Sư Lười
+- [Không tự đăng page](feedback-khong-tu-dang-page.md) — anh Trương tự đăng hết, Claude chỉ giao file + cap

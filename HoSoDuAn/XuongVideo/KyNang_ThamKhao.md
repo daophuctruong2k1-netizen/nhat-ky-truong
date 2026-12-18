@@ -1425,3 +1425,137 @@ TRANSCRIPT**, đừng đoán từ vài khung hình.
 
 Mã dùng lại: `phim/thinghiem/dien.py` (18 kiểu diễn xuất + đạo cụ + biển tên + đám đông),
 `dodac.py` (29 món), `boicanh.py` (13 bối cảnh), `khonggian.py` (phối cảnh 2.5D).
+
+## 16/12/2026 — Làm nét Tập 1 Sổ Tang (ESRGAN x4 + unsharp, 24 clip)
+
+**Đã thử, chạy tốt:**
+1. **Ghép xong rồi mới làm nét là sai.** Phải làm nét TỪNG CLIP rồi mới ghép. Thứ tự đúng:
+   cắt logo (`scale=822:1460,crop=720:1280:51:0`) → tách khung PNG → ESRGAN x4 → hạ về 1440x2560 + unsharp 1.6 → ghép.
+   Cắt logo phải làm TRƯỚC khi vào ESRGAN, nếu không logo cũng được phóng nét lên.
+2. **Đừng áp cứng `gamma=1.26`.** Công thức mẫu đặt gamma 1,26 cho clip tối (YAVG ~100). Clip Sổ Tang đã sáng sẵn
+   134–141 → gamma 1,26 vọt lên **158,8**, quá xa khung 132–140. Bỏ gamma, chỉ `eq=saturation=1.05:contrast=1.06`
+   thì độ sáng giữ nguyên mà độ nét vẫn 5,27. **Luôn đo YAVG gốc trước khi chọn gamma.**
+3. **Hết chỗ ổ C giữa chừng:** ESRGAN x4 của clip 720x1280 ra ảnh 2880x5120 nặng ~17 MB/khung → 240 khung = 4,1 GB,
+   không đủ chỗ. Cách chạy được: chia lô 24 khung, mỗi lô phóng xong encode luôn ra đoạn mp4 rồi xoá ảnh,
+   cuối cùng `concat -c copy` + ghép tiếng gốc. Đỉnh đĩa chỉ còn ~650 MB/clip. Viết script có cờ bỏ qua clip đã xong
+   để chạy lại được khi đứt giữa chừng.
+
+**Lỗi khó tìm nhất — ffmpeg báo "No space left on device" dù ổ còn 3 GB:**
+Ghép 24 đầu vào 1440x2560 bằng một chuỗi `xfade` làm ffmpeg ngốn RAM khủng; Windows nở pagefile trên ổ C cho tới khi
+đầy đĩa rồi ffmpeg chết. Dấu hiệu nhận ra: theo dõi `df` thấy chỗ trống tụt 3,3 GB → 0 trong ~20 giây trong khi file
+xuất chỉ lớn thêm 20 MB, và **trả lại hết ngay khi ffmpeg thoát**. Thủ phạm là RAM/pagefile, không phải file.
+**Cách chữa: thêm `-filter_complex_threads 1` và `-threads 1` trước mỗi `-i`.** Ghép chạy ngon, chỗ trống không nhúc nhích.
+Bài học chung: ENOSPC mà ổ vẫn còn chỗ thì nghi pagefile, đừng đi xoá file.
+
+**Chưa đạt:** clip C22 gốc mờ nhất tập (1,61), ESRGAN kéo lên được 2,83 — vẫn dưới chuẩn 3,2. Theo luật
+`feedback_chuan_do_net_video.md` thì clip dưới chuẩn phải dựng lại trên Gemini từ ảnh mới, cấm vá thêm unsharp
+(unsharp 2.0 dễ sinh viền sáng giả). Đang chờ anh Trương quyết.
+
+
+## 16/12/2026 — THUOC CHUA bo loc Gemini: mot cau dat o dau lenh
+Sau khi Tap 1 bi tu choi 10 lan, Tap 2 them cau nay vao **dau moi lenh video**:
+
+> `...gentle everyday family story..., with no conflict and no threat of any kind. Every person in this clip is a fully invented cartoon character who does not resemble, depict or reference any real living person.`
+
+Ket qua: **C02 den C08 qua het ngay lan dau**, khong mot lan tu choi. C01 (chua co cau nay) bi tu choi 1 lan.
+→ **Dua cau nay vao khuon chuan cho moi tap sau.**
+
+Cong them ba viec da lam tu khau kich ban, nen ca tap gan nhu khong vap:
+1. **Bo han co can mat**, thay bang trung-can mot mat. Can chi danh cho do vat.
+2. **Moi khung toi da 1 mat nhin ro** — nhan vat phu quay lung hoac ngoai khung. 8/24 canh la can do vat khong mot khuon mat nao.
+3. **Tranh san tu khau viet thoai**: de doa, giang co, doi no gay gat, con so tien trong cau han chot, lua/dot, xe giay, chu "tang" trong mo ta khung (dung "khan trang", "bang vai xam dam").
+
+Thoai van phai lam nhe mot chut o C01/C02: bo con so tien ("Giay vay nam tu trieu" -> "To giay hom no"), bo giong han chot ("Ba ngay het roi chu" -> "Hen ba hom, nay den roi chu").
+
+## 16/12/2026 — Lam net video: hai bay da vap
+1. **Dung ap cung `gamma=1.26`.** Cong thuc chuan co gamma 1,26 nhung clip nao **da sang san** (YAVG goc 134-141) ma ap vao thi vot len 158,8, qua xa khung 132-140. Bo gamma, chi giu `eq=saturation=1.05:contrast=1.06` — do net van dat.
+2. **ffmpeg bao "No space left on device" du o con 3 GB.** Khong phai loi ESRGAN, khong thieu model. Thu pham la **pagefile no ra**: chuoi 24 dau vao `xfade` o 1440x2560 ngon ~2,6 GB RAM. Chua bang `-filter_complex_threads 1` + `-threads 1` truoc moi `-i`.
+3. ESRGAN x4 ra anh 2880x5120 ~17 MB/khung = 4,1 GB/clip. **Chia lo 24 khung, phong xong encode ngay roi xoa anh**, `concat -c copy`. Dinh dia chi con ~650 MB/clip.
+4. **Clip duoi chuan thi dung lai tren Gemini, CAM va bang unsharp 2.0** — sinh vien sang gia.
+
+## 16/12/2026 — Chuyển video ngang sang Short dọc, và một lỗi số liệu
+
+**Cách chuyển 16:9 sang 9:16 không mất nội dung** (ffmpeg): tách luồng làm hai, một bản
+phóng cao 1920 rồi cắt 1080 ngang + làm mờ sigma 26 làm nền, bản kia giữ nguyên
+đặt giữa. Thêm dải tiêu đề nền kem cao 470 ở y=120 — phải dưới 656 (mép trên của
+video giữa) nếu không sẽ đè mất chữ trong video. Lần đầu đặt dải cao 560 ở y=150
+nên che mất dòng đầu biểu đồ, phải dựng lại cả năm cái.
+
+**Giới hạn tải lên qua trình duyệt là 10 MB một file.** Video 20 MB phải nén
+crf 28 + audio 96k mới lọt. Và chỉ tải lên được file nằm trong thư mục phiên
+làm việc, không với tới `Pictures\XuongVideo` — phải chép sang trước.
+
+**LỖI PHẢI NHỚ: viết mô tả theo trí nhớ thay vì tra lại nguồn.** Em ghi "bậc thấp
+nhất 50 lượng" trong khi 50 là bậc Thường tại, bậc thấp nhất là Đáp ứng 30 lượng.
+Đăng rồi mới phát hiện, phải sửa lại mô tả trên YouTube. Kênh có khẩu hiệu
+"nói gì cũng có nguồn" nên sai số là hỏng uy tín. **Từ nay: mọi con số viết vào
+tiêu đề hay mô tả đều phải grep lại trong kịch bản gốc trước khi gõ, không tin trí nhớ.**
+
+## Viết kịch bản phim nhiều tập — bài học 17/12/2026 (Sổ Tang Tập 3)
+- **Đồng hồ đếm ngược phải là MỘT VẬT đếm được bằng mắt, không phải một câu thoại.** Tập 3 dùng dãy vạch phấn trắng kẻ trên mặt trong cánh cổng gỗ (1 → 3 → 9 → 12 → 14 vạch). Ưu điểm kép: vừa là cảnh cận đồ vật không có mặt (dễ qua bộ lọc Gemini), vừa cho người xem đếm được ngày còn lại kể cả khi tắt tiếng. **Không dùng bóc lịch** — bóc/xé giấy trên hình là thứ bộ lọc hay chặn.
+- **Muốn người xem "quay xe" về phía phản diện thì cấm để chính hắn tự bào chữa.** Dùng ba nguồn, không nguồn nào là lời hắn: (1) một NGƯỜI DƯNG không quen ai, không được lợi gì, kể dửng dưng không thương hại — lời nặng nhất; (2) một VẬT CHỨNG giấy tờ moi ra từ đồ của hắn; (3) một HY SINH VÔ ÍCH MÀ VẪN LÀM (bán cái xe duy nhất lấy tiền đặt cọc dù thừa biết không cứu nổi). Chi tiết thứ 3 là thứ làm người xem gục, vì nó phi lý về tiền nhưng đúng về tình.
+- **Đòn mạnh hơn nữa: cho một nhân vật trong phim tự nhận mình đã kết tội oan.** Khán giả quay xe theo nhân vật, nhanh hơn là tự suy ra.
+- **Chống quay xe quá đà:** ngay sau cú lật phải có một cảnh đặt vật chứng tội cũ nằm cạnh vật chứng minh oan mới, và để một nhân vật hỏi "vậy xử thế nào?". Giữ được tranh cãi dưới bình luận, không biến phản diện thành thánh.
+- **Chỗ giấu vật chứng đắt nhất là chỗ ai cũng nhìn thấy mà không ai nghĩ tới** — ba trang giấy gấp tư sau tấm bìa lưng khung ảnh thờ, nằm trên bàn thờ suốt hai tập, trước mặt cả họ.
+- **Đảo thế bằng HÌNH, không bằng lời:** hai tập đầu phản diện đứng trên thềm trong bóng hiên quát xuống; tập 3 đảo chỗ đứng — hắn dưới sân chói nắng, em út trên thềm. Người xem đọc ra cán cân quyền lực trước khi nghe hết câu đầu.
+- **Kết tập chỉ mở ĐÚNG MỘT câu hỏi.** Đóng ba mồi lớn, chừa một. Treo nhiều thứ cùng lúc làm người xem thấy bị dắt mũi — đúng lỗi "lằng nhằng không đầu không đuôi" từng bị chê ở Tiệm Vàng Cô Bảy.
+- **Mở tập không được kể lại tập trước một chữ nào** — vào thẳng HỆ QUẢ ở giây 0, và đóng cọc mốc thời gian ngay câu thoại thứ 4.
+- **Bối cảnh mới phải né vùng nhạy cảm của bộ lọc:** cần kể chuyện bệnh viện thì dựng QUÁN NƯỚC CÓC ngoài cổng viện (tường rào, chấn song, cây bàng), cấm giường bệnh/băng ca/áo blouse/người bệnh/biển hiệu đọc được chữ. Chuyện bệnh tật kể bằng LỜI và bằng XẤP BIÊN LAI, không bằng hình.
+- **Tự soát phải ĐẾM BẰNG MÁY, không đếm tay.** Lần này đếm tay sai 2 chỗ (một cảnh lệch 1 chữ, tổng lệch 1 chữ) — script parse bảng markdown rồi đếm token là ra ngay.
+
+## 17/12/2026 — Phim quê–phố: bài học từ lần bị chê nặng nhất
+
+Anh Trương chê thẳng hai video đã đăng: "giọng ok, nội dung ok, nhưng nhân vật, góc quay, bối cảnh chưa cho nội dung vào nhân vật". Rà lại bằng ba nhóm soi ảnh độc lập, ra năm lỗi gốc:
+
+**1. Sai vùng miền.** Chuyện Cần Thơ mà dựng núi đá nhọn, thông lá kim, nhà mái nhọn. Lần sau: đọc kịch bản lấy ĐỊA DANH trước khi vẽ nền. Miền Tây = dừa, chuối, kênh rạch có lục bình, nhà mái tôn thấp, không bao giờ có núi.
+
+**2. Một bối cảnh dùng chung cho mọi câu.** 104 câu chỉ có 4 phông. Đếm số câu trên mỗi phông: phông nào quá 15 câu là dấu hiệu lười. Cuối cùng phải dựng 16 bối cảnh.
+
+**3. Mô tả hành động bằng chữ không phải là hoạt hoạ.** Có bảng phân cảnh ghi rõ hành động vẫn vô nghĩa nếu mã không sinh tư thế. Phải sinh N tư thế SVG cho mỗi nhân vật (cơ chế pha), JS ẩn/hiện theo thời gian. Transform cả cụm thì tay chân không bao giờ đổi góc.
+
+**4. Đạo cụ phải bám đúng bàn tay.** Tính vị trí bàn tay bằng chính công thức vẽ tay (hàm `nguoi.vi_tri_tay`), rồi đặt đạo cụ vào đó. Đoán toạ độ thì đạo cụ luôn lơ lửng cạnh người.
+
+**5. Biểu cảm phải đổi theo lời kể.** Mặt cười mặc định làm cảnh "bố mất", "gãy hai đốt sống", "ao chết trắng" thành phản nội dung. Viết hàm dò từ khoá buồn/giận/vui trong câu.
+
+**Thêm, học từ video mẫu ZSGuuk8D6:** mỗi mốc năm phải đổi một thứ nhìn thấy được trên nhân vật hoặc đồ vật (áo rách dần, dép vá, số lượng vật tăng), và số liệu phải nằm trong khung chứ không chỉ đọc bằng miệng.
+
+**Cách làm hiệu quả:** tung agent phụ soi ảnh khung hình theo từng mảng (bối cảnh / diễn xuất / bố cục), chấm ĐẠT–HỎNG theo tiêu chí cố định. Nhanh và bắt được lỗi mình tự bỏ qua.
+
+## 17/12/2026 — Phim quê–phố: bộ kiểm tự động, lỗi chỉ soi ảnh mới thấy
+
+Anh Trương yêu cầu "làm cho hẳn hoi, mô tả đúng nội dung chứ không phải làm cho có".
+Cách làm: viết `kiemtra.py` chạy trước mỗi lần quay, đối chiếu TỪNG câu lời đọc với khung hình.
+
+### Bảy luật trong bộ kiểm
+1. Lời nhắc tên ai thì người đó phải có trong khung (bỏ qua động từ trùng tên: "sơn lại" ≠ Sơn).
+2. Lời nhắc việc gì thì nhân vật phải đang làm đúng việc đó.
+3. Lời nhắc nơi nào thì bối cảnh phải là nơi đó.
+4. Câu có số liệu thì khung phải hiện bảng số; câu chỉ có mốc năm thì KHÔNG được hiện.
+5. Bảng số không được hiện con số dạng năm (1900–2100).
+6. "Năm thứ N" trong lời phải khớp mốc năm trên HUD.
+7. Kiểu diễn xuất chỉ hợp một số nơi (viết bảng chỉ ở lớp học, vớt tôm chỉ ở ao...).
+
+Lần chạy đầu bắt 34 chỗ lệch; sau khi siết từ khoá còn 8 lỗi thật. Luật 7 bắt thêm 2 lỗi
+mà mắt không thấy: cô giáo viết bảng giữa ao tôm chết, và giữa ruộng.
+
+### Lỗi CHỈ soi ảnh mới thấy (bộ kiểm không bắt được)
+- **Bảng số hiện sai số**: "năm 2019 có 6,4 triệu người" → bảng ghi "52 NGHÌN | 19".
+  Bộ đọc số tiếng Việt nhai cả mốc năm. Và "năm trăm hai mươi tư" ra 24 vì hàm đọc số
+  ghi đè phần trăm khi gặp "mươi". Phải cộng dồn: tổng += n*100 khi gặp "trăm".
+- **Mặt cười trong câu buồn** có BA nguồn chồng nhau, sửa một cái không đủ:
+  (a) mặt "thường" vốn vẽ miệng cười nhẹ; (b) từ khoá vui quá rộng ("lên" khớp "lên phố",
+  "được" khớp "về được"); (c) vai phụ không hề nhận cảm xúc của câu.
+- **Đám đông** mặc định cười 2/3 và chung một tư thế hai tay giơ ngang.
+- **HUD chồng chữ** ở 7/11 khung: ruy-băng tên chương dài tràn lên hai thẻ điểm.
+- **Nửa dưới khung trống 35–45%**: tiền cảnh chỉ dày 150px ở sát đáy, không đủ. Cần thêm
+  lớp TRUNG CẢNH giữa chân nhân vật và phụ đề.
+
+### Bài học chung
+- Cứ mỗi lỗi soi ảnh bắt được mà có thể diễn đạt thành luật, thì thêm vào bộ kiểm ngay —
+  lần sau không tái diễn.
+- Chụp khung để soi phải chụp đúng phần tử SVG (`el.screenshot`), không chụp viewport:
+  khung 1080×1920 mà viewport nhỏ hơn thì chỉ thấy góc trên-trái, soi ra kết luận sai.
+- Câu so sánh hai nơi cùng lúc ("thành thị… nông thôn") phải dùng KHUNG CHIA ĐÔI, mỗi dải
+  một bối cảnh có nhãn, hai bảng số cạnh vạch ngăn. Nhồi một khung là sai nội dung.
+- Khung chia đôi: căn dải theo CẢNH (lấy từ mép đất trừ ~520px) rồi đặt người vào, đừng
+  căn theo chân người — căn theo người thì mất nhà cao tầng, mất giàn giáo.

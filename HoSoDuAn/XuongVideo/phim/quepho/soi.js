@@ -1,17 +1,11 @@
-const { chromium } = require('playwright');
-const path = require('path');
-(async () => {
-  const moc = process.argv.slice(2).map(Number);
-  const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1600, height: 900 } });
-  await p.goto('file:///' + path.resolve('phim.html').replace(/\\/g, '/'));
-  await p.waitForFunction('typeof window.seek === "function"');
-  await p.waitForTimeout(900);
-  for (const t of moc) {
-    await p.evaluate(t => window.seek(t), t);
-    await p.waitForTimeout(140);
-    await p.screenshot({ path: `soi_${String(t).padStart(5,'0')}.png` });
-    console.log('chup', t, 'giay');
-  }
-  await b.close();
-})();
+const { chromium } = require('playwright'); const path=require('path');
+(async()=>{const giay=process.argv.slice(2).map(Number);
+const b=await chromium.launch();
+const p=await b.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:0.4});
+await p.goto('file:///'+path.resolve(__dirname,'phim.html').replace(/\\/g,'/'));
+await p.waitForTimeout(1200);
+const el=await p.$('#khung');
+for(const g of giay){ await p.evaluate(t=>window.seek(t), g);
+  await p.waitForTimeout(450);
+  await el.screenshot({path:path.join(__dirname,'soi_'+String(g).replace('.','_')+'.png')}); }
+await b.close(); console.log('ok');})();

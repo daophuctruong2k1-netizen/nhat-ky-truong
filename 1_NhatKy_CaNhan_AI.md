@@ -12,6 +12,48 @@ Mẫu mỗi mục:
 
 ---
 
+## 18/12/2026
+
+### [Claude Code – nhiều tab] Sáng mở máy chạy tiếp, chưa có kết quả đo được
+- Mình hỏi/giao: 08:51 nhắn **"tiếp tục làm đi"** vào cả tab "Làm phim" và tab "Kênh youtube".
+- AI làm: tab Kênh youtube bắt tay dựng **nền 3 chiều** cho video quê–phố (`XuongVideo\phim\quepho\nen3d_ghep.py`, thư mục `ba_chieu`, `canh2.py`, `phim.html`); tab Làm phim quay lại Tập 3 Sổ Tang (còn C12–C24). Lịch tự học `phim-kichban` chạy lúc 08:50. Phiên nhật ký hôm qua gãy giữa chừng nên chạy bù sáng nay.
+- Lỗi / vướng: chưa có gì đo được tại thời điểm ghi (08:5x) — mục này chỉ ghi để không mất dấu ngày.
+
+## 17/12/2026
+
+### [Claude Code – tab "Làm phim"] Sổ Tang Tập 2 đóng máy đạt chuẩn nét, Tập 3 chạy tới clip 11 thì hết hạn mức tuần
+- Mình hỏi/giao: 09:24 **"Tôi muốn đk bật kiếm tiền"** rồi "Tiếp", "hiện ra để tôi sao chép thôi"; 09:43 "Chạy xong thì nó trả lại bộ nhớ k"; 09:59 **"khả năng phải tạo 1 kênh chuyện làng việt để đăng lại"**; 10:04 "Nhần rồi căn nhà chia 3 trc mà"; 10:13 "tiếp tục làm phim đi"; 11:51 "làm xong video chưa", "nhanh lên".
+- AI làm: **đóng nốt 4 clip cuối Tập 2** → đủ 24/24, ghép `XuongPhim\SoTang\ghep\SoTang_Tap2_FULL.mp4` (3 phút 51, 1080×1920, 134 MB, xong 09:41) — **độ sắc nét 4,55, vượt chuẩn 3,2 của anh mà không cần chạy ESRGAN**, vì Tập 2 quay toàn bằng mô hình 4 Neon nên gốc đã nét. Tập 1 bản làm nét bằng ESRGAN cũng xong (1,65 → 3,41). Viết cap Tập 2. Mở **Tập 3 "Ba tờ sau ảnh thờ"**: `KichBan_Tap3.md` 24 cảnh, cập nhật `bible.json` (giữ bản cũ ở `_qa\bible_truoc_tap3.json`), `build_prompts_tap3.py` sinh 24 lệnh video, **27 ảnh trong `anh\tap3`**, rồi quay được **11/24 clip** (`T3-C01…C11`, tất cả đạt). Về việc kiếm tiền: hướng dẫn anh điền 3 ô hồ sơ và soạn sẵn đoạn giới thiệu kênh (cả bản tiếng Anh lẫn tiếng Việt) để anh tự dán. Viết **cap cho 8 video** của 5 bộ phim vào `_CAP_DANG_PAGE\cap_cac_bo_phim.txt` + `cap_BatDuaChoCon.txt`, lần này đọc kịch bản từng tập chứ không đoán như tối hôm trước.
+- Lỗi / vướng: **(1)** 15:40 agent quay clip chết vì **hết hạn mức tuần của Claude** ("weekly limit, resets 9pm") — mất cả hai agent đang quay Tập 3, đó cũng là lý do phiên ghi nhật ký 17:00 gãy giữa chừng. **(2)** Trước đó hết hạn mức Gemini, phải đặt hẹn chờ tới 15:11 mới quay tiếp. **(3)** File Tập 2 nặng 128 MB vượt giới hạn 30 MB của Remote Control nên không gửi qua điện thoại được; anh đã cấm nén video nên không tạo bản nhẹ — anh lấy thẳng trên máy.
+- Bài học: **đồng hồ đếm ngược trong phim phải là một vật đếm được bằng mắt** (dãy vạch phấn trên cánh cổng, không dùng bóc lịch vì bộ lọc hay chặn); **muốn khán giả quay xe về phía phản diện thì cấm để chính hắn tự bào chữa** — dùng người dưng kể dửng dưng, vật chứng giấy tờ, và một hy sinh vô ích mà vẫn làm; cảnh bệnh viện thì dựng **quán nước cóc ngoài cổng viện** để né vùng nhạy cảm. Ghi vào `XuongVideo\KyNang_ThamKhao.md`.
+- Cảm nhận: vui nhất là Tập 2 đạt nét ngay từ gốc — không phải chạy lại 5.500 khung hình như Tập 1.
+
+### [Claude Code – tab "Làm phim"] Chuyện page Chuyện Làng Việt: khuyên anh thử rẻ trước khi lập page mới
+- Mình hỏi/giao: 09:59 "khả năng phải tạo 1 kênh chuyện làng việt để đăng lại".
+- AI làm: can lại và đề nghị một **phép thử rẻ**: đăng tay một tập lên page cũ rồi xem view sau 24 giờ. Lý do đưa ra: thứ làm page chết view là **đăng qua API**, không phải page bị phạt; lập page mới là vứt số người theo dõi đang có và gây dựng lại từ đầu. Nếu đăng tay vẫn không ai thấy thì lúc đó mới chắc page có vấn đề.
+- Bài học: trước khi bỏ một thứ đang có, tìm phép thử rẻ nhất để biết chắc.
+
+### [Claude Code – tab "Kênh youtube" / Nay Có Chuyện Gì] Bị chê nặng nhất từ trước tới nay, phải viết bộ tự kiểm
+- Mình hỏi/giao: 09:06 chốt quy trình đăng **"sau cứ làm video hoàn chỉnh đăng youtobe xong tách ra đăng short và đăng video là luôn chứ k hẹn giờ nhé"**; 09:34 "người to người nhỏ thế kia"; 09:45 "gửi t prom m đang dùng để làm phim này"; 10:11 và 10:23 dán 2 bản yêu cầu dài về **minh hoạ sát lời đọc** và **nhân vật phải chuyển động thật**; 10:25–10:26 gửi 2 link TikTok mẫu; 10:49 "Biến hành động trong bảng phân cảnh thành chuyển động thật trong video… đừng xem mô tả hành động bằng chữ là đã hoàn thành phần hoạt họa"; 11:29 **"làm sao để nó hẳn hoi nhất mô tả đúng nội dung chứ k phải làm cho có nhé"**; 11:59 "uh tự làm đi"; 14:17–14:22 **"m có áp dụng skill để làm k đấy"**, "thế những skill t bảo m lấy về có tác dụng gì", "vậy những skill này đã lấy về có tác dụng gì m không học à"; 14:25 dán yêu cầu giữ nguyên nội dung/giọng đọc, chỉ sửa phần hình cho đủ diễn biến.
+- AI làm: xuất video quê–phố `XuongVideo\phim\quepho\QuePho_doc.mp4` (85 MB, 1080×1920, xong 12:21) + bản xem thử 18 MB chép sang `Downloads` lúc 14:08. Khi bị chê thì **tung 3 nhóm agent soi ảnh khung hình độc lập** (bối cảnh / diễn xuất / bố cục) và tìm ra **5 lỗi gốc**: sai vùng miền (chuyện Cần Thơ mà dựng núi đá, thông lá kim), một bối cảnh dùng chung cho 104 câu (chỉ 4 phông), mô tả hành động bằng chữ không phải là hoạt hoạ, đạo cụ không bám bàn tay, biểu cảm không đổi theo lời kể (mặt cười trong cảnh "bố mất"). Sửa: dựng **16 bối cảnh**, viết lại `dien.py` sinh tư thế theo pha, `nguoi.py` tính vị trí bàn tay, và viết **`kiemtra.py` 7 luật tự kiểm** đối chiếu từng câu lời đọc với khung hình — lần chạy đầu bắt 34 chỗ lệch, siết từ khoá còn 8 lỗi thật. Trả lời câu hỏi về skill bằng `KEHOACH_SKILL.md`. Ghi 2 mục dài vào `KyNang_ThamKhao.md` và cập nhật `memory-chung\feedback_mo_ta_dien_bien.md`, `feedback_quy_trinh_dang_video.md`.
+- Lỗi / vướng: lỗi **chỉ soi ảnh mới thấy** mà bộ kiểm không bắt được: bảng số hiện sai con số ("6,4 triệu" ra "52 NGHÌN"), mặt cười trong câu buồn có 3 nguồn chồng nhau, đám đông cùng một tư thế, chữ HUD chồng lên nhau ở 7/11 khung, nửa dưới khung trống 35–45%.
+- Bài học: mỗi lỗi soi ảnh bắt được mà diễn đạt thành luật thì **thêm ngay vào bộ kiểm**; chụp khung để soi phải chụp đúng phần tử SVG chứ không chụp cửa sổ trình duyệt; câu so sánh hai nơi cùng lúc phải dùng **khung chia đôi**.
+
+### [Claude Code – tab "Làm phim (fork)"] Web bán dịch vụ làm phim: ghi giá API thật, không ghi giá đoán
+- Mình hỏi/giao: 11:25 "64k"; 11:30 "làm đi"; 11:33 gửi link `mona.media/mau-website` **"bạn vào học để phối màu sẽ cho rễ nhìn"**; 11:46 "hiện web demo đi"; 11:51–11:52 "có hình ảnh minh hoạc cho các thể loại phim nữa", "m có thể sử chat để làm mấy ảnh nhỏ dán vào", "hoặc gemini"; 11:58 gửi ảnh **"sao tiền lại hiện thế này"** → **"ghi chuẩn giá tiên đấu api vì mình sẽ dùng tk khách tạo ý"**.
+- AI làm: dựng bộ web trong `Pictures\WebLamPhim`: `server.js`, `web\index.html`, `web\theloai.js`, `web\tracuu.html`, `apimart.js`, `bophim.js`, `CauHinh.json`, `LuatLamPhim.json`, và **`BangGia.json` ghi giá API thật** theo mô hình anh chốt: khách dùng tài khoản APIMart của chính khách, tiền trừ thẳng vào tài khoản khách, trang chỉ hiện trước cho khách biết sẽ tốn bao nhiêu. Chạy thử bộ phim mẫu trong `bo\Bmxr2u2ghea38`.
+- Lỗi / vướng: ghi thẳng cảnh báo vào `BangGia.json` — **APIMart công bố giá cùng một mô hình ở 3 trang khác nhau, chênh nhau tới 3 lần**, chưa ai nạp tiền chạy thử nên chưa biết con nào đúng; mỗi dòng giá đều phải ghi "nguồn" và mức "chắc chắn".
+- Bài học: giá tiền thì ghi kèm nguồn và mức tin cậy, không làm tròn cho đẹp.
+
+### [Claude Code – tab "Omini voi"] Sự thật về chuyện ổ đĩa đầy: máy tự sinh 1–2 GB mỗi giờ
+- Mình hỏi/giao: 09:05 "Dọn đi"; 09:28 "dọn chưa"; 09:50 **"sao nhật ký dung lượng cao thế"**.
+- AI làm: dọn được `thinghiem\khung` 3.704 MB, `ms-playwright` 571 MB, `D:\gh-video\pw` 973 MB, 3 bản video trùng 448 MB, `_banDUNG_2p28_daDang` 350 MB, `.codex\generated_images` 335 MB. Rồi đo ra **nguyên nhân thật**: nhật ký các phiên chat phình **~900 MB trong 3 giờ** vì ảnh chụp màn hình không lưu ra file riêng mà nhét thẳng vào nhật ký dưới dạng chuỗi base64 (một tấm 1,5 MB phình thành ~2 MB chữ); `ms-playwright` vừa xoá đã **tự tải lại còn to hơn** (979 MB so với 571 MB). Song song ở tab Làm phim, liệt kê 1,8 GB khung hình soi và bản ghép thử để anh bấm một lệnh xoá — chạy xong **ổ C từ 4,5 GB lên 10 GB**.
+- Lỗi / vướng: hai ngày dọn 18 GB mà ổ vẫn 97% đầy — **dọn file rác không theo kịp tốc độ sinh ra**. Bốn chỗ lớn thật sự không tự làm được: Riot Games ~58 GB trên ổ D, điểm khôi phục hệ thống nghi ~46 GB, `pagefile.sys` + `hiberfil.sys` 18,9 GB, thùng rác 5,6 GB. Lệnh dọn thùng rác và xoá `D:\VoiceStudio` bị cơ chế an toàn chặn — dừng lại chứ không lách.
+- Bài học: nói thẳng khi cách đang làm không giải quyết được vấn đề, đừng dọn tiếp cho có việc.
+
+### [Claude Code – lịch "phim-kichban học mỗi ngày"] Buổi tự học bị ngắt
+- AI làm: chạy lúc 09:06 nhưng anh ngắt giữa chừng lúc 09:55 để nhường máy cho việc làm phim. Không có bài học mới ghi lại.
+
 ## 16/12/2026
 
 ### [Claude Code – tab "Làm phim"] Sổ Tang Tập 1 đóng máy, anh đăng TikTok rồi chạy thẳng Tập 2

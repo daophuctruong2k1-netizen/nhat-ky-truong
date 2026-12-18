@@ -2,7 +2,7 @@
   "ma": "SoTang",
   "ten": "Sổ Tang",
   "deTai": "Anh em ruột tranh chấp tiền phúng điếu ngay hôm mở cửa mả bố (anh Trương chốt 15/12/2026).",
-  "soTap": 2,
+  "soTap": 3,
   "clipMoiTap": "24 cảnh x 10 giây = 230,8 giây/tập sau khi nối xfade 0,4s, tức 3 phút 51 — BẰNG ĐÚNG Tiệm Vàng Cô Bảy. Anh Trương chốt 15/12/2026: tập mới không được ngắn hơn phim cũ. Căn cứ thêm: 8 video AI gia đình ăn khách nhất đo được hôm đó (100K-739K view) đều dài 11-21 phút.",
   "tomTat": "Thắng (34) con út, vay 54 triệu lo trọn đám tang bố. Hôm mở cửa mả, anh cả Khang (45) giữ cuốn sổ ghi tiền phúng điếu, tuyên bố 'khách của ai phần người ấy' và không đưa sổ cho ai xem. Chị giữa Hoa (38) đứng giữa, can thì bị cả hai gạt ra mép. Bà cô họ (62) bênh Khang cho phải lẽ làng, rồi chính bà vô tình lật tẩy: nhà bà viếng năm triệu mà sổ ghi hai. Khán giả biết từ giây 24 rằng cuốn sổ đã bị xé mất ba trang — Thắng không biết. Đêm đó Thắng ngồi một mình ngoài hiên nhận tin đòi nợ còn ba ngày, sau lưng anh Khang đang đốt mấy tờ giấy trong chậu than.",
   "ketPhim": "Đêm, hiên nhà. Thắng ngồi quay lưng về phía cửa sổ, điện thoại áp tai. Qua ô cửa sổ sau lưng anh, bóng KHANG đang thả mấy tờ giấy vào chậu than, giấy cong lên cháy. Thắng không quay lại. Cắt đen.",
@@ -17,7 +17,13 @@
     "quyển sổ hụi bìa nhựa ĐỎ (Tập 2)": "Của bà Hạnh. Khổ A4 MỎNG, bìa NHỰA ĐỎ BÓNG, gáy XOẮN LÒ XO kim loại, ruột kẻ ô dày đặc nét mực - KHÔNG đọc được chữ. PHẢI KHÁC HẲN sổ tang A5 bìa nâu đất và sổ ghi đám A6 bìa vải xám: ba quyển ba màu, ba khổ, người xem không được nhầm.",
     "tờ giấy vay viết tay (Tập 2)": "Một tờ giấy kẻ ngang xé từ quyển vở học trò, GẤP TƯ với nếp gấp hằn rõ, mép hơi quăn, có HAI VỆT MỰC CHỮ KÝ ở hai dòng khác nhau (một dòng trên, một dòng dưới). Chỉ thấy đường kẻ và vệt mực, KHÔNG đọc được chữ.",
     "tờ biên nhận hụi (Tập 2)": "Giấy mỏng khổ nhỏ màu HỒNG NHẠT, một đường gấp ngang, mép hơi nhàu, chỉ thấy vệt mực.",
-    "tập giấy bìa đỏ-hồng gấp đôi (Tập 2)": "Giấy tờ nhà, nằm trong cặp da đen dẹt của ông Dũng. CHỈ thấy màu đỏ-hồng và nếp gấp; tuyệt đối không đọc được chữ, KHÔNG quốc huy, KHÔNG dấu má."
+    "tập giấy bìa đỏ-hồng gấp đôi (Tập 2)": "Giấy tờ nhà, nằm trong cặp da đen dẹt của ông Dũng. CHỈ thấy màu đỏ-hồng và nếp gấp; tuyệt đối không đọc được chữ, KHÔNG quốc huy, KHÔNG dấu má.",
+    "BA TỜ GIẤY NGÀ (Tập 3) - vật chứng lớn nhất cả bộ": "Ba tờ ruột kẻ ngang khổ A5, CÙNG LOẠI GIẤY, CÙNG MÀU NGÀ Ố với ruột cuốn sổ nâu đất. GẤP TƯ, nếp gấp hằn sâu và ố vàng theo nếp (dấu bị gấp kín nhiều năm). MÉP TRÁI RĂNG CƯA KHỚP ĐÚNG vào gân giấy còn lại ở gáy sổ. Mặt giấy có NÉT MỰC RUN, chữ to thưa, nghiêng xuống cuối dòng (nét người già yếu tay), và MỘT VỆT CHỮ KÝ RIÊNG ở cuối trang nằm thấp hơn hẳn dòng cuối. CHỈ thấy đường kẻ, nếp gấp, vệt mực - tuyệt đối không đọc được chữ, không dấu má, không quốc huy. Chỗ giấu: GẤP TƯ SAU TẤM BÌA LƯNG KHUNG ẢNH THỜ CỦA BỐ.",
+    "tập biên lai viện phí (Tập 3)": "Xấp giấy mỏng khổ nhỏ, GIẤY IN NHIỆT BẠC MÀU, mép trên DẬP GHIM SẮT han nhẹ, đựng trong TÚI NILON ĐỤC đã ngả vàng, dày chừng đốt ngón tay. Khác hẳn tập hoá đơn kẹp sắt của Thắng (nhiều cỡ, mép quăn) và khác hẳn ba tờ giấy ngà.",
+    "thẻ gửi xe nhựa (Tập 3)": "Thẻ nhựa chữ nhật nhỏ, góc tròn MÒN VẸT, mặt nhựa xước mờ, dây chun đỏ đã bạc hồng buộc ở một góc. Chỉ thấy hình khối và vết mòn. Bà bán nước giữ hộ hai năm.",
+    "chìa khoá xe máy + tờ giấy bán xe (Tập 3)": "Chùm chìa khoá có MÓC DA NÂU SỜN TƯỚP MÉP, đặt cạnh một tờ giấy mỏng gấp đôi mép hơi nhàu. Không đọc được chữ. Khang bán cái xe duy nhất lấy bốn mươi triệu đặt cọc giữ nhà (C21).",
+    "DÃY VẠCH PHẤN TRẮNG trên cánh cổng gỗ (Tập 3)": "ĐỒNG HỒ ĐẾM NGƯỢC 15 NGÀY của Tập 3. Vạch phấn trắng thẳng đứng dài chừng một gang tay, kẻ tay nên VẠCH ĐẬM VẠCH NHẠT KHÔNG ĐỀU, xếp thành hàng ngang trên mặt trong cánh cổng gỗ nâu cũ; vạch mới trắng rõ, vạch cũ nhoè bụi. ĐẾM ĐƯỢC BẰNG MẮT trên màn hình 5 inch. Mốc: C02 = 1 vạch, C07 = 3 vạch, C13 = 9 vạch, C19 = 12 vạch, C24 = 14 vạch + một khoảng trống cuối hàng. THAY CHO VIỆC BÓC LỊCH vì luật cấm xé giấy trên hình.",
+    "khung ảnh thờ của bố - thành đạo cụ hành động từ Tập 3": "Khung gỗ chạm tối (đã có từ Tập 1). TẤM BÌA LƯNG màu nâu xám có BỐN NẪY KIM LOẠI DẸT XOAY ĐƯỢC - C14 chỉ cần xoay một nẫy là tấm bìa hé ra chừng một đốt ngón tay, lộ tập giấy ngà gấp tư. KHÔNG ai bẻ, cạy hỏng hay tháo tung khung."
   },
   "cauNhacLaiDoiNghia": {
     "cụm từ": "\"khách của ai phần người ấy\"",
@@ -133,6 +139,18 @@
       "anhHoSo": [
         "anh/HoSo_BaHanh.png"
       ]
+    },
+    "Bà bán nước cổng viện": {
+      "tenPrompt": "Ba ban nuoc",
+      "vaiTro": "Bà bán nước ở cổng bệnh viện huyện, 58 tuổi. XUẤT HIỆN TỪ TẬP 3 (C08, C09, C10). NGƯỜI DƯNG DUY NHẤT CỦA CẢ BỘ — không quen ai trong nhà, không được lợi gì, không có lý do nói dối, vì thế lời bà là lời nặng nhất Tập 3. Chính bà xác nhận Khang nằm ghế đá ngoài cổng viện suốt hai năm, sáng lại vào đóng tiền cho ông cụ; bà còn giữ hộ cái thẻ gửi xe anh ta bỏ quên. KHÔNG thương hại ai, không lên giọng một lần nào.",
+      "hinhKhoi": "KHỐI TRÒN THẤP, LƯNG HƠI CÒNG — vai tròn xuôi, người thấp đậm, ngồi ghế nhựa thấp nên phần lớn cảnh chỉ thấy từ ngang hông trở lên, đầu hơi chúi về trước. Tròn như phe nhà nhưng THẤP HƠN HẲN và CÒNG — nhìn silhouette là ra người lao động ngoài đường.",
+      "ngoaiHinh": "Vietnamese woman, 58 years old. SILHOUETTE FIRST: short stout rounded build, slightly HUNCHED back, round sloping shoulders, head tilted slightly forward, seated on a low plastic stool. Round face with slightly hollow cheeks, sun-darkened weathered skin, deep crow's-feet wrinkles, naturally sparse eyebrows, gentle narrow eyes, salt-and-pepper hair pulled into a LOW BUN at the nape. An old conical palm-leaf hat HANGS ON THE BACK OF HER STOOL (never worn on her head, so it never shadows her face).",
+      "trangPhuc": "faded GRASS-GREEN small-floral long-sleeve shirt with sleeves rolled to the elbows, plain black wide-leg trousers, a CHECKED FACE-TOWEL draped over the LEFT shoulder, off-white foam sandals. NO white head cloth and NO black armband — she is not related to this family.",
+      "mauChuDao": "XANH CỎ ÚA + NÂU DA SẠM — lệch hẳn khỏi cả ba tông của phim (nâu đất phe nhà, xanh đen Khang, xanh nhạt ông Dũng), nhìn phát biết là người hoàn toàn ngoài cuộc",
+      "vatDiKem": "ấm tích ủ trong giỏ cói; ca nhôm móp; lọ kẹo lạc thuỷ tinh; THẺ GỬI XE NHỰA MÒN VẸT cài ở mép bàn nhựa",
+      "anhSang": "soft bright morning daylight from the UPPER LEFT như cả phim, dappled shade from an old bàng tree; mặt vẫn sáng rõ, có catchlight",
+      "giong": "giọng nữ 58, khàn nhẹ, chậm rãi, kể như kể chuyện thường ngày, KHÔNG thương hại ai, không lên giọng một lần nào — chính sự dửng dưng đó làm lời bà đau",
+      "anhHoSo": []
     }
   },
   "nhanVatKhongTen": {
@@ -177,6 +195,15 @@
         "anh/Boicanh_ChoNom.png"
       ],
       "luuY": "BẮT BUỘC: khách chợ ở nền sau CHỈ ĐƯỢC LÀ LƯNG NGƯỜI, tuyệt đối không một khuôn mặt nào lọt vào khung. Cột mái tôn luôn chạm mép khung. Bà Hạnh LUÔN đứng SAU sạp, Thắng LUÔN đứng TRƯỚC sạp quay lưng/nghiêng về máy. Mặt sạp gỗ là nơi đặt quyển sổ hụi đỏ và tờ biên nhận hồng, không bao giờ đặt trên thúng."
+    },
+    "Cổng bệnh viện huyện - sáng": {
+      "maDung": "TẬP 3: C08, C09, C10",
+      "moTa": "A small ROADSIDE TEA STALL right against the boundary wall of a district hospital, morning. Pale yellow lime-washed wall, faded, running across the background with a row of FADED GREEN-GREY IRON RAILINGS; a large iron gate stands HALF-OPEN at the RIGHT edge of frame. The stall: one low pale-blue plastic table, three red plastic stools, a wicker basket holding a tea pot, a glass jar of peanut brittle, a dented aluminium cup. An old bàng tree drops dappled shade onto the cement ground. CẤM TUYỆT ĐỐI trong khung: giường bệnh, băng ca, áo blouse, người bệnh, biển hiệu đọc được chữ.",
+      "anhSang": "Soft bright morning daylight from the UPPER LEFT, exactly the same direction as every other location in the film; short shadows angled to the RIGHT; brightness 132-140.",
+      "amThanh": "tiếng xe máy ngoài đường, tiếng rót nước, tiếng lá bàng, không một tiếng còi cấp cứu nào",
+      "mangAmRuc": "ba ghế nhựa đỏ + lọ kẹo lạc + nắng lốm đốm trên nền xi măng",
+      "anhThamChieu": [],
+      "luuY": "BẮT BUỘC: người qua lại ở nền sau CHỈ ĐƯỢC LÀ LƯNG NGƯỜI, tuyệt đối không một khuôn mặt nào lọt khung. Toàn bộ chuyện bệnh tật kể bằng LỜI và bằng XẤP BIÊN LAI, không bằng hình."
     }
   },
   "luatBoCuc": [
@@ -197,7 +224,10 @@
     "MỖI TẬP XEM LẺ VẪN HIỂU. Người ta lướt trúng tập 3 trước, không ai xem từ tập 1. Tập nào cũng tự giới thiệu lại ai với ai trong 10 giây đầu bằng lời thoại tự nhiên, không bằng lời tóm tắt.",
     "ĐẢO THẾ phải đảo bằng VỊ TRÍ, không bằng nét mặt. Ai đứng trên thềm là kẻ có quyền — muốn lật thì phải đổi chỗ đứng, không chỉ đổi biểu cảm.",
     "TỪ TẬP 2 (sửa sau khi Tập 1 bị Gemini từ chối 10 lần): BỎ HẲN cỡ CẬN MẶT. Luật 'ít nhất 4 cảnh cận mặt' nay hiểu là 4 cảnh ĐỌC RÕ BIỂU CẢM, thay bằng TRUNG-CẬN MỘT MẶT (nửa người trên, mặt chiếm ~1/4 khung, máy ngang tầm mắt). Mỗi khung có thoại: số mặt nhìn rõ <= 2, phần lớn cảnh ĐÚNG 1 mặt; người không nói thì quay lưng 3/4, nghiêng, hoặc ra ngoài khung - ghi rõ trong cột Khung của kịch bản.",
-    "TỪ TẬP 2: trong LỆNH ẢNH và LỆNH VIDEO không viết tên hãng phim hay tên phim nào. Khối ép chất hoạt hình dùng nguyên văn: 'smooth matte clay-like skin with no pores, large stylised cartoon eyes, simplified rounded cartoon features, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look'. Mức cách điệu chuẩn = anh/K13.png và anh/K17.png (hai khung đã chạy lọt Gemini). Kéo về gần người thật là hỏng."
+    "TỪ TẬP 2: trong LỆNH ẢNH và LỆNH VIDEO không viết tên hãng phim hay tên phim nào. Khối ép chất hoạt hình dùng nguyên văn: 'smooth matte clay-like skin with no pores, large stylised cartoon eyes, simplified rounded cartoon features, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look'. Mức cách điệu chuẩn = anh/K13.png và anh/K17.png (hai khung đã chạy lọt Gemini). Kéo về gần người thật là hỏng.",
+    "TẬP 3 - ĐẢO THẾ CHỖ ĐỨNG TỪ C19: hai tập đầu Khang luôn đứng TRÊN THỀM trong bóng hiên, Thắng dưới sân. Từ C19 Tập 3 đảo hẳn: KHANG đứng DƯỚI SÂN TRONG NẮNG, THẮNG đứng TRÊN THỀM trong bóng mái hiên. Đọc ra cán cân quyền lực trước khi nghe hết câu đầu.",
+    "TẬP 3 - KHANG KHÔNG ĐƯỢC 'HIỀN ĐI' BẰNG MÀU ÁO: tông vẫn lạnh tuyệt đối (xanh đen + xám chì), không thêm một mảng ấm nào. Chỉ cho phép sơ mi NHÀU HẲN, không còn phẳng phiu. Việc quay xe phải do người khác kể ra và do vật chứng, không do màu sắc.",
+    "TẬP 3 - HOA ĐƯỢC ĐỨNG CHÍNH DIỆN BÀN THỜ ở C13 và C16 (lần đầu cả bộ), nhưng vẫn không đứng giữa khung quá một nhịp."
   ],
   "luatNhip": [
     "MỖI CẢNH PHẢI CÓ ÍT NHẤT 2 THAY ĐỔI NHÌN THẤY ĐƯỢC, máy vẫn tĩnh. Khung không được chết.",
@@ -249,7 +279,16 @@
       "o_dau": "C20, 10 giây cuối — hai nguy cơ mới: một cái tên lạ trong sổ (không phải người đi viếng) và chủ nợ đã tới cổng. KHÔNG phải câu hỏi lửng.",
       "noi_dung": "NGUY CƠ MỚI, không phải câu hỏi lửng: ba ngày nữa chủ nợ cho người xuống · và Khang đang đốt giấy ngay sau lưng Thắng mà anh không thấy."
     },
-    "dinh_va_duoi_tap": "ĐỈNH + ĐUÔI của tập 1 ở C19: Khang ném sổ, Hoa nhặt lên, ba trang xé lộ ra trước mặt cả họ. Mỗi tập PHẢI đóng được một việc, không chỉ treo — không thì bị chê 'không đầu không đuôi' như Tiệm Vàng."
+    "dinh_va_duoi_tap": "ĐỈNH + ĐUÔI của tập 1 ở C19: Khang ném sổ, Hoa nhặt lên, ba trang xé lộ ra trước mặt cả họ. Mỗi tập PHẢI đóng được một việc, không chỉ treo — không thì bị chê 'không đầu không đuôi' như Tiệm Vàng.",
+    "cuLat_Tap3": {
+      "o_dau": "C16, giây 155",
+      "khan_gia_dang_chac_chan": "Khang lén đem nhà hương hoả đi thế chấp sau lưng bố, trong lúc bố đang hấp hối.",
+      "su_that": "CHÍNH BỐ bảo Khang đem nhà đi cắm để lấy tiền mổ, và BỐ KÝ TÊN ngay dưới dòng ấy. Ba trang bị xé là ba trang BỐ TỰ VIẾT; Khang xé để cả làng đừng bao giờ biết ông Tư đã bán nhà thờ tổ lấy tiền thuốc - anh ta chịu tiếng ác thay bố.",
+      "lat_cai_gi": "Lật phe của khán giả: từ C09 (lời bà bán nước) tới C21 (bán xe đặt cọc giữ nhà), người xem quay xe về phía Khang mà KHÔNG phải nghe anh ta tự bào chữa một câu nào.",
+      "gat_o_canh": "C03 (cuốn sổ hoá ra là sổ của BỐ) và C13-C14 (ba tờ giấy nằm sau tấm bìa lưng khung ảnh thờ, trên bàn thờ, suốt hai tập).",
+      "chong_quay_xe_qua_da": "C18 - ba tờ giấy ngà nằm cạnh tờ biên nhận hụi hồng của Tập 2: Khang vẫn có tội lấy tiền phúng điếu trả nợ hụi riêng.",
+      "cau_hoi_duy_nhat_cho_tap_4": "Giấy cắm nhà ghi BA TRĂM triệu, viện phí của bố hết MỘT TRĂM HAI - một trăm tám mươi triệu còn lại đi đâu? Khang không chối, chỉ xin khất tới sau đám giỗ bố (C22, C23, C24)."
+    }
   },
   "chuTrenManHinh": {
     "quyetDinh": "Có chữ hook + phụ đề, làm 100% ở hậu kỳ bằng ffmpeg drawtext, trên BẢN SAO, không bao giờ trên bản gốc.",
@@ -264,7 +303,8 @@
   "sanXuat": {
     "tongCanh": 24,
     "clipPhaiChay": 24,
-    "ghiChu": "Ảnh K01-K20 làm trước, đo đạt hết rồi mới trình. KHÔNG tự sang bước video khi ảnh chưa duyệt. Model: anh Trương đồng ý chạy Hydrogen 15/12/2026 khi tài khoản Pro có Neon bị lỗi."
+    "ghiChu": "Ảnh K01-K20 làm trước, đo đạt hết rồi mới trình. KHÔNG tự sang bước video khi ảnh chưa duyệt. Model: anh Trương đồng ý chạy Hydrogen 15/12/2026 khi tài khoản Pro có Neon bị lỗi.",
+    "ghiChu_Tap3": "Tập 3 'BA TỜ SAU ẢNH THỜ' - kịch bản 24/24 cảnh viết 17/12/2026, nguồn chuẩn thoại: KichBan_Tap3.md. 0 cảnh cận mặt, 10 cảnh cận đồ vật không mặt (C02 C04 C07 C10 C11 C14 C15 C18 C21 C23), 2 cảnh TRUNG-CẬN MỘT MẶT (C12 Hoa, C20 Khang). Chờ anh Trương quyết 3 việc ghi cuối KichBan_Tap3.md trước khi soạn lệnh ảnh."
   },
   "trangThaiDuyet": "Bible viết 15/12/2026 bởi phim-anh, theo khuôn bible.json của BoConNghe, nội dung mới hoàn toàn. Khoá cứng: 4 nhân vật, hình khối tam giác nhọn cho Khang (cả quần áo), mắt to có catchlight cho Thắng, màu chia phe ấm/lạnh, độ sáng 132-140, lifted blacks, staging thềm/sân/mép khung, phép thử silhouette, cuốn sổ tang xé ba trang hiện rõ ở C03 và C11."
 }

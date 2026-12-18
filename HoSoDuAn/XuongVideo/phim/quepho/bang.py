@@ -1,18 +1,18 @@
 # -*- coding: utf-8 -*-
-"""Bang mau + hang so do tu kenh DAO GIA DINH (2,5 trieu view / 2 tuan). Khung 1600x900."""
-W, H = 1600, 900
+"""Bang mau + hang so. Khung DOC 1080x1920 cho TikTok / Shorts."""
+W, H = 1080, 1920
 VIEN = '#231F20'
 
-N_CHINH = 4.8
-N_XA    = 4.0
-N_NHO   = 2.4
+N_CHINH = 5.6
+N_XA    = 4.6
+N_NHO   = 2.8
 
-CHAN_TROI = H * 0.56
+CHAN_TROI = H * 0.38       # 730 — kho doc: troi it hon, dat rong hon
 
 # nguoi: cao 50% khung khi dung mot minh, 33% khi trong dam dong
-CAO_CHINH = H * 0.50       # 450
-CAO_DAM   = H * 0.33       # 297
-Y_CHAN    = H * 0.79       # chan cach day khung 21%
+CAO_CHINH = H * 0.30       # 576 — nguoi dung mot minh
+CAO_DAM   = H * 0.20       # 384 — nguoi trong dam dong
+Y_CHAN    = H * 0.80       # 1536
 
 TROI_NGAY = ('#A1D7F1', '#C1E4F1', '#E6FDFF')
 TROI_KHO  = ('#F2D390', '#F4DCA0', '#F7E3AE')

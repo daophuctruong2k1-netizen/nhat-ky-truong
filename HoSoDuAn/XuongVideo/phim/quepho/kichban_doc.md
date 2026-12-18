@@ -1,159 +1,151 @@
-# 100 NGƯỜI CÓ ĐẤT NHƯNG KHÔNG NGHỀ vs 100 NGƯỜI CÓ NGHỀ NHƯNG KHÔNG NHÀ
-### Mô phỏng 20 năm
+# DÒNG NGƯỜI BỎ QUÊ ĐÃ CHẬM LẠI — NHƯNG KHOẢNG CÁCH THÌ DOÃNG RA
+### 100 người ở lại quê và 100 người lên phố, hai mươi năm, với số liệu thật
 
-**Khẩu hiệu cài xuyên phim:** *"Đi hay ở không quyết định. Bám hay bỏ mới quyết định."*
-(cài ở câu 11 · lặp ở câu 62 · chốt ở câu 121)
+**Khẩu hiệu:** *"Đi thì kiếm được nhiều hơn. Nhưng cái nhiều đó ở lại thành phố."*
+(cài câu 14 · lặp câu 56 · chốt câu 84)
 
-**Đạo cụ quay lại:** tấm bảng gỗ đầu cầu · lá chuối bờ ao · đôi dép tổ ong của Sơn
+**Đạo cụ quay lại:** tấm bảng gỗ đầu cầu · đôi dép tổ ong của Sơn · phong bì tiền gửi về
+
+**Miễn trừ (đầu caption, không đọc trong video):** Đây là mô phỏng, không phải số liệu
+điều tra. Các con số nền lấy từ Cục Thống kê (Tổng điều tra 2019, Điều tra giữa kỳ 2024,
+Khảo sát mức sống dân cư 2024) và Ngân hàng Thế giới (2025). Nguồn chi tiết ở bình luận ghim.
 
 ---
 
-## LUẬT CHƠI — 15 giây
+## KHỐI 1 — HOOK NGHỊCH LÝ (không dẫn chứng)
 
-1. Một ngôi làng ven sông. Hai trăm người cùng tuổi hai mươi, cùng học hết lớp mười hai.
-2. Một trăm người có đất của cha mẹ, nhưng không có nghề nào trong tay.
-3. Một trăm người có nghề học được, nhưng lên thành phố thì không có một mét vuông nào.
-4. Xã dựng một tấm bảng gỗ ở đầu cầu: AI ĐI THÌ ĐI, AI Ở THÌ Ở. HAI MƯƠI NĂM SAU GẶP LẠI.
-5. Không ai được giúp bên kia. Không ai được quay đầu giữa chừng.
-6. Mỗi năm hệ thống chấm cho mỗi phe một điểm sống còn từ không đến một trăm.
-7. **Hai mươi năm sau, bên nào còn ngủ được tới sáng?**
+1. Năm hai nghìn hai mươi, có một người đàn ông ở Cần Thơ bán nốt con bò cuối cùng.
+2. Không phải để đi. Là để ở lại.
+3. Cả xóm bảo ông điên. Con ông đang ở Bình Dương, lương gấp đôi ông.
+4. Ông chỉ nói một câu: chúng mày gửi về được bao nhiêu?
+5. Không ai trả lời.
 
-## NĂM 1 — PHE QUÊ THẮNG ĐẬM
+## KHỐI 2 — ĐÁM ĐÔNG PHẢN ĐỐI
 
-8. Phe thành phố xuống xe lúc bốn giờ sáng. Chín mươi hai người thuê chung mười hai phòng.
-9. Tám người chưa xin được việc, ăn mì gói đến ngày thứ mười một.
-10. Phe ở quê thì không phải tìm chỗ ngủ. Nhà có sẵn, gạo có sẵn, rau sau vườn có sẵn.
-11. Ở làng người ta nói: đi hay ở không quyết định, bám hay bỏ mới quyết định. Chưa ai hiểu câu đó.
-12. Hạnh Tạp Hoá mở lại cái quán của mẹ, bán từ gói muối đến cuộn chỉ.
-13. Sơn Ao Tôm vay ba mươi triệu đào ao, đi chân đất, dép tổ ong vá tới ba chỗ.
-14. Cô Lài về trường làng dạy lớp ba, lương ba triệu hai.
-15. Điểm năm thứ nhất: **phe quê bảy mươi tư, phe phố ba mươi mốt.**
-16. Nếu dừng ở đây, ở quê thắng đậm. Nhưng còn mười chín năm nữa.
+6. Hai trăm người cùng làng, cùng tuổi hai mươi, cùng học hết lớp mười hai.
+7. Một trăm người có đất của cha mẹ, nhưng không có nghề nào trong tay.
+8. Một trăm người có nghề học được, nhưng lên phố thì không có một mét vuông nào.
+9. Xã dựng một tấm bảng gỗ ở đầu cầu: ai đi thì đi, ai ở thì ở.
+10. Ai cũng bảo đi là đúng. Ở lại là thua.
+11. **Hai mươi năm sau, bên nào còn ngủ được tới sáng?**
 
-## NĂM 3 — CHÍN NGƯỜI BỎ CUỘC
+## KHỐI 3 — CÂU XOAY
 
-17. Thành phố bắt đầu chia người. Ba mươi bảy người đã có bảo hiểm, hai mươi hai người vẫn thời vụ.
-18. Kiên Kho Hàng quản mười hai người bốc hàng, lương mười bốn triệu.
-19. Trang nghỉ bán thuê, dọn ra vỉa hè bán hàng của mình. Tháng đầu lỗ bốn triệu.
-20. Và chín người bắt xe về làng giữa đêm, không nói với ai một tiếng.
-21. **Chín người này, hai mươi năm sau mới là câu trả lời thật của phim. Nhưng chưa tới lúc.**
-22. Ở quê, ao tôm của Sơn trúng lứa đầu, lãi tám mươi triệu. Cả làng kéo đến xem.
-23. Sơn vay thêm, đào ba ao nữa. Dép tổ ong vẫn ba chỗ vá.
-24. Điểm năm thứ ba: **quê bảy mươi sáu, phố bốn mươi tám.**
+12. Nhưng theo Tổng điều tra dân số, năm hai nghìn mười chín cả nước có sáu phẩy bốn triệu người rời quê.
+13. Đến Điều tra giữa kỳ năm hai nghìn hai mươi tư, con số đó còn bốn triệu.
+14. Dòng người bỏ quê đã chậm lại. Nhưng khoảng cách thì vẫn doãng ra.
 
-## NĂM 7 — SÔNG ĐỔI DÒNG
+## KHỐI 4 — CHUỖI DẪN CHỨNG
 
-25. **Theo bạn, năm thứ bảy phe nào gãy trước?**
-26. Phe ở quê. Và gãy không phải vì lười.
-27. Con sông đổi dòng. Nước mặn lấn vào. Ba ao tôm của Sơn chết trắng trong bốn ngày.
-28. Sơn mất tám trăm triệu, trong đó sáu trăm là tiền vay ngân hàng.
-29. Mười bốn hộ nuôi tôm khác cùng chết ao. Họ mất ít tiền hơn Sơn, vì không ai dám vay nhiều như Sơn.
-30. Nhưng cả mười bốn hộ đều mất cái nghề duy nhất họ biết làm.
-31. Đất thì vẫn còn đó. Đất mặn không trồng được gì.
-32. Ở thành phố, Trang mở cửa hàng thứ hai, thuê bốn nhân viên.
-33. Phe phố cũng có người gãy. Đạt làm công trình, ngã giàn giáo tầng ba, gãy hai đốt sống.
-34. Công ty trả bốn mươi triệu rồi thôi việc. Đạt về quê bằng xe cứu thương, ngồi xe lăn từ đó.
-35. Điểm năm thứ bảy: **quê bốn mươi mốt, phố sáu mươi chín.**
-36. Hai mươi tám điểm. Phe ở quê vừa mất tất cả những gì họ dẫn trước.
+### Năm 1 — xuất phát
+15. Phe lên phố xuống xe lúc bốn giờ sáng. Chín mươi hai người thuê chung mười hai phòng.
+16. Ở Bình Dương, tỉnh hút người mạnh nhất cả nước, tỷ suất di cư thuần là hai trăm phần nghìn.
+17. Cả nước chỉ có mười ba tỉnh thành có người đến nhiều hơn người đi.
+18. Kiên vào kho hàng. Trang bán thuê. Đạt theo công trình.
+19. Ở quê thì không phải tìm chỗ ngủ. Nhà có sẵn, gạo có sẵn, rau sau vườn có sẵn.
+20. Hạnh mở lại cái quán của mẹ. Sơn vay ba mươi triệu đào ao, đi dép tổ ong vá ba chỗ.
+21. Điểm năm thứ nhất: **phe quê bảy mươi tư, phe phố ba mươi mốt.**
 
-## NĂM 10 — SƠN KHÔNG CHỊU BỎ
+### Năm 4 — thu nhập
+22. Theo Khảo sát mức sống dân cư năm hai nghìn hai mươi tư của Cục Thống kê,
+23. một người ở thành thị thu nhập sáu phẩy chín triệu một tháng. Ở nông thôn là bốn phẩy năm triệu.
+24. Nghe thì phe phố thắng. Nhưng còn một cột nữa chưa ai nhìn.
+25. Chi tiêu ở thành thị là gần ba phẩy tám triệu. Ở nông thôn hai phẩy năm triệu.
+26. Trừ đi, phe phố còn ba phẩy một. Phe quê còn hai triệu.
+27. Hơn một phẩy một triệu một tháng. Không phải gấp đôi như cả làng tưởng.
+28. Điểm năm thứ tư: **quê sáu mươi tám, phố năm mươi hai.**
 
-37. Sơn ba mươi tuổi, nợ sáu trăm triệu, ao mặn, không nghề nào khác.
-38. Ngân hàng tới nhà ba lần. Vợ Sơn đi làm công nhân ở khu công nghiệp cách nhà hai mươi cây.
-39. Sơn không bán đất. Sơn ra bờ ao ngồi, nhìn nước mặn, mỗi ngày.
-40. Rồi Sơn bắt đầu thử. Bỏ muối vào xô, đổ nước ngọt, đo độ mặn bằng cái trứng gà nổi hay chìm.
-41. Ba năm liền Sơn thử mười chín thứ. Mười tám thứ chết.
-42. Thứ thứ mười chín sống được: cây chuối nước mặn, giống của bên Trà Vinh.
-43. Chuối không đáng tiền. Một buồng bán được tám mươi nghìn.
-44. Nhưng lá chuối thì xanh, to, dai, và mọc quanh năm trên đất mà không ai trồng được gì.
-45. Sơn trồng kín bốn ao. Cả làng bảo thằng đó điên, trồng chuối để bán lá.
-46. Điểm năm thứ mười: **quê bốn mươi lăm, phố bảy mươi mốt.**
+### Năm 7 — sông đổi dòng
+29. **Theo bạn, năm thứ bảy phe nào gãy trước?**
+30. Phe ở quê. Và gãy không phải vì lười.
+31. Nước mặn lấn vào. Ba ao tôm của Sơn chết trắng trong bốn ngày.
+32. Sơn mất tám trăm triệu, trong đó sáu trăm là tiền vay.
+33. Mười bốn hộ nuôi tôm khác cùng chết ao. Họ mất ít tiền hơn, vì không ai dám vay nhiều như Sơn.
+34. Nhưng cả mười bốn hộ đều mất cái nghề duy nhất họ biết làm.
+35. Ở Đồng bằng sông Cửu Long, theo Ngân hàng Thế giới, gần một phẩy bảy triệu người đã rời đi trong một thập niên.
+36. Khoảng mười bốn phần trăm số hộ ở đó có người đi làm xa.
+37. Ở thành phố, Đạt ngã giàn giáo tầng ba, gãy hai đốt sống. Công ty trả bốn mươi triệu rồi thôi việc.
+38. Điểm năm thứ bảy: **quê bốn mươi mốt, phố sáu mươi chín.**
+39. Hai mươi tám điểm. Phe ở quê vừa mất tất cả những gì họ dẫn trước.
 
-## NĂM 12 — KẺ GỤC CỨU NGƯỜI ĐANG ĐỨNG
+### Năm 10 — nhà ở
+40. Trang mở cửa hàng thứ hai. Kiên lên quản mười hai người.
+41. Hai người cùng tính một bài toán: mua nhà.
+42. Theo báo cáo của Bộ Xây dựng, giá căn hộ ở Thành phố Hồ Chí Minh là tám mươi chín triệu một mét vuông.
+43. Ở Hà Nội là tám mươi triệu. Cả hai đều tăng hơn ba mươi phần trăm trong một năm.
+44. Khảo sát của Viện Công nhân và Công đoàn năm hai nghìn hai ba:
+45. công nhân ở trung bình hai mươi mốt phẩy một mét vuông, tiền thuê nuốt hơn hai mươi ba phần trăm lương cơ bản.
+46. Hơn mười một phần trăm nói lương không đủ sống. Hơn năm mươi ba phần trăm phải làm thêm giờ.
+47. Trang không mua. Kiên cũng không.
+48. Ở quê, tám mươi chín phẩy bảy phần trăm số hộ cả nước đang ở nhà thuộc sở hữu riêng.
+49. Sơn nợ sáu trăm triệu, ao mặn, nhưng cái nhà vẫn là của Sơn.
+50. Điểm năm thứ mười: **quê bốn mươi lăm, phố bảy mươi mốt.**
 
-47. Năm thứ mười hai, làng có sóng bốn G. Hạnh bốn mươi tuổi, học quay video bán hàng.
-48. Ba tháng đầu mỗi video được hai trăm lượt xem. Hạnh định bỏ.
-49. Tháng thứ tư, Hạnh quay cảnh gói bánh tét. Video được chín mươi nghìn lượt.
-50. Đơn hàng từ bốn mươi tỉnh đổ về cái quán tạp hoá ngày xưa.
-51. **Nhưng gói bánh tét cần lá chuối. Mà lá chuối chợ thì héo trong một ngày đường.**
-52. Lá còn xanh duy nhất trong vùng là lá chuối nước mặn, trồng trên bốn cái ao chết của Sơn.
-53. Người cả làng bảo điên, giờ là người duy nhất có thứ Hạnh cần.
-54. Hạnh thuê sáu hộ chết ao gói bánh. Sơn bán lá, mỗi tháng bảy triệu, trả nợ ba triệu.
-55. Điểm năm thứ mười hai: **quê sáu mươi hai, phố bảy mươi.**
+### Năm 12 — kẻ gục cứu người đứng
+51. Sơn ba năm liền thử mười chín thứ trên đất mặn. Mười tám thứ chết.
+52. Thứ thứ mười chín sống được: chuối nước mặn. Cả làng bảo nó điên, trồng chuối để bán lá.
+53. Năm thứ mười hai, Hạnh học quay video bán hàng. Tháng thứ tư, video gói bánh tét được chín mươi nghìn lượt.
+54. Nhưng gói bánh tét cần lá chuối. Mà lá chuối chợ thì héo trong một ngày đường.
+55. Lá xanh duy nhất trong vùng mọc trên bốn cái ao chết của Sơn.
+56. Người cả làng bảo điên, giờ là người duy nhất có thứ Hạnh cần.
+57. Điểm năm thứ mười hai: **quê sáu mươi hai, phố bảy mươi.**
 
-## NĂM 15 — CÁI GIÁ CỦA PHE PHỐ
+### Năm 15 — cái giá của đường đi
+58. Ở Hà Nội, mỗi năm một người mất một trăm bốn mươi tám giờ chỉ để kẹt xe.
+59. Ở Thành phố Hồ Chí Minh là một trăm hai mươi bảy giờ.
+60. Một trăm bốn mươi tám giờ là hơn sáu ngày. Mỗi năm. Ngồi yên trên xe.
+61. Chỉ số bụi mịn trung bình năm ở Hà Nội trên dưới bốn mươi microgam một mét khối.
+62. Có ngày đo được bảy mươi chín phẩy bốn, gấp gần mười sáu lần khuyến cáo của Tổ chức Y tế Thế giới.
+63. Nhưng đó là một ngày, không phải trung bình năm. Nói cho đúng.
+64. Bố Kiên ốm ở quê. Kiên về được hai ngày rồi phải lên lại.
+65. Năm thứ mười bảy bố Kiên mất. Kiên nhận tin lúc đang họp. Về đến nhà thì đã liệm xong.
+66. Điểm năm thứ mười lăm: **quê sáu mươi tám, phố sáu mươi bảy.**
 
-56. Trang có năm cửa hàng, doanh thu một tỉ tư một tháng.
-57. Trang ba mươi lăm tuổi, chưa có con, ngủ bốn tiếng một đêm, uống thuốc dạ dày hằng ngày.
-58. Kiên lấy vợ cùng quê, hai đứa con, thuê căn hộ chín triệu một tháng.
-59. Bố Kiên ốm ở quê. Kiên về được hai ngày rồi phải lên lại.
-60. Năm thứ mười bảy bố Kiên mất. Kiên nhận tin lúc đang họp. Về đến nhà thì đã liệm xong.
-61. Trong một trăm người lên phố, bốn mươi ba người từng lỡ đám tang của người thân. Ở làng, con số đó là bốn.
-62. Đi hay ở không quyết định. Bám hay bỏ mới quyết định. Giờ thì cả hai phe đều hiểu.
-63. Điểm năm thứ mười lăm: **quê sáu mươi tám, phố sáu mươi bảy.**
+### Năm 17 — cú sốc
+67. Năm hai nghìn hai mươi mốt, ước tính khoảng hai phẩy hai triệu người rời các thành phố lớn về quê.
+68. Riêng Thành phố Hồ Chí Minh, khoảng năm trăm hai mươi tư nghìn người.
+69. Tổng cục Thống kê gọi đó là con số ước chừng. Không ai đếm hết được.
+70. Trong một trăm người lên phố của làng này, mười chín người bắt xe về.
+71. Chín người về hẳn. Mười người quay lại sau sáu tháng.
+72. Trang phá luật một lần: gọi điện xếp giường bệnh cho vợ Sơn. Hệ thống trừ Trang năm điểm.
+73. Trang nói: để tao trừ.
 
-## NĂM 17 — TRANG PHÁ LUẬT
+## KHỐI 5 — CÂU LẬT
 
-64. Vợ Sơn bị u tuyến giáp. Bệnh viện huyện không mổ được.
-65. Hai vợ chồng đi xe khách sáu tiếng lên thành phố, nằm hành lang hai đêm chờ giường.
-66. Người xếp được chỗ cho họ là Trang, bạn cùng lớp mười hai, giờ quen giám đốc bệnh viện.
-67. Luật chơi cấm giúp nhau. Trang vẫn gọi điện.
-68. Hệ thống trừ Trang năm điểm. Trang nói: để tao trừ.
-69. Đạt ngồi xe lăn, mở tiệm sửa xe máy ngay đầu cầu.
-70. Biển hiệu của Đạt là tấm bảng gỗ năm xưa, đã mục, lật mặt sau sơn lại.
-71. Tiệm của Đạt là chỗ cả hai phe đều ghé: một bên vá xe, một bên gửi xe trước khi lên thành phố.
+74. Năm thứ hai mươi, hai trăm người hẹn nhau về làng. Về được một trăm bảy mươi tư người.
+75. **Bạn đoán trong hai trăm người, ai là người ngủ ngon nhất?**
+76. Hệ thống đọc bảng tổng kết. Và con số đầu tiên làm cả hai phe im lặng.
+77. Theo chuyên khảo của Cục Thống kê và Quỹ Dân số Liên Hợp Quốc,
+78. lao động di cư kiếm tám phẩy năm hai triệu một tháng. Lao động tại chỗ kiếm bảy phẩy bảy mốt triệu.
+79. Phe phố đúng. Đi thì kiếm được nhiều hơn thật.
+80. Nhưng theo Ngân hàng Thế giới, chỉ năm mươi tám phần trăm hộ có người đi xa nhận được tiền gửi về.
+81. Và gần một nửa số đó, nhận dưới năm triệu đồng một năm.
+82. Năm triệu. Một năm. Bằng hai ngày lương của chính người gửi.
+83. Riêng ở Tây Nguyên, lao động di cư còn kiếm ít hơn người tại chỗ: năm phẩy hai bảy so với năm phẩy bảy sáu triệu.
+84. Đi thì kiếm được nhiều hơn. Nhưng cái nhiều đó ở lại thành phố.
 
-## NĂM 20 — GẶP LẠI
+## KHỐI 6 — TỔNG KẾT
 
-72. **Bạn đoán trong hai trăm người, ai là người ngủ ngon nhất?**
-73. Rằm tháng giêng năm thứ hai mươi, hai trăm người hẹn nhau về làng.
-74. Về được một trăm bảy mươi tư người.
-75. Mười một người đã mất: sáu tai nạn, ba bệnh, hai không ai biết.
-76. Mười lăm người không về, không ai liên lạc được.
-77. Họ ngồi kín sân đình, hai phe lẫn vào nhau, không còn phân biệt được ai bên nào.
-78. Hệ thống đọc bảng tổng kết.
-79. Tiền: phe phố hơn hai mươi tám điểm. Tài sản trung bình một tỉ hai, gấp hai phẩy sáu lần phe quê.
-80. Nhưng mười chín người phe phố đang nợ ngân hàng trên năm trăm triệu.
-81. Nhà: chín mươi mốt người phe quê có nhà không phải trả góp.
-82. Sức khoẻ: phe quê hơn mười hai điểm. Giấc ngủ: phe quê hơn hai mươi ba điểm.
-83. Người thân bên cạnh lúc ốm: phe quê hơn ba mươi mốt điểm.
-84. Điểm sống còn cuối cùng: **phe ở quê sáu mươi chín, phe lên phố sáu mươi tám.**
-85. Chênh nhau đúng một điểm, sau hai mươi năm.
+85. Điểm sống còn cuối cùng: **phe ở quê sáu mươi chín, phe lên phố sáu mươi tám.**
+86. Chênh nhau đúng một điểm, sau hai mươi năm.
+87. Người giàu nhất là Trang, phe thành phố.
+88. Người khoẻ nhất là cô Lài, phe ở quê, hai mươi năm chưa nằm viện một ngày.
+89. Người ngủ ngon nhất là Đạt, người ngồi xe lăn, mở tiệm sửa xe ngay đầu cầu.
+90. Biển hiệu của Đạt là tấm bảng gỗ năm xưa, đã mục, lật mặt sau sơn lại.
+91. Còn chín người về hẳn giữa chừng? Họ về quá muộn để giữ đất, quá sớm để có nghề.
+92. Hai mươi năm sau, cả chín người vẫn đi làm thuê. Điểm trung bình: ba mươi tư.
+93. Thấp hơn phe thấp nhất tới ba mươi tư điểm.
+94. Cái chênh thật sự không nằm giữa đi và ở. Chỉ có một điểm.
+95. Nó nằm giữa người bám tới cùng và người quay về giữa đường. Ba mươi tư điểm.
+96. À, còn năm điểm Trang bị trừ vì gọi điện xin giường bệnh.
+97. Hệ thống ghi: vi phạm luật chơi, giữ được một mạng người. Trả lại.
+98. Nên thật ra hai phe hoà nhau. Sáu mươi chín đều.
 
-## AI THẮNG, AI THUA
+## KẾT — câu hỏi khán giả, không số mới
 
-86. Người giàu nhất là Trang, phe thành phố. Một tỉ tư một tháng.
-87. Người khoẻ nhất là cô Lài, phe ở quê, hai mươi năm chưa nằm viện một ngày.
-88. Người ngủ ngon nhất là Đạt, người ngồi xe lăn.
-89. Đạt nói: tao mất cái chân, nhưng tao có cái cầu, ngày nào cũng có người ghé.
-90. Còn Sơn? Sơn bốn mươi tuổi, hết nợ năm thứ mười tám, có bốn ao chuối và một đôi dép tổ ong vá tới năm chỗ.
-91. Sơn không giàu nhất. Nhưng cả hai phe đều phải mua lá của Sơn.
-
-## CHÍN NGƯỜI
-
-92. Còn chín người bỏ cuộc năm thứ ba thì sao?
-93. Họ về quá muộn để giữ được đất, quá sớm để học được nghề.
-94. Ruộng đã chia cho anh em. Nghề ở phố mới làm ba năm, chưa đủ để ai thuê.
-95. Hai mươi năm sau, cả chín người vẫn đi làm thuê. Không đất, không nghề, không nhà riêng.
-96. Điểm trung bình của chín người đó: **ba mươi tư.**
-97. Thấp hơn phe thấp nhất tới ba mươi tư điểm.
-98. Họ không thuộc phe nào cả. Họ là phe thứ ba: phe quay về giữa đường.
-
-## BÀI HỌC
-
-99. Sơn ở lại quê, mất tám trăm triệu, ba năm thử mười chín thứ, cuối cùng sống được.
-100. Trang lên phố, hai mươi năm, giàu nhất làng.
-101. Cô Lài ở quê hai mươi năm, khoẻ nhất làng.
-102. Chín người đi được ba năm rồi về, không được gì cả.
-103. Cái chênh thật sự không nằm giữa đi và ở. Chỉ có một điểm.
-104. Nó nằm giữa người bám tới cùng và người quay về giữa đường. Ba mươi tư điểm.
-105. À, còn năm điểm Trang bị trừ vì gọi điện xin giường bệnh.
-106. Hệ thống ghi: vi phạm luật chơi, giữ được một mạng người. Trả lại.
-107. Nên thật ra hai phe hoà nhau. Sáu mươi chín đều.
-108. **Đi hay ở không quyết định. Bám hay bỏ mới quyết định.**
-
-## KẾT
-
-109. Nếu bạn là một trong hai trăm người đó, bạn bước qua cầu hay bạn quay lưng lại?
-110. Và bạn trụ được mấy năm?
-111. Viết xuống bình luận. Đừng là người thứ mười.
+99. Người đàn ông bán con bò cuối cùng năm hai nghìn hai mươi, giờ tám mươi tuổi.
+100. Con ông vẫn ở Bình Dương. Vẫn lương gấp đôi. Vẫn chưa mua được nhà.
+101. Tết năm ngoái nó gửi về bốn triệu.
+102. Nếu bạn là một trong hai trăm người đó, bạn bước qua cầu hay bạn quay lưng lại?
+103. Và bạn trụ được mấy năm?
+104. Viết xuống bình luận. Đừng là người thứ mười.

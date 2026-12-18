@@ -1,0 +1,7 @@
+CLIP T1-C01 | Sáng sớm, Thanh mở két sắt kiểm hàng định kỳ, phát hiện két trống trái với sổ sách. | THOAI: THANH (tay run): "Mẹ ơi... két sắt trống rồi. Vàng nhà mình đâu hết rồi mẹ?"
+CÔ BẢY (sững lại, giọng hụt): "Con... con để mẹ xem lại sổ sách đã."
+CLIP T1-C02 | Thanh gọi Hiếu ra xem két trống, cả hai sốc nặng, Cô Bảy lảng vào trong lánh tránh. | THOAI: HIẾU (sốc): "Sao... sao vàng bao nhiêu năm của nhà mình lại biến mất hết thế này?"
+THANH (nghiêm giọng): "Tôi cũng đang muốn biết. Mẹ! Mẹ ra đây nói rõ cho chún
+CLIP T1-C03 | Thanh ngồi vào bàn kế toán, lật từng trang sổ sách, phát hiện số liệu không khớp nhiều tháng liền. | THOAI: THANH (tự nói một mình, giọng nặng nề): "Mấy tháng liền... số liệu kế toán đều lệch. Sao mình không nhận ra từ sớm hơn?"
+CLIP T1-C04 | Cô Bảy vào sắp vòng vàng trong tủ kính, cố tình lánh tránh câu hỏi, nói sẽ tự tính rồi đóng cửa két lại. | THOAI: CÔ BẢY (giọng lạc, tránh nhìn): "Các con cứ làm việc đi, chuyện này để mẹ tự tính. Mẹ không muốn các con phải lo."
+THANH (nhìn theo mẹ): "Mẹ giấu chuyện gì vậy?

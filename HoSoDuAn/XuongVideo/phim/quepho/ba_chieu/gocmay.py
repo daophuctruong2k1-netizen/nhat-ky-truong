@@ -7,13 +7,13 @@ Toa do: nhan vat dung quanh (0, 10..16, 0). Truc Y huong ra xa may quay.
 
 # ten -> (nhin_vao, dat_may, ong_kinh_mm, khau_do, khoang_lay_net, viec)
 GOC = {
- 'toan_cao': ((0, 18, 2.0), (0, -16, 13.5), 34, 2.8, 26.0,
+ 'toan_cao': ((0, 16, 1.6), (0, -11, 10.5), 38, 2.8, 23.0,
               'Mo chuong, cho thay ca vung. Dung khi noi ve so dong, quy mo.'),
  'toan':     ((0, 14, 3.0), (1, -13, 5.2), 38, 1.6, 17.0,
               'Ke chuyen thuong, thay ca nguoi lan boi canh.'),
  'trung':    ((0, 11, 3.6), (0.6, -5.5, 4.4), 48, 1.5, 13.0,
               'Mot hoac hai nhan vat, nua nguoi tro len. Khung mac dinh.'),
- 'can':      ((0, 10, 4.4), (0.4, -1.0, 4.9), 72, 1.4, 9.4,
+ 'can':      ((0, 12, 1.5), (0.4, 4.0, 2.6), 62, 1.4, 8.2,
               'Cao trao cam xuc. Mat chiem phan lon khung.'),
  'thap':     ((0, 12, 4.2), (0, -6.0, 0.95), 44, 1.6, 15.0,
               'Nhin NGUOC LEN: nhan vat manh len, thang, dung day.'),
@@ -21,7 +21,7 @@ GOC = {
               'Nhin TU TREN XUONG: nhan vat nho be, bi dan ep, that bai.'),
  'ben_hong': ((0, 12, 3.0), (-13.5, 2.0, 4.6), 52, 1.6, 15.5,
               'Nhin ngang tu ben: hai phe doi dau, so sanh.'),
- 'xa_mo':    ((0, 30, 4.0), (0, -8, 7.0), 85, 1.3, 34.0,
+ 'xa_mo':    ((0, 20, 1.8), (0, -14, 4.2), 78, 1.3, 30.0,
               'Ong tele: nen bep lai, hau canh mo nhoe. Dung cho cau ket, suy ngam.'),
 }
 

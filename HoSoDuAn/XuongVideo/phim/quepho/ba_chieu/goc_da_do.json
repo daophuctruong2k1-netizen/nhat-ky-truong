@@ -1,0 +1,146 @@
+{
+ "toan_cao": {
+  "nhin": [
+   0,
+   18,
+   3.0
+  ],
+  "dat": [
+   0,
+   -16,
+   13.5
+  ],
+  "ong": 34,
+  "khau": 2.8,
+  "net": 26.0,
+  "chan": 678,
+  "cao": 77,
+  "viec": "Mo chuong, cho thay ca vung. Dung khi noi ve so dong, quy mo."
+ },
+ "toan": {
+  "nhin": [
+   0,
+   14,
+   3.3
+  ],
+  "dat": [
+   1,
+   -13,
+   5.2
+  ],
+  "ong": 38,
+  "khau": 1.6,
+  "net": 17.0,
+  "chan": 679,
+  "cao": 113,
+  "viec": "Ke chuyen thuong, thay ca nguoi lan boi canh."
+ },
+ "trung": {
+  "nhin": [
+   0,
+   11,
+   2.1
+  ],
+  "dat": [
+   0.6,
+   -5.5,
+   4.4
+  ],
+  "ong": 48,
+  "khau": 1.5,
+  "net": 13.0,
+  "chan": 681,
+  "cao": 200,
+  "viec": "Mot hoac hai nhan vat, nua nguoi tro len. Khung mac dinh."
+ },
+ "can": {
+  "nhin": [
+   0,
+   10,
+   1.6
+  ],
+  "dat": [
+   0.4,
+   -1.0,
+   4.9
+  ],
+  "ong": 72,
+  "khau": 1.4,
+  "net": 9.4,
+  "chan": 671,
+  "cao": 381,
+  "viec": "Cao trao cam xuc. Mat chiem phan lon khung."
+ },
+ "thap": {
+  "nhin": [
+   0,
+   12,
+   2.1
+  ],
+  "dat": [
+   0,
+   -6.0,
+   0.95
+  ],
+  "ong": 44,
+  "khau": 1.6,
+  "net": 15.0,
+  "chan": 679,
+  "cao": 186,
+  "viec": "Nhin NGUOC LEN: nhan vat manh len, thang, dung day."
+ },
+ "tren_xuong": {
+  "nhin": [
+   0,
+   13,
+   2.8
+  ],
+  "dat": [
+   0,
+   -4.5,
+   15.5
+  ],
+  "ong": 40,
+  "khau": 2.2,
+  "net": 17.5,
+  "chan": 676,
+  "cao": 103,
+  "viec": "Nhin TU TREN XUONG: nhan vat nho be, bi dan ep, that bai."
+ },
+ "ben_hong": {
+  "nhin": [
+   0,
+   12,
+   1.7
+  ],
+  "dat": [
+   -13.5,
+   2.0,
+   4.6
+  ],
+  "ong": 52,
+  "khau": 1.6,
+  "net": 15.5,
+  "chan": 673,
+  "cao": 223,
+  "viec": "Nhin ngang tu ben: hai phe doi dau, so sanh."
+ },
+ "xa_mo": {
+  "nhin": [
+   0,
+   30,
+   0.0
+  ],
+  "dat": [
+   0,
+   -8,
+   7.0
+  ],
+  "ong": 85,
+  "khau": 1.3,
+  "net": 34.0,
+  "chan": 1038,
+  "cao": 297,
+  "viec": "Ong tele: nen bep lai, hau canh mo nhoe. Dung cho cau ket, suy ngam."
+ }
+}

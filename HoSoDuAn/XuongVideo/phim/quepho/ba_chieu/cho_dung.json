@@ -1,0 +1,50 @@
+{
+ "toan_cao": {
+  "chan": 1151,
+  "cao": 124,
+  "tam": 540,
+  "viec": "Mo chuong, cho thay ca vung. Dung khi noi ve so dong, quy mo."
+ },
+ "toan": {
+  "chan": 1196,
+  "cao": 130,
+  "tam": 537,
+  "viec": "Ke chuyen thuong, thay ca nguoi lan boi canh."
+ },
+ "trung": {
+  "chan": 1439,
+  "cao": 231,
+  "tam": 550,
+  "viec": "Mot hoac hai nhan vat, nua nguoi tro len. Khung mac dinh."
+ },
+ "can": {
+  "chan": 1441,
+  "cao": 603,
+  "tam": 558,
+  "viec": "Cao trao cam xuc. Mat chiem phan lon khung."
+ },
+ "thap": {
+  "chan": 1506,
+  "cao": 217,
+  "tam": 540,
+  "viec": "Nhin NGUOC LEN: nhan vat manh len, thang, dung day."
+ },
+ "tren_xuong": {
+  "chan": 988,
+  "cao": 122,
+  "tam": 540,
+  "viec": "Nhin TU TREN XUONG: nhan vat nho be, bi dan ep, that bai."
+ },
+ "ben_hong": {
+  "chan": 1418,
+  "cao": 263,
+  "tam": 414,
+  "viec": "Nhin ngang tu ben: hai phe doi dau, so sanh."
+ },
+ "xa_mo": {
+  "chan": 1310,
+  "cao": 259,
+  "tam": 540,
+  "viec": "Ong tele: nen bep lai, hau canh mo nhoe. Dung cho cau ket, suy ngam."
+ }
+}

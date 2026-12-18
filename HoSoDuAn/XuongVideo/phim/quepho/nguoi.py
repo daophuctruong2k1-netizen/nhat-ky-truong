@@ -18,7 +18,7 @@ def _ong(p, day, mau, toi=True):
 
 def ve(x, y_chan, cao, da=0, ao=0, quan=0, toc=0, kieu_toc='ngan', giay=0,
        tay_T=(22, 14), tay_P=(22, 14), chan_T=0, chan_P=0, mat='cuoi',
-       ma_hong=True, phu_kien='', nghieng=0, hoa_van=''):
+       ma_hong=True, phu_kien='', nghieng=0, hoa_van='', cui=0, n_chan=0):
     """x = tam nguoi · y_chan = cao do ban chan · cao = chieu cao ca nguoi.
        tay_T/tay_P = (goc vai, goc khuyu) tinh bang do, duong = ra ngoai."""
     C = cao
@@ -46,6 +46,7 @@ def ve(x, y_chan, cao, da=0, ao=0, quan=0, toc=0, kieu_toc='ngan', giay=0,
                  f'rx="{d_chan*0.72:.1f}" ry="{d_chan*0.38:.1f}" fill="{mg}" '
                  f'stroke="{VIEN}" stroke-width="{N_CHINH:.1f}"/>')
 
+    N_PHAN_CHAN = len(g)      # moi thu tu day tro di thuoc than tren
     # --- than: chu nhat bo goc + vet toi mot ben ---
     g.append(f'<rect x="{x-tr:.1f}" y="{y_vai:.1f}" width="{tr*2:.1f}" '
              f'height="{y_hong-y_vai:.1f}" rx="{tr*0.30:.1f}" fill="{ma}" '
@@ -193,14 +194,49 @@ def ve(x, y_chan, cao, da=0, ao=0, quan=0, toc=0, kieu_toc='ngan', giay=0,
                  f'{-dc*0.085:.1f} {mw*1.6:.1f},0" fill="none" stroke="{VIEN}" '
                  f'stroke-width="{N_NHO*1.7:.1f}" stroke-linecap="round"/>')
     else:
-        g.append(f'<path d="M{x-mw*0.7:.1f},{myy:.1f} q{mw*0.7:.1f},{dc*0.05:.1f} '
+        # mat THUONG: mieng gan thang, KHONG cuoi — tin binh thuong khong phai tin vui
+        g.append(f'<path d="M{x-mw*0.7:.1f},{myy:.1f} q{mw*0.7:.1f},{dc*0.012:.1f} '
                  f'{mw*1.4:.1f},0" fill="none" stroke="{VIEN}" '
                  f'stroke-width="{N_NHO*1.7:.1f}" stroke-linecap="round"/>')
 
-    s = ''.join(g) + phu_kien
+    # --- cui: gap than tren quanh hong, chan giu nguyen ---
+    if cui:
+        chan_svg = ''.join(g[:N_PHAN_CHAN])
+        tren_svg = ''.join(g[N_PHAN_CHAN:]) + phu_kien
+        s = (chan_svg + f'<g transform="rotate({cui:.2f} {x:.1f} {y_hong:.1f})">'
+             + tren_svg + '</g>')
+    else:
+        s = ''.join(g) + phu_kien
+    if n_chan:
+        s = f'<g transform="translate({n_chan:.1f} 0)">{s}</g>'
     if nghieng:
         s = f'<g transform="rotate({nghieng} {x:.0f} {y_chan:.0f})">{s}</g>'
     return s
+
+def vi_tri_tay(x, y_chan, cao, goc, ben='P', cui=0):
+    """Toa do BAN TAY, dung dung cong thuc ve tay trong ve().
+       goc = (goc_vai, goc_khuyu) · ben 'T' trai / 'P' phai · cui = goc gap than."""
+    C = cao
+    dr = C * 0.385; dc = C * 0.370
+    dinh = y_chan - C
+    y_vai = dinh + dc * 0.96
+    y_hong = y_chan - C * 0.330
+    tr = dr * 0.65 / 2
+    dai1, dai2 = C * 0.130, C * 0.120
+    sg = -1 if ben == 'T' else 1
+    gv, gk = goc
+    vx, vy = x + sg * tr * 0.90, y_vai + C * 0.030
+    a1 = math.radians(gv)
+    kx, ky = vx + sg * math.sin(a1) * dai1, vy + math.cos(a1) * dai1
+    a2 = math.radians(gv + gk)
+    bx, by = kx + sg * math.sin(a2) * dai2, ky + math.cos(a2) * dai2
+    if cui:                      # than tren xoay quanh hong -> tay xoay theo
+        a = math.radians(cui)
+        dx_, dy_ = bx - x, by - y_hong
+        bx = x + dx_ * math.cos(a) - dy_ * math.sin(a)
+        by = y_hong + dx_ * math.sin(a) + dy_ * math.cos(a)
+    return bx, by
+
 
 def bong(x, y_chan, cao):
     r = cao * 0.305 * 0.80

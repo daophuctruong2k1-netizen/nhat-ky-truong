@@ -5,7 +5,7 @@ const path = require('path'), fs = require('fs');
   const ra = path.join(__dirname, 'khung');
   fs.mkdirSync(ra, { recursive: true });
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
+  const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   await p.goto('file:///' + path.resolve(__dirname, 'phim.html').replace(/\\/g, '/'));
   await p.waitForFunction('typeof window.seek === "function"');
   await p.waitForTimeout(1200);

@@ -1,0 +1,1186 @@
+{
+ "lang_que__toan_cao": {
+  "trai_xa": {
+   "x": 503,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 604,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 996,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1097,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  }
+ },
+ "lang_que__toan": {
+  "trai_xa": {
+   "x": 420,
+   "y_chan": 600,
+   "cao": 93,
+   "xa": 30.6,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 530,
+   "y_chan": 658,
+   "cao": 112,
+   "xa": 25.51,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 795,
+   "y_chan": 660,
+   "cao": 112,
+   "xa": 25.36,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1063,
+   "y_chan": 662,
+   "cao": 113,
+   "xa": 25.21,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1199,
+   "y_chan": 605,
+   "cao": 95,
+   "xa": 30.08,
+   "trong_khung": true
+  }
+ },
+ "lang_que__trung": {
+  "trai_xa": {
+   "x": 170,
+   "y_chan": 756,
+   "cao": 157,
+   "xa": 22.95,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 327,
+   "y_chan": 873,
+   "cao": 202,
+   "xa": 17.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 804,
+   "y_chan": 877,
+   "cao": 204,
+   "xa": 17.7,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1290,
+   "y_chan": 882,
+   "cao": 205,
+   "xa": 17.56,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1486,
+   "y_chan": 765,
+   "cao": 161,
+   "xa": 22.44,
+   "trong_khung": true
+  }
+ },
+ "lang_que__can": {
+  "trai_xa": {
+   "x": -369,
+   "y_chan": 1155,
+   "cao": 293,
+   "xa": 18.46,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": -140,
+   "y_chan": 1479,
+   "cao": 403,
+   "xa": 13.36,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 818,
+   "y_chan": 1492,
+   "cao": 408,
+   "xa": 13.21,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1797,
+   "y_chan": 1506,
+   "cao": 412,
+   "xa": 13.07,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 2092,
+   "y_chan": 1179,
+   "cao": 301,
+   "xa": 17.95,
+   "trong_khung": false
+  }
+ },
+ "lang_que__thap": {
+  "trai_xa": {
+   "x": 191,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 354,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1246,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1409,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  }
+ },
+ "lang_que__tren_xuong": {
+  "trai_xa": {
+   "x": 329,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 486,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1114,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1271,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  }
+ },
+ "lang_que__ben_hong": {
+  "trai_xa": {
+   "x": -502,
+   "y_chan": 965,
+   "cao": 267,
+   "xa": 14.52,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 406,
+   "y_chan": 995,
+   "cao": 277,
+   "xa": 13.96,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 852,
+   "cao": 226,
+   "xa": 17.16,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1070,
+   "y_chan": 754,
+   "cao": 191,
+   "xa": 20.36,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 813,
+   "y_chan": 645,
+   "cao": 152,
+   "xa": 25.72,
+   "trong_khung": true
+  }
+ },
+ "lang_que__xa_mo": {
+  "trai_xa": {
+   "x": -238,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 62,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1538,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1838,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  }
+ },
+ "ven_song__toan_cao": {
+  "trai_xa": {
+   "x": 503,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 604,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 996,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1097,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  }
+ },
+ "ven_song__toan": {
+  "trai_xa": {
+   "x": 420,
+   "y_chan": 600,
+   "cao": 93,
+   "xa": 30.6,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 530,
+   "y_chan": 658,
+   "cao": 112,
+   "xa": 25.51,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 795,
+   "y_chan": 660,
+   "cao": 112,
+   "xa": 25.36,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1063,
+   "y_chan": 662,
+   "cao": 113,
+   "xa": 25.21,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1199,
+   "y_chan": 605,
+   "cao": 95,
+   "xa": 30.08,
+   "trong_khung": true
+  }
+ },
+ "ven_song__trung": {
+  "trai_xa": {
+   "x": 170,
+   "y_chan": 756,
+   "cao": 157,
+   "xa": 22.95,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 327,
+   "y_chan": 873,
+   "cao": 202,
+   "xa": 17.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 804,
+   "y_chan": 877,
+   "cao": 204,
+   "xa": 17.7,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1290,
+   "y_chan": 882,
+   "cao": 205,
+   "xa": 17.56,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1486,
+   "y_chan": 765,
+   "cao": 161,
+   "xa": 22.44,
+   "trong_khung": true
+  }
+ },
+ "ven_song__can": {
+  "trai_xa": {
+   "x": -369,
+   "y_chan": 1155,
+   "cao": 293,
+   "xa": 18.46,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": -140,
+   "y_chan": 1479,
+   "cao": 403,
+   "xa": 13.36,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 818,
+   "y_chan": 1492,
+   "cao": 408,
+   "xa": 13.21,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1797,
+   "y_chan": 1506,
+   "cao": 412,
+   "xa": 13.07,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 2092,
+   "y_chan": 1179,
+   "cao": 301,
+   "xa": 17.95,
+   "trong_khung": false
+  }
+ },
+ "ven_song__thap": {
+  "trai_xa": {
+   "x": 191,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 354,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1246,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1409,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  }
+ },
+ "ven_song__tren_xuong": {
+  "trai_xa": {
+   "x": 329,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 486,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1114,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1271,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  }
+ },
+ "ven_song__ben_hong": {
+  "trai_xa": {
+   "x": -502,
+   "y_chan": 965,
+   "cao": 267,
+   "xa": 14.52,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 406,
+   "y_chan": 995,
+   "cao": 277,
+   "xa": 13.96,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 852,
+   "cao": 226,
+   "xa": 17.16,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1070,
+   "y_chan": 754,
+   "cao": 191,
+   "xa": 20.36,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 813,
+   "y_chan": 645,
+   "cao": 152,
+   "xa": 25.72,
+   "trong_khung": true
+  }
+ },
+ "ven_song__xa_mo": {
+  "trai_xa": {
+   "x": -238,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 62,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1538,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1838,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  }
+ },
+ "thanh_pho__toan_cao": {
+  "trai_xa": {
+   "x": 503,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 604,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 996,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1097,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  }
+ },
+ "thanh_pho__toan": {
+  "trai_xa": {
+   "x": 420,
+   "y_chan": 600,
+   "cao": 93,
+   "xa": 30.6,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 530,
+   "y_chan": 658,
+   "cao": 112,
+   "xa": 25.51,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 795,
+   "y_chan": 660,
+   "cao": 112,
+   "xa": 25.36,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1063,
+   "y_chan": 662,
+   "cao": 113,
+   "xa": 25.21,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1199,
+   "y_chan": 605,
+   "cao": 95,
+   "xa": 30.08,
+   "trong_khung": true
+  }
+ },
+ "thanh_pho__trung": {
+  "trai_xa": {
+   "x": 170,
+   "y_chan": 756,
+   "cao": 157,
+   "xa": 22.95,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 327,
+   "y_chan": 873,
+   "cao": 202,
+   "xa": 17.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 804,
+   "y_chan": 877,
+   "cao": 204,
+   "xa": 17.7,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1290,
+   "y_chan": 882,
+   "cao": 205,
+   "xa": 17.56,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1486,
+   "y_chan": 765,
+   "cao": 161,
+   "xa": 22.44,
+   "trong_khung": true
+  }
+ },
+ "thanh_pho__can": {
+  "trai_xa": {
+   "x": -369,
+   "y_chan": 1155,
+   "cao": 293,
+   "xa": 18.46,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": -140,
+   "y_chan": 1479,
+   "cao": 403,
+   "xa": 13.36,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 818,
+   "y_chan": 1492,
+   "cao": 408,
+   "xa": 13.21,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1797,
+   "y_chan": 1506,
+   "cao": 412,
+   "xa": 13.07,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 2092,
+   "y_chan": 1179,
+   "cao": 301,
+   "xa": 17.95,
+   "trong_khung": false
+  }
+ },
+ "thanh_pho__thap": {
+  "trai_xa": {
+   "x": 191,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 354,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1246,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1409,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  }
+ },
+ "thanh_pho__tren_xuong": {
+  "trai_xa": {
+   "x": 329,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 486,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1114,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1271,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  }
+ },
+ "thanh_pho__ben_hong": {
+  "trai_xa": {
+   "x": -502,
+   "y_chan": 965,
+   "cao": 267,
+   "xa": 14.52,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 406,
+   "y_chan": 995,
+   "cao": 277,
+   "xa": 13.96,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 852,
+   "cao": 226,
+   "xa": 17.16,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1070,
+   "y_chan": 754,
+   "cao": 191,
+   "xa": 20.36,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 813,
+   "y_chan": 645,
+   "cao": 152,
+   "xa": 25.72,
+   "trong_khung": true
+  }
+ },
+ "thanh_pho__xa_mo": {
+  "trai_xa": {
+   "x": -238,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 62,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1538,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1838,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  }
+ },
+ "ruong__toan_cao": {
+  "trai_xa": {
+   "x": 503,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 604,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 996,
+   "y_chan": 637,
+   "cao": 77,
+   "xa": 30.85,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1097,
+   "y_chan": 544,
+   "cao": 68,
+   "xa": 35.59,
+   "trong_khung": true
+  }
+ },
+ "ruong__toan": {
+  "trai_xa": {
+   "x": 420,
+   "y_chan": 600,
+   "cao": 93,
+   "xa": 30.6,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 530,
+   "y_chan": 658,
+   "cao": 112,
+   "xa": 25.51,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 795,
+   "y_chan": 660,
+   "cao": 112,
+   "xa": 25.36,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1063,
+   "y_chan": 662,
+   "cao": 113,
+   "xa": 25.21,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1199,
+   "y_chan": 605,
+   "cao": 95,
+   "xa": 30.08,
+   "trong_khung": true
+  }
+ },
+ "ruong__trung": {
+  "trai_xa": {
+   "x": 170,
+   "y_chan": 756,
+   "cao": 157,
+   "xa": 22.95,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 327,
+   "y_chan": 873,
+   "cao": 202,
+   "xa": 17.85,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 804,
+   "y_chan": 877,
+   "cao": 204,
+   "xa": 17.7,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1290,
+   "y_chan": 882,
+   "cao": 205,
+   "xa": 17.56,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1486,
+   "y_chan": 765,
+   "cao": 161,
+   "xa": 22.44,
+   "trong_khung": true
+  }
+ },
+ "ruong__can": {
+  "trai_xa": {
+   "x": -369,
+   "y_chan": 1155,
+   "cao": 293,
+   "xa": 18.46,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": -140,
+   "y_chan": 1479,
+   "cao": 403,
+   "xa": 13.36,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 818,
+   "y_chan": 1492,
+   "cao": 408,
+   "xa": 13.21,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1797,
+   "y_chan": 1506,
+   "cao": 412,
+   "xa": 13.07,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 2092,
+   "y_chan": 1179,
+   "cao": 301,
+   "xa": 17.95,
+   "trong_khung": false
+  }
+ },
+ "ruong__thap": {
+  "trai_xa": {
+   "x": 191,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 354,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1246,
+   "y_chan": 911,
+   "cao": 191,
+   "xa": 17.54,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1409,
+   "y_chan": 887,
+   "cao": 149,
+   "xa": 22.47,
+   "trong_khung": true
+  }
+ },
+ "ruong__tren_xuong": {
+  "trai_xa": {
+   "x": 329,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  },
+  "trai": {
+   "x": 486,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1114,
+   "y_chan": 525,
+   "cao": 103,
+   "xa": 22.62,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 1271,
+   "y_chan": 294,
+   "cao": 97,
+   "xa": 26.4,
+   "trong_khung": true
+  }
+ },
+ "ruong__ben_hong": {
+  "trai_xa": {
+   "x": -502,
+   "y_chan": 965,
+   "cao": 267,
+   "xa": 14.52,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 406,
+   "y_chan": 995,
+   "cao": 277,
+   "xa": 13.96,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 852,
+   "cao": 226,
+   "xa": 17.16,
+   "trong_khung": true
+  },
+  "phai": {
+   "x": 1070,
+   "y_chan": 754,
+   "cao": 191,
+   "xa": 20.36,
+   "trong_khung": true
+  },
+  "phai_xa": {
+   "x": 813,
+   "y_chan": 645,
+   "cao": 152,
+   "xa": 25.72,
+   "trong_khung": true
+  }
+ },
+ "ruong__xa_mo": {
+  "trai_xa": {
+   "x": -238,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  },
+  "trai": {
+   "x": 62,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "giua": {
+   "x": 800,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai": {
+   "x": 1538,
+   "y_chan": 1446,
+   "cao": 308,
+   "xa": 20.49,
+   "trong_khung": false
+  },
+  "phai_xa": {
+   "x": 1838,
+   "y_chan": 1193,
+   "cao": 249,
+   "xa": 25.47,
+   "trong_khung": false
+  }
+ }
+}

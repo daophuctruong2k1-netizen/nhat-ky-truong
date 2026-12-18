@@ -3,7 +3,7 @@
 from bang import *
 
 def dong_ho(nam, tong=20, nhan=''):
-    """Vien thuoc 225x52 bo tron han, tam x=800, mep tren y=25. Dan co dinh suot video."""
+    """Vien thuoc 225x52 bo tron han, tam x=540, mep tren y=25. Dan co dinh suot video."""
     t = f'NĂM {nam} / {tong}'
     w, h = max(225, len(t) * 17 + 70), 52
     x, y = W/2 - w/2, 25
@@ -32,8 +32,8 @@ def tieu_de_phe(ten, giua_x, y=135):
 
 def chia_phe(trai='#263A68', phai='#4B6231'):
     """Chia doi khung bang mot duong cheo thang, phan biet bang MAU."""
-    return (f'<path d="M0,0 L800,0 L660,{H} L0,{H} Z" fill="{trai}"/>'
-            f'<path d="M800,0 L{W},0 L{W},{H} L660,{H} Z" fill="{phai}"/>')
+    return (f'<path d="M0,0 L{W*.5:.0f},0 L{W*.42:.0f},{H} L0,{H} Z" fill="{trai}"/>'
+            f'<path d="M{W*.5:.0f},0 L{W},0 L{W},{H} L{W*.42:.0f},{H} Z" fill="{phai}"/>')
 
 def chip_tong_ket(tieu_de, muc, x=None, y=200, cot=5):
     """Luoi chip xanh/do — mon trong dat tien nhat ma de dung nhat.
@@ -79,18 +79,19 @@ function _esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 
 function DONG_HO(nam, chuong){
   const t = 'NĂM ' + nam + ' / 20';
-  const w = Math.max(225, t.length * 17 + 70), h = 52, x = 800 - w/2, y = 25;
+  const w = Math.max(225, t.length * 17 + 70), h = 52, x = 540 - w/2, y = 25;
   let s = '<rect x="'+x.toFixed(0)+'" y="'+y+'" width="'+w.toFixed(0)+'" height="'+h
         + '" rx="'+(h/2)+'" fill="#EFBF42" stroke="#3A2A16" stroke-width="5"/>'
-        + '<text x="800" y="'+(y+h*0.70).toFixed(0)+'" text-anchor="middle" '
+        + '<text x="540" y="'+(y+h*0.70).toFixed(0)+'" text-anchor="middle" '
         + 'font-family="BVP,sans-serif" font-size="34" fill="#3A2A16">'+t+'</text>';
   if (chuong){
-    const wn = chuong.length * 19 + 64;
-    s += '<path d="M'+(800-wn/2).toFixed(0)+','+(y+h+10)+' h'+wn.toFixed(0)
+    const wn = Math.min(400, chuong.length * 17 + 52);
+    s += '<path d="M'+(540-wn/2).toFixed(0)+','+(y+h+10)+' h'+wn.toFixed(0)
        + ' l-16,19 l16,19 h-'+wn.toFixed(0)+' l16,-19 Z" fill="#8A5A2A" '
        + 'stroke="#3A2A16" stroke-width="4"/>'
-       + '<text x="800" y="'+(y+h+36)+'" text-anchor="middle" '
-       + 'font-family="BVP,sans-serif" font-size="26" fill="#F7E6C8">'+_esc(chuong)+'</text>';
+       + '<text x="540" y="'+(y+h+36)+'" text-anchor="middle" '
+       + 'font-family="BVP,sans-serif" font-size="'
+       + (chuong.length > 18 ? 21 : 25) + '" fill="#F7E6C8">'+_esc(chuong)+'</text>';
   }
   return s;
 }
@@ -98,18 +99,18 @@ function DONG_HO(nam, chuong){
 // Bang diem hai phe: hai the o hai mep tren, mau rieng tung phe
 function BANG_DIEM(que, pho){
   function the(x, nhan, diem, nen){
-    return '<rect x="'+x+'" y="26" width="300" height="86" rx="16" fill="'+nen+'" '
+    return '<rect x="'+x+'" y="26" width="282" height="86" rx="16" fill="'+nen+'" '
          + 'stroke="#231F20" stroke-width="5"/>'
          + '<text x="'+(x+18)+'" y="58" font-family="BVP,sans-serif" font-size="25" '
          + 'fill="#F3EBDA">'+nhan+'</text>'
-         + '<text x="'+(x+282)+'" y="100" text-anchor="end" font-family="BVP,sans-serif" '
+         + '<text x="'+(x+264)+'" y="100" text-anchor="end" font-family="BVP,sans-serif" '
          + 'font-size="52" fill="#FFFFFF">'+diem+'</text>';
   }
   const dan = (que > pho) ? 0 : (pho > que ? 1 : -1);
-  let s = the(34, 'Ở LẠI QUÊ', que, '#4B6231') + the(1266, 'LÊN THÀNH PHỐ', pho, '#263A68');
+  let s = the(16, 'Ở LẠI QUÊ', que, '#4B6231') + the(782, 'LÊN THÀNH PHỐ', pho, '#263A68');
   if (dan >= 0){   // mui ten chi phe dang dan
-    const x = dan ? 1246 : 346;
-    s += '<path d="M'+x+',58 l26,16 l-26,16 Z" fill="#F9E05E" stroke="#231F20" '
+    const x = dan ? 752 : 304;
+    s += '<path d="M'+x+',124 l24,-15 l24,15 Z" fill="#F9E05E" stroke="#231F20" '
        + 'stroke-width="3" stroke-linejoin="round"/>';
   }
   return s;
@@ -129,21 +130,22 @@ function PHU_DE(chu, hoi){
   const t = _esc(chu).toUpperCase();
   // tu dong xuong dong khi cau dai
   const dong = [];
-  if (t.length <= 46) dong.push(t);
+  if (t.length <= 30) dong.push(t);
   else {
     const tu = t.split(' '); let d = '';
     for (const w of tu){
-      if ((d + ' ' + w).trim().length > 44){ dong.push(d.trim()); d = w; }
+      if ((d + ' ' + w).trim().length > 29){ dong.push(d.trim()); d = w; }
       else d += ' ' + w;
     }
     if (d.trim()) dong.push(d.trim());
   }
-  const co = hoi ? 62 : (dong.length > 1 ? 50 : 58);
+  const co = hoi ? 56 : (dong.length > 3 ? 44 : (dong.length > 2 ? 48 : 54));
   const mau = hoi ? '#F9E05E' : '#FFFFFF';
-  const y0 = 832 - (dong.length - 1) * (co + 10);
-  let s = '';
+  const y0 = 1856 - (dong.length - 1) * (co + 10);
+  let s = '<rect x="0" y="' + (y0 - co - 8) + '" width="1080" height="'
+        + (dong.length * (co + 14) + 26) + '" fill="#121010" opacity="0.62"/>';
   dong.forEach(function(d, i){
-    s += '<text x="800" y="'+(y0 + i*(co+10))+'" text-anchor="middle" '
+    s += '<text x="540" y="'+(y0 + i*(co+14))+'" text-anchor="middle" '
        + 'font-family="BVP,sans-serif" font-size="'+co+'" fill="'+mau+'" '
        + 'stroke="#2B2118" stroke-width="10" paint-order="stroke" '
        + 'stroke-linejoin="round">'+d+'</text>';

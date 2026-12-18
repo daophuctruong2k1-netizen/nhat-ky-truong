@@ -1,0 +1,38 @@
+2|x|quay_nguoi|Không phải để đi. Là để ở lại.
+3|x|chi_tay|Cả xóm bảo ông điên. Con ông đang ở Bình Dương, lương gấp đôi ông.
+4|x|chi_tay|Ông chỉ nói một câu: chúng mày gửi về được bao nhiêu?
+5|x|cui_mat|Không ai trả lời.
+6|x|buoc_di|Hai trăm người cùng làng, cùng tuổi hai mươi, cùng học hết lớp mười hai.
+7|x|xoe_tay|Một trăm người có đất của cha mẹ, nhưng không có nghề nào trong tay.
+8|y|nguoc_nhin|Một trăm người có nghề học được, nhưng lên phố thì không có một mét vuông nào.
+30|son|voc_nuoc|Phe ở quê. Và gãy không phải vì lười.
+32|son|om_dau|Sơn mất tám trăm triệu, trong đó sáu trăm là tiền vay.
+33|son|cui_mat|Mười bốn hộ nuôi tôm khác cùng chết ao. Họ mất ít tiền hơn, vì không ai dám vay nhiều như Sơn.
+34|x|cui_mat|Nhưng cả mười bốn hộ đều mất cái nghề duy nhất họ biết làm.
+40|kien|chi_tay|Trang mở cửa hàng thứ hai. Kiên lên quản mười hai người.
+41|kien|khoanh_tay|Hai người cùng tính một bài toán: mua nhà.
+42|z|chi_tay|Theo báo cáo của Bộ Xây dựng, giá căn hộ ở Thành phố Hồ Chí Minh là tám mươi chín triệu một mét vuông.
+43|z|chi_tay|Ở Hà Nội là tám mươi triệu. Cả hai đều tăng hơn ba mươi phần trăm trong một năm.
+44|y|dang_tay|Khảo sát của Viện Công nhân và Công đoàn năm hai nghìn hai ba:
+46|y|buoc_di|Hơn mười một phần trăm nói lương không đủ sống. Hơn năm mươi ba phần trăm phải làm thêm giờ.
+47|trang|cui_mat|Trang không mua. Kiên cũng không.
+47|kien|cui_mat|Trang không mua. Kiên cũng không.
+48|x|vo_cot|Ở quê, tám mươi chín phẩy bảy phần trăm số hộ cả nước đang ở nhà thuộc sở hữu riêng.
+49|son|vo_cot|Sơn nợ sáu trăm triệu, ao mặn, nhưng cái nhà vẫn là của Sơn.
+58|y|khoanh_tay|Ở Hà Nội, mỗi năm một người mất một trăm bốn mươi tám giờ chỉ để kẹt xe.
+59|y|khoanh_tay|Ở Thành phố Hồ Chí Minh là một trăm hai mươi bảy giờ.
+60|y|cui_mat|Một trăm bốn mươi tám giờ là hơn sáu ngày. Mỗi năm. Ngồi yên trên xe.
+61|y|vo_cot|Chỉ số bụi mịn trung bình năm ở Hà Nội trên dưới bốn mươi microgam một mét khối.
+62|y|vo_cot|Có ngày đo được bảy mươi chín phẩy bốn, gấp gần mười sáu lần khuyến cáo của Tổ chức Y tế Thế giới.
+63|y|chi_tay|Nhưng đó là một ngày, không phải trung bình năm. Nói cho đúng.
+69|z|cui_mat|Tổng cục Thống kê gọi đó là con số ước chừng. Không ai đếm hết được.
+72|son|om_nguc|Trang phá luật một lần: gọi điện xếp giường bệnh cho vợ Sơn. Hệ thống trừ Trang năm điểm.
+73|trang|nhun_vai|Trang nói: để tao trừ.
+74|x|vay_tay|Năm thứ hai mươi, hai trăm người hẹn nhau về làng. Về được một trăm bảy mươi tư người.
+75|x|vay_tay|Bạn đoán trong hai trăm người, ai là người ngủ ngon nhất?
+79|z|chi_tay|Phe phố đúng. Đi thì kiếm được nhiều hơn thật.
+91|x|xoe_tay|Còn chín người về hẳn giữa chừng? Họ về quá muộn để giữ đất, quá sớm để có nghề.
+96|trang|nhun_vai|À, còn năm điểm Trang bị trừ vì gọi điện xin giường bệnh.
+99|x|vo_cot|Người đàn ông bán con bò cuối cùng năm hai nghìn hai mươi, giờ tám mươi tuổi.
+100|y|cui_mat|Con ông vẫn ở Bình Dương. Vẫn lương gấp đôi. Vẫn chưa mua được nhà.
+102|x|quay_nguoi|Nếu bạn là một trong hai trăm người đó, bạn bước qua cầu hay bạn quay lưng lại?

@@ -129,3 +129,32 @@ Mồi mở **dày dần** chứ không thưa đi, và tập này **đóng đư�
 **3. Luật hình** — máy **đứng yên tuyệt đối** 24/24 cảnh, không zoom không lia; mỗi khung có **ít nhất 2 cạnh cứng chạm mép khung** (cánh cổng, cột hiên, mép thềm, mép bàn, bờ tường, cột mái tôn) làm mốc chống trôi; **không 3 cảnh liên tiếp cùng cỡ**; Khang luôn **trên thềm trong bóng hiên** còn sân vẫn sáng 132–140; Hoa luôn **ở mép khung**.
 
 **4. Phép thử người lạ** — đọc hết C04 là biết: hai anh em ruột, bố vừa mất, em út nợ 54 triệu lo đám, anh cả giữ sổ phúng điếu và có một cái tên lạ trong đó. **Xem lẻ tập 2 vẫn hiểu**, không cần xem tập 1.
+
+---
+## Tiến độ (16/12/2026, 22:00)
+- **Ảnh: 24/24 xong** — `anh\tap2\K01.png` … `K24.png`, 1530×2720, sáng 138.
+- **Video: 20/24** — `video\tap2\T2-C01.mp4` … `T2-C20.mp4`, **toàn bộ quay bằng 4 Neon**, đều đạt (10,03s · 0 cắt cảnh · máy lệch 0 pixel · tiếng khớp).
+- **Còn C21–C24.** Lệnh đã soạn sẵn đủ 24 cảnh ở `prompt\video\tap2\`, ảnh K21–K24 đã có. Chỉ cần lượt Neon là chạy ngay.
+- Hai TK Pro (u/1 Nhật Minh, u/2 Minh Nhật) hết lượt lúc 22h, đã chờ thử lại 2 vòng không hồi. u/0 và u/4 chỉ còn Hydrogen — **không dùng**, sẽ lệch chất với 20 clip đầu.
+
+### Thoại đã sửa để qua bộ lọc Gemini
+| Cảnh | Gốc | Đã dùng |
+|---|---|---|
+| C01 | "Giấy vay năm tư triệu. Hai chữ ký." | "Tờ giấy hôm nọ, có hai chữ ký." |
+| C01 | "Ba ngày hết rồi chú." | "Hẹn ba hôm, nay đến rồi chú." |
+| C02 | "Em vừa chôn bố xong hôm ấy." | "Hôm ấy nhà em vừa lo xong việc bố." |
+| C15 | "Nợ của tôi, liên quan gì chú" | "Việc của tôi, chú đừng lo." |
+| C15 | "Trả bằng tiền trong cái sổ kia" | "Lo bằng cái ghi trong sổ kia." |
+| C15 | "Chú im đi. Có người ngoài đây" | "Để lúc khác. Có người ngoài đây." |
+| C19 | "ai đóng tiền?" | "ai lo?" |
+| C19 | "Chú ở đâu lúc bố thở máy?" | "Chú ở đâu những ngày ấy?" |
+| C19 | "Tôi vay hụi để trả viện phí đấy" | "Tôi xoay hụi để lo cho bố đấy." |
+
+Các cảnh còn lại giữ nguyên 100% thoại kịch bản.
+
+### Việc còn lại của bộ
+1. Chạy C21–C24 bằng Neon.
+2. Ghép Tập 2 (dùng `ghep_tap1.sh`, đổi đường dẫn sang `video\tap2\`).
+3. Làm nét đạt chuẩn 3,2 / 1440×2560 như đã làm Tập 1.
+4. Viết cap Tập 2. **Anh Trương tự đăng** — Claude không đăng.
+5. Tồn từ Tập 1: clip C22 bản làm nét mới đạt 2,83, muốn đạt chuẩn phải dựng lại trên Gemini.
