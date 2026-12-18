@@ -242,3 +242,11 @@ Mồi mở dày dần tới C17 rồi **thu lại có chủ ý**: tập này **�
 ## Tiến độ
 - **17/12/2026: viết xong kịch bản 24/24 cảnh.** Chưa dựng ảnh, chưa soạn lệnh.
 - Việc tiếp: `bible.json` đã cập nhật `soTap = 3` + nhân vật và bối cảnh mới → chờ anh Trương quyết 3 việc trên → soạn lệnh ảnh K01–K24.
+
+## Tien do chot 18/12/2026
+- Du 24/24 clip, deu 4 Neon, 720x1280 / 10,027s.
+- Ghep xong: ghep/SoTang_Tap3_FULL.mp4 — 1080x1920, 230,8s, 48kHz, 128 MB.
+- Do net 5,11 (chuan >= 3,2) — khong can ESRGAN.
+- Chi C22 phai doi chu de qua bo loc: "Anh cam nha duoc bao nhieu tien?" -> "Giay nay ghi bao nhieu ha anh?"; "Vien phi cua bo het mot tram hai." -> "Thuoc men cho bo het mot tram hai." (giu nguyen con so).
+- Cap: C:/Users/Admin/Pictures/_CAP_DANG_PAGE/cap_SoTang_Tap3.txt
+- CHUA dang len bat cu nen tang nao.

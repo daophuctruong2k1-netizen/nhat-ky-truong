@@ -238,10 +238,18 @@ def vi_tri_tay(x, y_chan, cao, goc, ben='P', cui=0):
     return bx, by
 
 
-def bong(x, y_chan, cao):
-    r = cao * 0.305 * 0.80
-    return (f'<ellipse cx="{x:.1f}" cy="{y_chan + cao*0.010:.1f}" rx="{r:.1f}" '
-            f'ry="{r*0.17:.1f}" fill="#000000" opacity="0.11"/>')
+def bong(x, y_chan, cao, nang=1):
+    """Bong do theo HUONG NANG cua nen 3D (mat troi ben phai, hoi truoc),
+       nen bong nga sang trai va keo dai — nhan vat dinh vao mat dat."""
+    r  = cao * 0.305 * 0.80
+    le = -nang * r * 0.52                      # bong nga ve phia khuat nang
+    return (f'<g opacity="0.19">'
+            f'<ellipse cx="{x + le:.1f}" cy="{y_chan + cao*0.008:.1f}" '
+            f'rx="{r*1.34:.1f}" ry="{r*0.185:.1f}" fill="#1A1206" '
+            f'transform="rotate({-nang*5:.0f} {x:.1f} {y_chan:.1f})"/>'
+            f'<ellipse cx="{x:.1f}" cy="{y_chan + cao*0.010:.1f}" '
+            f'rx="{r*0.78:.1f}" ry="{r*0.15:.1f}" fill="#120C04" opacity="0.72"/>'
+            f'</g>')
 
 def bien_ten(ten, x, y_chan, cao, nen='#FFFFFF', chu=VIEN):
     """Vien thuoc tren dau: cao 75px o khung 900, cach dinh dau 58px."""

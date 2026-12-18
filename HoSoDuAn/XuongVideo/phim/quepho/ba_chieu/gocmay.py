@@ -17,7 +17,7 @@ GOC = {
               'Cao trao cam xuc. Mat chiem phan lon khung.'),
  'thap':     ((0, 12, 4.2), (0, -6.0, 0.95), 44, 1.6, 15.0,
               'Nhin NGUOC LEN: nhan vat manh len, thang, dung day.'),
- 'tren_xuong':((0, 13, 0.4), (0, -4.5, 15.5), 40, 2.2, 17.5,
+ 'tren_xuong':((0, 11, 0.4), (0, -1.5, 10.5), 58, 2.2, 12.5,
               'Nhin TU TREN XUONG: nhan vat nho be, bi dan ep, that bai.'),
  'ben_hong': ((0, 12, 3.0), (-13.5, 2.0, 4.6), 52, 1.6, 15.5,
               'Nhin ngang tu ben: hai phe doi dau, so sanh.'),

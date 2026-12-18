@@ -1,0 +1,26 @@
+# Toa do tam chu the that cua tung canh, quy ve khung chuan 1080x1920.
+# Doc tay tu tam tong quan. Canh co mat nguoi = mat nhan vat; canh can do vat = tam vat chinh.
+K01=699,741
+K02=877,627
+K03=551,762
+K04=339,263
+K05=119,868
+K06=529,974
+K07=754,538
+K08=944,623
+K09=191,284
+K10=508,368
+K11=508,1300
+K12=254,644
+K13=487,1033
+K14=233,525
+K15=593,567
+K16=593,1224
+K17=762,483
+K18=614,949
+K19=233,512
+K20=572,724
+K21=720,597
+K22=699,576
+K23=508,767
+K24=148,1105

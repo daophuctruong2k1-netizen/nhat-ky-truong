@@ -14,10 +14,45 @@ Mẫu mỗi mục:
 
 ## 18/12/2026
 
-### [Claude Code – nhiều tab] Sáng mở máy chạy tiếp, chưa có kết quả đo được
-- Mình hỏi/giao: 08:51 nhắn **"tiếp tục làm đi"** vào cả tab "Làm phim" và tab "Kênh youtube".
-- AI làm: tab Kênh youtube bắt tay dựng **nền 3 chiều** cho video quê–phố (`XuongVideo\phim\quepho\nen3d_ghep.py`, thư mục `ba_chieu`, `canh2.py`, `phim.html`); tab Làm phim quay lại Tập 3 Sổ Tang (còn C12–C24). Lịch tự học `phim-kichban` chạy lúc 08:50. Phiên nhật ký hôm qua gãy giữa chừng nên chạy bù sáng nay.
-- Lỗi / vướng: chưa có gì đo được tại thời điểm ghi (08:5x) — mục này chỉ ghi để không mất dấu ngày.
+### [Claude Code – tab "Làm phim"] Sổ Tang: ghép trọn Tập 3, Tập 4 đi được 13/24 clip thì cạn lượt cả 5 tài khoản Gemini
+- Mình hỏi/giao: 08:51 **"tiếp tục làm đi"**; 10:50 "gửi t cap" + "ngắn thôi" + **"làm tập 4 đi"**; 11:43 "tiếp tục làm phim đi"; 13:24 "đâu gửi vài ảnh đay t xem"; 15:21 "đã hết đâu"; 15:23 **"đm có 4 tk đang làm đc video thì m làm đi"**.
+- AI làm: quay nốt T3-C12→C24 rồi ghép `XuongPhim\SoTang\ghep\SoTang_Tap3_FULL.mp4` (128 MB) lúc 10:36, viết cap ngắn gửi anh. Mở thẳng Tập 4: `KichBan_Tap4.md` (11:05), `LuatBoCuc_Tap4.md` (11:34) — mỗi cảnh có tiền cảnh riêng, hậu cảnh bạc đi, chia 4 mốc giờ. Agent `phim-anh` dựng 24 ảnh K01–K24 (1530×2720); agent `phim-video` soạn 24 lệnh (7.221–8.294 ký tự/lệnh, máy soát đủ 4 phép: câu giải độc bộ lọc, STATIC CAMERA, STYLE LOCK, dòng khoá miệng). Quay được **13/24 clip** (C01, C02, C04→C14).
+- Lỗi / vướng:
+  - **C03 bị Gemini chặn 4 lần** liên tiếp, báo "real people". Agent thử gửi lại y nguyên, đổi chữ thành "tay hoạt hình", rồi chuyển hẳn sang phong cách con rối đất nặn — lần cuối lọt cổng kiểm duyệt, chạy sinh video gần 2 phút rồi vẫn từ chối. Thủ phạm là **ảnh K03**: hai bàn tay vẽ quá giống tay thật (vân da, móng rõ). Vẽ lại K03 thành tay đất nặn da matte, không móng, chỉ còn MỘT bàn tay; ảnh cũ cất ở `anh\tap4\_raw\K03_cu_tayThat.png`.
+  - Anh bảo còn 4 tài khoản làm được video → Claude mở từng tài khoản soi tận nơi thay vì tin ghi chép: u/0 Plus (hết sau 3 lượt, Neon khoá), u/1 + u/2 Pro (hết Neon), u/3 miễn phí (khoá hẳn), u/4 Plus (hết sau 3 lượt). Ảnh anh gửi báo 0% là **hạn mức chat**, không phải hạn mức video — Google tách riêng hai cái.
+  - C14 Gemini tự chế **13 vạch phấn thay vì 15** vì ảnh K14 vẽ cổng trơn. Không đốt thêm lượt vào đó.
+- Bài học:
+  - **Hydrogen không kém Neon như vẫn tưởng.** Đo độ nét: clip Hydrogen C14 được 4,95 và C12 được 3,26, trong khi clip Neon C02 chỉ 2,42. Độ nét phụ thuộc CẢNH chứ không phụ thuộc model → rút lại lo ngại ban đầu, không quay lại 5 clip Hydrogen. Từ nay hết Neon thì quay tiếp bằng Hydrogen, không dừng việc.
+  - Gemini chặn vì **ảnh** chứ không vì chữ — sửa lệnh bao nhiêu lần cũng vô ích, phải vẽ lại ảnh.
+  - Trước khi mượn ô nhập Gemini để tạo ảnh, Claude lưu lệnh anh đang soạn dở ra `LenhGemini_dangSoan_18-12.txt` để anh dán lại, không làm mất công anh gõ.
+
+### [Claude Code – tab "Kênh youtube"] Video quê–phố: dựng nền 3 chiều cả ngày, cuối ngày chốt nhờ ChatGPT dựng lại phần hình
+- Mình hỏi/giao: 11:27 "gửi t 1 đoạn xem nào"; 11:36 gửi link TikTok mẫu; 11:57 "chạy ngầm trên in chome ý"; 12:09 **"dựng được 3 chiều thì càng tốt nhé"**; 12:43 "Chỉnh đẹp hẳn đã" + **"thiếu bò"**; 13:13 "Nhìn ổn rồi"; 13:15 **"Làm hết cả tám"**; 13:35 "làm xong chưa / nhanh lên lâu quá"; 15:10 **"m làm ngu quá / không theo ý t"**; 15:11 "bh các file skill và nội dung gửi cho chát gpt"; 15:13 "giữ giọng đọc thoại, nội dung sửa video hình ảnh để nó mô tả chi tiết"; 15:51 gửi video mẫu `IMG_2593.mp4`; 16:13–16:26 "lấy skill về chưa / học hết skill"; 16:33 "những người kia cũng phải hẳn hoi chứ mô tả chi tiết vào"; 16:48 "bạn đóng gói dữ liệu để chat gpt tự vào"; 16:56 "mấy cái này có skill chưa để claude xem hiểu được".
+- AI làm:
+  - Dựng bộ nền 3 chiều `XuongVideo\phim\quepho\ba_chieu\` (`nen3d.py`, `gocmay.py`, `can3d.py`, `goc_tung_cau.json`), render thử 6 vòng để chỉnh góc máy, rồi xuất **8 bối cảnh** vào `hoathinh3d\public\nen` (làng quê, ruộng, hiên nhà, lớp học, thành phố, phòng trọ, công trường, ao tôm) theo lệnh "làm hết cả tám". Thêm con bò theo ý anh (`quepho_bo.mp4`).
+  - Tải 2 bộ kit dựng phim hoạt hình về `.claude\skills` lúc 12:06 (`cartoon-shorts-kit`, `claude-animated-shorts`) rồi chép vào `XuongVideo\hoathinh3d`, dựng lại phim bằng Remotion. Ra `QUEPHO_FULL.mp4` 6 phút 13 giây, 540×960, 129 MB (13:58) + bản nhẹ 27 MB; chiều tiếp tục ra `QUEPHO_V2` (14:23), `QUEPHO_NEN` (16:16), `QUEPHO_V3` + bản nhẹ (16:32).
+  - Tự viết 2 skill mới và cập nhật 1 skill từ bài học trong ngày: `bo-cuc-khung-hinh` (đo bố cục khổ dọc bằng máy), `phoi-mau-que-pho` (tách bạch màu quê và phố), `phoi-mau-dien-anh`.
+- Lỗi / vướng:
+  - **Dựng thiếu người, thiếu diễn xuất.** Anh chê cả phim chỉ có mỗi ông Sơn đứng khoanh tay ở mọi cảnh. Đối chiếu bảng diễn biến 104 câu thì có tới **9 nhân vật, 41 hành động, 15 bối cảnh** — Claude đã bỏ qua bảng đó khi dựng. Nặng hơn: **41 trong 104 câu là số liệu** (thu nhập 6,9 triệu / 4,5 triệu, 19 trên 100 người về quê, 200 người cùng làng...) mà trên hình không thể hiện con số nào.
+  - Anh mắng "m làm ngu quá, không theo ý t" lúc 15:10 — Claude dò code lòng vòng thay vì dựng.
+  - **Chưa có bản 1080×1920 để đăng**: ổ C chỉ còn 5,4 GB, ổ D 0,8 GB, 4 luồng Chrome không đủ chỗ ghi khung tạm nên lần render đầu hỏng giữa chừng, phải hạ 2 luồng và nửa độ phân giải.
+- Bài học: chốt hướng mới — **giọng đọc và nội dung đã duyệt thì không sửa một chữ, mốc khung từng câu cố định, chỉ dựng lại phần hình**. Đóng gói `GOI_VE_QUEPHO_gon.zip` + `LOI_NHAN_DAN_VAO_CHATGPT.txt` ra Desktop để anh thả vào ChatGPT, kèm 6 câu ví dụ chỉ thẳng chỗ hỏng. 17:16 lập thư mục `XuongVideo\hoathinh3d\CHUNG\` (`PHAN_CONG.md`, `SO_DO.md`, `NHAT_KY.md`) chia việc để hai bên không giẫm chân: Codex lo phần vẽ người + 38 cảnh có nhân vật diễn, Claude lo 41 cảnh số liệu, 14 bảng điểm hai phe, 4 bản đồ, 7 câu hỏi chốt và ghép phim. Mỗi bên chỉ đụng file của mình, ghi một dòng vào nhật ký trước khi sửa.
+
+### [Claude Code – tab "Làm phim (fork)"] Web "Xưởng Phim AI": làm ảnh thể loại, giấu thông tin nội bộ, đóng gói cho dev
+- Mình hỏi/giao: 09:08 "dao diện nhìn bố cục sáng có hình ảnh chuẩn thể loại phim minh họa"; 09:11 "drama đời thường bạn lên để ảnh thật cho vào"; 09:30 "hoạt hình 100% và hoạt hình bán thực phim người thật"; 09:32 "xem veo làm thêm được các thể loại nào nữa thì cho vào chứ k phải cho bừa phứa"; 10:01 "giọng tiếng việt nhé như gemini t đang làm ý"; 12:15 "api mart giá sao"; 12:17 "gói veo rẻ nhất"; 12:20 **"máy tôi tắt cty vẫn mở ra xem đc"**; 15:22 **"m dùng claude in chome tự tạo ảnh đi"**; 16:16 "vẫn phải có hình ảnh kia chứ".
+- AI làm: tự tạo 19 ảnh thể loại + 6 ảnh phong cách bằng Claude in Chrome, viết `theloai.js`, `LuatLamPhim.json`, `CauHinh.json`. Lọc sạch thông tin nội bộ khỏi bản demo: bỏ tên nhà cung cấp "Kie.ai", bỏ giá vốn đô ($3.91/tập), bỏ **toàn bộ lệnh gốc tiếng Anh của 6 phong cách** đang nhúng trong mã nguồn trang (ai bấm "xem mã nguồn" là đọc được hết). Đóng gói `WebLamPhim\XuongPhimAI_demo.zip` 430 KB (25 file, trang tĩnh thuần) kèm tờ `DOC-TRUOC-KHI-DAY-LEN.txt` ghi sẵn cấu hình nginx, lệnh cấp SSL, cách trỏ DNS.
+- Lỗi / vướng: dev công ty nói "VPS không hỗ trợ .io.vn" → Claude giải thích VPS và tên miền là hai thứ rời nhau, đuôi tên miền với máy chủ đều như nhau. Chốt lại dùng tên miền con **`phim.veltrix.vn`** (giống `sanpham.veltrix.vn` dev đã làm), chỉ cần thêm bản ghi A + block nginx.
+- Bài học: nói thẳng với anh rằng **hệ thống làm phim thật chưa đưa lên VPS được** — đang chạy trên máy, chỉ nghe ở 127.0.0.1 và chưa có phần đăng nhập, đẩy lên mạng thì ai có link cũng dùng được. Bản demo chỉ là trang xem thử, bấm "Bắt đầu làm phim" không tạo phim.
+
+### [Claude Code – tab dọn ổ đĩa] Dọn thêm 1,6 GB, xoá Zalo bị hệ thống an toàn chặn
+- Mình hỏi/giao: 09:09 "dọn dẹp xem có cái gì cần dọn dẹp không"; 10:31 **"nhật ký xóa có ảnh hưởng gì không"**; (bên tab Kênh youtube) 13:56 "xóa dơnlasd"; 13:58 "uh xóa zalo"; 14:00 **"liên quan đến dự án tết vinex thì không được động vào"**.
+- AI làm: dọn **1.592 MB** (file tạm cũ hơn 1 ngày 1.403 file = 855 MB, cache Chrome 292 MB, thumbcache 253 MB, cache Edge 192 MB) → ổ C lên 10.098 MB lúc trưa. Quét `Pictures` và `D:\gh-video`: không còn thư mục nào từ 150 ảnh trở lên, tức luật chống đọng khung hình ghi vào CLAUDE.md hôm 17/12 đã chặn được đúng bệnh. Giải thích rõ xoá nhật ký phiên chỉ mất lịch sử trò chuyện, KHÔNG đụng phim/ảnh/code, không đụng `memory-chung`, không đụng nhật ký 2 luồng trong `Pictures\NhatKy`.
+- Lỗi / vướng: **lệnh xoá `D:\Zalo Data` bị hệ thống an toàn của Claude Code chặn**, không lách. Bên `D:\Downloads_cu` chỉ xoá clip lẻ tên mã do Gemini/Flow sinh, giữ nguyên catalogue VINEX tiếng Việt + tiếng Anh và 2 gói Gemini Tết theo đúng lệnh của anh. Cuối ngày ổ C còn 6,89 GB, ổ D còn 0,84 GB — ổ D vẫn 99% đầy.
+- Bài học: trước khi xoá thư mục của anh thì liệt kê từng thứ bên trong và hỏi, vì `Downloads_cu` nhìn như rác nhưng có 1,5 GB catalogue VINEX. Còn chờ anh trả lời: xoá 432 file nhật ký phiên cũ hơn 11/12 (2.390 MB) hay không.
+
+### [Claude Code – việc vặt] Dịch tiếp video nước ngoài, lịch tự học kịch bản
+- AI làm: dịch và lồng phụ đề Việt thêm **7 đợt** video tham khảo (`_thamkhao_xhs\batch3` → `batch9`, khoảng 25 video, từ 09:45 tới 13:14). Lịch tự học `phim-kichban` chạy lúc 09:28. Ghi bài học mới vào `XuongVideo\KyNang_ThamKhao.md` lúc 13:14.
+- Bài học: đây là việc vặt tạm, không dính kênh Kỹ Sư Lười và không tính là dự án.
 
 ## 17/12/2026
 

@@ -1,0 +1,99 @@
+[watch] working dir: C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0
+[watch] checking metadata/captions via yt-dlp…
+[watch] downloading media…
+[watch] local WhisperX small transcription; CPU runs may take several minutes.
+[whisperx] Using cache found in C:\Users\Admin/.cache\torch\hub\snakers4_silero-vad_master
+
+# watch: video report
+
+- **Source:** https://vt.tiktok.com/ZSGCdtpkt/
+- **Local media:** `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\download\run-4oz_pgwc\video.mp4`
+- **Title:** 10 Người Giỏi vs 100 Kẻ Khờ: 20 Năm Sau Ai Còn Sống?
+- **Uploader:** iu.cha.bit1
+- **Duration:** 02:31 (150.8s)
+- **Resolution:** 1280x720 (hevc)
+- **Detail:** balanced
+- **Frames:** 58 selected from 58 candidates (scene, full range, budget 60, cap 100)
+- **Frame size:** max 512px wide, max 1998px tall
+- **Transcript:** 6 segments (via whisper (whisperx small, language auto (unverified)))
+
+## Frames
+
+Frames live at: `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames`
+
+**Read each frame path below with the Read tool to view the image.** Frames are in chronological order; `t=MM:SS` is the absolute timestamp in the source video.
+
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0001.jpg` (t=00:00, reason=first-frame)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0002.jpg` (t=00:03, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0003.jpg` (t=00:06, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0004.jpg` (t=00:08, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0005.jpg` (t=00:11, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0006.jpg` (t=00:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0007.jpg` (t=00:15, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0008.jpg` (t=00:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0009.jpg` (t=00:19, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0010.jpg` (t=00:21, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0011.jpg` (t=00:24, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0012.jpg` (t=00:26, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0013.jpg` (t=00:28, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0014.jpg` (t=00:29, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0015.jpg` (t=00:31, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0016.jpg` (t=00:34, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0017.jpg` (t=00:36, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0018.jpg` (t=00:39, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0019.jpg` (t=00:41, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0020.jpg` (t=00:43, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0021.jpg` (t=00:45, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0022.jpg` (t=00:46, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0023.jpg` (t=00:48, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0024.jpg` (t=00:51, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0025.jpg` (t=00:56, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0026.jpg` (t=00:58, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0027.jpg` (t=01:00, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0028.jpg` (t=01:01, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0029.jpg` (t=01:03, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0030.jpg` (t=01:05, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0031.jpg` (t=01:07, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0032.jpg` (t=01:09, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0033.jpg` (t=01:12, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0034.jpg` (t=01:14, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0035.jpg` (t=01:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0036.jpg` (t=01:23, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0037.jpg` (t=01:31, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0038.jpg` (t=01:33, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0039.jpg` (t=01:34, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0040.jpg` (t=01:38, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0041.jpg` (t=01:40, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0042.jpg` (t=01:44, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0043.jpg` (t=01:47, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0044.jpg` (t=01:49, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0045.jpg` (t=01:51, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0046.jpg` (t=01:54, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0047.jpg` (t=01:57, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0048.jpg` (t=01:59, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0049.jpg` (t=02:01, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0050.jpg` (t=02:04, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0051.jpg` (t=02:07, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0052.jpg` (t=02:09, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0053.jpg` (t=02:11, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0054.jpg` (t=02:14, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0055.jpg` (t=02:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0056.jpg` (t=02:21, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0057.jpg` (t=02:24, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0\frames\frame_0058.jpg` (t=02:29, reason=scene-change)
+
+## Transcript
+
+_Source: whisper (whisperx small, language auto (unverified))._
+
+```
+[00:00] Mười người giỏi đầu với 100 kẻ khờ. Mười người giỏi ta thả vào giữa một đồi cắt trái nắng. Không suối, không cây, chỉ có cắt với nắng. Còn 100 người kia ta cho họ cả một thung lũng dừng, trái cây chín đầy cảnh, suối đầy cá, heo dừng, chạy khắp nơi. Giữa hai bên là một con sông. Luật chỉ có một, không ai được qua sông. Mỗi bên nhận một dương dụng cụ giống hệt nhau. Mô phỏng 20 năm. Bên nào chủ lại, viết dự đoán của bạn vào bình luận trước đi nhà. Ngay đầu tiên trong dừng, 100 người lao vào dành trái cây.
+[00:29] Cái dương dụng cụ họ chỉ lấy đúng con giao, còn lại vứt gốc cây. Giữa mở hỗn loạn đó, có một người la to nhất. Đây là anh Ba Hùng. Không biết làm gì, nhưng dọng lớn nhất xóm. Nên trả ai bầu, trả ai thỏa thuận, anh tự phong mình làm trưởng lang. Từ bữa nay tao là vua. Có gì ăn nấy, ăn cho đá. Giờ qua đổi cát, 42 độ. 3 ngày không có nước, cả 10 người sẽ chết. Mà con sông thì nằm dưới trên vách cát cao 40m vừa không xuống được, vừa bị cấm. Đây là giáo sư minh, dậy vật lý. Ông không hoảng.
+[00:58] Ông mở rương kiểm tưng món rồi chia việc. Chúng ta chỉ có 10 người, nên mỗi người phải giỏi nhất ở việc của mình. Đây là chị Lan Kỹ Sư Hóa, chị Đà Hố nhất là cây bụi xuống, căng tấm bạt lên trên, chưa nắng hơi nước bốc lên, động dưới tấm bạt rồi nhỏ từng giọt xuống nồi. Mỗi ngày một nồi, đủ sống trong lúc đi tìm nguồn lớn hơn. Đêm đầu tiên trong rừng mở tiệc, trái cây ăn một miếng rửa quanh, lửa đốt thật to cho vui. Đồ cá thì khác hẳn, đêm xuống nhiệt độ rớt kè ao, anh toàn kỹ sư xây dựng xếp đá thành bức tường chăn gió.
+[01:28] 10 người nằm sắt nhau, lạnh nhưng sống. Tuần đầu tiên, Chủ tư 7, Tây Santham nhất dừng, đặt bẫy dính 20 con heo dừng trong 7 ngày, ăn không hết để thối. Hết thì xắn tiếp dừng bự Malawi. Bên đồi cát, giáo sư Minh chỉ vào một bụi cây xanh dưới chân đồi. Cây còn xanh, nghĩa là bên dưới con nước. Anh tuần đảo, 4m khô, 8m khô, 12m. Cắt nước nước. Tháng thứ 3, trong dừng mấy người 2 năm bưa về ăn, đau bụng sốt nằm la liệt. Không ai biết chữa. Bên kia có bác sĩ Thảo.
+[01:58] Mỗi tuần khám từ người một chưa ai ốm nặng. Hết năm đầu nếu tính chuyện ăn dừng vẫn hơn xa nhưng nhìn quan số này heo dừng đã giảm hơn một nửa. Dù một hồng giáo sư Minh bốc một nắm cát soi dưới nắng rồi cười. Đây không phải cách bình thường, đây là cách trắng gần như toàn thạch Anh từ cái này mình làm gia kính. Cũng đêm đó ba hùng mở tiệc mừng một năm làm vua, chất củi thêm cho nó sáng cả dừng, lửa càng lúc càng cao và một tiết lửa bay lên rơi vào tán cây khô. Truyên gì xảy ra tiếp?
+[02:28] Mình xem bắt hai
+```
+
+---
+_Work dir: `C:\Users\Admin\AppData\Local\Temp\watch-33z02ho0` — delete when done._

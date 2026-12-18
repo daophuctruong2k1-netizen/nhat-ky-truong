@@ -181,9 +181,10 @@ DIEN = {
  'nga_giao': lambda p: dict(
      cui=_tien(p) * 84, chan_T=-_tien(p) * 52, chan_P=-_tien(p) * 46,
      tay_T=(-40 - _tien(p) * 60, 20), tay_P=(-36 - _tien(p) * 64, 18), mat='buon'),
- 'ngoi_thup': lambda p: dict(
-     cui=30 + _tien(p) * 36, chan_T=-24, chan_P=-20,
-     tay_T=(56 + _tien(p) * 34, 84), tay_P=(52 + _tien(p) * 36, 80), mat='buon'),
+ 'ngoi_thup': lambda p: dict(                      # thup xuong, KHONG gap ngang
+     cui=16 + _tien(p) * 18, chan_T=-46 - _tien(p) * 16,
+     chan_P=-42 - _tien(p) * 14,
+     tay_T=(44 + _tien(p) * 20, 96), tay_P=(40 + _tien(p) * 22, 92), mat='buon'),
  'vot_tom': lambda p: dict(
      cui=22 + _nhip(p) * 18,
      tay_T=(64 + _nhip(p) * 34, 36), tay_P=(60 + _nhip(p) * 36, 32), mat='buon'),

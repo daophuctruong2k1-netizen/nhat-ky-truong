@@ -1,0 +1,2006 @@
+{
+"1": {
+"bc": "chuong_bo",
+"chang": [
+{
+"ai": "x",
+"lam": "dat_bo"
+},
+{
+"ai": "z",
+"lam": "dem_tien"
+},
+{
+"ai": "x",
+"lam": "vo_cot"
+}
+],
+"phan_ung": "day thung tuot khoi coc, rom con hang vet bo nam, bui rom bay len"
+},
+"2": {
+"bc": "ruong",
+"chang": [
+{
+"ai": "x",
+"lam": "xach_tui"
+},
+{
+"ai": "x",
+"lam": "quay_nguoi"
+},
+{
+"ai": "x",
+"lam": "cuoc_dat"
+}
+],
+"phan_ung": "tui tien dat xuong bo ruong bat mo, dat vo tung theo nhat cuoc"
+},
+"3": {
+"bc": [
+"hien_nha",
+"kho_hang"
+],
+"chang": [
+{
+"ai": "x",
+"lam": "chi_tay",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "khoanh_tay",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "be_thung",
+"dai": 1
+}
+],
+"phan_ung": "ghe nhua xo lech khi dam dong chen toi o dai tren, chong thung trong kho Binh Duong cao dan o dai duoi"
+},
+"4": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "x",
+"lam": "dang_tay"
+},
+{
+"ai": "x",
+"lam": "dem_tien"
+},
+{
+"ai": "x",
+"lam": "xoe_tay"
+}
+],
+"phan_ung": "tien trong tay voi dan theo tung to dem, hai to roi xuong nen hien"
+},
+"5": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "x",
+"lam": "cui_mat"
+},
+{
+"ai": "y",
+"lam": "quay_nguoi"
+},
+{
+"ai": "x",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "ghe nhua trong dan ra, ly tra het khoi, bong nang dich qua bac them"
+},
+"6": {
+"bc": "lop_hoc",
+"chang": [
+{
+"ai": "lai",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "buoc_di"
+},
+{
+"ai": "x",
+"lam": "vay_tay"
+}
+],
+"phan_ung": "bui phan roi trang chan bang, day ban trong dan theo hang nguoi"
+},
+"7": {
+"bc": "ruong",
+"chang": [
+{
+"ai": "x",
+"lam": "cuoc_dat"
+},
+{
+"ai": "x",
+"lam": "xoe_tay"
+},
+{
+"ai": "x",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "nhat cuoc chi xuoc mat dat kho, can cuoc tuot khoi tay roi ngang luong"
+},
+"8": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "y",
+"lam": "van_oc"
+},
+{
+"ai": "y",
+"lam": "xach_tui"
+},
+{
+"ai": "y",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "con oc siet chat keu ket roi dung im, to rao thue phong bay phan phat tren tuong"
+},
+"9": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "z",
+"lam": "dap_bua"
+},
+{
+"ai": "z",
+"lam": "quet_son"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+}
+],
+"phan_ung": "coc go lun them mot dot sau moi nhat bua, son chay thanh vet duoi chan chu"
+},
+"10": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "y",
+"lam": "xach_tui"
+},
+{
+"ai": "y",
+"lam": "chi_tay"
+},
+{
+"ai": "x",
+"lam": "khoanh_tay"
+}
+],
+"phan_ung": "van cau rung theo dong chan, bui boc mu sau xe khach, tam bang go nghieng dan"
+},
+"11": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "dung"
+},
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+}
+],
+"phan_ung": "suong phu mo mat cau, nuoc duoi cau lang nhu guong, tam bang uot dam"
+},
+"12": {
+"bc": "lop_hoc",
+"chang": [
+{
+"ai": "lai",
+"lam": "viet_bang"
+},
+{
+"ai": "lai",
+"lam": "chi_tay"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+}
+],
+"phan_ung": "vien phan gay doi giua chung, bui phan roi phu mang bang"
+},
+"13": {
+"bc": "lop_hoc",
+"chang": [
+{
+"ai": "lai",
+"lam": "viet_bang"
+},
+{
+"ai": "lai",
+"lam": "chi_tay"
+},
+{
+"ai": "x",
+"lam": "dang_tay"
+}
+],
+"phan_ung": "vet phan so cu con mo ben canh so moi, gie lau uot de lai vet nuoc doc bang"
+},
+"14": {
+"bc": [
+"lang_que",
+"thanh_pho"
+],
+"chang": [
+{
+"ai": "x",
+"lam": "buoc_di",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "dem_tien",
+"dai": 1
+},
+{
+"ai": "x",
+"lam": "xoe_tay",
+"dai": 0
+}
+],
+"phan_ung": "xe khach lan banh voi nua so ghe trong, xap tien ben pho day len trong tay"
+},
+"15": {
+"bc": "phong_tro",
+"chang": [
+{
+"ai": "y",
+"lam": "xach_tui"
+},
+{
+"ai": "y",
+"lam": "ngoi_thup"
+},
+{
+"ai": "y",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "dep chat thanh dong truoc cua phong, bong den hanh lang dung dua, nen phong kin chieu"
+},
+"16": {
+"bc": "kho_hang",
+"chang": [
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "z",
+"lam": "chi_tay"
+},
+{
+"ai": "y",
+"lam": "be_thung"
+}
+],
+"phan_ung": "cong kho keo len cho dong nguoi tran vao, chong thung cao dan che mat loi di"
+},
+"17": {
+"bc": "lang_que",
+"chang": [
+{
+"ai": "z",
+"lam": "cam_co"
+},
+{
+"ai": "z",
+"lam": "chi_tay"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+}
+],
+"phan_ung": "tam ban do cang tren tuong rung moi lan cam co, muoi ba la co le loi giua mang trong"
+},
+"18": {
+"bc": [
+"kho_hang",
+"cong_truong"
+],
+"chang": [
+{
+"ai": "kien",
+"lam": "be_thung",
+"dai": 0
+},
+{
+"ai": "trang",
+"lam": "dua_hang",
+"dai": 0
+},
+{
+"ai": "dat",
+"lam": "leo_giao",
+"dai": 1
+}
+],
+"phan_ung": "chong thung trong kho cao dan, xap phieu hang mong di tung to, gian giao rung theo moi buoc chan"
+},
+"19": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "x",
+"lam": "vo_cot"
+},
+{
+"ai": "x",
+"lam": "be_thung"
+},
+{
+"ai": "x",
+"lam": "chat_la"
+}
+],
+"phan_ung": "cot nha vang tieng go dac, gao chay thanh dong day ra roi tran mep"
+},
+"20": {
+"bc": [
+"quan_hanh",
+"ao_tom"
+],
+"chang": [
+{
+"ai": "hanh",
+"lam": "keo_cua",
+"dai": 0
+},
+{
+"ai": "son",
+"lam": "cuoc_dat",
+"dai": 1
+},
+{
+"ai": "son",
+"lam": "voc_nuoc",
+"dai": 1
+}
+],
+"phan_ung": "cua cuon rit len lam bui roi day vai, bun ban len dep, nuoc ao gon vong quanh ban tay"
+},
+"21": {
+"bc": [
+"lang_que",
+"thanh_pho"
+],
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "dang_tay",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "cui_mat",
+"dai": 1
+}
+],
+"phan_ung": "phan ghi so de len dong chu cu tren bang go, den day phong tro ben phe pho tat bot"
+},
+"22": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "z",
+"lam": "dua_hang"
+},
+{
+"ai": "x",
+"lam": "dem_tien"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+}
+],
+"phan_ung": "to phieu lat trang theo gio hien, tien trai kin mat ban roi gom lai thanh xap"
+},
+"23": {
+"bc": [
+"thanh_pho",
+"lang_que"
+],
+"chang": [
+{
+"ai": "y",
+"lam": "dem_tien",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "dem_tien",
+"dai": 1
+},
+{
+"ai": "z",
+"lam": "chi_tay",
+"dai": 0
+}
+],
+"phan_ung": "xap tien ben pho day hon thay ro, xap ben que hut mat mot phan ba"
+},
+"24": {
+"bc": "quan_hanh",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "z",
+"lam": "chi_tay"
+}
+],
+"phan_ung": "phan ke them mot cot trong ben phai bang, may cai dau quay theo huong tay chi"
+},
+"25": {
+"bc": [
+"thanh_pho",
+"lang_que"
+],
+"chang": [
+{
+"ai": "y",
+"lam": "dem_tien",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "dua_hang",
+"dai": 1
+},
+{
+"ai": "y",
+"lam": "xoe_tay",
+"dai": 0
+}
+],
+"phan_ung": "xap tien ben pho voi hon mot nua sau moi khoan, dong hoa don chat cao dan"
+},
+"26": {
+"bc": "quan_hanh",
+"chang": [
+{
+"ai": "hanh",
+"lam": "dem_tien"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+}
+],
+"phan_ung": "tien con lai gon lon duoi day hop sat, hai con so viet sat nhau tren bang"
+},
+"27": {
+"bc": [
+"thanh_pho",
+"lang_que"
+],
+"chang": [
+{
+"ai": "y",
+"lam": "dem_tien",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "dem_tien",
+"dai": 1
+},
+{
+"ai": "y",
+"lam": "xoe_tay",
+"dai": 0
+}
+],
+"phan_ung": "xap tien ben pho voi nhanh tung to mot, ben que chi voi hai to"
+},
+"28": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "chi_tay"
+},
+{
+"ai": "y",
+"lam": "nhun_vai"
+}
+],
+"phan_ung": "phan roi la ta xuong chan bang, con so cu bi xoa con vet mo"
+},
+"29": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "quay_nguoi"
+},
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "z",
+"lam": "xoe_tay"
+}
+],
+"phan_ung": "van cau rung va keu duoi hai buoc chan di nguoc huong, bui dat bay len giua cau"
+},
+"30": {
+"bc": "ruong",
+"chang": [
+{
+"ai": "son",
+"lam": "cuoc_dat"
+},
+{
+"ai": "x",
+"lam": "keo_thung"
+},
+{
+"ai": "son",
+"lam": "quet_mat"
+}
+],
+"phan_ung": "dat ban len theo nhat cuoc, nuoc song sanh tran mep thung uot mot vet dai"
+},
+"31": {
+"bc": "ao_tom",
+"chang": [
+{
+"ai": "son",
+"lam": "voc_nuoc"
+},
+{
+"ai": "son",
+"lam": "vot_tom"
+},
+{
+"ai": "son",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "mat ao gon vong theo ban tay, tom noi trang bung don vao goc ao"
+},
+"32": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "son",
+"lam": "dem_tien"
+},
+{
+"ai": "z",
+"lam": "dua_hang"
+},
+{
+"ai": "son",
+"lam": "om_dau"
+}
+],
+"phan_ung": "coc tien tren chong voi xuong con vai to, to giay no dat de len cho tien"
+},
+"33": {
+"bc": "ao_chet",
+"chang": [
+{
+"ai": "x",
+"lam": "vot_tom"
+},
+{
+"ai": "y",
+"lam": "keo_thung"
+},
+{
+"ai": "son",
+"lam": "khoanh_tay"
+}
+],
+"phan_ung": "nhieu vot cung khua tren cac ao noi nhau, thung tom chet do ra bo thanh vet trang"
+},
+"34": {
+"bc": "ao_chet",
+"chang": [
+{
+"ai": "x",
+"lam": "treo_day"
+},
+{
+"ai": "y",
+"lam": "cui_mat"
+},
+{
+"ai": "x",
+"lam": "quay_nguoi"
+}
+],
+"phan_ung": "vot luoi dung dua tren day nho nuoc xuong dat kho, ao can nut ne sau lung"
+},
+"35": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "xach_tui"
+},
+{
+"ai": "y",
+"lam": "be_thung"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+}
+],
+"phan_ung": "bui duong mu len sau doan nguoi, van cau rung lien hoi vi buoc chan noi nhau"
+},
+"36": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "lai",
+"lam": "nghe_dien_thoai"
+},
+{
+"ai": "x",
+"lam": "dung"
+},
+{
+"ai": "lai",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "mai hien vang, may doi dep tre con phu bui xep trong goc, dien thoai tat man hinh"
+},
+"37": {
+"bc": "cong_truong",
+"chang": [
+{
+"ai": "dat",
+"lam": "leo_giao"
+},
+{
+"ai": "dat",
+"lam": "nga_giao"
+},
+{
+"ai": "z",
+"lam": "dem_tien"
+}
+],
+"phan_ung": "gian giao rung ban bat roi mot thanh sat roi theo keu vang, bui xi mang boc mu, mu bao ho lan ra xa"
+},
+"38": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "y",
+"lam": "vay_tay"
+},
+{
+"ai": "x",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "gie lau keo mot vet uot xoa so cu tren bang, phan gay roi xuong"
+},
+"39": {
+"bc": "lang_que",
+"chang": [
+{
+"ai": "x",
+"lam": "dat_bo"
+},
+{
+"ai": "y",
+"lam": "dem_tien"
+},
+{
+"ai": "x",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "bo bi dat di de lai vet chan tren san dat va cai chuong trong, day thung keo cang roi chung xuong"
+},
+"40": {
+"bc": [
+"quan_hanh",
+"kho_hang"
+],
+"chang": [
+{
+"ai": "trang",
+"lam": "keo_cua",
+"dai": 0
+},
+{
+"ai": "kien",
+"lam": "chi_tay",
+"dai": 1
+},
+{
+"ai": "y",
+"lam": "be_thung",
+"dai": 1
+}
+],
+"phan_ung": "cua cuon keu ram ram khi keo len o dai tren, trong kho cac thung xep cao dan theo tay Kien chi o dai duoi"
+},
+"41": {
+"bc": "phong_tro",
+"chang": [
+{
+"ai": "trang",
+"lam": "dem_tien"
+},
+{
+"ai": "kien",
+"lam": "viet_bang"
+},
+{
+"ai": "trang",
+"lam": "om_dau"
+}
+],
+"phan_ung": "tien xep thanh coc thap ben canh con so viet to, to giay bi vo nhan"
+},
+"42": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "trang",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "trang",
+"lam": "xoe_tay"
+}
+],
+"phan_ung": "bang gia lat xuong khop vao khung keu mot tieng, bong toa nha do trum len nguoi dung duoi"
+},
+"43": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "z",
+"lam": "quet_son"
+},
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "y",
+"lam": "om_dau"
+}
+],
+"phan_ung": "lop son moi phu so cu nhung van han lo mo ben duoi, to rao gia bi gio cuon xuong dat"
+},
+"44": {
+"bc": "kho_hang",
+"chang": [
+{
+"ai": "z",
+"lam": "dua_hang"
+},
+{
+"ai": "y",
+"lam": "viet_bang"
+},
+{
+"ai": "z",
+"lam": "keo_thung"
+}
+],
+"phan_ung": "xap phieu chuyen tay lat sot soat, thung phieu day dan roi keo le thanh vet tren nen kho"
+},
+"45": {
+"bc": "phong_tro",
+"chang": [
+{
+"ai": "y",
+"lam": "dang_tay"
+},
+{
+"ai": "y",
+"lam": "dem_tien"
+},
+{
+"ai": "y",
+"lam": "dua_hang"
+}
+],
+"phan_ung": "tay cham tuong lam mang voi bong roi xuong, coc tien bi rut di mot phan tu"
+},
+"46": {
+"bc": "kho_hang",
+"chang": [
+{
+"ai": "y",
+"lam": "xoe_tay"
+},
+{
+"ai": "y",
+"lam": "be_thung"
+},
+{
+"ai": "y",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "bong den kho con sang khi ngoai cua da toi, thung hang chat cao do nghieng mot goc"
+},
+"47": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "trang",
+"lam": "dua_hang"
+},
+{
+"ai": "kien",
+"lam": "quay_nguoi"
+},
+{
+"ai": "z",
+"lam": "keo_cua"
+}
+],
+"phan_ung": "tap ho so day tra lai truot tren mat quay, cua sat keo xuong keu rit roi khep han"
+},
+"48": {
+"bc": "lang_que",
+"chang": [
+{
+"ai": "x",
+"lam": "vo_cot"
+},
+{
+"ai": "lai",
+"lam": "quet_son"
+},
+{
+"ai": "x",
+"lam": "dang_tay"
+}
+],
+"phan_ung": "bui go roi xuong khi ban tay vo vao cot, vet son moi loang tren canh cua cu"
+},
+"49": {
+"bc": [
+"ao_chet",
+"hien_nha"
+],
+"chang": [
+{
+"ai": "son",
+"lam": "voc_nuoc",
+"dai": 0
+},
+{
+"ai": "z",
+"lam": "dua_hang",
+"dai": 1
+},
+{
+"ai": "son",
+"lam": "vo_cot",
+"dai": 1
+}
+],
+"phan_ung": "nuoc man nho qua ke tay xuong day ao nut, to giay no tren chong bi gio lat"
+},
+"50": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "son",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "son",
+"lam": "khoanh_tay"
+}
+],
+"phan_ung": "bang dat nghieng tren nen hien lun xuong dat mot goc, bui phan roi len bac them"
+},
+"51": {
+"bc": "ao_chet",
+"chang": [
+{
+"ai": "son",
+"lam": "cuoc_dat"
+},
+{
+"ai": "son",
+"lam": "trong_cay"
+},
+{
+"ai": "son",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "dat man vo ra trang muoi duoi luoi cuoc, la heo chat thanh dong o bo ao"
+},
+"52": {
+"bc": "vuon_chuoi",
+"chang": [
+{
+"ai": "son",
+"lam": "trong_cay"
+},
+{
+"ai": "son",
+"lam": "voc_nuoc"
+},
+{
+"ai": "x",
+"lam": "chi_tay"
+}
+],
+"phan_ung": "nuoc man tham xuong goc ma la van bung ra xanh, may luong chet ben canh van tro goc"
+},
+"53": {
+"bc": "quan_hanh",
+"chang": [
+{
+"ai": "hanh",
+"lam": "goi_banh"
+},
+{
+"ai": "hanh",
+"lam": "quay_video"
+},
+{
+"ai": "x",
+"lam": "dem_tien"
+}
+],
+"phan_ung": "man hinh dien thoai sang nhay so luot xem, la chuoi roi vun xuong phan, chong banh tren quay voi dan"
+},
+"54": {
+"bc": "quan_hanh",
+"chang": [
+{
+"ai": "hanh",
+"lam": "goi_banh"
+},
+{
+"ai": "x",
+"lam": "dua_hang"
+},
+{
+"ai": "hanh",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "bo la bung day, la kho gay rop duoi tay, mep la quan den"
+},
+"55": {
+"bc": "vuon_chuoi",
+"chang": [
+{
+"ai": "son",
+"lam": "buoc_di"
+},
+{
+"ai": "son",
+"lam": "chat_la"
+},
+{
+"ai": "son",
+"lam": "xach_tui"
+}
+],
+"phan_ung": "tau la do xuong rung ca bui, nuoc dong tren la hat xuong mat ao"
+},
+"56": {
+"bc": "vuon_chuoi",
+"chang": [
+{
+"ai": "hanh",
+"lam": "buoc_di"
+},
+{
+"ai": "son",
+"lam": "dua_hang"
+},
+{
+"ai": "hanh",
+"lam": "dem_tien"
+}
+],
+"phan_ung": "la chat cao dan tren yen xe, day buoc siet lai, xap tien trong tay voi di"
+},
+"57": {
+"bc": [
+"vuon_chuoi",
+"thanh_pho"
+],
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang",
+"dai": 0
+},
+{
+"ai": "son",
+"lam": "be_thung",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "be_thung",
+"dai": 1
+}
+],
+"phan_ung": "phan rit thanh so tren bang go, thung la nen xuong keu lao xao, ke hang tren pho rung khi xep"
+},
+"58": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "y",
+"lam": "khoanh_tay"
+},
+{
+"ai": "y",
+"lam": "quet_mat"
+}
+],
+"phan_ung": "dong den hau do keo dai toi cuoi khung, khoi pha len tu ong xa"
+},
+"59": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "y",
+"lam": "nghe_dien_thoai"
+},
+{
+"ai": "y",
+"lam": "om_dau"
+},
+{
+"ai": "y",
+"lam": "nhun_vai"
+}
+],
+"phan_ung": "man hinh dien thoai tat giua cuoc goi vi het pin, dong xe phia truoc van khong dich"
+},
+"60": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "y",
+"lam": "ngoi_thup"
+},
+{
+"ai": "y",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "y",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "bong cot den dich dan qua mat duong cho thay gio troi, chai nuoc canh chan do"
+},
+"61": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "y",
+"lam": "om_nguc"
+},
+{
+"ai": "y",
+"lam": "quet_mat"
+}
+],
+"phan_ung": "lop mu xam nuot mat ngon cac toa nha, bui dong thanh vet tren kinh xe"
+},
+"62": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "z",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "y",
+"lam": "om_nguc"
+}
+],
+"phan_ung": "den tram do nhay tu xanh sang do, bang thong bao lap loa sau lop mu"
+},
+"63": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "z",
+"lam": "quet_son"
+},
+{
+"ai": "z",
+"lam": "chi_tay"
+},
+{
+"ai": "y",
+"lam": "nhun_vai"
+}
+],
+"phan_ung": "vet son keo ngang che so cu, son con uot chay thanh giot, dam dong quanh bang tan ra"
+},
+"64": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "kien",
+"lam": "xach_tui"
+},
+{
+"ai": "kien",
+"lam": "ngoi_thup"
+},
+{
+"ai": "kien",
+"lam": "quay_nguoi"
+}
+],
+"phan_ung": "tui xach de nguyen khong mo o bac them, chen chao con boc khoi bi bo lai tren chong"
+},
+"65": {
+"bc": [
+"kho_hang",
+"hien_nha"
+],
+"chang": [
+{
+"ai": "kien",
+"lam": "nghe_dien_thoai",
+"dai": 0
+},
+{
+"ai": "kien",
+"lam": "chay",
+"dai": 0
+},
+{
+"ai": "kien",
+"lam": "ngoi_thup",
+"dai": 1
+}
+],
+"phan_ung": "xap giay hop roi tung khoi tay, cua kho bat ra sau lung, o que huong da chay het chan nhang"
+},
+"66": {
+"bc": [
+"hien_nha",
+"thanh_pho"
+],
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "cam_co",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "khoanh_tay",
+"dai": 1
+}
+],
+"phan_ung": "phan gach so sat nhau tren bang, can co lun xuong nen dat am, ban lam viec tren pho con nguyen coc nuoc"
+},
+"67": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "y",
+"lam": "be_thung"
+},
+{
+"ai": "y",
+"lam": "xach_tui"
+},
+{
+"ai": "z",
+"lam": "vay_tay"
+}
+],
+"phan_ung": "cua phong tro bo mo khong khoa, do chat kin noc xe, day phong sau lung toi den dan"
+},
+"68": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "z",
+"lam": "cam_co"
+},
+{
+"ai": "y",
+"lam": "buoc_di"
+},
+{
+"ai": "y",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "dong xe keo dai khuat sau khuc quanh, coc phan luong rung khi xe lach qua"
+},
+"69": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "buoc_di"
+},
+{
+"ai": "z",
+"lam": "nhun_vai"
+}
+],
+"phan_ung": "trang so lat phan phat trong gio song, muc nhoe vi hoi nuoc, loi mon ben hong cau bi giam trui co"
+},
+"70": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "vay_tay"
+},
+{
+"ai": "x",
+"lam": "xach_tui"
+},
+{
+"ai": "x",
+"lam": "buoc_di"
+}
+],
+"phan_ung": "bui duong boc len sau xe khach, cua xe sap lai, vet banh xe han tren dat uot"
+},
+"71": {
+"bc": [
+"lang_que",
+"dau_cau"
+],
+"chang": [
+{
+"ai": "x",
+"lam": "trong_cay",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "dat_bo",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "quay_nguoi",
+"dai": 1
+}
+],
+"phan_ung": "dat moi vun con sam nuoc quanh goc rau, day thung cang khi bo buoc, tren cau tui do lai chat len noc xe"
+},
+"72": {
+"bc": [
+"thanh_pho",
+"hien_nha"
+],
+"chang": [
+{
+"ai": "trang",
+"lam": "nghe_dien_thoai",
+"dai": 0
+},
+{
+"ai": "son",
+"lam": "om_dau",
+"dai": 1
+},
+{
+"ai": "z",
+"lam": "viet_bang",
+"dai": 0
+}
+],
+"phan_ung": "bang diem tren pho doi so, phan gach cheo o cua Trang, o que chan bi nam chat nhau lai"
+},
+"73": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "trang",
+"lam": "chi_tay"
+},
+{
+"ai": "z",
+"lam": "quet_son"
+},
+{
+"ai": "trang",
+"lam": "quay_nguoi"
+}
+],
+"phan_ung": "vet son con uot chay xuong duoi o diem, bang rung khi quet, cua cuon keo len sau lung"
+},
+"74": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "buoc_di"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "cui_mat"
+}
+],
+"phan_ung": "bang go chi chit ten, mot mang cuoi bang de trang, day ghe nhua ke doc cau thua ra may cai"
+},
+"75": {
+"bc": "lang_que",
+"chang": [
+{
+"ai": "hanh",
+"lam": "goi_banh"
+},
+{
+"ai": "dat",
+"lam": "van_oc_ngoi"
+},
+{
+"ai": "trang",
+"lam": "nghe_dien_thoai"
+}
+],
+"phan_ung": "ba nhom nguoi vay quanh ba cho khac nhau trong san, la chuoi roi quanh phan, dau nhot nho xuong nen"
+},
+"76": {
+"bc": "lang_que",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "y",
+"lam": "khoanh_tay"
+}
+],
+"phan_ung": "phan gay giua chung khi viet, bui phan roi xuong vai nguoi dung dau, den day tren san lac nhe"
+},
+"77": {
+"bc": "lang_que",
+"chang": [
+{
+"ai": "z",
+"lam": "xoe_tay"
+},
+{
+"ai": "z",
+"lam": "chi_tay"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+}
+],
+"phan_ung": "trang sach lat nguoc trong gio phai lay chen chan lai, vong nguoi khep sat lai quanh cai ban"
+},
+"78": {
+"bc": [
+"thanh_pho",
+"lang_que"
+],
+"chang": [
+{
+"ai": "y",
+"lam": "dem_tien",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "dem_tien",
+"dai": 1
+},
+{
+"ai": "z",
+"lam": "chi_tay",
+"dai": 0
+}
+],
+"phan_ung": "hai xap tien cao gan bang nhau dat song song, hoa don tien tro chan len xap tren"
+},
+"79": {
+"bc": [
+"thanh_pho",
+"ruong"
+],
+"chang": [
+{
+"ai": "kien",
+"lam": "be_thung",
+"dai": 0
+},
+{
+"ai": "kien",
+"lam": "dem_tien",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "cuoc_dat",
+"dai": 1
+}
+],
+"phan_ung": "thung hang chong cao do bong xuong san kho, bui dat toi len theo nhat cuoc o dai duoi"
+},
+"80": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "x",
+"lam": "nghe_dien_thoai"
+},
+{
+"ai": "z",
+"lam": "dua_hang"
+},
+{
+"ai": "x",
+"lam": "dem_tien"
+}
+],
+"phan_ung": "phong bi rach mep khi xe, cuon so nhan tien lat sang trang moi, hien nha ben canh cua van dong"
+},
+"81": {
+"bc": "quan_hanh",
+"chang": [
+{
+"ai": "x",
+"lam": "dua_hang"
+},
+{
+"ai": "hanh",
+"lam": "dem_tien"
+},
+{
+"ai": "hanh",
+"lam": "viet_bang"
+}
+],
+"phan_ung": "xap tien tren mat quay voi gan het sau khi tru no, phan keu ken ket, bui phan roi xuong nap thung gao"
+},
+"82": {
+"bc": [
+"thanh_pho",
+"hien_nha"
+],
+"chang": [
+{
+"ai": "y",
+"lam": "dem_tien",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "dua_hang",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "xoe_tay",
+"dai": 1
+}
+],
+"phan_ung": "nam tien roi khoi tay o dai tren, long ban tay trong o dai duoi, to lich treo cot hien lat phanh phach"
+},
+"83": {
+"bc": [
+"cong_truong",
+"vuon_chuoi"
+],
+"chang": [
+{
+"ai": "y",
+"lam": "leo_giao",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "chat_la",
+"dai": 1
+},
+{
+"ai": "x",
+"lam": "xach_tui",
+"dai": 1
+}
+],
+"phan_ung": "gian giao rung theo moi bac leo o dai tren, la chuoi do rap va buong chuoi triu xuong o dai duoi"
+},
+"84": {
+"bc": "phong_tro",
+"chang": [
+{
+"ai": "y",
+"lam": "dem_tien"
+},
+{
+"ai": "z",
+"lam": "dua_hang"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+}
+],
+"phan_ung": "xap tien tren chieu voi con vai to, canh cua ton khep lai keu rin rit, dong chu moi tren bang thu tien"
+},
+"85": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "nguoc_nhin"
+},
+{
+"ai": "y",
+"lam": "chi_tay"
+}
+],
+"phan_ung": "phan gay doi roi xuong van cau, tam bang go dung dua tren day treo"
+},
+"86": {
+"bc": [
+"lang_que",
+"thanh_pho"
+],
+"chang": [
+{
+"ai": "x",
+"lam": "dung",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "dung",
+"dai": 1
+},
+{
+"ai": "z",
+"lam": "dang_tay",
+"dai": 0
+}
+],
+"phan_ung": "hai hang nguoi in bong dai bang nhau, chi hut dung mot khoang trong o cuoi hang duoi"
+},
+"87": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "trang",
+"lam": "keo_cua"
+},
+{
+"ai": "trang",
+"lam": "dua_hang"
+},
+{
+"ai": "y",
+"lam": "dem_tien"
+}
+],
+"phan_ung": "cua cuon keu ram ram khi keo len, chong thung hang trong cua hang voi dan, ngan keo tien day len"
+},
+"88": {
+"bc": "lop_hoc",
+"chang": [
+{
+"ai": "lai",
+"lam": "buoc_di"
+},
+{
+"ai": "lai",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "vay_tay"
+}
+],
+"phan_ung": "bui duong bay theo moi buoc chan, bui phan roi trang mep buc giang, cua so lop rung khi lu tre dung day"
+},
+"89": {
+"bc": "tiem_sua_xe",
+"chang": [
+{
+"ai": "dat",
+"lam": "van_oc_ngoi"
+},
+{
+"ai": "x",
+"lam": "dua_hang"
+},
+{
+"ai": "dat",
+"lam": "vay_tay"
+}
+],
+"phan_ung": "banh xe quay tron sau khi siet xong, co-le tha xuong thung do nghe keu lanh canh, hang xe cho sua voi mot chiec"
+},
+"90": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "son",
+"lam": "dua_hang"
+},
+{
+"ai": "dat",
+"lam": "quet_son"
+},
+{
+"ai": "son",
+"lam": "treo_day"
+}
+],
+"phan_ung": "mun go muc roi la ta khi lat bang, son uot chay thanh vet xuong mep duoi, tam bang dung dua roi dung yen tren cot"
+},
+"91": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "xach_tui"
+},
+{
+"ai": "z",
+"lam": "chi_tay"
+},
+{
+"ai": "x",
+"lam": "om_dau"
+}
+],
+"phan_ung": "bui xe khach cuon mu sau lung, coc moc moi cam giua thua ruong ben kia cau"
+},
+"92": {
+"bc": "ruong",
+"chang": [
+{
+"ai": "x",
+"lam": "cuoc_dat"
+},
+{
+"ai": "z",
+"lam": "dem_tien"
+},
+{
+"ai": "x",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "dat vo thanh luong sau moi nhat cuoc, xap tien trong tay chu ruong gan nhu khong voi"
+},
+"93": {
+"bc": "kho_hang",
+"chang": [
+{
+"ai": "x",
+"lam": "be_thung"
+},
+{
+"ai": "x",
+"lam": "keo_thung"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+}
+],
+"phan_ung": "san kho xuoc thanh vet dai sau duong keo thung, con so tren bang cham cong nhich len"
+},
+"94": {
+"bc": [
+"ruong",
+"thanh_pho"
+],
+"chang": [
+{
+"ai": "x",
+"lam": "cuoc_dat",
+"dai": 0
+},
+{
+"ai": "y",
+"lam": "keo_thung",
+"dai": 1
+},
+{
+"ai": "z",
+"lam": "dang_tay",
+"dai": 0
+}
+],
+"phan_ung": "nhat cuoc va cu keo thung roi cung nhip, bui dat va bui kho boc len cung luc o hai dai"
+},
+"95": {
+"bc": [
+"vuon_chuoi",
+"dau_cau"
+],
+"chang": [
+{
+"ai": "son",
+"lam": "chat_la",
+"dai": 0
+},
+{
+"ai": "x",
+"lam": "quay_nguoi",
+"dai": 1
+},
+{
+"ai": "x",
+"lam": "xach_tui",
+"dai": 1
+}
+],
+"phan_ung": "la chuoi rung chat thanh dong duoi goc o dai tren, van cau rung roi lang khi bong nguoi khuat o dai duoi"
+},
+"96": {
+"bc": "thanh_pho",
+"chang": [
+{
+"ai": "trang",
+"lam": "nghe_dien_thoai"
+},
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "trang",
+"lam": "om_nguc"
+}
+],
+"phan_ung": "bang danh sach them mot dong ten, dien thoai ha xuong con sang man hinh"
+},
+"97": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "son",
+"lam": "xach_tui"
+},
+{
+"ai": "x",
+"lam": "buoc_di"
+},
+{
+"ai": "z",
+"lam": "dua_hang"
+}
+],
+"phan_ung": "cua hien mo he roi mo han, tui do vien dat xuong bac, tam the nam diem chuyen tu tay nay sang tay kia"
+},
+"98": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "z",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "vay_tay"
+},
+{
+"ai": "y",
+"lam": "vay_tay"
+}
+],
+"phan_ung": "bui phan xoa bay mu mot goc bang, mat nuoc duoi chan cau gon theo buoc chan hai ben"
+},
+"99": {
+"bc": "chuong_bo",
+"chang": [
+{
+"ai": "x",
+"lam": "buoc_di"
+},
+{
+"ai": "x",
+"lam": "vo_cot"
+},
+{
+"ai": "x",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "bui rom bay len khi tay cham cot, doan day thung cu treo tren cot dung dua, mang an trong khong"
+},
+"100": {
+"bc": "phong_tro",
+"chang": [
+{
+"ai": "y",
+"lam": "nghe_dien_thoai"
+},
+{
+"ai": "y",
+"lam": "dem_tien"
+},
+{
+"ai": "y",
+"lam": "ngoi_thup"
+}
+],
+"phan_ung": "xap tien tai ra chieu roi gom lai con mot nhum, to giay tinh tien nha dan tuong bay phan phat truoc quat"
+},
+"101": {
+"bc": "hien_nha",
+"chang": [
+{
+"ai": "z",
+"lam": "dua_hang"
+},
+{
+"ai": "x",
+"lam": "dem_tien"
+},
+{
+"ai": "x",
+"lam": "goi_banh"
+}
+],
+"phan_ung": "phong bi rong roi xuong bac hien, nep khan khep lai quanh cho tien, nhang tren ban tho rung tan"
+},
+"102": {
+"bc": "dau_cau",
+"chang": [
+{
+"ai": "x",
+"lam": "buoc_di"
+},
+{
+"ai": "y",
+"lam": "quay_nguoi"
+},
+{
+"ai": "z",
+"lam": "vay_tay"
+}
+],
+"phan_ung": "van cau rung va keu cot ket duoi buoc chan, bong hai nguoi tach ve hai phia tren mat nuoc"
+},
+"103": {
+"bc": "ao_tom",
+"chang": [
+{
+"ai": "son",
+"lam": "voc_nuoc"
+},
+{
+"ai": "son",
+"lam": "vot_tom"
+},
+{
+"ai": "son",
+"lam": "treo_day"
+}
+],
+"phan_ung": "nuoc gon thanh vong loang tu cho ban tay, tom bung tanh tach trong vot, nuoc nho giot tu luoi xuong bo ao"
+},
+"104": {
+"bc": "lop_hoc",
+"chang": [
+{
+"ai": "lai",
+"lam": "viet_bang"
+},
+{
+"ai": "x",
+"lam": "chi_tay"
+},
+{
+"ai": "lai",
+"lam": "dang_tay"
+}
+],
+"phan_ung": "vien phan gay doi khi gach cheo, bui phan roi trang mep buc, net gach con han tren bang"
+}
+}

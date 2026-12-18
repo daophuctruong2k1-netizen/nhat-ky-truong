@@ -1,0 +1,1042 @@
+[
+ {
+  "cau": 1,
+  "f0": 0,
+  "f1": 115,
+  "bc": "chuong_bo",
+  "loi": "Năm hai nghìn hai mươi, có một người đàn ông ở Cần Thơ bán nốt con bò cuối cùng.",
+  "kieu": "nguoi",
+  "ta": "Ong Tam 60 tuoi ao ba ba nau, dat tay len lung con bo vang; nguoi mua ao so mi trang dem tien; day thung tuot khoi coc, bui rom bay",
+  "chu": ""
+ },
+ {
+  "cau": 2,
+  "f0": 122,
+  "f1": 175,
+  "bc": "ruong",
+  "loi": "Không phải để đi. Là để ở lại.",
+  "kieu": "nguoi",
+  "ta": "Ong Tam xach tui tien di nguoc ra ruong, quay lung lai phia duong lon",
+  "chu": "ĐỂ Ở LẠI"
+ },
+ {
+  "cau": 3,
+  "f0": 181,
+  "f1": 277,
+  "bc": "hien_nha",
+  "loi": "Cả xóm bảo ông điên. Con ông đang ở Bình Dương, lương gấp đôi ông.",
+  "kieu": "nguoi",
+  "ta": "Bay nguoi hang xom dung truoc hien chi tro, ban tan; ong Tam ngoi im uong tra",
+  "chu": ""
+ },
+ {
+  "cau": 4,
+  "f0": 284,
+  "f1": 366,
+  "bc": "hien_nha",
+  "loi": "Ông chỉ nói một câu: chúng mày gửi về được bao nhiêu?",
+  "kieu": "nguoi",
+  "ta": "Ong Tam ngang mat hoi lai, ca xom im",
+  "chu": "GỬI VỀ ĐƯỢC BAO NHIÊU?"
+ },
+ {
+  "cau": 5,
+  "f0": 372,
+  "f1": 399,
+  "bc": "hien_nha",
+  "loi": "Không ai trả lời.",
+  "kieu": "nguoi",
+  "ta": "Ca xom cui mat, khong ai dap",
+  "chu": ""
+ },
+ {
+  "cau": 6,
+  "f0": 405,
+  "f1": 506,
+  "bc": "lop_hoc",
+  "loi": "Hai trăm người cùng làng, cùng tuổi hai mươi, cùng học hết lớp mười hai.",
+  "kieu": "so",
+  "ta": "200 nguoi tre xep kin lop hoc cu, cung tuoi 20",
+  "chu": "200 NGƯỜI"
+ },
+ {
+  "cau": 7,
+  "f0": 513,
+  "f1": 616,
+  "bc": "ruong",
+  "loi": "trăm người có đất của cha mẹ, nhưng không có nghề nào trong tay.",
+  "kieu": "so",
+  "ta": "100 nguoi dung tren bo ruong, tay khong, phia sau la dat",
+  "chu": "100 CÓ ĐẤT · KHÔNG NGHỀ"
+ },
+ {
+  "cau": 8,
+  "f0": 623,
+  "f1": 735,
+  "bc": "thanh_pho",
+  "loi": "trăm người có nghề học được, nhưng lên phố thì không có một mét vuông nào.",
+  "kieu": "so",
+  "ta": "100 nguoi dung giua pho cao oc, cam ho so, khong co dat",
+  "chu": "100 CÓ NGHỀ · KHÔNG ĐẤT"
+ },
+ {
+  "cau": 9,
+  "f0": 742,
+  "f1": 853,
+  "bc": "dau_cau",
+  "loi": "Xã dựng một tấm bảng gỗ ở đầu cầu: ai đi thì đi, ai ở thì ở.",
+  "kieu": "nguoi",
+  "ta": "Tam bang go moi dung o dau cau, hai mui ten nguoc nhau",
+  "chu": "AI ĐI THÌ ĐI · AI Ở THÌ Ở"
+ },
+ {
+  "cau": 10,
+  "f0": 859,
+  "f1": 929,
+  "bc": "dau_cau",
+  "loi": "Ai cũng bảo đi là đúng. Ở lại là thua.",
+  "kieu": "nguoi",
+  "ta": "Dong nguoi keo qua cau ve phia pho, vai nguoi dung lai ngoai lai",
+  "chu": ""
+ },
+ {
+  "cau": 11,
+  "f0": 935,
+  "f1": 1005,
+  "bc": "dau_cau",
+  "loi": "Hai mươi năm sau, bên nào còn ngủ được tới sáng?",
+  "kieu": "hoi",
+  "ta": "Hai phe dung hai dau cau nhin nhau qua dem",
+  "chu": "20 NĂM SAU · BÊN NÀO NGỦ ĐƯỢC?"
+ },
+ {
+  "cau": 12,
+  "f0": 1012,
+  "f1": 1141,
+  "bc": "lop_hoc",
+  "loi": "theo Tổng điều tra dân số, năm hai nghìn mười chín cả nước có sáu phẩy bốn triệu người rời quê.",
+  "kieu": "so",
+  "ta": "Ban do Viet Nam, dong nguoi chay tu que ra pho",
+  "chu": "6,4 TRIỆU NGƯỜI RỜI QUÊ · 2019"
+ },
+ {
+  "cau": 13,
+  "f0": 1148,
+  "f1": 1254,
+  "bc": "lop_hoc",
+  "loi": "Điều tra giữa kỳ năm hai nghìn hai mươi tư, con số đó còn bốn triệu.",
+  "kieu": "so",
+  "ta": "Cung ban do, dong nguoi mong hon han",
+  "chu": "CÒN 4 TRIỆU · 2024"
+ },
+ {
+  "cau": 14,
+  "f0": 1260,
+  "f1": 1361,
+  "bc": "lang_que",
+  "loi": "người bỏ quê đã chậm lại. Nhưng khoảng cách thì vẫn doãng ra.",
+  "kieu": "so",
+  "ta": "Hai cot chenh lech cao dan",
+  "chu": "CHẬM LẠI · NHƯNG DOÃNG RA"
+ },
+ {
+  "cau": 15,
+  "f0": 1368,
+  "f1": 1483,
+  "bc": "phong_tro",
+  "loi": "lên phố xuống xe lúc bốn giờ sáng. Chín mươi hai người thuê chung mười hai phòng.",
+  "kieu": "so",
+  "ta": "12 phong tro nho, 92 nguoi chen nhau, den vang 4 gio sang",
+  "chu": "92 NGƯỜI · 12 PHÒNG"
+ },
+ {
+  "cau": 16,
+  "f0": 1490,
+  "f1": 1624,
+  "bc": "kho_hang",
+  "loi": "Bình Dương, tỉnh hút người mạnh nhất cả nước, tỷ suất di cư thuần là hai trăm phần nghìn.",
+  "kieu": "bando",
+  "ta": "Ban do, Binh Duong sang ruc, mui ten do do ve",
+  "chu": "BÌNH DƯƠNG +200‰"
+ },
+ {
+  "cau": 17,
+  "f0": 1631,
+  "f1": 1729,
+  "bc": "lang_que",
+  "loi": "nước chỉ có mười ba tỉnh thành có người đến nhiều hơn người đi.",
+  "kieu": "bando",
+  "ta": "Ban do VN, 13 tinh sang, con lai xam",
+  "chu": "13/63 TỈNH ĐẾN > ĐI"
+ },
+ {
+  "cau": 18,
+  "f0": 1736,
+  "f1": 1824,
+  "bc": "kho_hang",
+  "loi": "vào kho hàng. Trang bán thuê. Đạt theo công trình.",
+  "kieu": "nguoi",
+  "ta": "Kien vac thung trong kho hang; Trang dung quay video ban hang; Dat deo mu bao ho tren gian giao",
+  "chu": ""
+ },
+ {
+  "cau": 19,
+  "f0": 1831,
+  "f1": 1973,
+  "bc": "hien_nha",
+  "loi": "quê thì không phải tìm chỗ ngủ. Nhà có sẵn, gạo có sẵn, rau sau vườn có sẵn.",
+  "kieu": "nguoi",
+  "ta": "San nha que: noi com boc khoi, ro rau vua hai, giuong trai chieu san",
+  "chu": "NHÀ CÓ SẴN · GẠO CÓ SẴN"
+ },
+ {
+  "cau": 20,
+  "f0": 1979,
+  "f1": 2114,
+  "bc": "quan_hanh",
+  "loi": "mở lại cái quán của mẹ. Sơn vay ba mươi triệu đào ao, đi dép tổ ong vá ba chỗ.",
+  "kieu": "nguoi",
+  "ta": "Hanh lau ban quan cu cua me; Son loi bun dao ao, chan di dep to ong va ba cho",
+  "chu": "VAY 30 TRIỆU"
+ },
+ {
+  "cau": 21,
+  "f0": 2120,
+  "f1": 2219,
+  "bc": "lang_que",
+  "loi": "năm thứ nhất: phe quê bảy mươi tư, phe phố ba mươi mốt.",
+  "kieu": "bang",
+  "ta": "Bang diem nam thu nhat",
+  "chu": "QUÊ 74 · PHỐ 31"
+ },
+ {
+  "cau": 22,
+  "f0": 2226,
+  "f1": 2326,
+  "bc": "hien_nha",
+  "loi": "Khảo sát mức sống dân cư năm hai nghìn hai mươi tư của Cục Thống kê,",
+  "kieu": "so",
+  "ta": "Trang bia khao sat muc song dan cu",
+  "chu": ""
+ },
+ {
+  "cau": 23,
+  "f0": 2333,
+  "f1": 2467,
+  "bc": "thanh_pho",
+  "loi": "người ở thành thị thu nhập sáu phẩy chín triệu một tháng. Ở nông thôn là bốn phẩy năm triệu.",
+  "kieu": "bang",
+  "ta": "Hai cot thu nhap canh nhau",
+  "chu": "THÀNH THỊ 6,9TR · NÔNG THÔN 4,5TR"
+ },
+ {
+  "cau": 24,
+  "f0": 2474,
+  "f1": 2563,
+  "bc": "quan_hanh",
+  "loi": "thì phe phố thắng. Nhưng còn một cột nữa chưa ai nhìn.",
+  "kieu": "hoi",
+  "ta": "Cot thu nhap pho cao hon, mot cot thu hai con phu vai",
+  "chu": "CÒN MỘT CỘT CHƯA AI NHÌN"
+ },
+ {
+  "cau": 25,
+  "f0": 2570,
+  "f1": 2690,
+  "bc": "thanh_pho",
+  "loi": "tiêu ở thành thị là gần ba phẩy tám triệu. Ở nông thôn hai phẩy năm triệu.",
+  "kieu": "bang",
+  "ta": "Hai cot chi tieu",
+  "chu": "CHI: PHỐ 3,8TR · QUÊ 2,5TR"
+ },
+ {
+  "cau": 26,
+  "f0": 2696,
+  "f1": 2785,
+  "bc": "quan_hanh",
+  "loi": "đi, phe phố còn ba phẩy một. Phe quê còn hai triệu.",
+  "kieu": "bang",
+  "ta": "Hai cot con lai sau khi tru",
+  "chu": "CÒN: PHỐ 3,1TR · QUÊ 2,0TR"
+ },
+ {
+  "cau": 27,
+  "f0": 2792,
+  "f1": 2885,
+  "bc": "thanh_pho",
+  "loi": "một phẩy một triệu một tháng. Không phải gấp đôi như cả làng tưởng.",
+  "kieu": "so",
+  "ta": "Khoang chenh nho xiu giua hai cot",
+  "chu": "CHÊNH 1,1 TRIỆU"
+ },
+ {
+  "cau": 28,
+  "f0": 2892,
+  "f1": 2981,
+  "bc": "dau_cau",
+  "loi": "năm thứ tư: quê sáu mươi tám, phố năm mươi hai.",
+  "kieu": "bang",
+  "ta": "Bang diem nam thu tu",
+  "chu": "QUÊ 68 · PHỐ 52"
+ },
+ {
+  "cau": 29,
+  "f0": 2987,
+  "f1": 3045,
+  "bc": "dau_cau",
+  "loi": "bạn, năm thứ bảy phe nào gãy trước?",
+  "kieu": "hoi",
+  "ta": "Hai phe nhin nhau",
+  "chu": "NĂM THỨ BẢY PHE NÀO GÃY?"
+ },
+ {
+  "cau": 30,
+  "f0": 3052,
+  "f1": 3114,
+  "bc": "ruong",
+  "loi": "ở quê. Và gãy không phải vì lười.",
+  "kieu": "nguoi",
+  "ta": "Nuoc man tran qua bo ruong, lua ngA",
+  "chu": ""
+ },
+ {
+  "cau": 31,
+  "f0": 3121,
+  "f1": 3219,
+  "bc": "ao_tom",
+  "loi": "mặn lấn vào. Ba ao tôm của Sơn chết trắng trong bốn ngày.",
+  "kieu": "nguoi",
+  "ta": "Ba ao tom trang xoa xac tom, Son ngoi thup bo ao",
+  "chu": "CHẾT TRẮNG 4 NGÀY"
+ },
+ {
+  "cau": 32,
+  "f0": 3226,
+  "f1": 3319,
+  "bc": "hien_nha",
+  "loi": "mất tám trăm triệu, trong đó sáu trăm là tiền vay.",
+  "kieu": "so",
+  "ta": "Giay no chong len nhau",
+  "chu": "MẤT 800 TRIỆU · 600 LÀ VAY"
+ },
+ {
+  "cau": 33,
+  "f0": 3326,
+  "f1": 3465,
+  "bc": "ao_chet",
+  "loi": "bốn hộ nuôi tôm khác cùng chết ao. Họ mất ít tiền hơn, vì không ai dám vay nhiều như Sơn.",
+  "kieu": "nguoi",
+  "ta": "Bon ho nuoi tom khac dung nhin ao chet cua minh",
+  "chu": ""
+ },
+ {
+  "cau": 34,
+  "f0": 3472,
+  "f1": 3558,
+  "bc": "ao_chet",
+  "loi": "cả mười bốn hộ đều mất cái nghề duy nhất họ biết làm.",
+  "kieu": "so",
+  "ta": "14 nguoi dung quay lung ve phia ao",
+  "chu": "14 HỘ MẤT NGHỀ"
+ },
+ {
+  "cau": 35,
+  "f0": 3565,
+  "f1": 3723,
+  "bc": "dau_cau",
+  "loi": "Đồng bằng sông Cửu Long, theo Ngân hàng Thế giới, gần một phẩy bảy triệu người đã rời đi trong một thập niên.",
+  "kieu": "bando",
+  "ta": "Ban do dong bang song Cuu Long, dong nguoi roi di",
+  "chu": "1,7 TRIỆU NGƯỜI · 1 THẬP NIÊN"
+ },
+ {
+  "cau": 36,
+  "f0": 3730,
+  "f1": 3814,
+  "bc": "hien_nha",
+  "loi": "mười bốn phần trăm số hộ ở đó có người đi làm xa.",
+  "kieu": "so",
+  "ta": "Day nha, cu 7 nha thi 1 nha treo den toi",
+  "chu": "14% HỘ CÓ NGƯỜI ĐI XA"
+ },
+ {
+  "cau": 37,
+  "f0": 3821,
+  "f1": 3972,
+  "bc": "cong_truong",
+  "loi": "phố, Đạt ngã giàn giáo tầng ba, gãy hai đốt sống. Công ty trả bốn mươi triệu rồi thôi việc.",
+  "kieu": "nguoi",
+  "ta": "Dat nga tu gian giao tang ba, mu bao ho van ra",
+  "chu": "GÃY 2 ĐỐT SỐNG · ĐỀN 40 TRIỆU"
+ },
+ {
+  "cau": 38,
+  "f0": 3979,
+  "f1": 4058,
+  "bc": "dau_cau",
+  "loi": "năm thứ bảy: quê bốn mươi mốt, phố sáu mươi chín.",
+  "kieu": "bang",
+  "ta": "Bang diem nam thu bay",
+  "chu": "QUÊ 41 · PHỐ 69"
+ },
+ {
+  "cau": 39,
+  "f0": 4064,
+  "f1": 4160,
+  "bc": "lang_que",
+  "loi": "mươi tám điểm. Phe ở quê vừa mất tất cả những gì họ dẫn trước.",
+  "kieu": "so",
+  "ta": "Duong gap khuc tut doc",
+  "chu": "MẤT 28 ĐIỂM"
+ },
+ {
+  "cau": 40,
+  "f0": 4167,
+  "f1": 4251,
+  "bc": "quan_hanh",
+  "loi": "mở cửa hàng thứ hai. Kiên lên quản mười hai người.",
+  "kieu": "nguoi",
+  "ta": "Hanh mo cua hang thu hai; Kien dung truoc 12 cong nhan",
+  "chu": ""
+ },
+ {
+  "cau": 41,
+  "f0": 4258,
+  "f1": 4313,
+  "bc": "phong_tro",
+  "loi": "người cùng tính một bài toán: mua nhà.",
+  "kieu": "nguoi",
+  "ta": "Ba nguoi ngoi phong tro tinh tien tren giay",
+  "chu": "MUA NHÀ?"
+ },
+ {
+  "cau": 42,
+  "f0": 4320,
+  "f1": 4471,
+  "bc": "thanh_pho",
+  "loi": "báo cáo của Bộ Xây dựng, giá căn hộ ở Thành phố Hồ Chí Minh là tám mươi chín triệu một mét vuông.",
+  "kieu": "so",
+  "ta": "Toa chung cu, mot o vuong nho sang",
+  "chu": "TP.HCM 89 TRIỆU/m²"
+ },
+ {
+  "cau": 43,
+  "f0": 4477,
+  "f1": 4597,
+  "bc": "thanh_pho",
+  "loi": "Hà Nội là tám mươi triệu. Cả hai đều tăng hơn ba mươi phần trăm trong một năm.",
+  "kieu": "so",
+  "ta": "Toa chung cu Ha Noi",
+  "chu": "HÀ NỘI 80 TRIỆU/m² · +30%/NĂM"
+ },
+ {
+  "cau": 44,
+  "f0": 4604,
+  "f1": 4698,
+  "bc": "kho_hang",
+  "loi": "sát của Viện Công nhân và Công đoàn năm hai nghìn hai ba:",
+  "kieu": "so",
+  "ta": "Trang bia bao cao vien cong nhan",
+  "chu": ""
+ },
+ {
+  "cau": 45,
+  "f0": 4704,
+  "f1": 4856,
+  "bc": "phong_tro",
+  "loi": "nhân ở trung bình hai mươi mốt phẩy một mét vuông, tiền thuê nuốt hơn hai mươi ba phần trăm lương cơ bản.",
+  "kieu": "so",
+  "ta": "O vuong 21m2 ve sat nguoi cong nhan",
+  "chu": "21,1 m² · THUÊ NGỐN 23% LƯƠNG"
+ },
+ {
+  "cau": 46,
+  "f0": 4862,
+  "f1": 4989,
+  "bc": "kho_hang",
+  "loi": "mười một phần trăm nói lương không đủ sống. Hơn năm mươi ba phần trăm phải làm thêm giờ.",
+  "kieu": "so",
+  "ta": "Hang cong nhan tan ca luc toi muon",
+  "chu": "11% KHÔNG ĐỦ SỐNG · 53% TĂNG CA"
+ },
+ {
+  "cau": 47,
+  "f0": 4996,
+  "f1": 5047,
+  "bc": "thanh_pho",
+  "loi": "không mua. Kiên cũng không.",
+  "kieu": "nguoi",
+  "ta": "Trang va Kien dung truoc sa ban can ho, quay di",
+  "chu": ""
+ },
+ {
+  "cau": 48,
+  "f0": 5053,
+  "f1": 5180,
+  "bc": "lang_que",
+  "loi": "tám mươi chín phẩy bảy phần trăm số hộ cả nước đang ở nhà thuộc sở hữu riêng.",
+  "kieu": "so",
+  "ta": "Day nha o que, gan het co dau tick",
+  "chu": "89,7% HỘ CÓ NHÀ RIÊNG"
+ },
+ {
+  "cau": 49,
+  "f0": 5187,
+  "f1": 5293,
+  "bc": "ao_chet",
+  "loi": "nợ sáu trăm triệu, ao mặn, nhưng cái nhà vẫn là của Sơn.",
+  "kieu": "nguoi",
+  "ta": "Son dung truoc can nha cua minh, ao chet phia sau",
+  "chu": "NỢ 600 TRIỆU · NHÀ VẪN CỦA SƠN"
+ },
+ {
+  "cau": 50,
+  "f0": 5299,
+  "f1": 5376,
+  "bc": "hien_nha",
+  "loi": "năm thứ mười: quê bốn mươi lăm, phố bảy mươi mốt.",
+  "kieu": "bang",
+  "ta": "Bang diem nam thu muoi",
+  "chu": "QUÊ 45 · PHỐ 71"
+ },
+ {
+  "cau": 51,
+  "f0": 5383,
+  "f1": 5481,
+  "bc": "ao_chet",
+  "loi": "ba năm liền thử mười chín thứ trên đất mặn. Mười tám thứ chết.",
+  "kieu": "so",
+  "ta": "19 luong dat, 18 luong cay heo, 1 luong con xanh",
+  "chu": "19 THỨ · 18 CHẾT"
+ },
+ {
+  "cau": 52,
+  "f0": 5488,
+  "f1": 5622,
+  "bc": "vuon_chuoi",
+  "loi": "thứ mười chín sống được: chuối nước mặn. Cả làng bảo nó điên, trồng chuối để bán lá.",
+  "kieu": "nguoi",
+  "ta": "Son trong chuoi tren dat man, ca lang dung xa chi tro",
+  "chu": "CHUỐI NƯỚC MẶN"
+ },
+ {
+  "cau": 53,
+  "f0": 5629,
+  "f1": 5785,
+  "bc": "quan_hanh",
+  "loi": "thứ mười hai, Hạnh học quay video bán hàng. Tháng thứ tư, video gói bánh tét được chín mươi nghìn lượt.",
+  "kieu": "nguoi",
+  "ta": "Hanh quay video goi banh tet bang dien thoai ke tren ghe",
+  "chu": "90.000 LƯỢT XEM"
+ },
+ {
+  "cau": 54,
+  "f0": 5792,
+  "f1": 5914,
+  "bc": "quan_hanh",
+  "loi": "gói bánh tét cần lá chuối. Mà lá chuối chợ thì héo trong một ngày đường.",
+  "kieu": "nguoi",
+  "ta": "La chuoi cho heo queo tren sap",
+  "chu": ""
+ },
+ {
+  "cau": 55,
+  "f0": 5921,
+  "f1": 6012,
+  "bc": "vuon_chuoi",
+  "loi": "xanh duy nhất trong vùng mọc trên bốn cái ao chết của Sơn.",
+  "kieu": "nguoi",
+  "ta": "Vuon chuoi xanh muot moc tren bon cai ao cu",
+  "chu": "VƯỜN XANH DUY NHẤT"
+ },
+ {
+  "cau": 56,
+  "f0": 6019,
+  "f1": 6110,
+  "bc": "vuon_chuoi",
+  "loi": "cả làng bảo điên, giờ là người duy nhất có thứ Hạnh cần.",
+  "kieu": "nguoi",
+  "ta": "Hanh den vuon chuoi mua la cua Son, hai nguoi bat tay",
+  "chu": ""
+ },
+ {
+  "cau": 57,
+  "f0": 6116,
+  "f1": 6191,
+  "bc": "vuon_chuoi",
+  "loi": "năm thứ mười hai: quê sáu mươi hai, phố bảy mươi.",
+  "kieu": "bang",
+  "ta": "Bang diem nam thu muoi hai",
+  "chu": "QUÊ 62 · PHỐ 70"
+ },
+ {
+  "cau": 58,
+  "f0": 6197,
+  "f1": 6305,
+  "bc": "thanh_pho",
+  "loi": "Nội, mỗi năm một người mất một trăm bốn mươi tám giờ chỉ để kẹt xe.",
+  "kieu": "so",
+  "ta": "Hang xe keo dai bat dong, dong ho quay",
+  "chu": "HÀ NỘI 148 GIỜ KẸT XE/NĂM"
+ },
+ {
+  "cau": 59,
+  "f0": 6312,
+  "f1": 6377,
+  "bc": "thanh_pho",
+  "loi": "phố Hồ Chí Minh là một trăm hai mươi bảy giờ.",
+  "kieu": "so",
+  "ta": "Hang xe TP.HCM",
+  "chu": "TP.HCM 127 GIỜ"
+ },
+ {
+  "cau": 60,
+  "f0": 6384,
+  "f1": 6492,
+  "bc": "thanh_pho",
+  "loi": "trăm bốn mươi tám giờ là hơn sáu ngày. Mỗi năm. Ngồi yên trên xe.",
+  "kieu": "so",
+  "ta": "Nguoi ngoi yen tren xe may giua bien xe",
+  "chu": "148 GIỜ = HƠN 6 NGÀY"
+ },
+ {
+  "cau": 61,
+  "f0": 6498,
+  "f1": 6618,
+  "bc": "thanh_pho",
+  "loi": "số bụi mịn trung bình năm ở Hà Nội trên dưới bốn mươi microgam một mét khối.",
+  "kieu": "so",
+  "ta": "Bau troi mu bui tren mai nha",
+  "chu": "BỤI MỊN ~40 µg/m³"
+ },
+ {
+  "cau": 62,
+  "f0": 6625,
+  "f1": 6771,
+  "bc": "thanh_pho",
+  "loi": "ngày đo được bảy mươi chín phẩy bốn, gấp gần mười sáu lần khuyến cáo của Tổ chức Y tế Thế giới.",
+  "kieu": "so",
+  "ta": "Chi so bui do ruc",
+  "chu": "79,4 µg/m³ · GẤP 16 LẦN WHO"
+ },
+ {
+  "cau": 63,
+  "f0": 6778,
+  "f1": 6864,
+  "bc": "thanh_pho",
+  "loi": "đó là một ngày, không phải trung bình năm. Nói cho đúng.",
+  "kieu": "so",
+  "ta": "Mot o lich duoc khoanh do giua ca nam",
+  "chu": "MỘT NGÀY · KHÔNG PHẢI TRUNG BÌNH"
+ },
+ {
+  "cau": 64,
+  "f0": 6871,
+  "f1": 6962,
+  "bc": "hien_nha",
+  "loi": "Kiên ốm ở quê. Kiên về được hai ngày rồi phải lên lại.",
+  "kieu": "nguoi",
+  "ta": "Kien nam om tren giuong phong tro, hai ngay roi lai xach tui di",
+  "chu": ""
+ },
+ {
+  "cau": 65,
+  "f0": 6969,
+  "f1": 7101,
+  "bc": "kho_hang",
+  "loi": "thứ mười bảy bố Kiên mất. Kiên nhận tin lúc đang họp. Về đến nhà thì đã liệm xong.",
+  "kieu": "nguoi",
+  "ta": "Kien cam dien thoai giua phong hop, man hinh hien cuoc goi nha",
+  "chu": "VỀ ĐẾN NƠI ĐÃ LIỆM XONG"
+ },
+ {
+  "cau": 66,
+  "f0": 7108,
+  "f1": 7199,
+  "bc": "hien_nha",
+  "loi": "năm thứ mười lăm: quê sáu mươi tám, phố sáu mươi bảy.",
+  "kieu": "bang",
+  "ta": "Bang diem nam thu muoi lam",
+  "chu": "QUÊ 68 · PHỐ 67"
+ },
+ {
+  "cau": 67,
+  "f0": 7205,
+  "f1": 7323,
+  "bc": "thanh_pho",
+  "loi": "hai nghìn hai mươi mốt, ước tính khoảng hai phẩy hai triệu người rời các thành phố lớn về quê.",
+  "kieu": "bando",
+  "ta": "Ban do, dong nguoi chay nguoc tu pho ve que",
+  "chu": "2,2 TRIỆU NGƯỜI VỀ QUÊ · 2021"
+ },
+ {
+  "cau": 68,
+  "f0": 7330,
+  "f1": 7421,
+  "bc": "thanh_pho",
+  "loi": "Thành phố Hồ Chí Minh, khoảng năm trăm hai mươi tư nghìn người.",
+  "kieu": "so",
+  "ta": "TP.HCM voi dong nguoi roi di",
+  "chu": "524.000 NGƯỜI RỜI TP.HCM"
+ },
+ {
+  "cau": 69,
+  "f0": 7428,
+  "f1": 7536,
+  "bc": "dau_cau",
+  "loi": "cục Thống kê gọi đó là con số ước chừng. Không ai đếm hết được.",
+  "kieu": "so",
+  "ta": "Con so co dau hoi ben canh",
+  "chu": "SỐ ƯỚC CHỪNG"
+ },
+ {
+  "cau": 70,
+  "f0": 7542,
+  "f1": 7636,
+  "bc": "dau_cau",
+  "loi": "một trăm người lên phố của làng này, mười chín người bắt xe về.",
+  "kieu": "so",
+  "ta": "100 hinh nguoi, 19 hinh quay dau lai",
+  "chu": "19/100 BẮT XE VỀ"
+ },
+ {
+  "cau": 71,
+  "f0": 7642,
+  "f1": 7724,
+  "bc": "lang_que",
+  "loi": "người về hẳn. Mười người quay lại sau sáu tháng.",
+  "kieu": "so",
+  "ta": "19 hinh, 10 hinh lai quay di tiep",
+  "chu": "9 VỀ HẲN · 10 QUAY LẠI"
+ },
+ {
+  "cau": 72,
+  "f0": 7731,
+  "f1": 7868,
+  "bc": "thanh_pho",
+  "loi": "phá luật một lần: gọi điện xếp giường bệnh cho vợ Sơn. Hệ thống trừ Trang năm điểm.",
+  "kieu": "nguoi",
+  "ta": "Trang goi dien xin giuong benh, vo Son nam cang cuu",
+  "chu": "TRỪ 5 ĐIỂM"
+ },
+ {
+  "cau": 73,
+  "f0": 7874,
+  "f1": 7915,
+  "bc": "thanh_pho",
+  "loi": "nói: để tao trừ.",
+  "kieu": "nguoi",
+  "ta": "Trang nhin thang, dat dien thoai xuong",
+  "chu": "ĐỂ TAO TRỪ"
+ },
+ {
+  "cau": 74,
+  "f0": 7922,
+  "f1": 8056,
+  "bc": "dau_cau",
+  "loi": "thứ hai mươi, hai trăm người hẹn nhau về làng. Về được một trăm bảy mươi tư người.",
+  "kieu": "so",
+  "ta": "200 hinh nguoi hen nhau, 174 hinh dung o san dinh",
+  "chu": "VỀ ĐƯỢC 174/200"
+ },
+ {
+  "cau": 75,
+  "f0": 8063,
+  "f1": 8144,
+  "bc": "lang_que",
+  "loi": "đoán trong hai trăm người, ai là người ngủ ngon nhất?",
+  "kieu": "hoi",
+  "ta": "174 nguoi dung chung san",
+  "chu": "AI NGỦ NGON NHẤT?"
+ },
+ {
+  "cau": 76,
+  "f0": 8151,
+  "f1": 8261,
+  "bc": "lang_que",
+  "loi": "đọc bảng tổng kết. Và con số đầu tiên làm cả hai phe im lặng.",
+  "kieu": "nguoi",
+  "ta": "Nguoi dan chuong cam bang tong ket, ca hai phe im",
+  "chu": ""
+ },
+ {
+  "cau": 77,
+  "f0": 8268,
+  "f1": 8362,
+  "bc": "lang_que",
+  "loi": "chuyên khảo của Cục Thống kê và Quỹ Dân số Liên Hợp Quốc,",
+  "kieu": "so",
+  "ta": "Trang bia chuyen khao Cuc Thong ke va UNFPA",
+  "chu": ""
+ },
+ {
+  "cau": 78,
+  "f0": 8368,
+  "f1": 8517,
+  "bc": "thanh_pho",
+  "loi": "động di cư kiếm tám phẩy năm hai triệu một tháng. Lao động tại chỗ kiếm bảy phẩy bảy mốt triệu.",
+  "kieu": "bang",
+  "ta": "Hai cot thu nhap",
+  "chu": "DI CƯ 8,52TR · TẠI CHỖ 7,71TR"
+ },
+ {
+  "cau": 79,
+  "f0": 8524,
+  "f1": 8596,
+  "bc": "thanh_pho",
+  "loi": "phố đúng. Đi thì kiếm được nhiều hơn thật.",
+  "kieu": "so",
+  "ta": "Cot pho cao hon ro",
+  "chu": "PHE PHỐ ĐÚNG"
+ },
+ {
+  "cau": 80,
+  "f0": 8602,
+  "f1": 8737,
+  "bc": "hien_nha",
+  "loi": "theo Ngân hàng Thế giới, chỉ năm mươi tám phần trăm hộ có người đi xa nhận được tiền gửi về.",
+  "kieu": "so",
+  "ta": "100 nha, 58 nha co phong bi tien gui ve",
+  "chu": "58% NHẬN ĐƯỢC TIỀN"
+ },
+ {
+  "cau": 81,
+  "f0": 8744,
+  "f1": 8835,
+  "bc": "quan_hanh",
+  "loi": "một nửa số đó, nhận dưới năm triệu đồng một năm.",
+  "kieu": "so",
+  "ta": "58 phong bi, mot nua la phong bi mong",
+  "chu": "NỬA SỐ ĐÓ DƯỚI 5 TRIỆU/NĂM"
+ },
+ {
+  "cau": 82,
+  "f0": 8841,
+  "f1": 8933,
+  "bc": "thanh_pho",
+  "loi": "triệu. Một năm. Bằng hai ngày lương của chính người gửi.",
+  "kieu": "so",
+  "ta": "Phong bi 5 trieu dat canh bang luong thang",
+  "chu": "5 TRIỆU = 2 NGÀY LƯƠNG"
+ },
+ {
+  "cau": 83,
+  "f0": 8939,
+  "f1": 9119,
+  "bc": "cong_truong",
+  "loi": "ở Tây Nguyên, lao động di cư còn kiếm ít hơn người tại chỗ: năm phẩy hai bảy so với năm phẩy bảy sáu triệu.",
+  "kieu": "bang",
+  "ta": "Hai cot Tay Nguyen, cot di cu THAP hon",
+  "chu": "TÂY NGUYÊN: 5,27 < 5,76"
+ },
+ {
+  "cau": 84,
+  "f0": 9126,
+  "f1": 9222,
+  "bc": "phong_tro",
+  "loi": "kiếm được nhiều hơn. Nhưng cái nhiều đó ở lại thành phố.",
+  "kieu": "nguoi",
+  "ta": "Tien chay tu tay cong nhan vao nha tro, tien thue, bua an",
+  "chu": "CÁI NHIỀU ĐÓ Ở LẠI PHỐ"
+ },
+ {
+  "cau": 85,
+  "f0": 9229,
+  "f1": 9344,
+  "bc": "dau_cau",
+  "loi": "sống còn cuối cùng: phe ở quê sáu mươi chín, phe lên phố sáu mươi tám.",
+  "kieu": "bang",
+  "ta": "Bang diem cuoi cung",
+  "chu": "QUÊ 69 · PHỐ 68"
+ },
+ {
+  "cau": 86,
+  "f0": 9350,
+  "f1": 9410,
+  "bc": "lang_que",
+  "loi": "nhau đúng một điểm, sau hai mươi năm.",
+  "kieu": "so",
+  "ta": "Hai cot gan bang nhau",
+  "chu": "CHÊNH 1 ĐIỂM · SAU 20 NĂM"
+ },
+ {
+  "cau": 87,
+  "f0": 9417,
+  "f1": 9477,
+  "bc": "thanh_pho",
+  "loi": "giàu nhất là Trang, phe thành phố.",
+  "kieu": "nguoi",
+  "ta": "Trang dung giua cua hang cua minh",
+  "chu": "GIÀU NHẤT"
+ },
+ {
+  "cau": 88,
+  "f0": 9484,
+  "f1": 9585,
+  "bc": "lop_hoc",
+  "loi": "khoẻ nhất là cô Lài, phe ở quê, hai mươi năm chưa nằm viện một ngày.",
+  "kieu": "nguoi",
+  "ta": "Co Lai 70 tuoi gánh rau di nhanh qua san truong",
+  "chu": "20 NĂM CHƯA NẰM VIỆN"
+ },
+ {
+  "cau": 89,
+  "f0": 9591,
+  "f1": 9709,
+  "bc": "tiem_sua_xe",
+  "loi": "ngủ ngon nhất là Đạt, người ngồi xe lăn, mở tiệm sửa xe ngay đầu cầu.",
+  "kieu": "nguoi",
+  "ta": "Dat ngoi xe lan sua xe may o dau cau, cuoi",
+  "chu": "NGỦ NGON NHẤT"
+ },
+ {
+  "cau": 90,
+  "f0": 9716,
+  "f1": 9833,
+  "bc": "dau_cau",
+  "loi": "hiệu của Đạt là tấm bảng gỗ năm xưa, đã mục, lật mặt sau sơn lại.",
+  "kieu": "nguoi",
+  "ta": "Tam bang go cu muc, lat mat sau son lai lam bien tiem",
+  "chu": "TIỆM SỬA XE ĐẠT"
+ },
+ {
+  "cau": 91,
+  "f0": 9840,
+  "f1": 9974,
+  "bc": "dau_cau",
+  "loi": "chín người về hẳn giữa chừng? Họ về quá muộn để giữ đất, quá sớm để có nghề.",
+  "kieu": "nguoi",
+  "ta": "Chin nguoi dung giua duong, mot ben la dat mot ben la pho",
+  "chu": ""
+ },
+ {
+  "cau": 92,
+  "f0": 9981,
+  "f1": 10103,
+  "bc": "ruong",
+  "loi": "mươi năm sau, cả chín người vẫn đi làm thuê. Điểm trung bình: ba mươi tư.",
+  "kieu": "bang",
+  "ta": "Diem cua chin nguoi",
+  "chu": "ĐIỂM TRUNG BÌNH 34"
+ },
+ {
+  "cau": 93,
+  "f0": 10110,
+  "f1": 10172,
+  "bc": "kho_hang",
+  "loi": "hơn phe thấp nhất tới ba mươi tư điểm.",
+  "kieu": "so",
+  "ta": "Cot 34 that thap canh cot 68",
+  "chu": "THẤP HƠN 34 ĐIỂM"
+ },
+ {
+  "cau": 94,
+  "f0": 10179,
+  "f1": 10273,
+  "bc": "ruong",
+  "loi": "chênh thật sự không nằm giữa đi và ở. Chỉ có một điểm.",
+  "kieu": "so",
+  "ta": "Hai mui ten di va o, cung do cao",
+  "chu": "KHÔNG NẰM GIỮA ĐI VÀ Ở"
+ },
+ {
+  "cau": 95,
+  "f0": 10279,
+  "f1": 10387,
+  "bc": "vuon_chuoi",
+  "loi": "giữa người bám tới cùng và người quay về giữa đường. Ba mươi tư điểm.",
+  "kieu": "so",
+  "ta": "Hai nguoi: mot bam tru, mot quay ve giua duong",
+  "chu": "BÁM TỚI CÙNG · 34 ĐIỂM"
+ },
+ {
+  "cau": 96,
+  "f0": 10394,
+  "f1": 10478,
+  "bc": "thanh_pho",
+  "loi": "năm điểm Trang bị trừ vì gọi điện xin giường bệnh.",
+  "kieu": "nguoi",
+  "ta": "Trang va to giay tru diem",
+  "chu": "5 ĐIỂM"
+ },
+ {
+  "cau": 97,
+  "f0": 10485,
+  "f1": 10585,
+  "bc": "hien_nha",
+  "loi": "ghi: vi phạm luật chơi, giữ được một mạng người. Trả lại.",
+  "kieu": "nguoi",
+  "ta": "Dong chu ghi tren bang tong ket",
+  "chu": "GIỮ ĐƯỢC MỘT MẠNG NGƯỜI · TRẢ LẠI"
+ },
+ {
+  "cau": 98,
+  "f0": 10592,
+  "f1": 10666,
+  "bc": "dau_cau",
+  "loi": "thật ra hai phe hoà nhau. Sáu mươi chín đều.",
+  "kieu": "bang",
+  "ta": "Bang diem hoa",
+  "chu": "69 ĐỀU"
+ },
+ {
+  "cau": 99,
+  "f0": 10673,
+  "f1": 10781,
+  "bc": "chuong_bo",
+  "loi": "đàn ông bán con bò cuối cùng năm hai nghìn hai mươi, giờ tám mươi tuổi.",
+  "kieu": "nguoi",
+  "ta": "Ong Tam 80 tuoi ngoi hien nha, chuong bo trong phia sau",
+  "chu": "80 TUỔI"
+ },
+ {
+  "cau": 100,
+  "f0": 10788,
+  "f1": 10901,
+  "bc": "phong_tro",
+  "loi": "ông vẫn ở Bình Dương. Vẫn lương gấp đôi. Vẫn chưa mua được nhà.",
+  "kieu": "nguoi",
+  "ta": "Con ong Tam 50 tuoi van o phong tro Binh Duong",
+  "chu": "VẪN CHƯA MUA ĐƯỢC NHÀ"
+ },
+ {
+  "cau": 101,
+  "f0": 10907,
+  "f1": 10960,
+  "bc": "hien_nha",
+  "loi": "năm ngoái nó gửi về bốn triệu.",
+  "kieu": "so",
+  "ta": "Mot phong bi mong tren ban",
+  "chu": "GỬI VỀ 4 TRIỆU"
+ },
+ {
+  "cau": 102,
+  "f0": 10967,
+  "f1": 11072,
+  "bc": "dau_cau",
+  "loi": "là một trong hai trăm người đó, bạn bước qua cầu hay bạn quay lưng lại?",
+  "kieu": "hoi",
+  "ta": "Cay cau, mot ben pho mot ben que",
+  "chu": "BƯỚC QUA CẦU HAY QUAY LƯNG?"
+ },
+ {
+  "cau": 103,
+  "f0": 11079,
+  "f1": 11117,
+  "bc": "ao_tom",
+  "loi": "trụ được mấy năm?",
+  "kieu": "hoi",
+  "ta": "Mot nguoi dung giua ao tom can",
+  "chu": "TRỤ ĐƯỢC MẤY NĂM?"
+ },
+ {
+  "cau": 104,
+  "f0": 11124,
+  "f1": 11184,
+  "bc": "lop_hoc",
+  "loi": "xuống bình luận. Đừng là người thứ mười.",
+  "kieu": "hoi",
+  "ta": "Lop hoc cu, mot cho ngoi con trong",
+  "chu": "ĐỪNG LÀ NGƯỜI THỨ MƯỜI"
+ }
+]

@@ -4,6 +4,29 @@ import io, json, math, random, sys
 sys.path.insert(0, '.')
 import canh, nguoi, hud, hoso, dien, hanhdong, thoigian, bang, mau
 from bang import *
+import nen3d_ghep as n3d
+import phanung, tiencanh
+import os as _os3d
+
+_f3 = _os3d.path.join(_os3d.path.dirname(_os3d.path.abspath(__file__)),
+                      'ba_chieu', 'goc_tung_cau.json')
+GOC_CAU = json.load(io.open(_f3, encoding='utf-8')) if _os3d.path.exists(_f3) else {}
+EP3D = None            # khi dang dung nen 3D: (y chan, chieu cao nguoi)
+
+def goc_cua(so):
+    i = int(so) - 1
+    return GOC_CAU[i] if 0 <= i < len(GOC_CAU) else 'toan'
+
+def nen_3d(so, bc):
+    """Cau nay co nen 3D khong? -> (ten_nen, y_chan, cao_nguoi) hoac None."""
+    if isinstance(bc, (list, tuple)):      # cau chia doi -> giu nen SVG
+        return None
+    g = goc_cua(so)
+    if not n3d.co_anh(bc, g):
+        return None
+    y, cao = n3d.noi_dung(g)
+    return (f'{bc}__{g}', y, cao) if y else None
+
 
 KB = json.load(io.open('kichban.json', encoding='utf-8'))
 try:
@@ -22,6 +45,21 @@ MOT_LUOT = {'xoe_tay', 'quay_nguoi', 'cui_mat', 'nguoc_nhin', 'om_dau', 'chi_tay
             'trong_cay', 'voc_nuoc', 'dua_hang', 'dang_tay', 'cam_co', 'dem_tien'}
 
 PHA = 7                       # so tu the sinh cho mot hanh dong
+
+
+def lop_phan_ung(so, x, y, cc):
+    """Do vat / moi truong phan ung lai viec nhan vat vua lam.
+       Chia 7 pha thanh 3 chang y het nhan vat, nen phan ung DI THEO hanh dong:
+       chang 1 chua co gi, chang 2 bat dau, chang 3 ro nhat."""
+    mt = hanhdong.PHAN_UNG.get(so, '')
+    if not mt or not phanung.loai(mt):
+        return ''
+    khung = []
+    for i in range(PHA):
+        ch = min(2, i * 3 // PHA)
+        khung.append('<g class="ph" style="display:none">'
+                     + phanung.ve(mt, x, y, cc, ch, so) + '</g>')
+    return f'<g class="pu">{"".join(khung)}</g>'
 
 def dat_nguoi(x, y, c, ma=None, mat='thuong', j=0, dx=None, huong=1, **them):
     """Ve mot nguoi. dx = kieu dien xuat trong dien.DIEN -> sinh PHA tu the,
@@ -56,7 +94,19 @@ def dat_nguoi(x, y, c, ma=None, mat='thuong', j=0, dx=None, huong=1, **them):
         khung.append('<g class="ph" style="display:none">'
                      + ((dc + than) if dx_i in DAO_CU_NEN else (than + dc))
                      + '</g>')
-    lap = 0 if (nc > 1 or chuoi[0] in MOT_LUOT) else 1   # chuoi 3 chang chay MOT LUOT
+    # chuoi 3 chang -> chay MOT LUOT (co dien bien).
+    # Mot kieu duy nhat: viec lam an thi LAP (nguoi van dang lam),
+    # cu chi mot lan (om dau, chi tay) thi chay mot luot roi giu.
+    LAM_MAI = {'dem_tien', 'vot_tom', 'cuoc_dat', 'van_oc', 'keo_cua', 'goi_banh',
+               'chat_la', 'be_thung', 'keo_thung', 'quet_son', 'xep_hang',
+               'dua_hang', 'trong_cay', 'voc_nuoc', 'dat_bo', 'viet_bang',
+               'van_oc_ngoi', 'leo_giao', 'treo_day', 'dap_chan', 'quay_video'}
+    if nc > 1:
+        lap = 0
+    elif chuoi[0] in LAM_MAI:
+        lap = 1
+    else:
+        lap = 0 if chuoi[0] in MOT_LUOT else 1
     return (f'<g class="ng" data-x="{x:.0f}" data-y="{y:.0f}" data-p="{j}" '
             f'data-n="{PHA}" data-lap="{lap}">{"".join(khung)}</g>')
 
@@ -86,10 +136,14 @@ def quan_chung(x_tam, rong, y, c, n, seed, hang=3, ten_canh='lang_que',
     random.seed(seed)
     g, moi = '', max(1, n // hang)
     for h in range(hang - 1, -1, -1):
-        tren, duoi = canh.DAT_DUNG[ten_canh]
-        yy = max(tren + 2, min(duoi - 2, y - h * c * 0.19))   # luon trong vung dat
-        t = max(0.0, min(1.0, (yy - tren) / max(1.0, duoi - tren)))
-        cc = (H * 0.17 + (H * 0.40 - H * 0.17) * t) * 0.78
+        if EP3D:
+            yy = y - h * c * 0.40          # lui han ra sau, khong dung sat nhau
+            cc = co_sau(ten_canh, yy, 0.78)
+        else:
+            tren, duoi = canh.DAT_DUNG[ten_canh]
+            yy = max(tren + 2, min(duoi - 2, y - h * c * 0.19))
+            t = max(0.0, min(1.0, (yy - tren) / max(1.0, duoi - tren)))
+            cc = (H * 0.17 + (H * 0.40 - H * 0.17) * t) * 0.78
         buoc = rong / max(1, moi)
         x0 = x_tam - rong / 2 + (buoc * .5 if h % 2 else 0)
         for i in range(moi):
@@ -106,12 +160,17 @@ def quan_chung(x_tam, rong, y, c, n, seed, hang=3, ten_canh='lang_que',
 
 # cao do chan theo tung canh (lay tu DAT_DUNG, chua le)
 def chan(ten_canh, phan=0.92):
+    if EP3D:                               # nen 3D: dat chan dung duong dat that
+        return EP3D[0] - (0.92 - phan) * EP3D[1] * 0.55
     tren, duoi = canh.DAT_DUNG[ten_canh]
     return tren + (duoi - tren) * phan
 
 def co_sau(ten_canh, y_chan, k=1.0):
     """Chieu cao nguoi theo DO SAU. Hai nguoi dung canh nhau phai gan bang nhau.
        O duong chan troi nguoi cao 15% khung, o day khung cao 46%."""
+    if EP3D:                               # nen 3D: chieu cao do tu chinh may quay
+        lui = max(0.0, (EP3D[0] - y_chan) / max(1.0, EP3D[1] * 0.92))
+        return EP3D[1] * max(0.34, 1.0 - lui * 0.52) * k
     tren, duoi = canh.DAT_DUNG[ten_canh]
     t = max(0.0, min(1.0, (y_chan - tren) / max(1.0, duoi - tren)))
     return (H * 0.17 + (H * 0.40 - H * 0.17) * t) * k
@@ -151,11 +210,18 @@ def _mot_mang(c, k, bc, ds, dam, cho_dai=False, y_ep=None):
 
     n = len(ds)
     if n == 1:
-        vi_tri = [(W*0.64 if cho_dai else W*0.50, 0.52)]
+        # Skill bo-cuc-khung-hinh: CAM dat nhan vat o dai giua (x 486-594).
+        # Dat o diem manh 1/3. Chon ben theo PHE, dung luat truc da dat:
+        # phe que luon ben TRAI, phe pho luon ben PHAI — nguoi xem nho duoc.
+        if cho_dai:
+            vx = W * 0.64
+        else:
+            vx = W * 0.672 if bc in PHE_PHO else W * 0.330
+        vi_tri = [(vx, 0.52)]
     elif n == 2:
-        vi_tri = [(W*0.32, 0.46), (W*0.68, 0.40)]
+        vi_tri = [(W*0.30, 0.46), (W*0.70, 0.40)]
     else:
-        vi_tri = [(W*0.24, 0.50), (W*0.52, 0.42), (W*0.80, 0.36)]
+        vi_tri = [(W*0.22, 0.50), (W*0.52, 0.42), (W*0.81, 0.36)]
 
     for i, (ma, dx) in enumerate(ds[:3]):
         x, ph = vi_tri[i]
@@ -163,9 +229,11 @@ def _mot_mang(c, k, bc, ds, dam, cho_dai=False, y_ep=None):
         cc = co_sau(bc, y, (1.04 if n == 1 else 1.0) * (0.70 if cho_dai else 1.0))
         dx1 = dx[0] if isinstance(dx, (list, tuple)) and dx else dx
         if dx1 and dx1.startswith(('ngoi_', 'van_oc_ngoi')):
-            y = y - cc * 0.24
+            cc = cc * 0.74          # co chan -> nguoi THAP han xuong
+            y = y - cc * 0.06
         if y_ep is None:
-            canh.kiem_dat(bc, y, f"cau {c['so']} nhan vat {ma}")
+            if not EP3D:
+                canh.kiem_dat(bc, y, f"cau {c['so']} nhan vat {ma}")
         huong = 1 if x <= W*0.5 else -1
         if ma in hoso.HS:
             g += dat_nguoi(x, y, cc, ma, mt, j=i, dx=dx, huong=huong)
@@ -184,7 +252,19 @@ def _mot_mang(c, k, bc, ds, dam, cho_dai=False, y_ep=None):
             g += dat_nguoi(x, y, cc, None, j=i, dx=dx, huong=huong,
                            mat=mt, **hanhdong.VAI_PHU[ma])
             g += thoigian.gia_di(c['chu'], x, y, cc)
-    if not cho_dai:
+    # do vat / moi truong phan ung — dat o chan NGUOI DAU TIEN cua cau
+    if ds:
+        _x0, _ph0 = vi_tri[0]
+        _y0 = chan(bc, _ph0) if y_ep is None else y_ep
+        _cc0 = co_sau(bc, _y0, 0.70 if cho_dai else 1.0)
+        _mt0 = hanhdong.PHAN_UNG.get(c['so'], '')
+        _ly = _y0
+        if phanung.loai(_mt0) in ('nuoc', 'noi'):
+            _ly = _y0 - _cc0 * 0.62      # mat nuoc o tam tay, khong duoi chan
+        elif phanung.loai(_mt0) == 'bay':
+            _ly = _y0 - _cc0 * 0.20
+        g += lop_phan_ung(c['so'], _x0, _ly, _cc0)
+    if not cho_dai and not EP3D:
         g += thoigian.giua_canh(bc, chan(bc, vi_tri[0][1]), seed=c['so'])
         g += thoigian.tien_canh(bc, seed=c['so'])
         g += thoigian.mu_bui(c['chu'])      # bui min thi phai thay mu
@@ -261,22 +341,59 @@ def dung_canh(c, k):
     return g, co, tam, bc
 
 
+# ---------------------------------------------------------------- may quay dong
+# Khung dung im suot 6 phut thi xem CHAN, du noi dung hay.
+# Moi cau mot kieu chuyen dong cham, chon theo viec cau do dang ke.
+DAY_VAO = ('nhận ra', 'quyết định', 'không chịu', 'vẫn', 'nhưng', 'cuối cùng',
+           'chết', 'mất', 'gãy', 'bỏ cuộc', 'thất bại', 'nợ', 'phá sản')
+KEO_RA  = ('cả nước', 'tất cả', 'trung bình', 'tổng', 'một trăm', 'hai mươi năm',
+           'bài học', 'kết quả', 'hoá ra', 'cả xóm', 'cả làng')
+LIA     = ('trong khi', 'còn', 'ngược lại', 'so với', 'bên kia', 'phe')
+
+def kieu_may(c, k):
+    ch = c['chu'].lower()
+    if any(w in ch for w in DAY_VAO):
+        return 'day'                      # day vao: don nen, cang thang
+    if any(w in ch for w in KEO_RA):
+        return 'ra'                       # keo ra: mo rong, tong ket
+    if any(w in ch for w in LIA):
+        return 'lia'                      # lia ngang: so sanh hai ben
+    return ('day', 'lia', 'ra', 'day')[k % 4]
+
+
 # ---------------------------------------------------------------- lap canh
 moc, canh_js, t = [], [], 0.0
 for k, c in enumerate(KB):
     i  = f"c{c['so']:03d}"
     dc = DAI.get(i, max(1.5, len(c['chu'].split()) * 0.30))
+    # cau nay co nen 3D khong? Co thi dat nguoi theo chinh may quay cua goc do.
+    _bc0 = hanhdong.HD.get(c['so'], ('lang_que', []))[0]
+    _n3 = nen_3d(c['so'], _bc0)
+    EP3D = (_n3[1], _n3[2]) if _n3 else None
     svg, co, tam, bc = dung_canh(c, k)
+    if _n3:
+        bc = _n3[0]
+    EP3D = None
     canh_js.append(dict(bd=round(t, 3), kt=round(t + dc, 3), canh=bc,
                         co=co, tam=tam, nam=c['nam'], chuong=c['chuong'],
                         diem=c['diem'], chu=c['chu'], the=c['the'],
-                        hoi=c['cau_hoi'], mau=mau.id_cau(c['chuong'], c['chu'])))
+                        hoi=c['cau_hoi'], mau=mau.id_cau(c['chuong'], c['chu']),
+                        may=kieu_may(c, k)))
     moc.append(f'<g id="nv_{k}" style="display:none">{svg}</g>')
     t += dc + NGHI
 TONG = round(t, 2)
 
-boi_canh = ''.join(f'<g id="bc_{n}" style="display:none">{f()}</g>'
+def _boc_noi(n, noi_dung):
+    l = mau.loc_noi(n)
+    return (f'<g filter="url(#{l})">{noi_dung}</g>') if l else noi_dung
+
+boi_canh = ''.join(f'<g id="bc_{n}" style="display:none">{_boc_noi(n, f())}</g>'
                    for n, f in canh.CANH.items())
+tien_canh = ''.join(f'<g id="tc_{n}" style="display:none">{tiencanh.ve(n)}</g>'
+                    for n in canh.CANH)
+boi_canh += ''.join(f'<g id="bc_{b}__{g}" style="display:none">'
+                    f'{n3d.the_anh(b, g).replace(chr(34)+"display:none"+chr(34), chr(34)+chr(34))}'
+                    f'</g>' for b, g in n3d.danh_sach())
 boi_canh += (f'<g id="bc__chiadoi" style="display:none">'
              f'<rect x="0" y="0" width="{W}" height="{H}" fill="#1D1913"/></g>')
 
@@ -295,13 +412,19 @@ function seek(t){
   if (k < 0) k = 0;
   const c = C[k], truoc = k > 0 ? C[k-1] : null;
 
-  // doi BANG MAU theo doan truyen — moi chuong mot nhiet mau
+  // doi BANG MAU theo doan truyen — moi chuong mot nhiet mau.
+  // Canh dung nen 3D thi nen DA duoc can mau roi: chong them loc nua
+  // se thanh ca khung mot mau (xanh thui). Nen bo qua.
   const gr = Q('grade');
-  if (gr && c.mau && gr.getAttribute('filter') !== 'url(#' + c.mau + ')')
-    gr.setAttribute('filter', 'url(#' + c.mau + ')');
+  const ten_mau = (c.canh && String(c.canh).indexOf('__') >= 0) ? '' : c.mau;
+  const want = ten_mau ? 'url(#' + ten_mau + ')' : 'none';
+  if (gr && gr.getAttribute('filter') !== want) gr.setAttribute('filter', want);
   if (bc_hien !== c.canh) {
     document.querySelectorAll('[id^=bc_]').forEach(g => g.style.display = 'none');
     const g = Q('bc_' + c.canh); if (g) g.style.display = '';
+    document.querySelectorAll('[id^=tc_]').forEach(x => x.style.display = 'none');
+    const tc = Q('tc_' + String(c.canh).split('__')[0]);
+    if (tc) tc.style.display = '';
     bc_hien = c.canh;
   }
   if (nv_hien !== k) {
@@ -319,7 +442,15 @@ function seek(t){
   const tx = truoc ? ((truoc.co === 'xa') ? 540 : (540 + (truoc.tam - 540) * 0.70)) : xd;
   const r  = Math.min(1, Math.max(0, (t - c.bd + 0.26) / 0.70));
   const e  = r < .5 ? 4*r*r*r : 1 - Math.pow(-2*r + 2, 3) / 2;
-  const zoom = tz + (zd - tz) * e, camx = tx + (xd - tx) * e;
+  let zoom = tz + (zd - tz) * e, camx = tx + (xd - tx) * e;
+
+  // MAY QUAY DONG suot ca cau — khong dung yen nhu anh chup.
+  // Rat cham (3-5%) de khong lam chong mat, nhung du de khung "song".
+  const tien = Math.min(1, Math.max(0, (t - c.bd) / Math.max(0.6, c.kt - c.bd)));
+  const muot = tien * tien * (3 - 2 * tien);          // vao cham, ra cham
+  if (c.may === 'day')      zoom *= 1 + 0.052 * muot;  // day vao: don nen
+  else if (c.may === 'ra')  zoom *= 1.048 - 0.048 * muot;  // keo ra: mo rong
+  else if (c.may === 'lia') camx += (k % 2 ? -1 : 1) * 46 * muot;  // lia ngang
   const camy = (c.co === 'tron') ? 960 :
     1080 + (c.co === 'gan' ? -26 : (c.co === 'vua' ? -10 : 0));
   Q('may').setAttribute('transform',
@@ -329,6 +460,18 @@ function seek(t){
   // ===== NGUOI CU DONG THAT: doi tu the theo thoi gian =====
   const kp = Q('nv_' + k);
   const dai_cau = Math.max(0.5, c.kt - c.bd);
+  // PHAN UNG cua do vat / moi truong: chay MOT LUOT theo tien do cau,
+  // nen nguoi xem thay viec dan toi hau qua chu khong phai hai thu roi rac.
+  if (kp) kp.querySelectorAll('.pu').forEach(g => {
+    const ds = g.querySelectorAll('.ph');
+    if (!ds.length) return;
+    const dai_cau = Math.max(0.6, c.kt - c.bd);
+    const u = Math.min(1, Math.max(0, (t - c.bd) / (dai_cau * 0.80)));
+    const i = Math.min(ds.length - 1, Math.round(u * (ds.length - 1)));
+    for (let q = 0; q < ds.length; q++)
+      ds[q].style.display = (q === i) ? '' : 'none';
+  });
+
   if (kp) kp.querySelectorAll('.ng').forEach(g => {
     const x = +g.dataset.x, y = +g.dataset.y, p = +g.dataset.p;
     const n = +(g.dataset.n || 0);
@@ -394,9 +537,9 @@ html,body{{margin:0;background:#000}}
 #san{{width:{W}px;height:{H}px;overflow:hidden;position:relative}}
 </style></head><body><div id="san">
 <svg id="khung" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
- <defs>{mau.tat_ca_loc()}</defs>
+ <defs>{mau.tat_ca_loc()}{tiencanh.bo_loc()}</defs>
  <g id="grade" filter="url(#g_luat_choi)">
-  <g id="may">{boi_canh}<g id="moi">{''.join(moc)}</g></g>
+  <g id="may">{boi_canh}<g id="moi">{''.join(moc)}</g>{tien_canh}</g>
  </g>
  <defs><linearGradient id="mo" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" stop-color="#17120C" stop-opacity="0"/>

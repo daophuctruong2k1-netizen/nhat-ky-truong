@@ -1559,3 +1559,179 @@ mà mắt không thấy: cô giáo viết bảng giữa ao tôm chết, và gi�
   một bối cảnh có nhãn, hai bảng số cạnh vạch ngăn. Nhồi một khung là sai nội dung.
 - Khung chia đôi: căn dải theo CẢNH (lấy từ mép đất trừ ~520px) rồi đặt người vào, đừng
   căn theo chân người — căn theo người thì mất nhà cao tầng, mất giàn giáo.
+
+## 18/12/2026 — Tự học kịch bản: nhân vật chính phải CHỦ ĐỘNG, thoại có tầng ngầm, vào cảnh muộn — ra cảnh khi đã đổi
+
+Buổi tự học định kỳ. Đã rà lại `phim-kichban.md` và toàn bộ các mục kịch bản cũ (05/12, 07/12, 08/12 ×2, 09/12, 14/12, 15/12, 16/12, 17/12) để không lặp. Các mục cũ đã bàn: hook 3 giây, vòng lặp mở, kết tập, viết cả bộ trước, phản diện, thông tin nền, đồng hồ đếm ngược, cú lật phản diện. **Ba góc hôm nay chưa mục nào bàn:** nhân vật CHÍNH (các mục cũ chỉ lo phản diện), tầng ngầm trong thoại (khác "thông tin nền" — đó là chuyện nhả dữ kiện, đây là chuyện câu nói có hai nghĩa), và ranh giới MỞ–ĐÓNG của từng cảnh 10 giây.
+
+### 1. Nhân vật chính bị động là bệnh nặng nhất của phim mình — và nó đo được
+Phim nhà mình hay mắc đúng kiểu "melodrama": chuyện XẢY RA VỚI nhân vật, nhân vật chỉ khóc và chịu. Cô Bảy mất vàng, em út bị tố oan, bà mẹ bị đuổi — toàn chịu trận, người đè là phản diện.
+
+- **Phép thử bỏ nhân vật (Writers in the Storm):** bỏ nhân vật chính ra khỏi cảnh, cảnh đó có còn xảy ra y hệt không? Còn → nhân vật chính đang là khán giả trong phim của chính mình. **Áp dụng:** rà 9 cảnh, cảnh nào nhân vật chính không gây ra lấy một phần xung đột thì viết lại.
+- **Chẩn bệnh theo tỉ lệ Biến cố / Hành động:** bị động = quá nhiều BIẾN CỐ (chuyện ập tới) mà quá ít HÀNH ĐỘNG CÓ CHỦ Ý đáp lại. Với khuôn 9 cảnh: **tối đa 3 cảnh biến cố liên tiếp, cảnh thứ 4 bắt buộc nhân vật chính ra một quyết định nhìn thấy được** (đi đâu, lấy cái gì, nói với ai). Khớp luật "đè → bùng" (14/12) nhưng cho con số đếm được.
+- **Phải có KẾ HOẠCH, không chỉ có động cơ** (Zena Dell Lowe): "thương con" không làm nhân vật chủ động; "sáng mai mang sổ đỏ lên xã đổi lại tên" mới làm. Mỗi tập phải nghe được một câu kế hoạch cụ thể từ miệng nhân vật chính.
+- **Khuôn 3 nhịp cho cảnh phản ứng (Plottr):** PHẢN ỨNG → THẾ KẸT → QUYẾT ĐỊNH. Rất vừa 10 giây: giây 0–3 mặt sững, giây 3–6 nói ra hai đường đều dở, giây 6–10 làm một việc. Dùng cho đúng cái cảnh sau khi bị giáng đòn, thay vì để nhân vật đứng khóc hết 10 giây (lỗi đã ghi 09/12 "clip im quá").
+- **Cho hành động kể cả khi chắc chắn thua.** Giá trị nằm ở việc NÓ CHỌN, không ở việc nó thắng. Ăn khớp với chi tiết đắt nhất của Sổ Tang Tập 3 (bán xe dù biết không cứu nổi) — nay thành luật chung, không phải may mắn.
+- **Phản diện quá mạnh thì giết luôn sự chủ động** (Do Your Characters Have Agency?): nếu phản diện nắm hết giấy tờ, hết tiền, hết người thì nhân vật chính không còn nước đi nào, phim thành kể khổ. Luôn chừa cho nhân vật chính **một thứ phản diện không với tới** (một người làm chứng, một tờ giấy, một nghề trong tay).
+
+### 2. Tầng ngầm (subtext): cãi chuyện này nhưng thật ra đang cãi chuyện khác
+Thoại phim mình đang quá thẳng — ai nghĩ gì nói nấy, nên nghe như đọc kịch bản. Các nguồn (Final Draft, NoFilmSchool, StudioBinder) thống nhất: tầng ngầm là **khoảng cách giữa điều nói ra và điều thật sự muốn**, và hay nhất là khi **nhân vật cãi nhau về một chuyện nhỏ trong khi thật ra đang cãi chuyện lớn**.
+
+- **Luật rẻ nhất, dùng được ngay:** mỗi tập chọn **một cuộc cãi vặt làm vỏ** (nồi cá kho mặn, cái xe để chắn cổng, tiền điện tháng này) rồi nhét mâu thuẫn thật (ai được thừa kế, ai bỏ mẹ già) xuống dưới. Hợp khuôn 7,5 chữ/câu: chuyện vặt nói ngắn được, chuyện lớn thì không.
+- **Lời một đằng, việc một nẻo** — nói "con không giận đâu" trong khi tay xếp đồ vào túi. Đây là thứ đưa thẳng vào prompt Gemini được: câu thoại + hành động ngược chiều trong cùng 10 giây. **Và nó né bộ lọc tốt**: cái ác nằm ở hành động chứ không nằm ở chữ nặng (kinh nghiệm 16/12 — thoại nặng mới là thứ bị chặn).
+- **Nói trượt qua nhau** (speaking past each other): hai người trả lời lệch câu hỏi của nhau, mỗi người bám chuyện của mình. Làm khán giả thấy khoảng cách giữa hai người mà không cần một câu giải thích nào.
+- **Phép sửa câu lộ liễu (NoFilmSchool):** tìm câu nhân vật nói toạc ý mình ra, rồi viết lại theo một trong ba cách — **nói vòng, nói ngược hẳn, hoặc bỏ câu và để cơ thể/đồ vật nói thay**. Đây là bước rà cuối cùng trước khi chốt bảng phân cảnh.
+- **Chừa chỗ nói thẳng.** Cảnh buộc tội, cảnh đánh mặt thì càng thẳng càng sướng. Tầng ngầm dùng cho các cảnh TRƯỚC cú nổ; đến cú nổ thì nói toạc. Một tập nên có đúng 1–2 câu "toạc", để dành đúng chỗ.
+- Cộng thêm vào bảng tự chấm (mục B17) **câu thứ 10: "Câu này nhân vật có đang nói đúng điều nó muốn không? Nếu có, đã đúng chỗ để nói thẳng chưa?"**
+
+### 3. Vào cảnh muộn — ra cảnh khi vừa có thay đổi (không phải ra càng sớm càng tốt)
+Luật nghề cũ "in late, out early" (gắn với William Goldman / Syd Field): **vào cảnh ở thời điểm muộn nhất có thể, ra ở thời điểm sớm nhất có thể**. Với clip 10 giây thì luật này sống còn: 2 giây đầu tiêu vào việc mở cổng, chào hỏi, đi vào nhà là mất 20% cảnh.
+
+- **Cắt bỏ hết đoạn đi tới**: không quay cảnh gõ cửa rồi mới nói; mở khung ra là **đang giữa câu tranh cãi**. Khớp đúng luật "mở tập không kể lại tập trước một chữ nào" (17/12), nhưng áp xuống cấp CẢNH chứ không chỉ cấp TẬP.
+- **Một phản biện đáng nghe (Stage 32, Sebastian Tudores):** ra cảnh "sớm nhất có thể" một cách máy móc là hỏng; luật đúng hơn là **vào bằng xung đột, ra khi thay đổi cảm xúc ĐÃ KỊP LỘ**. Cắt trước khi mặt nhân vật kịp đổi thì khán giả không cảm được gì — đây chính là lỗi "lướt qua, không ngấm" phim mình hay bị. **Kết luận dùng cho 10 giây: cắt ở khung mặt đã đổi được một nấc, không cắt ngay sau câu thoại cuối.**
+- **Ra trước khi chuyện được giải quyết xong** thì cảnh sau mới có sức kéo. Thực hành: cảnh kết thúc bằng một **việc chưa làm xong** (tay đang mở phong bì, chân vừa bước tới cửa) — vừa đúng luật "cắt ngay TRƯỚC khoảnh khắc lộ", vừa cho cảnh sau một chỗ bắt vào.
+- **Việc làm được ngay, không tốn gì:** sau khi viết xong bảng phân cảnh, đọc lại từng cảnh và hỏi hai câu — *"bỏ 2 giây đầu có mất gì không?"* và *"2 giây cuối có đang chờ đợi vô ích không?"*. Cắt được thì cảnh dôi ra chỗ cho một nhịp diễn.
+
+**Độ tin cậy:** toàn bộ là blog nghề (Writers in the Storm, Jami Gold, Plottr, NetworkISA, NoFilmSchool, Final Draft, StudioBinder, The Story Department, Stage 32), không có khảo sát hay số liệu. Mục 1 và 3 có nguồn **mâu thuẫn nhau** (có người bênh nhân vật bị động; có người bác "ra cảnh càng sớm càng tốt") — đã chọn vế hợp với phim 90 giây và ghi rõ lý do. **Cả ba mục chưa thử thật** — thử ở bộ phim tiếp theo: phép thử bỏ nhân vật khi rà 9 cảnh, một cuộc cãi vặt làm vỏ cho mỗi tập, và hai câu hỏi cắt đầu–cuối cảnh.
+
+**Không lấy được:** hai bài bảng xếp hạng phim ngắn tuần của SocialPeta (brandsvietnam và advertisingvietnam) đều chặn đọc tự động (403), nên phần số liệu thị trường mô-típ gia đình/trả thù chỉ dừng ở mức tiêu đề bài, chưa kiểm chứng được — lần sau muốn số liệu này thì anh Trương mở link trên máy rồi dán vào, hoặc em thử bằng trình duyệt trong app.
+
+Nguồn: [5 Ways to Keep Your Protagonist Proactive (Writers in the Storm)](https://writersinthestormblog.com/2021/05/5-ways-to-keep-your-protagonist-proactive-and-your-plot-moving/) · [How Can We Make Our Protagonist More Proactive? (Jami Gold)](https://jamigold.com/?p=44222) · [Reactive Scene Template (Plottr)](https://plottr.com/reactive-scene-template/) · [No Passive Protagonist (The Story Department)](https://www.thestorydepartment.com/no-passive-protagonist/) · [What Is a Proactive Character? (NoFilmSchool)](https://nofilmschool.com/proactive-character-definition-examples) · [Creating a Proactive Protagonist (NetworkISA)](https://www.networkisa.org/screenwriting-articles/view/creating-a-proactive-protagonist) · [How to Write Subtext in Dialogue (Final Draft)](https://www.finaldraft.com/blog/how-to-write-subtext-in-dialogue) · [How to Write Subtext in a Screenplay (NoFilmSchool)](https://nofilmschool.com/subtext-in-screenwriting) · [5 Scenes That Show How Subtext Really Works (NoFilmSchool)](https://nofilmschool.com/scenes-dialogue-subtext) · [What Is Subtext (StudioBinder)](https://www.studiobinder.com/blog/what-is-subtext/) · [Start Late, Leave Early (NoFilmSchool)](https://nofilmschool.com/start-late-leave-early) · [In Late, Out Early (The Story Department)](https://www.thestorydepartment.com/screenwriting-in-late-out-early/) · [Where does the Writer Start the Scene? (Stage 32)](https://www.stage32.com/blog/)
+
+## Dung nen 3D Blender — bai hoc do duoc (18/12/2026, them 5 canh vao nen3d.py)
+
+Do thuc te tren khung 1080x1920, may quay goc `toan` (38mm, sensor cao 36, dat (1,-13,5.2)):
+
+1. **Khung o cho tien canh rat hep.** Cach may quay 1.5 don vi, khung chi rong
+   0.80 va cao 1.42 don vi, nam o z = 4.4..5.8. Vat tien canh thap duoi 4.4
+   (co, la, xo chau) KHONG LOT VAO KHUNG — dat bao nhieu cung vo ich.
+   -> Tien canh phai CAO 5–8 don vi, THAT MANH (ban kinh 0.017–0.026, neu day
+   hon se bit kin khung) va dat o RIA: x ~ 0.60 va x ~ 1.32.
+2. **Mai dua ra truoc luon che kin mat tien.** May quay o z=5.2 nhin xuong, nen
+   mep mai bao gio cung nam cao hon dinh tuong trong khung. Cach chua: xay
+   mat tien CAO VUOT MAI (kieu quan ven duong, co bien hieu tren cung), mai
+   ton lui han ve sau. Khong co cach nao giu duoc ca mai dua va mat tien.
+3. **Mau goc phai rat toi.** Voi AgX + exposure 0.18 + mat troi 1.45, be tong
+   mau 0.73 chay trang hoan toan. Be tong dung 0.12–0.19, ton 0.09–0.18,
+   nen nha 0.24–0.30, nuoc duc 0.085.
+4. **Den area quay sai chieu.** `rotation_euler = (radians(-92),0,0)` chieu ra
+   NGOAI (-Y). Muon hat vao trong nha phai la **+92**.
+5. **Be rong khung o cho nhan vat:** nua khung = khoang_cach * 0.266. O y=14
+   (cach may 27) chi rong x = -6.1..8.2. Vat dat xa hon la ra ngoai khung.
+6. **Canh guong quat / banh xe** phai lech ca theo phuong vuong goc voi truc
+   (cos) lan theo chieu cao (sin); chi lech chieu cao se thanh cai luoc.
+
+## 18/12/2026 — Phim quê–phố: dựng diễn biến bằng hình, nền 3D và phối màu đo được
+
+Anh Trương chê phim cũ "nội dung và giọng đọc ok, nhưng hình ảnh chán đời",
+"nghe kể về lựa chọn và thay đổi, nhưng chỉ thấy họ đứng trước cùng một cảnh
+làng quê". Những gì đã làm và học được:
+
+**1. Một câu phải có ba chặng, không phải một tư thế.**
+Chia 7 pha SVG của mỗi câu thành ba chặng nhân–quả: việc bắt đầu → việc đang
+diễn ra → kết quả. Soạn bảng 104 câu (`dienbien.json`), mỗi câu ghi ai, làm gì,
+ở đâu, đồ vật phản ứng ra sao. Kết quả kiểm bằng ảnh: Đạt bám thang → gập người
+tuột xuống → nằm dưới đất có thanh giáo rơi bên cạnh.
+
+**2. Môi trường phải phản ứng, và phản ứng phải ĐI SAU hành động.**
+`phanung.py`: đọc mô tả bằng chữ, tìm từ khoá, sinh hiệu ứng (bụi, vật rơi,
+gợn nước, vết lún, cọc tiền vơi, bảng thêm dòng...). Chặng 1 chưa có gì, chặng 2
+bắt đầu, chặng 3 rõ nhất — nhờ vậy người xem thấy việc DẪN TỚI hậu quả.
+103/104 câu khớp một hiệu ứng.
+
+**3. Bài học đắt nhất: tiền cảnh mờ phải đi theo TỪNG góc máy.**
+Ban đầu đặt lớp tiền cảnh ở một chỗ cố định (y = -11,5). Góc `trung` có máy quay
+ở y = -5,5, tức đứng TRƯỚC lớp tiền cảnh, nên không bao giờ thấy nó. Phải dựng
+tiền cảnh ngay trước ống kính của chính góc đang render, rồi xoá đi trước góc sau.
+
+**4. Tiền cảnh là một VỆT TỐI, không phải lá xanh sáng.**
+Lần đầu để lá màu xanh lá tươi: nó chói, chiếm diện tích lớn, che mất nhân vật.
+Phim thật dùng tiền cảnh gần như đen (0,02–0,04). Thân cây phải rất mảnh
+(bán kính 0,011–0,018); để 0,045 trở lên là bịt kín khung.
+
+**5. Đặt CHÂN trước, cỡ người là hệ quả — không làm ngược.**
+Thử tính "muốn người cao bao nhiêu phần trăm khung" rồi suy ra khoảng cách:
+chân rơi ngoài khung ở 4/8 góc. Cách đúng: chọn chân nằm ở đâu trong khung
+(60–90% tuỳ góc), dò nhị phân trên mặt đất tìm điểm chiếu đúng vào đó, rồi
+cỡ người tự ra theo phối cảnh thật. Tám góc đạt ngay, người từ 123px đến 785px.
+
+**6. Vùng đen đặc chữa bằng ĐÈN PHỤ, không phải nâng màu vật liệu.**
+Nhịp cầu ngược sáng đen thui. Nâng màu vật liệu lên thì mặt cầu trắng chói mà
+nhịp vẫn đen. Cách điện ảnh: thêm một đèn mặt trời yếu (0,62) từ phía máy quay,
+góc rộng 34° cho mềm, **tắt đổ bóng** để không phá hướng nắng chính.
+
+**7. "Sương mù khí quyển" quá tay làm cây xa thành mây xám.**
+`chim=0.76` và `0.88` (hoà vào màu trời) khiến dãy cây xa trông y hệt mây.
+Trên 0,55 là hỏng; 0,24–0,53 vừa.
+
+**8. Căn màu ảnh đã render rẻ hơn render lại rất nhiều.**
+45 ảnh nền lệch nhau tới mức bão hoà 0,97 và ám vàng R−B +164. Render lại mất
+90 phút. Chỉnh thẳng trên ảnh bằng Pillow (vòng lặp đo → chỉnh sáng/bão hoà/
+nhiệt → đo lại, tối đa 14 vòng) mất chưa đầy một phút, 37/45 đạt. Tiện thể đổi
+PNG sang JPG chất lượng 90: hơn 100 MB xuống 16 MB, trình duyệt mới tải nổi.
+
+**9. Trên nền 3D phải tắt lớp đất/cỏ SVG cũ.**
+Quên tắt thì dải nước và cỏ phẳng vẽ đè lên nền 3D, hỏng hết chiều sâu.
+
+**10. Đám đông trên nền 3D phải nhỏ dần MẠNH hơn.**
+Công thức cũ làm hàng sau chỉ nhỏ 2,8% so với hàng trước — nhìn như một hàng
+ngang xếp chụp ảnh. Phải giãn khoảng cách hàng (0,19 → 0,40 lần chiều cao) và
+tăng mức thu nhỏ theo chiều sâu.
+
+**11. Bóng đổ phải theo hướng nắng của nền.**
+Bóng cũ là ellipse tròn mờ 0,11 ngay dưới chân — nhân vật như dán lên ảnh.
+Sửa thành hai lớp: một bóng dài nghiêng về phía khuất nắng, một bóng đậm sát
+chân. Nhân vật lập tức "dính" vào mặt đất.
+
+**12. Tư thế "ngồi thụp" cúi 66° thành ra NẰM NGANG.**
+Bộ vẽ người không gập gối được, chỉ xoay. Cúi quá 40° là người gập ngang trông
+như ngã. Cách chữa: cúi tối đa 34°, đồng thời nhân chiều cao vẽ với 0,74 để
+người thật sự thấp xuống.
+
+---
+
+## 18/12/2026 — Viết kịch bản: bài học rút từ TẬP KẾT (Sổ Tang Tập 4)
+
+**Đã thử, có kết quả đo được bằng máy (24/24 cảnh đạt luật).** Khác hẳn các mục tự học trước — đây là bài học rút từ một tập thật vừa viết xong.
+
+1. **Tập KẾT phải đảo ngược luật cliffhanger.** Mọi nguồn về phim ngắn AI đều dạy "kết bằng cú treo"; áp vào tập cuối là hỏng. Cách thay thế đã dùng: **giữ nguyên đồ vật đếm ngược nhưng ĐỔI HỆ ĐẾM** — 15 vạch phấn hàng trên là đếm LÙI để mất nhà, một vạch mới ở hàng dưới là đếm TỚI (36 tháng) để giữ nhà. Người xem tắt tiếng vẫn đọc ra cái kết, mà không có một câu hỏi nào bị treo lại.
+2. **Hook 3 giây mạnh nhất của tập cuối là CỬ CHỈ, không phải lời quát.** Tập 1 mở bằng câu quát của kẻ ác; tập cuối mở bằng **một bàn tay kẻ nốt vạch cuối vào một hàng vạch đã kín chỗ** — 0 mặt người, 0 nguy cơ bị bộ lọc, mà vẫn hiểu ngay có thứ gì sắp hết hạn. Lời thoại chỉ đóng cọc ở giây 3 ("trưa nay người ta đến lấy nhà").
+3. **Gỡ một món nợ treo bằng NGƯỜI NGOÀI mở sổ, không bằng nhân vật tự khai.** 180 triệu được lần ra qua quyển sổ của chủ nợ (hai mốc ngày tháng) → một người hàng xóm nói bâng quơ → một cuộc gọi. Nhân vật có tội tự thú là nhạt; để vật chứng và người dưng dắt là người xem tự ghép và tự quay xe.
+4. **Thêm một nhân vật bằng GIỌNG QUA ĐIỆN THOẠI = 0 ảnh hồ sơ, 0 ảnh K.** Vợ Thắng lật ra cú lật chính của tập mà không bao giờ vào khung. Mẹo tiết kiệm hạn mức rõ nhất tìm được tới nay — điều kiện: cảnh phải là cận đồ vật (bàn tay + vai áo, không thấy đầu), và ghi rõ khung giờ "từ 1,5s đến 9,0s giọng phát ra ngoài khung, không một khuôn miệng nào trong khung".
+5. **Hoà giải anh em KHÔNG được viết thành lời xin lỗi.** Cách đã dùng: kẻ có tội nhận đúng MỘT chữ ("Đúng. Cái ấy tôi sai thật."), rồi bị xử bằng một việc công khai trước cả họ. Hoà giải thật nằm ở hai chữ ký trên một tờ giấy (C23) khép vòng với đúng cái khung giấy hai chữ ký đã mở Tập 2 — **nhân vật lớn lên đo bằng một tờ giấy, không bằng một lời tuyên bố**.
+6. **Luật "tối đa 2 người trong khung" dễ vi phạm nhất ở cảnh hả hê.** Bản nháp C19 có 4 người (bà cô + Khang + Thắng + Hoa) vì theo phản xạ "cả nhà cùng nghe". Phải đẩy 2 người ra ngoài khung. **Từ nay soát riêng cột "ai có mặt trong khung" cho các cảnh tố cáo/hả hê trước khi đếm từ.**
+7. **Phải đếm từ bằng máy, không ước.** Viết tay rồi tự đếm vẫn sai 1 cảnh (C10 ghi 29, thật là 30). Script 15 dòng đọc thẳng bảng markdown, tách `<br>`, đếm từ/giọng/lượt/câu dài nhất và đối chiếu với con số đã ghi — chạy mất 2 giây, bắt được cả lỗi trong bảng tự soát. **Việc đếm tay coi như không có tác dụng.**
+8. **Rà từ cấm cũng phải bằng máy, và phải dùng ranh giới từ.** Rà thô bằng mắt bỏ sót; rà bằng regex có ranh giới từ (để "viện" không ăn nhầm vào "tiện", "biện") trên riêng cột mô tả hình cho kết quả sạch 24/24. Bộ lọc Gemini đọc TỪ chứ không đọc Ý — viết "không có X trong khung" vẫn bị chặn y như viết "X".
+
+**Chưa kiểm chứng:** cả 8 điều trên mới đúng ở khâu KỊCH BẢN. Chưa chạy một clip Gemini nào của Tập 4 — phải dựng ảnh K01–K24 rồi chạy clip mới biết hai chữ "mất" (C07) và "ốm" (C08) trong thoại có lọt không; phương án đổi chữ dự phòng đã viết sẵn trong `KichBan_Tap4.md` mục Tự soát.
+
+Nguồn đọc hôm nay (blog công cụ AI + báo Việt, kinh nghiệm thực chiến chứ không phải nghiên cứu): [Giải mã công thức 'gây nghiện' của phim ngắn AI](https://tienphong.vn/giai-ma-cong-thuc-gay-nghien-cua-phim-ngan-ai-post1882225.tpo), [Phim ngắn AI: vì sao biết là vô lý nhưng không dứt được](https://vietbao.vn/phim-ngan-ai-vi-sao-biet-la-vo-ly-nhung-nguoi-xem-khong-the-dut-608435.html), [Hook Engineering: the first 3 seconds (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9), [How to write cliffhangers for short drama](https://dev.to/cartney/how-to-write-cliffhangers-for-short-drama-that-hook-viewers-2jb8), [Cliffhanger endings in short-form video series](https://www.capcut.com/create/cliffhanger-endings-short-form-video-series).
+
+
+## 18/12/2026 — Dựng phim bằng three.js trong Remotion (bộ cartoon-shorts-kit)
+
+Anh Trương duyệt bối cảnh sân nhà quê sau 12 vòng chỉnh. Bài học rút ra:
+
+**1. Khung dọc 1080×1920 hẹp ngang hơn tưởng rất nhiều.**
+Với fov dọc 44°, nửa khung ngang chỉ khoảng 12,8°. Nghĩa là ở cách máy 4 m, nửa khung chỉ rộng **0,9 m**. Mọi vật em đặt ở x = ±3 m đều rơi ra ngoài khung mà không hề biết. Công thức phải dùng trước khi đặt bất cứ vật gì:
+- nửa khung ngang (m) = tan(12,8°) × khoảng cách tới máy ≈ **0,227 × d**
+- nửa khung dọc (m) = tan(fov/2) × d
+
+**2. Mép dưới khung không nằm dưới chân máy.**
+Máy cao 2,25 m, chúi 9°, nửa khung dọc 22° → tia dưới cùng chạm đất cách máy 3,7 m. Vậy tiền cảnh phải đặt trong dải 1,4–4 m trước máy, không phải sát máy. Đặt sát máy thì nó lọt xuống dưới khung, vô hình.
+
+**3. Đo trước, render sau.** Viết `checks.ts` đo bằng số (nhân vật cao bao nhiêu % khung, máy có di chuyển không, chân có chạm đất không, hai người có đâm nhau không) rẻ hơn render rồi nhìn hàng chục lần. Chín phép đo chạy trong 2 giây, render một khung mất 40 giây.
+
+**4. Nhân vật phải cao hơn 1/3 khung.** Phim cũ nhân vật cao 13% khung → "mèo mửa". Đặt ngưỡng kiểm 32%, kết quả 33–36% thì anh duyệt.
+
+**5. Thứ tự lệnh quan trọng.** Tắt `castShadow` cho một vật rồi sau đó chạy `traverse` bật bóng cho cả nhóm → lệnh tắt bị ghi đè, không hiểu vì sao bóng vẫn còn. Phải tắt SAU vòng bật chung.
+
+**6. Khối hộp vuông làm đầu con vật trông rất thô.** Thay bằng khối cầu dẹt kéo dài + hai gò má + mõm bầu thì ra hình ngay. Sừng ghép nhiều đốt trụ thì thành chùm cọc tua tủa; một khối nón liền mỗi bên mới ra sừng.
+
+**7. Nắng xiên thấp làm bóng loang đen cả sân.** Nâng vector mặt trời từ (0,65 / 0,62 / −0,75) lên (0,46 / 0,93 / −0,48), tăng ánh bù từ 1,45 lên 1,95, đổi màu bóng từ xanh dương đậm `#3a4e9a` sang tím nhạt `#9C8498` → sân sáng đều.
+
+**8. Vật nào cùng tông màu với nền thì biến mất.** Con bò màu `#C98F4E` đứng cạnh đống rơm vàng → nhìn thành một khối. Đổi sang `#7A5130` mới tách ra.
+
+**9. Phụ đề chạy từng cụm bốn chữ**, cỡ 64, cách đáy 230 px. Đổ nguyên câu lên khung thì nó thành năm dòng che hết mặt nhân vật.
+
+**10. Lấy giọng đọc thật làm gốc tính nhịp**, đừng ước lượng. Đo độ dài từng file wav, chia thời gian cho từng chữ theo số ký tự, rồi đặt `FRAMES` bằng tổng độ dài × 30.

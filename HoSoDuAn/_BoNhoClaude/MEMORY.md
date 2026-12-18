@@ -40,3 +40,4 @@
 - [FB Chuyện Làng Việt](project-fb-chuyen-lang-viet-an-bai.md) — đăng qua API không có view, phải đăng tay; đang làm hồ sơ kiếm tiền
 - [Dịch video nước ngoài](project-dich-video-nuoc-ngoai.md) — việc vặt tạm, tải video về lồng phụ đề Việt, KHÔNG phải dự án, không dính kênh Kỹ Sư Lười
 - [Không tự đăng page](feedback-khong-tu-dang-page.md) — anh Trương tự đăng hết, Claude chỉ giao file + cap
+- [Web xưởng phim AI](project-web-lam-phim.md) — WebLamPhim cổng 7801, khách tự gắn khoá Kie.ai, đang chờ gắn miền phim.veltrixpro.io.vn

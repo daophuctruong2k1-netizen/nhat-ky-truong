@@ -10,7 +10,18 @@ from gocmay import GOC
 W, H = 1080, 1920
 SEN = 36.0                      # sensor_height, vi sensor_fit = 'VERTICAL'
 NGUOI_CAO = 1.70                # met
-DUNG_TAI = (0.0, 13.0)          # nhan vat dung quanh (x=0, y=13)
+# Chan nhan vat nen nam o dau khung hinh (phan tram tu tren xuong).
+# Dat chan truoc, co nguoi la HE QUA cua phoi canh — dung nhu may quay that.
+CHO_CHAN = {
+    'toan_cao':   0.84,   # nhin tu cao: nguoi o lung khung, thay ca vung
+    'toan':       0.82,
+    'trung':      0.84,
+    'can':        0.90,   # cao trao: nguoi gan, chan sat day khung
+    'thap':       0.82,   # nhin nguoc len
+    'tren_xuong': 0.86,   # nhin tu tren xuong: nguoi be nho giua khung
+    'ben_hong':   0.80,
+    'xa_mo':      0.78,
+}
 
 def _chieu(diem, tu, nhin, ong):
     """Tra ve (x_pixel, y_pixel) cua mot diem 3D tren khung anh."""
@@ -39,17 +50,37 @@ def _chieu(diem, tu, nhin, ong):
 
 def do_mot_goc(ten):
     nhin, tu, ong, khau, net, viec = GOC[ten]
-    chan = _chieu((DUNG_TAI[0], DUNG_TAI[1], 0.0), tu, nhin, ong)
-    dau  = _chieu((DUNG_TAI[0], DUNG_TAI[1], NGUOI_CAO), tu, nhin, ong)
+    muon_y = CHO_CHAN.get(ten, 0.74) * H
+    # Di tren MAT DAT doc huong may quay nhin, tim cho ma chan roi dung muon_y.
+    d = [nhin[0] - tu[0], nhin[1] - tu[1], 0.0]
+    n = math.sqrt(d[0]**2 + d[1]**2) or 1.0
+    f = [d[0]/n, d[1]/n, 0.0]
+    lo, hi, diem = 0.8, 240.0, None
+    for _ in range(60):                       # do nhi phan: xa dan thi chan cao dan
+        gi = (lo + hi) / 2
+        p = (tu[0] + f[0]*gi, tu[1] + f[1]*gi, 0.0)
+        c = _chieu(p, tu, nhin, ong)
+        if c is None:
+            lo = gi; continue
+        diem = p
+        if c[1] > muon_y:                     # chan dang qua thap -> lui ra xa
+            lo = gi
+        else:
+            hi = gi
+    if diem is None:
+        return None
+    z = math.sqrt((diem[0]-tu[0])**2 + (diem[1]-tu[1])**2)
+    chan = _chieu(diem, tu, nhin, ong)
+    dau  = _chieu((diem[0], diem[1], NGUOI_CAO), tu, nhin, ong)
     if not chan or not dau:
         return None
     cao_px = abs(chan[1] - dau[1])
     return dict(chan=round(chan[1]), cao=round(cao_px),
-                tam=round(chan[0]), viec=viec)
+                tam=round(chan[0]), xa=round(z, 2), viec=viec)
 
 if __name__ == '__main__':
     ra = {}
-    print(f'{"goc":12s} {"chan(px)":>9s} {"cao nguoi":>10s} {"tam x":>7s}  nhan xet')
+    print(f'{"goc":12s} {"chan(px)":>9s} {"cao nguoi":>10s} {"tam x":>7s} {"cach may":>8s}  nhan xet')
     for g in GOC:
         d = do_mot_goc(g)
         if not d:
@@ -61,7 +92,7 @@ if __name__ == '__main__':
         if d['cao'] > H * 0.75:          nx.append('nguoi qua to')
         if d['chan'] - d['cao'] < 0:     nx.append('DAU BI CAT')
         if d['chan'] > H * 0.92:         nx.append('chan sat day khung')
-        print(f'{g:12s} {d["chan"]:9d} {d["cao"]:10d} {d["tam"]:7d}  '
+        print(f'{g:12s} {d["chan"]:9d} {d["cao"]:10d} {d["tam"]:7d} {d["xa"]:6.1f}  '
               + ('  '.join(nx) if nx else 'dat'))
     json.dump(ra, io.open(os.path.join(D, 'cho_dung.json'), 'w'), indent=1)
     print('\n-> da ghi cho_dung.json')

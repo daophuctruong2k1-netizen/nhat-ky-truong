@@ -6,18 +6,18 @@ Dat: sang 132-142, bao hoa 0.40-0.55, R-B tach theo cam xuc.
 
 # chuong -> (nhan_R, nhan_G, nhan_B, bu_sang, bao_hoa, vi_sao)
 MAU_CHUONG = {
-    'LUẬT CHƠI': (1.089, 1.040, 0.941, +0.004, 1.225),
-    'NĂM THỨ NHẤT': (1.076, 1.050, 0.964, -0.026, 1.200),
-    'CHÍN NGƯỜI BỎ CUỘC': (0.944, 0.990, 1.116, -0.149, 1.183),
-    'SÔNG ĐỔI DÒNG': (0.992, 1.010, 1.068, -0.038, 1.147),
-    'SƠN KHÔNG CHỊU BỎ': (1.014, 1.020, 1.026, +0.012, 1.225),
-    'KẺ GỤC CỨU NGƯỜI ĐỨNG': (0.910, 0.980, 1.150, -0.070, 0.918),
-    'CÁI GIÁ CỦA PHE PHỐ': (0.938, 0.990, 1.122, -0.023, 1.174),
-    'TRANG PHÁ LUẬT': (1.085, 1.030, 0.965, +0.100, 1.198),
-    'GẶP LẠI': (1.183, 1.060, 0.867, +0.042, 1.467),
-    'AI THẮNG AI THUA': (1.040, 1.020, 1.010, -0.014, 1.251),
-    'CHÍN NGƯỜI': (1.083, 1.040, 0.957, +0.006, 1.307),
-    'BÀI HỌC': (1.142, 1.050, 0.908, +0.018, 1.312),
+    'LUẬT CHƠI': (1.0259, 1.0116, 0.9828, +0.0013, 1.0655),
+    'NĂM THỨ NHẤT': (1.0115, 1.0076, 0.9946, -0.0047, 1.0303),
+    'CHÍN NGƯỜI BỎ CUỘC': (0.9915, 0.9985, 1.0176, -0.0271, 1.0277),
+    'SÔNG ĐỔI DÒNG': (0.9988, 1.0015, 1.0103, -0.0069, 1.0222),
+    'SƠN KHÔNG CHỊU BỎ': (1.0041, 1.0058, 1.0076, +0.004, 1.0655),
+    'KẺ GỤC CỨU NGƯỜI ĐỨNG': (0.9864, 0.997, 1.0227, -0.0127, 0.9876),
+    'CÁI GIÁ CỦA PHE PHỐ': (0.9906, 0.9985, 1.0185, -0.0042, 1.0264),
+    'TRANG PHÁ LUẬT': (1.0248, 1.0087, 0.9898, +0.033, 1.0577),
+    'GẶP LẠI': (1.0533, 1.0175, 0.9612, +0.0139, 1.136),
+    'AI THẮNG AI THUA': (1.006, 1.003, 1.0015, -0.0025, 1.038),
+    'CHÍN NGƯỜI': (1.0242, 1.0116, 0.9875, +0.002, 1.0894),
+    'BÀI HỌC': (1.0413, 1.0146, 0.9732, +0.0059, 1.0908),
 }
 VI_SAO = {
     'LUẬT CHƠI': 'nang am',
@@ -74,6 +74,33 @@ def id_cau(chuong, cau=''):
             return 'g_' + _ten(tu[0])
     return 'g_' + _ten(chuong)
 
+# ---- loc theo NOI CHON cho canh ve bang SVG ------------------------------
+# Nen 3D da duoc can mau theo bang; canh SVG thi chua, nen phai keo ve cung
+# mot he mau, khong thi phim cho thi xanh mat cho thi do ruc.
+NOI = {
+    'pho': (0.950, 0.982, 1.070, +0.028, 1.06),   # lanh di, van co sac
+    'que': (1.028, 1.020, 0.978, +0.008, 1.10),   # am nhe, giu TUOI
+    # Canh TRONG NHA toan go nau + da nguoi nau -> tu no da am vang nang.
+    # Phai keo lanh han lai, khong thi ca khung mot mau nau.
+    'nha': (0.958, 0.986, 1.062, +0.004, 1.34),
+}
+BEN_NOI = {'thanh_pho': 'pho', 'phong_tro': 'pho', 'kho_hang': 'pho',
+           'cong_truong': 'pho', 'tiem_sua_xe': 'pho', 'ao_chet': 'pho',
+           'lop_hoc': 'nha', 'chuong_bo': 'nha', 'quan_hanh': 'nha',
+           'hien_nha': 'que',
+           'lang_que': 'que', 'ven_song': 'que', 'ruong': 'que',
+           'ao_tom': 'que', 'vuon_chuoi': 'que',
+           'dau_cau': 'que'}
+
+def loc_noi(bc):
+    """Ten bo loc noi chon cho mot boi canh SVG, hoac '' neu khong co."""
+    return 'n_' + BEN_NOI[bc] if isinstance(bc, str) and bc in BEN_NOI else ''
+
+def _loc_noi_tat_ca():
+    return ''.join(f'<filter id="n_{k}" color-interpolation-filters="sRGB">'
+                   f'<feColorMatrix type="matrix" values="{_ma_tran(*v)}"/>'
+                   f'</filter>' for k, v in NOI.items())
+
 def tat_ca_loc():
     """Sinh MOI the <filter> mot lan, de trong <defs>. JS chi viec doi id."""
     ra = []
@@ -85,7 +112,7 @@ def tat_ca_loc():
         ra.append(f'<filter id="g_{_ten(tu[0])}" color-interpolation-filters="sRGB">'
                   f'<feColorMatrix type="matrix" values="{_ma_tran(r,g,b,bu,bh)}"/>'
                   f'</filter>')
-    return ''.join(ra)
+    return _loc_noi_tat_ca() + ''.join(ra)
 
 if __name__ == '__main__':
     import io, json, collections

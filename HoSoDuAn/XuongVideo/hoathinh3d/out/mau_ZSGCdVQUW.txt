@@ -1,0 +1,139 @@
+[watch] working dir: C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2
+[watch] checking metadata/captions via yt-dlp…
+[watch] downloading media…
+[watch] local WhisperX small transcription; CPU runs may take several minutes.
+[whisperx] Using cache found in C:\Users\Admin/.cache\torch\hub\snakers4_silero-vad_master
+[watch] Transcription failed: WhisperX failed (exit 3221225477). Check the error below and rerun setup.py --install-whisperx if dependencies are broken.
+Using cache found in C:\Users\Admin/.cache\torch\hub\snakers4_silero-vad_master
+
+# watch: video report
+
+- **Source:** https://vt.tiktok.com/ZSGCdVQUW/
+- **Local media:** `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\download\run-2uw2xyzi\video.mp4`
+- **Result:** partial evidence
+- **Title:** 300 IQ vs 300 EQ ai sẽ chiến thắng? #thaitoonji #xuhuong #iqvseq 
+- **Uploader:** thaitoonji
+- **Duration:** 05:18 (317.6s)
+- **Resolution:** 1280x720 (hevc)
+- **Detail:** balanced
+- **Frames:** 100 selected from 157 candidates (scene, full range, budget 80, cap 100)
+- **Frame size:** max 512px wide, max 1998px tall
+- **Transcript:** failed
+
+## Frames
+
+Frames live at: `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames`
+
+**Read each frame path below with the Read tool to view the image.** Frames are in chronological order; `t=MM:SS` is the absolute timestamp in the source video.
+
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0001.jpg` (t=00:00, reason=first-frame)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0003.jpg` (t=00:03, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0004.jpg` (t=00:04, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0006.jpg` (t=00:05, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0007.jpg` (t=00:08, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0009.jpg` (t=00:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0010.jpg` (t=00:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0012.jpg` (t=00:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0014.jpg` (t=00:21, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0015.jpg` (t=00:23, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0017.jpg` (t=00:26, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0018.jpg` (t=00:28, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0020.jpg` (t=00:32, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0021.jpg` (t=00:34, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0023.jpg` (t=00:42, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0025.jpg` (t=00:47, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0026.jpg` (t=00:49, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0028.jpg` (t=00:53, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0029.jpg` (t=00:56, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0031.jpg` (t=00:59, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0033.jpg` (t=01:04, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0034.jpg` (t=01:06, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0036.jpg` (t=01:09, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0037.jpg` (t=01:11, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0039.jpg` (t=01:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0040.jpg` (t=01:19, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0042.jpg` (t=01:22, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0044.jpg` (t=01:23, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0045.jpg` (t=01:23, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0047.jpg` (t=01:26, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0048.jpg` (t=01:28, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0050.jpg` (t=01:33, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0051.jpg` (t=01:34, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0053.jpg` (t=01:38, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0055.jpg` (t=01:43, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0056.jpg` (t=01:46, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0058.jpg` (t=01:52, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0059.jpg` (t=01:54, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0061.jpg` (t=01:58, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0062.jpg` (t=02:00, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0064.jpg` (t=02:04, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0066.jpg` (t=02:10, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0067.jpg` (t=02:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0069.jpg` (t=02:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0070.jpg` (t=02:18, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0072.jpg` (t=02:22, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0073.jpg` (t=02:24, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0075.jpg` (t=02:29, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0077.jpg` (t=02:32, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0078.jpg` (t=02:34, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0080.jpg` (t=02:41, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0081.jpg` (t=02:43, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0083.jpg` (t=02:47, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0085.jpg` (t=02:50, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0086.jpg` (t=02:52, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0088.jpg` (t=02:59, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0089.jpg` (t=03:01, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0091.jpg` (t=03:07, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0092.jpg` (t=03:08, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0094.jpg` (t=03:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0096.jpg` (t=03:17, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0097.jpg` (t=03:18, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0099.jpg` (t=03:22, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0100.jpg` (t=03:25, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0102.jpg` (t=03:28, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0103.jpg` (t=03:30, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0105.jpg` (t=03:35, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0107.jpg` (t=03:39, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0108.jpg` (t=03:42, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0110.jpg` (t=03:45, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0111.jpg` (t=03:47, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0113.jpg` (t=03:50, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0114.jpg` (t=03:52, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0116.jpg` (t=03:55, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0118.jpg` (t=03:58, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0119.jpg` (t=04:00, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0121.jpg` (t=04:06, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0122.jpg` (t=04:08, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0124.jpg` (t=04:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0125.jpg` (t=04:15, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0127.jpg` (t=04:18, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0129.jpg` (t=04:22, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0130.jpg` (t=04:24, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0132.jpg` (t=04:27, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0133.jpg` (t=04:28, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0135.jpg` (t=04:32, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0137.jpg` (t=04:35, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0138.jpg` (t=04:37, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0140.jpg` (t=04:40, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0141.jpg` (t=04:42, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0143.jpg` (t=04:46, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0144.jpg` (t=04:49, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0146.jpg` (t=04:53, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0148.jpg` (t=04:58, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0149.jpg` (t=05:00, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0151.jpg` (t=05:04, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0152.jpg` (t=05:07, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0154.jpg` (t=05:11, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0155.jpg` (t=05:13, reason=scene-change)
+- `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2\frames\frame_0157.jpg` (t=05:17, reason=scene-change)
+
+## Transcript
+
+_Failed._
+
+## Unavailable evidence
+- Transcription failed: WhisperX failed (exit 3221225477). Check the error below and rerun setup.py --install-whisperx if dependencies are broken.
+Using cache found in C:\Users\Admin/.cache\torch\hub\snakers4_silero-vad_master
+
+---
+_Work dir: `C:\Users\Admin\AppData\Local\Temp\watch-0lyyj8b2` — delete when done._

@@ -1,0 +1,349 @@
+--- K01.png  (1530x2720)
+  Nhan vat (uoc luong): x=   699px  y=   741px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech    -21px DAT   |  y moc  640 lech   +101px LECH
+  Ti le vang  : x moc  667 lech    +32px DAT   |  y moc  733 lech     +8px DAT
+  Duong chan troi: y=  1589px  moc 1280, lech +309px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang143.9 bh0.08  sang142.5 bh0.12  sang127.8 bh0.11
+  Pixel toi (uoc luong tien canh):  18.4%  dat (muc tieu 8-18%)
+  Trong tam thi giac x=   509px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 1
+--- K02.png  (1530x2720)
+  Nhan vat (uoc luong): x=   877px  y=   627px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   +157px LECH   |  y moc  640 lech    -13px DAT
+  Ti le vang  : x moc  667 lech   +210px LECH   |  y moc  733 lech   -106px LECH
+  Duong chan troi: y=  1252px  moc 1280, lech -28px  DAT
+  Ba lop (tren/giua/duoi): sang135.7 bh0.27  sang114.2 bh0.21  sang120.7 bh0.31
+  Pixel toi (uoc luong tien canh):  34.4%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   592px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 157px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 2
+--- K03.png  (1530x2720)
+  Nhan vat (uoc luong): x=   551px  y=   762px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   -169px LECH   |  y moc  640 lech   +122px LECH
+  Ti le vang  : x moc  667 lech   -116px LECH   |  y moc  733 lech    +29px DAT
+  Duong chan troi: y=   722px  moc 640, lech +82px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang129.3 bh0.21  sang147.8 bh0.23  sang 93.5 bh0.35
+  Pixel toi (uoc luong tien canh):  36.1%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   585px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 116px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 3
+--- K04.png  (1530x2720)
+  Nhan vat (uoc luong): x=   339px  y=   263px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech    -21px DAT   |  y moc  640 lech   -377px LECH
+  Ti le vang  : x moc  413 lech    -74px LECH   |  y moc  733 lech   -470px LECH
+  Duong chan troi: y=  1041px  >>> CHIA DOI KHUNG
+  Ba lop (tren/giua/duoi): sang154.4 bh0.31  sang 97.0 bh0.28  sang119.4 bh0.20
+  Pixel toi (uoc luong tien canh):  42.1%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   529px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! CHAN TROI GIUA KHUNG (860-1060) - nang ve 634 hoac ha ve 1286
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 2
+--- K05.png  (1530x2720)
+  Nhan vat (uoc luong): x=   119px  y=   868px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   -241px LECH   |  y moc  640 lech   +228px LECH
+  Ti le vang  : x moc  413 lech   -294px LECH   |  y moc  733 lech   +135px LECH
+  Duong chan troi: y=  1222px  moc 1280, lech -58px  DAT
+  Ba lop (tren/giua/duoi): sang159.7 bh0.30  sang122.6 bh0.23  sang131.9 bh0.25
+  Pixel toi (uoc luong tien canh):  38.7%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   561px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 241px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 2
+--- K06.png  (1530x2720)
+  Nhan vat (uoc luong): x=   529px  y=   974px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   +169px LECH   |  y moc 1280 lech   -306px LECH
+  Ti le vang  : x moc  413 lech   +116px LECH   |  y moc 1187 lech   -213px LECH
+  Duong chan troi: y=   909px  >>> CHIA DOI KHUNG
+  Ba lop (tren/giua/duoi): sang156.3 bh0.11  sang154.2 bh0.18  sang103.6 bh0.15
+  Pixel toi (uoc luong tien canh):  44.3%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   547px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 116px
+   ! CHAN TROI GIUA KHUNG (860-1060) - nang ve 634 hoac ha ve 1286
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 4
+--- K07.png  (1530x2720)
+  Nhan vat (uoc luong): x=   754px  y=   538px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech    +34px DAT   |  y moc  640 lech   -102px LECH
+  Ti le vang  : x moc  667 lech    +87px LECH   |  y moc  733 lech   -195px LECH
+  Duong chan troi: y=  1547px  moc 1280, lech +267px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang143.0 bh0.20  sang136.2 bh0.22  sang134.8 bh0.24
+  Pixel toi (uoc luong tien canh):  31.2%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   501px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! TIEN CANH > 30% - che mat trung canh
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 2
+--- K08.png  (1530x2720)
+  Nhan vat (uoc luong): x=   944px  y=   623px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   +224px LECH   |  y moc  640 lech    -17px DAT
+  Ti le vang  : x moc  667 lech   +277px LECH   |  y moc  733 lech   -110px LECH
+  Duong chan troi: y=  1432px  moc 1280, lech +152px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang134.4 bh0.18  sang137.3 bh0.24  sang142.3 bh0.18
+  Pixel toi (uoc luong tien canh):  36.1%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   565px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: >>> NHAN VAT NGOAI HOP
+   ! x lech ca hai he, gan nhat 224px
+   ! TIEN CANH > 30% - che mat trung canh
+   ! NHAN VAT NGOAI VUNG AN TOAN - se bi nut bam / phu de che
+
+
+Tong so loi: 3
+--- K09.png  (1530x2720)
+  Nhan vat (uoc luong): x=   191px  y=   284px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   -169px LECH   |  y moc  640 lech   -356px LECH
+  Ti le vang  : x moc  413 lech   -222px LECH   |  y moc  733 lech   -449px LECH
+  Duong chan troi: y=  1348px  moc 1280, lech +68px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang167.7 bh0.23  sang144.2 bh0.20  sang102.3 bh0.14
+  Pixel toi (uoc luong tien canh):  33.0%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   539px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 169px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 2
+--- K10.png  (1530x2720)
+  Nhan vat (uoc luong): x=   508px  y=   368px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   +148px LECH   |  y moc  640 lech   -272px LECH
+  Ti le vang  : x moc  413 lech    +95px LECH   |  y moc  733 lech   -365px LECH
+  Duong chan troi: y=  1300px  moc 1280, lech +20px  DAT
+  Ba lop (tren/giua/duoi): sang141.5 bh0.21  sang152.1 bh0.23  sang120.4 bh0.34
+  Pixel toi (uoc luong tien canh):  31.3%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   485px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 95px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 3
+--- K11.png  (1530x2720)
+  Nhan vat (uoc luong): x=   508px  y=  1300px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   +148px LECH   |  y moc 1280 lech    +20px DAT
+  Ti le vang  : x moc  413 lech    +95px LECH   |  y moc 1187 lech   +113px LECH
+  Duong chan troi: y=   801px  moc 640, lech +161px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang159.6 bh0.24  sang168.9 bh0.19  sang 85.6 bh0.36
+  Pixel toi (uoc luong tien canh):  45.2%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   525px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 95px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 3
+--- K12.png  (1530x2720)
+  Nhan vat (uoc luong): x=   254px  y=   644px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   -106px LECH   |  y moc  640 lech     +4px DAT
+  Ti le vang  : x moc  413 lech   -159px LECH   |  y moc  733 lech    -89px LECH
+  Duong chan troi: y=   638px  moc 640, lech -2px  DAT
+  Ba lop (tren/giua/duoi): sang168.4 bh0.25  sang129.5 bh0.26  sang116.4 bh0.26
+  Pixel toi (uoc luong tien canh):  37.2%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   464px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 106px
+   ! TIEN CANH > 30% - che mat trung canh
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 3
+--- K13.png  (1530x2720)
+  Nhan vat (uoc luong): x=   487px  y=  1033px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   +127px LECH   |  y moc 1280 lech   -247px LECH
+  Ti le vang  : x moc  413 lech    +74px LECH   |  y moc 1187 lech   -154px LECH
+  Duong chan troi: y=  1186px  moc 1280, lech -94px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang165.6 bh0.18  sang161.2 bh0.19  sang 87.5 bh0.41
+  Pixel toi (uoc luong tien canh):  38.4%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   546px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 74px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 3
+--- K14.png  (1530x2720)
+  Nhan vat (uoc luong): x=   233px  y=   525px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   -127px LECH   |  y moc  640 lech   -115px LECH
+  Ti le vang  : x moc  413 lech   -180px LECH   |  y moc  733 lech   -208px LECH
+  Duong chan troi: y=  1047px  >>> CHIA DOI KHUNG
+  Ba lop (tren/giua/duoi): sang149.6 bh0.27  sang120.2 bh0.24  sang144.3 bh0.26
+  Pixel toi (uoc luong tien canh):  33.3%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   535px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 127px
+   ! CHAN TROI GIUA KHUNG (860-1060) - nang ve 634 hoac ha ve 1286
+   ! TIEN CANH > 30% - che mat trung canh
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 4
+--- K15.png  (1530x2720)
+  Nhan vat (uoc luong): x=   593px  y=   567px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   -127px LECH   |  y moc  640 lech    -73px DAT
+  Ti le vang  : x moc  667 lech    -74px LECH   |  y moc  733 lech   -166px LECH
+  Duong chan troi: y=  1156px  moc 1280, lech -124px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang145.4 bh0.31  sang112.8 bh0.23  sang155.8 bh0.25
+  Pixel toi (uoc luong tien canh):  44.9%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   517px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 74px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 3
+--- K16.png  (1530x2720)
+  Nhan vat (uoc luong): x=   593px  y=  1224px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   -127px LECH   |  y moc 1280 lech    -56px DAT
+  Ti le vang  : x moc  667 lech    -74px LECH   |  y moc 1187 lech    +37px DAT
+  Duong chan troi: y=  1336px  moc 1280, lech +56px  DAT
+  Ba lop (tren/giua/duoi): sang134.0 bh0.28  sang152.2 bh0.30  sang120.3 bh0.21
+  Pixel toi (uoc luong tien canh):  28.2%  dat (muc tieu 8-18%)
+  Trong tam thi giac x=   557px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 74px
+
+
+Tong so loi: 2
+--- K17.png  (1530x2720)
+  Nhan vat (uoc luong): x=   762px  y=   483px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech    +42px DAT   |  y moc  640 lech   -157px LECH
+  Ti le vang  : x moc  667 lech    +95px LECH   |  y moc  733 lech   -250px LECH
+  Duong chan troi: y=  1649px  moc 1280, lech +369px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang123.6 bh0.34  sang123.8 bh0.22  sang166.5 bh0.22
+  Pixel toi (uoc luong tien canh):  42.9%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   529px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 1
+--- K18.png  (1530x2720)
+  Nhan vat (uoc luong): x=   614px  y=   949px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   -106px LECH   |  y moc  640 lech   +309px LECH
+  Ti le vang  : x moc  667 lech    -53px LECH   |  y moc  733 lech   +216px LECH
+  Duong chan troi: y=  1408px  moc 1280, lech +128px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang120.7 bh0.27  sang159.8 bh0.22  sang125.9 bh0.30
+  Pixel toi (uoc luong tien canh):  32.9%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   597px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 53px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 2
+--- K19.png  (1530x2720)
+  Nhan vat (uoc luong): x=   233px  y=   512px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   -127px LECH   |  y moc  640 lech   -128px LECH
+  Ti le vang  : x moc  413 lech   -180px LECH   |  y moc  733 lech   -221px LECH
+  Duong chan troi: y=   861px  >>> CHIA DOI KHUNG
+  Ba lop (tren/giua/duoi): sang155.8 bh0.23  sang124.0 bh0.27  sang126.9 bh0.29
+  Pixel toi (uoc luong tien canh):  36.5%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   565px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 127px
+   ! CHAN TROI GIUA KHUNG (860-1060) - nang ve 634 hoac ha ve 1286
+   ! TIEN CANH > 30% - che mat trung canh
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 4
+--- K20.png  (1530x2720)
+  Nhan vat (uoc luong): x=   572px  y=   724px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech   -148px LECH   |  y moc  640 lech    +84px LECH
+  Ti le vang  : x moc  667 lech    -95px LECH   |  y moc  733 lech     -9px DAT
+  Duong chan troi: y=   897px  >>> CHIA DOI KHUNG
+  Ba lop (tren/giua/duoi): sang115.1 bh0.30  sang149.2 bh0.24  sang142.0 bh0.25
+  Pixel toi (uoc luong tien canh):  32.6%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   506px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 95px
+   ! CHAN TROI GIUA KHUNG (860-1060) - nang ve 634 hoac ha ve 1286
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 4
+--- K21.png  (1530x2720)
+  Nhan vat (uoc luong): x=   720px  y=   597px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech     -0px DAT   |  y moc  640 lech    -43px DAT
+  Ti le vang  : x moc  667 lech    +53px LECH   |  y moc  733 lech   -136px LECH
+  Duong chan troi: y=  1601px  moc 1280, lech +321px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang144.0 bh0.26  sang132.3 bh0.23  sang137.7 bh0.29
+  Pixel toi (uoc luong tien canh):  34.7%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   531px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 1
+--- K22.png  (1530x2720)
+  Nhan vat (uoc luong): x=   699px  y=   576px   [do anh chi dinh]
+  Mot phan ba : x moc  720 lech    -21px DAT   |  y moc  640 lech    -64px DAT
+  Ti le vang  : x moc  667 lech    +32px DAT   |  y moc  733 lech   -157px LECH
+  Duong chan troi: y=   788px  moc 640, lech +149px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang145.5 bh0.24  sang133.3 bh0.25  sang127.8 bh0.30
+  Pixel toi (uoc luong tien canh):  37.0%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   580px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! TIEN CANH > 30% - che mat trung canh
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 2
+--- K23.png  (1530x2720)
+  Nhan vat (uoc luong): x=   508px  y=   767px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   +148px LECH   |  y moc  640 lech   +127px LECH
+  Ti le vang  : x moc  413 lech    +95px LECH   |  y moc  733 lech    +34px DAT
+  Duong chan troi: y=  1420px  moc 1280, lech +140px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang136.4 bh0.22  sang165.5 bh0.20  sang104.6 bh0.38
+  Pixel toi (uoc luong tien canh):  35.2%  >>> TIEN CANH CHE QUA NHIEU
+  Trong tam thi giac x=   576px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! NHAN VAT GIUA KHUNG (x 486-594) - doi may ngang
+   ! x lech ca hai he, gan nhat 95px
+   ! TIEN CANH > 30% - che mat trung canh
+
+
+Tong so loi: 3
+--- K24.png  (1530x2720)
+  Nhan vat (uoc luong): x=   148px  y=  1105px   [do anh chi dinh]
+  Mot phan ba : x moc  360 lech   -212px LECH   |  y moc 1280 lech   -175px LECH
+  Ti le vang  : x moc  413 lech   -265px LECH   |  y moc 1187 lech    -82px LECH
+  Duong chan troi: y=  1637px  moc 1280, lech +357px  chap nhan duoc
+  Ba lop (tren/giua/duoi): sang117.6 bh0.27  sang124.7 bh0.27  sang116.1 bh0.25
+  Pixel toi (uoc luong tien canh):  26.1%  dat (muc tieu 8-18%)
+  Trong tam thi giac x=   496px  can (454-626)
+  Hop an toan x 60-910, y 190-1430: nhan vat NAM TRONG
+   ! x lech ca hai he, gan nhat 212px
+   ! BA LOP CUNG MOT DO BAO HOA - hau canh phai bac di 0,10-0,18
+
+
+Tong so loi: 2

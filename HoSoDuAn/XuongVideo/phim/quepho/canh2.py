@@ -104,7 +104,7 @@ def _hcn(x, y, w, h, mau, net=N_CHINH, r=0, mo=None):
 
 
 # ---------------------------------------------------------------- trong nha
-def _nen_tuong(mau_tuong='#EDE4CE', mau_san='#C9A678', y_san=None):
+def _nen_tuong(mau_tuong='#F0E9D8', mau_san='#D5C4A4', y_san=None):
     """Phong trong nha: tuong tren, san duoi, chan tuong."""
     ys = y_san if y_san else H * 0.52
     g = (f'<rect x="0" y="0" width="{W}" height="{ys:.0f}" fill="{mau_tuong}"/>'
@@ -116,7 +116,7 @@ def _nen_tuong(mau_tuong='#EDE4CE', mau_san='#C9A678', y_san=None):
 def chuong_bo(bo=TROI_NGAY):
     """Chuong bo TRONG: cot go, rom nen, mang an can, dinh treo tren cot."""
     ys = H * 0.50
-    g = _nen_tuong('#C9B088', '#B9975E', ys)
+    g = _nen_tuong('#D7C8A6', '#C6B48C', ys)
     # vach go doc
     for i in range(9):
         x = i * (W / 8.0)
@@ -181,7 +181,7 @@ def chuong_bo(bo=TROI_NGAY):
 def lop_hoc(bo=TROI_NGAY):
     """Lop hoc que: bang den lon, ban go, cua so sang."""
     ys = H * 0.54
-    g = _nen_tuong('#E8F0E2', '#C8A87A', ys)
+    g = _nen_tuong('#E6ECE4', '#CDC3AE', ys)
     g += _hcn(W * 0.08, H * 0.14, W * 0.58, H * 0.26, '#2C3A33', N_CHINH, 8)
     g += _hcn(W * 0.08, H * 0.40, W * 0.58, 20, '#8B5F39', N_XA)
     for i, l in enumerate((0.74, 0.52, 0.64, 0.38)):     # chu phan tren bang
@@ -269,6 +269,29 @@ def cong_truong(bo=TROI_NGAY):
           f'<line x1="{W*0.55:.0f}" y1="{H*0.86:.0f}" x2="{W*0.62:.0f}" '
           f'y2="{H*0.90:.0f}" stroke="#8A9299" stroke-width="8" '
           f'stroke-linecap="round"/>')
+    # CAN CAU THAP: thu nhin mot cai la biet ngay day la cong truong
+    cx, cy = W * 0.86, CHAN_TROI - 330
+    g += (f'<line x1="{cx:.0f}" y1="{cy:.0f}" x2="{cx:.0f}" y2="{CHAN_TROI-60:.0f}" '
+          f'stroke="#E0A32E" stroke-width="18" stroke-linecap="round"/>')
+    for i in range(4):                         # gian thap: cheo qua cheo lai
+        yy = cy + i * 100
+        g += (f'<path d="M{cx-9:.0f},{yy:.0f} l18,52 m0,-52 l-18,52" '
+              f'fill="none" stroke="#E0A32E" stroke-width="5" opacity="0.9"/>')
+    g += (f'<line x1="{W*0.24:.0f}" y1="{cy-26:.0f}" x2="{W*0.93:.0f}" '
+          f'y2="{cy-26:.0f}" stroke="#E0A32E" stroke-width="15" '
+          f'stroke-linecap="round"/>'                      # can ngang
+          f'<path d="M{cx:.0f},{cy-26:.0f} l{-W*0.14:.0f},{-120:.0f} '
+          f'l{W*0.11:.0f},0" fill="none" stroke="#E0A32E" stroke-width="7"/>'
+          f'<line x1="{W*0.34:.0f}" y1="{cy-20:.0f}" x2="{W*0.34:.0f}" '
+          f'y2="{cy+210:.0f}" stroke="#55595C" stroke-width="5"/>'   # day cap
+          f'<rect x="{W*0.30:.0f}" y="{cy+210:.0f}" width="{W*0.08:.0f}" '
+          f'height="52" rx="6" fill="#8A6B3C" stroke="{NET}" '
+          f'stroke-width="{N_CHINH:.1f}"/>')                          # kien hang treo
+    # tang tren cung XAY DO: lo gach, chua trat
+    for c_ in range(9):
+        for r_ in range(3):
+            g += _hcn(W*0.12 + c_*W*0.085 + (W*0.042 if r_ % 2 else 0),
+                      CHAN_TROI - 470 + r_*30, W*0.078, 26, '#A8583E', N_XA, 2)
     return g
 
 

@@ -1,0 +1,98 @@
+[watch] working dir: C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96
+[watch] checking metadata/captions via yt-dlp…
+[watch] downloading media…
+[watch] local WhisperX small transcription; CPU runs may take several minutes.
+[whisperx] Using cache found in C:\Users\Admin/.cache\torch\hub\snakers4_silero-vad_master
+
+# watch: video report
+
+- **Source:** https://vt.tiktok.com/ZSGCdgs2c/
+- **Local media:** `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\download\run-v4tnrhst\video.mp4`
+- **Title:** Giữa biển nước ngập làng, bếp nhà ông bà vẫn đỏ lửa. Thùng phuy kín d...
+- **Uploader:** radakhampha
+- **Duration:** 01:13 (72.9s)
+- **Resolution:** 1080x1920 (hevc)
+- **Detail:** balanced
+- **Frames:** 60 selected from 60 candidates (uniform fallback, full range, budget 60, cap 100)
+- **Frame size:** max 512px wide, max 1998px tall
+- **Transcript:** 3 segments (via whisper (whisperx small, language auto (unverified)))
+
+## Frames
+
+Frames live at: `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames`
+
+**Read each frame path below with the Read tool to view the image.** Frames are in chronological order; `t=MM:SS` is the absolute timestamp in the source video.
+
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0001.jpg` (t=00:00, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0002.jpg` (t=00:01, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0003.jpg` (t=00:02, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0004.jpg` (t=00:04, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0005.jpg` (t=00:05, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0006.jpg` (t=00:06, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0007.jpg` (t=00:07, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0008.jpg` (t=00:09, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0009.jpg` (t=00:10, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0010.jpg` (t=00:11, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0011.jpg` (t=00:12, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0012.jpg` (t=00:13, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0013.jpg` (t=00:15, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0014.jpg` (t=00:16, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0015.jpg` (t=00:17, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0016.jpg` (t=00:18, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0017.jpg` (t=00:19, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0018.jpg` (t=00:21, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0019.jpg` (t=00:22, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0020.jpg` (t=00:23, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0021.jpg` (t=00:24, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0022.jpg` (t=00:26, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0023.jpg` (t=00:27, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0024.jpg` (t=00:28, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0025.jpg` (t=00:29, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0026.jpg` (t=00:30, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0027.jpg` (t=00:32, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0028.jpg` (t=00:33, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0029.jpg` (t=00:34, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0030.jpg` (t=00:35, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0031.jpg` (t=00:36, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0032.jpg` (t=00:38, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0033.jpg` (t=00:39, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0034.jpg` (t=00:40, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0035.jpg` (t=00:41, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0036.jpg` (t=00:43, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0037.jpg` (t=00:44, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0038.jpg` (t=00:45, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0039.jpg` (t=00:46, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0040.jpg` (t=00:47, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0041.jpg` (t=00:49, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0042.jpg` (t=00:50, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0043.jpg` (t=00:51, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0044.jpg` (t=00:52, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0045.jpg` (t=00:53, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0046.jpg` (t=00:55, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0047.jpg` (t=00:56, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0048.jpg` (t=00:57, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0049.jpg` (t=00:58, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0050.jpg` (t=01:00, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0051.jpg` (t=01:01, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0052.jpg` (t=01:02, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0053.jpg` (t=01:03, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0054.jpg` (t=01:04, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0055.jpg` (t=01:06, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0056.jpg` (t=01:07, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0057.jpg` (t=01:08, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0058.jpg` (t=01:09, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0059.jpg` (t=01:10, reason=uniform)
+- `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96\frames\frame_0060.jpg` (t=01:12, reason=uniform)
+
+## Transcript
+
+_Source: whisper (whisperx small, language auto (unverified))._
+
+```
+[00:00] giữa biển nước minh mong ngập lạng, bếp nhà ông bà vẫn đỏ lửa. Vùng tân hóa, quảng bình cũ, nằm lọt giữa vòng núi đá vôi. Mưa đổ ao ao mà nước chỉ thoát qua hàng nên rừng rất nhanh. Trước đây, hệ lũ về, ông bà khôn thốc lên gác rồi chạy vào núi. Lũ năm 2010, nước ngập quá nóc nhà, không ai kịp chở tay. Ông bà thoát nạn, nhưng thốc gạo, gia sản đều trôi theo nước. Từ đó, người tân hóa nghĩ cách cho căn nhà đi theo nước. Ban đầu, ông bà đóng bè gỗ nhưng bè trong trành khó trở đồ.
+[00:29] Ông đậy kín nắp thùng phi rỗng rồi buộc chặt dưới sản gỗ. Thùng kín chứa, đây không khí sẽ đẩy canh nhà nổi bập bình. Nhà nổi được rồi, nhưng gióng nước quần quận dễ cuốn nhà đi. Ông chuồn cột thép chắc quanh nhà, gắn vòng sắt ôm lấy cột. Nước dâng thì nhà trượt dọc theo cột mà lên, không trôi đi đâu. Trong nhà, ông bà tích sẵn gạo, nước, củi khô đủ dùng ca toàn. Lợn gà có nhà nổi nhỏ bên cạnh, châu bò được lùa lên núi sớm. Trước mỗi mùa mưa, ông bà luôn kiểm tra kỹ thùng, dây và cột. Có nhà phao rồi
+[00:59] Chính quyền gọi sơ tán thì ông bà vẫn đi ngay. Lũ giút, nhà hạ về chỗ cũ, ông bà dọn buồn rồi giao vụ mới. Từ vai căn thử nghiệm, nay cả vùng có hơn 500 nhà phào. Rồi mua mưa sau, bạn ghé tân hóa sẽ thấy điều lạ là...
+```
+
+---
+_Work dir: `C:\Users\Admin\AppData\Local\Temp\watch-5jdzaf96` — delete when done._

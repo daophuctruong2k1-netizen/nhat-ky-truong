@@ -18,8 +18,8 @@ Mẫu mỗi việc:
 | Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình nhiều tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Tập 1 đã đăng TikTok 10/12; Tập 2 ghép xong full + bìa + cap (12/12); Tập 3: 24/24 ảnh, video 19/24 (14/12), đợi Gemini hồi lượt | 14/12/2026 |
 | Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026 | Đăng lại 5 phim lên kênh mới, cách nhau 1h30 | 🟡 làm hồ sơ kiếm tiền, chờ phép thử đăng tay | 17/12: hướng dẫn anh đăng ký bật kiếm tiền + soạn đoạn giới thiệu kênh; viết cap cho 8 video (`_CAP_DANG_PAGE`); can anh chưa lập page mới, đăng tay 1 tập xem view 24 giờ trước | 17/12/2026 |
 | Phim "Người Ngoài" — dự án mới, bắt đầu 14/12/2026 | Phim tranh chấp đất bố mẹ để lại (học kênh "Chồng ơi là chồng") | 🟡 Tập 1 xong bản tạm, anh chê nhân vật/thoại → gác lại | Đủ 18 clip + ghép full (92 MB) + cap TikTok; chỉ đăng tạm TikTok, không YouTube | 15/12/2026 |
-| Phim "Sổ Tang" — dự án mới, bắt đầu 15/12/2026 | Phim drama gia đình (anh cả giữ sổ tiền phúng điếu của em út) | 🟢 đang chạy | Tập 2 đủ 24/24 clip → ghép full 3p51 (134 MB), độ nét 4,55 vượt chuẩn không cần ESRGAN; Tập 1 bản nét xong (3,41); Tập 3 có kịch bản 24 cảnh + 27 ảnh + 11/24 clip rồi hết hạn mức tuần Claude | 17/12/2026 |
-| Kênh "Nay Có Chuyện Gì" (kể chuyện tin chính thống) — dự án mới, bắt đầu 15/12/2026 | Kênh TikTok + YouTube kể chuyện đa chủ đề, giọng OmniVoice nam miền Bắc | 🟢 đang chạy | Chốt quy trình đăng (hoàn chỉnh → YouTube → tách Short → đăng luôn, không hẹn giờ); video 3 quê–phố xuất 85 MB nhưng bị chê nặng → dựng lại 16 bối cảnh, viết bộ tự kiểm `kiemtra.py` 7 luật; 18/12 đang làm nền 3 chiều | 18/12/2026 |
+| Phim "Sổ Tang" — dự án mới, bắt đầu 15/12/2026 | Phim drama gia đình (anh cả giữ sổ tiền phúng điếu của em út) | 🟢 đang chạy | Tập 3 đủ 24/24 clip → ghép full `SoTang_Tap3_FULL.mp4` 128 MB (18/12) kèm cap; Tập 4 có kịch bản 24 cảnh + luật bố cục + 24 ảnh + 24 lệnh + 13/24 clip, dừng vì cạn lượt cả 5 tài khoản Gemini | 18/12/2026 |
+| Kênh "Nay Có Chuyện Gì" (kể chuyện tin chính thống) — dự án mới, bắt đầu 15/12/2026 | Kênh TikTok + YouTube kể chuyện đa chủ đề, giọng OmniVoice nam miền Bắc | 🟢 đang chạy | Video quê–phố: xong nền 3 chiều 8 bối cảnh + bản `QUEPHO_FULL` 6p13 (540×960), nhưng bị chê dựng thiếu người (bảng 104 câu có 9 nhân vật / 41 hành động, 41 câu số liệu không lên hình) → đóng gói nhờ ChatGPT dựng lại phần hình, chia việc với Codex trong `hoathinh3d\CHUNG` | 18/12/2026 |
 | Kho Web — dự án mới, bắt đầu 15/12/2026 | Cất các trang web đã làm để sau mở lại hoặc sửa thành web khác | ✅ dùng được | `Pictures\KhoWeb` + `MoWeb.bat`; trang 1: Cà Phê Mộc 9 trang chạy thật | 15/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
 | VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 09/12/2026 |
@@ -27,7 +27,7 @@ Mẫu mỗi việc:
 | VINEX — chuyển phòng agent sang máy chủ chạy 24/24 — dự án mới, bắt đầu 05/12/2026 | Tắt máy nhà vẫn dùng được app điện thoại VINEX | 🟡 đã viết công cụ, chờ anh thực hiện | Viết bộ đóng gói + cài máy chủ (`_ChuyenSangMayChu\`) và 3 điểm dễ sập cần kiểm trước | 05/12/2026 |
 | Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟢 đang dùng, thêm nhân viên mới | Thêm agent `phim-dangfb`, `phim-dangyoutube` (đăng FB/YouTube riêng sau khi đã đăng TikTok) + `phim-xuhuong` (chờ dán vào `.claude\agents`); thêm toà nhà "Văn phòng Truyền thông" + hệ sao/cấp bậc `CapBac.json` cho văn phòng 3D; toà nhà đang bị lệch ra ngoài hàng rào, đang sửa | 08/12/2026 |
 | Phòng Agent dạy AI (kênh dạy người Việt dùng AI miễn phí) — dự án mới, bắt đầu 07/12/2026 | Văn phòng 22 agent chạy ẩn 100% tự động (không chờ duyệt) cho một kênh mới chưa đặt tên | 🟡 dựng xong khung, CHƯA chạy thật | Kiểm kê 08/12 phát hiện: 0 task lịch Windows thật, cấu hình còn `CHUA_DIEN` tên kênh/kênh mạng xã hội, mọi thư mục sản phẩm rỗng — chỉ có 1 lượt thử khô 07/12 | 08/12/2026 |
-| Sản phẩm web "Làm Phim AI tự động" để bán cho khách — dự án mới, bắt đầu 07/12/2026 | Đóng công nghệ Phòng agent Làm Phim thành web bán cho khách, khách bấm nút ra thẳng phim hoàn chỉnh, không qua duyệt tay | 🟡 đang dựng, chờ đo giá thật | Dựng đủ bộ web `WebLamPhim` (server.js, web/index.html, theloai.js, tracuu.html, apimart.js, BangGia.json); chốt mô hình khách dùng tài khoản APIMart của chính khách; giá APIMart công bố 3 nơi chênh 3 lần, chưa chạy thử | 17/12/2026 |
+| Sản phẩm web "Làm Phim AI tự động" để bán cho khách — dự án mới, bắt đầu 07/12/2026 | Đóng công nghệ Phòng agent Làm Phim thành web bán cho khách, khách bấm nút ra thẳng phim hoàn chỉnh, không qua duyệt tay | 🟡 bản demo đã giao dev, chờ lên tên miền | Làm 19 ảnh thể loại + 6 ảnh phong cách bằng Claude in Chrome; lọc sạch thông tin nội bộ (tên nhà cung cấp, giá vốn đô, lệnh gốc 6 phong cách) khỏi bản công khai; đóng gói `XuongPhimAI_demo.zip` 430 KB + tờ hướng dẫn nginx/SSL/DNS; chốt tên miền `phim.veltrix.vn` | 18/12/2026 |
 | Phần mềm "trực page" bán cho khách — dự án mới, bắt đầu 07/12/2026 | Đóng công nghệ trực page VINEX thành phần mềm bán cho chủ shop khác: phỏng vấn 12 câu rồi tự sinh sổ tay tư vấn bán hàng | 🟡 đang dựng demo | Demo 3 tab (Nạp/Sổ tay/Thử) chạy ở cổng 7801, thử câu hỏi thật trả lời tốt; thêm file nối Facebook thật (`fb\graph.js`, `webhook.js`, `trucpage.js`) + bộ test | 08/12/2026 |
 | n8n Xưởng Video | Tự động hoá quy trình làm phim | ⏸ tạm dừng | WF1–WF6 đã bật, chờ dọn bản lỗi cũ | 11/11/2026 |
 | Kênh "Nhật Ký AI" / VX-5 100 ngày | Kênh TikTok host AI "Mi" | 🟡 chờ anh chọn hướng | 4 video đã đăng, hạn 30/11 đã qua | – |
@@ -36,18 +36,21 @@ Mẫu mỗi việc:
 | Veltrix — video "hậu trường dựng web" cho khách (kênh TikTok "LƯỜI") — dự án mới, bắt đầu 05/12/2026 | Video kiểu @hieulab3 quảng bá dịch vụ làm web Veltrix | 🟢 đang chạy | Bản v17 cho Thuận Thiên Shop đã đăng lên TikTok, cap mời khách nhắn tin làm web | 07/12/2026 |
 | Danh mục công cụ Veltrix (GitHub `veltrix-technology/veltrix-tool-catalog`) — dự án mới, bắt đầu 04/12/2026 | Công ty Veltrix Technology theo dõi danh mục công cụ nội bộ | ✅ PR #2 đã merge | Thêm `QUYTRINH.md` + 3 công cụ nội bộ + Video Studio/Flow/Nhật Ký AI vào `PRODUCTS.md` | 04/12/2026 |
 | Video "dựng web cà phê" kênh Kỹ Sư Lười/LƯỜI — dự án mới, bắt đầu 14/12/2026 | Video quảng bá dịch vụ làm web | 🟡 xong video, chờ anh xem/đăng | Video 1:49 + bìa + bản Desktop | 14/12/2026 |
-| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi hoạt động 17/12 + 18/12/2026 (phiên 17:00 ngày 17/12 gãy vì hết hạn mức tuần, chạy bù sáng 18/12) | 18/12/2026 |
+| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi đủ ngày 18/12/2026 cho cả 2 luồng (6 phiên/tab), gom hồ sơ dự án và đẩy GitHub | 18/12/2026 |
 | Tái cơ cấu 3 phòng agent (VELTRIX) — dự án mới, bắt đầu 08/12/2026 | Kiểm kê + dọn chồng chéo giữa 3 phòng agent trên máy (A 22 vai trò chưa chạy, B VINEX+Làm Phim đang chạy thật, C film-ai-studio chưa rõ) theo đề xuất từ báo cáo Codex/ChatGPT | 🟡 đang làm, mới xong phòng B | Kiểm kê xong cả 3 phòng, vạch ra báo cáo Codex sai 2 điểm; làm 4 việc cho phòng B (vinex-master, trần an toàn, sổ bài học, sao lưu); phòng A/C chưa quyết hướng | 08/12/2026 |
 
-## Việc đang mở (cập nhật 18/12/2026)
-| Phim "Sổ Tang" Tập 3 — quay nốt C12–C24 (đã có 11/24), rồi ghép full + cap | – | 🟡 đang chạy |
+## Việc đang mở (cập nhật 18/12/2026, 17:00)
+| Phim "Sổ Tang" Tập 4 — quay C03 (ảnh K03 đã vẽ lại) rồi C15→C24, ghép full + cap | – | 🟡 13/24 clip, chờ Gemini hồi lượt |
+| Phim "Sổ Tang" Tập 3 — đã ghép full 128 MB + cap, chờ anh đăng TikTok | – | 🟡 chờ anh đăng |
 | Phim "Sổ Tang" Tập 2 — đã ghép full 134 MB, độ nét 4,55; chờ anh đăng TikTok (file trên máy, quá 30 MB không gửi qua điện thoại) | – | 🟡 chờ anh đăng |
 | Page Chuyện Làng Việt — anh đăng TAY một tập rồi xem view sau 24 giờ, xong mới quyết lập page mới hay không | – | 🟡 chờ anh làm |
 | Page Chuyện Làng Việt — hồ sơ bật kiếm tiền: anh dán đoạn giới thiệu đã soạn và gửi đăng ký | – | 🟡 chờ anh làm |
-| Video quê–phố kênh "Nay Có Chuyện Gì" — sửa nốt phần hình (nền 3 chiều, bảng số sai, HUD chồng chữ), giữ nguyên nội dung và giọng đọc | – | 🟡 đang sửa |
+| Video quê–phố kênh "Nay Có Chuyện Gì" — anh thả `GOI_VE_QUEPHO_gon.zip` + `LOI_NHAN_DAN_VAO_CHATGPT.txt` (trên Desktop) vào ChatGPT để nó dựng lại phần hình; Claude lo 41 cảnh số liệu + ghép | – | 🟡 chờ anh gửi ChatGPT |
+| Video quê–phố — chờ anh cho biết Codex chạy thẳng trên máy này hay anh chuyển file bằng tay | – | 🟡 chờ anh trả lời |
 | Web "Làm Phim AI tự động" — chờ anh quyết có nạp ít tiền chạy thử 1 clip để đo giá API thật không (APIMart công bố 3 giá chênh 3 lần) | – | 🟡 chờ anh quyết |
+| Web "Xưởng Phim AI" — dev thêm bản ghi A `phim` + block nginx cho `phim.veltrix.vn`; bản chạy thật còn thiếu phần đăng nhập | – | 🟡 chờ dev |
 | Ổ C/D — anh bấm Empty Recycle Bin (5,6 GB) + xoá `D:\VoiceStudio` (1,2 GB); rồi chọn 1 trong 4 chỗ lớn (Riot Games 58 GB / điểm khôi phục ~46 GB / pagefile+hiberfil 18,9 GB) | – | ⛔ Claude bị chặn, cần anh |
-| Ổ C/D — hết rác để xoá: máy tự sinh 1–2 GB/giờ (nhật ký phiên nhúng ảnh base64), dọn rác không theo kịp | – | 🟡 chờ anh quyết |
+| Ổ C/D — chờ anh quyết: có xoá 432 file nhật ký phiên cũ hơn 11/12 (2.390 MB) không; `D:\Zalo Data` 6,6 GB thì anh tự xoá vì lệnh xoá bị hệ thống an toàn chặn (hiện ổ C 6,89 GB, ổ D 0,84 GB) | – | 🟡 chờ anh quyết |
 | Facebook Chuyện Làng Việt — tìm đường đăng video (API lỗi ProcessingFailedError), kiểm bài bằng nick ngoài | – | 🟡 vướng |
 | Phim "Người Ngoài" Tập 1 — anh đăng tạm TikTok; làm lại tạo hình nhân vật khi quay lại truyện này | – | 🟡 gác lại 15/12 |
 | Phim "Sổ Tang" Tập 1 — đã xong 24/24 clip, anh đăng TikTok 16/12 | – | ✅ xong |
@@ -105,10 +108,36 @@ Mẫu mỗi việc:
 
 ## 18/12/2026
 
-### Mở máy chạy tiếp, chưa có kết quả đo được  [🟡 đang làm]
-- Kế hoạch: anh nhắn "tiếp tục làm đi" lúc 08:51 vào tab "Làm phim" và tab "Kênh youtube".
-- Kết quả: tab Kênh youtube bắt đầu dựng nền 3 chiều cho video quê–phố (`XuongVideo\phim\quepho\nen3d_ghep.py`, thư mục `ba_chieu`, `canh2.py`, `phim.html`); tab Làm phim quay lại Tập 3 Sổ Tang. Chạy bù phiên nhật ký 17/12 bị gãy.
-- Việc tiếp: xong nền 3 chiều thì dựng lại video quê–phố; quay nốt C12–C24 Tập 3 Sổ Tang.
+### Phim "Sổ Tang" — ghép trọn Tập 3, mở Tập 4 đi được 13/24 clip  [🟢 đang chạy]
+- Kế hoạch: quay nốt C12–C24 Tập 3 → ghép full → viết cap; xong thì mở thẳng Tập 4.
+- Kết quả (hôm nay làm thêm được gì):
+  - Tập 3 đủ **24/24 clip** → `XuongPhim\SoTang\ghep\SoTang_Tap3_FULL.mp4` (128 MB, xong 10:36). Cap ngắn đã viết gửi anh.
+  - Tập 4: `KichBan_Tap4.md` 24 cảnh + `LuatBoCuc_Tap4.md` (mỗi cảnh một tiền cảnh riêng, hậu cảnh bạc đi, 4 mốc giờ rõ rệt); **24 ảnh K01–K24** (1530×2720); **24 lệnh video** đã soạn và soát bằng máy đủ 4 phép; **13/24 clip** quay xong (C01, C02, C04→C14).
+  - Đo được bằng số: Hydrogen không kém Neon — C14 đạt 4,95 và C12 đạt 3,26, trong khi Neon C02 chỉ 2,42 → bỏ ý định quay lại 5 clip Hydrogen.
+- Đang vướng: **C03 bị Gemini chặn 4 lần** (báo "real people") vì ảnh K03 vẽ tay quá giống tay thật → đã vẽ lại thành tay đất nặn, chưa kịp quay. **Cả 5 tài khoản Gemini hết lượt video** (2 Pro hết Neon, 2 Plus hết 3 lượt Hydrogen/ngày, 1 miễn phí khoá hẳn). C14 chỉ ra 13 vạch phấn thay vì 15.
+- Việc tiếp: mai lượt hồi thì quay C03 bằng ảnh mới trước, rồi C15→C24, ghép trọn tập, đo độ nét, viết cap. Tập 2 và Tập 3 chờ anh đăng TikTok.
+
+### Kênh "Nay Có Chuyện Gì" — video quê–phố: dựng nền 3 chiều, chốt nhờ ChatGPT dựng lại phần hình  [🟡 làm lại phần hình]
+- Kế hoạch: sửa nốt phần hình (nền 3 chiều, số liệu, HUD chồng chữ), giữ nguyên nội dung và giọng đọc.
+- Kết quả: bộ dựng nền 3 chiều `XuongVideo\phim\quepho\ba_chieu\` + **8 bối cảnh** trong `hoathinh3d\public\nen`; tải 2 bộ kit hoạt hình về (`cartoon-shorts-kit`, `claude-animated-shorts`) và dựng lại phim bằng Remotion: `QUEPHO_FULL.mp4` 6 phút 13 giây (540×960, 129 MB) + `QUEPHO_V2`, `QUEPHO_NEN`, `QUEPHO_V3` và các bản nhẹ. Tự viết thêm 2 skill `bo-cuc-khung-hinh`, `phoi-mau-que-pho` và cập nhật `phoi-mau-dien-anh`.
+- Đang vướng: anh chê dựng thiếu người — cả phim chỉ có 1 người đứng khoanh tay, trong khi bảng 104 câu có **9 nhân vật, 41 hành động, 15 bối cảnh**, và **41/104 câu là số liệu** không thể hiện gì trên hình. Chưa xuất được bản 1080×1920 vì ổ C còn 5,4 GB / ổ D 0,8 GB, phải hạ xuống 2 luồng và nửa độ phân giải.
+- Việc tiếp: anh thả `GOI_VE_QUEPHO_gon.zip` + `LOI_NHAN_DAN_VAO_CHATGPT.txt` (trên Desktop) vào ChatGPT để nó dựng lại phần hình, giữ nguyên giọng và nội dung. Đã lập `hoathinh3d\CHUNG\` (`PHAN_CONG.md`, `SO_DO.md`, `NHAT_KY.md`) chia việc: Codex lo vẽ người + 38 cảnh diễn, Claude lo 41 cảnh số liệu + ghép phim. Còn chờ anh trả lời: Codex chạy thẳng trên máy này hay anh chuyển file bằng tay.
+
+### Sản phẩm web "Xưởng Phim AI" bán cho khách — đóng gói bản demo giao dev  [🟡 chờ dev đưa lên VPS]
+- Kế hoạch: làm giao diện có ảnh đúng thể loại, giấu thông tin nội bộ, đóng gói cho dev công ty đưa lên tên miền để khách xem.
+- Kết quả: 19 ảnh thể loại + 6 ảnh phong cách tự tạo bằng Claude in Chrome; `theloai.js`, `LuatLamPhim.json`, `CauHinh.json`. **Lọc sạch thông tin nội bộ** khỏi bản công khai: tên nhà cung cấp Kie.ai, giá vốn đô ($3,91/tập), và toàn bộ lệnh gốc tiếng Anh của 6 phong cách từng nhúng trong mã nguồn trang. Gói giao dev: `WebLamPhim\XuongPhimAI_demo.zip` 430 KB (25 file, trang tĩnh thuần) + tờ `DOC-TRUOC-KHI-DAY-LEN.txt` có sẵn cấu hình nginx, lệnh SSL, cách trỏ DNS.
+- Đang vướng: hệ thống làm phim THẬT chưa đưa lên VPS được — đang chạy trên máy, chỉ nghe 127.0.0.1 và **chưa có phần đăng nhập**. Dev tưởng "VPS không hỗ trợ .io.vn"; đã giải thích và chốt dùng `phim.veltrix.vn`.
+- Việc tiếp: dev thêm bản ghi A `phim` trỏ về IP VPS trong Cloudflare + block nginx (giống `sanpham.veltrix.vn`). Khi anh cần bán thật thì làm phần đăng nhập.
+
+### Dọn ổ đĩa — thêm 1,6 GB, xoá Zalo bị chặn  [🟡 còn chờ anh quyết]
+- Kế hoạch: tìm chỗ xoá được để đủ chỗ render bản 1080×1920.
+- Kết quả: dọn **1.592 MB** (file tạm cũ hơn 1 ngày 855 MB, cache Chrome 292 MB, thumbcache 253 MB, cache Edge 192 MB) → ổ C lên 10.098 MB lúc trưa. Quét xác nhận **không còn thư mục nào từ 150 ảnh trở lên** — luật chống đọng khung hình ghi hôm 17/12 có tác dụng. Bên `Downloads_cu` chỉ xoá clip lẻ tên mã máy sinh, giữ nguyên catalogue VINEX và 2 gói Gemini Tết theo lệnh của anh.
+- Đang vướng: lệnh xoá `D:\Zalo Data` (6,6 GB) **bị hệ thống an toàn của Claude Code chặn**. Cuối ngày ổ C còn 6,89 GB, ổ D còn 0,84 GB (99% đầy).
+- Việc tiếp: chờ anh trả lời có xoá 432 file nhật ký phiên cũ hơn 11/12 (2.390 MB) không; Zalo thì anh tự xoá trong máy.
+
+### Dịch video nước ngoài (việc vặt) — thêm 7 đợt  [✅ xong trong ngày]
+- Kết quả: dịch và lồng phụ đề Việt `_thamkhao_xhs\batch3` → `batch9`, khoảng 25 video (09:45–13:14).
+- Việc tiếp: không có; đây là việc vặt tạm, không dính kênh Kỹ Sư Lười.
 
 ## 17/12/2026
 
