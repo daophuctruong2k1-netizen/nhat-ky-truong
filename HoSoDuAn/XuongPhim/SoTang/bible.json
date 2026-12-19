@@ -1,325 +1,356 @@
 {
-  "ma": "SoTang",
-  "ten": "Sổ Tang",
-  "deTai": "Anh em ruột tranh chấp tiền phúng điếu ngay hôm mở cửa mả bố (anh Trương chốt 15/12/2026).",
-  "soTap": 4,
-  "clipMoiTap": "24 cảnh x 10 giây = 230,8 giây/tập sau khi nối xfade 0,4s, tức 3 phút 51 — BẰNG ĐÚNG Tiệm Vàng Cô Bảy. Anh Trương chốt 15/12/2026: tập mới không được ngắn hơn phim cũ. Căn cứ thêm: 8 video AI gia đình ăn khách nhất đo được hôm đó (100K-739K view) đều dài 11-21 phút.",
-  "tomTat": "Thắng (34) con út, vay 54 triệu lo trọn đám tang bố. Hôm mở cửa mả, anh cả Khang (45) giữ cuốn sổ ghi tiền phúng điếu, tuyên bố 'khách của ai phần người ấy' và không đưa sổ cho ai xem. Chị giữa Hoa (38) đứng giữa, can thì bị cả hai gạt ra mép. Bà cô họ (62) bênh Khang cho phải lẽ làng, rồi chính bà vô tình lật tẩy: nhà bà viếng năm triệu mà sổ ghi hai. Khán giả biết từ giây 24 rằng cuốn sổ đã bị xé mất ba trang — Thắng không biết. Đêm đó Thắng ngồi một mình ngoài hiên nhận tin đòi nợ còn ba ngày, sau lưng anh Khang đang đốt mấy tờ giấy trong chậu than.",
-  "ketPhim": "Đêm, hiên nhà. Thắng ngồi quay lưng về phía cửa sổ, điện thoại áp tai. Qua ô cửa sổ sau lưng anh, bóng KHANG đang thả mấy tờ giấy vào chậu than, giấy cong lên cháy. Thắng không quay lại. Cắt đen.",
-  "tenPhim_baNghia": "Sổ Tang — (1) cuốn sổ ghi tiền phúng điếu; (2) cuốn sổ ghi nợ của riêng một nhà (54 triệu Thắng vay); (3) cuốn sổ tang chứng của một tội đã bị xé mất ba trang.",
-  "doVatXuyenSuot": {
-    "cuốn sổ tang": "VẬT CHỨNG CHÍNH. Sổ khổ A5 bìa giấy cứng màu NÂU ĐẤT bạc, gáy khâu chỉ, bốn góc sờn trắng, ruột giấy kẻ ô ngà, có nét mực xanh viết thành cột — TUYỆT ĐỐI KHÔNG đọc được chữ, chỉ thấy nét mực và đường kẻ cột. Đặc điểm BẮT BUỘC: sát gáy sổ còn GÂN GIẤY RĂNG CƯA của BA TRANG ĐÃ BỊ XÉ, mép rách xơ, lệch nhau. Phải nằm rõ và lớn trong khung ở C03 (cận đồ vật, gió lật trang, thấy gân giấy) và C11 (đại cận bàn tay Khang siết sổ, mép giấy xé lòi ra giữa các ngón). Các cảnh khác: trên tay trái Khang, úp xuống.",
-    "tập hoá đơn của Thắng": "Một xấp giấy mỏng nhiều cỡ (giấy than, giấy biên nhận, phiếu viết tay) kẹp bằng cái kẹp sắt, mép quăn, có tờ thò ra ngoài. Màu trắng ngà và hồng nhạt. KHÔNG đọc được chữ, chỉ thấy dòng kẻ và vệt mực. Trên tay phải Thắng ở C01, C02, C06. Đồ vật chứng minh ai bỏ tiền ra, không cần một câu kể công nào.",
-    "hai cọc tiền": "Hai cọc tiền giấy buộc chun, cọc dày và cọc mỏng, đặt trên mặt bàn gỗ trước bàn thờ ở C09. Tiền chỉ thấy MÀU (hồng nhạt, xanh lơ) và kích thước, KHÔNG đọc được mệnh giá, KHÔNG có mặt người in trên tiền.",
-    "quạt nan của bà cô họ": "Quạt nan tre vàng rơm, viền vải đỏ, cầm ở tay phải. Mảng ấm rực của phe nhà. Xuất hiện C05, C10.",
-    "chậu than ngoài cửa sổ": "Chậu nhôm thấp đựng than hồng, chỉ xuất hiện ở C12, nhìn qua ô cửa sổ sau lưng Thắng. Mấy tờ giấy cong lên đang cháy mép, lửa nhỏ ấm — đây là mảng ấm DUY NHẤT của khung đêm, và nó thuộc về Khang như một lời tố cáo.",
-    "sổ ghi đám của bà cô": "Quyển A6 bìa vải xám-xanh bạc màu, gáy vải nứt, có dây chun, GÁY CÒN NGUYÊN không mất trang — khác hẳn sổ tang A5 bìa nâu đất bị xé ba trang, để không ai nhầm hai quyển. Vật chứng đối chứng, xuất hiện C15 và C16. Nhờ nó con số 86 triệu bị lật.",
-    "quyển sổ hụi bìa nhựa ĐỎ (Tập 2)": "Của bà Hạnh. Khổ A4 MỎNG, bìa NHỰA ĐỎ BÓNG, gáy XOẮN LÒ XO kim loại, ruột kẻ ô dày đặc nét mực - KHÔNG đọc được chữ. PHẢI KHÁC HẲN sổ tang A5 bìa nâu đất và sổ ghi đám A6 bìa vải xám: ba quyển ba màu, ba khổ, người xem không được nhầm.",
-    "tờ giấy vay viết tay (Tập 2)": "Một tờ giấy kẻ ngang xé từ quyển vở học trò, GẤP TƯ với nếp gấp hằn rõ, mép hơi quăn, có HAI VỆT MỰC CHỮ KÝ ở hai dòng khác nhau (một dòng trên, một dòng dưới). Chỉ thấy đường kẻ và vệt mực, KHÔNG đọc được chữ.",
-    "tờ biên nhận hụi (Tập 2)": "Giấy mỏng khổ nhỏ màu HỒNG NHẠT, một đường gấp ngang, mép hơi nhàu, chỉ thấy vệt mực.",
-    "tập giấy bìa đỏ-hồng gấp đôi (Tập 2)": "Giấy tờ nhà, nằm trong cặp da đen dẹt của ông Dũng. CHỈ thấy màu đỏ-hồng và nếp gấp; tuyệt đối không đọc được chữ, KHÔNG quốc huy, KHÔNG dấu má.",
-    "BA TỜ GIẤY NGÀ (Tập 3) - vật chứng lớn nhất cả bộ": "Ba tờ ruột kẻ ngang khổ A5, CÙNG LOẠI GIẤY, CÙNG MÀU NGÀ Ố với ruột cuốn sổ nâu đất. GẤP TƯ, nếp gấp hằn sâu và ố vàng theo nếp (dấu bị gấp kín nhiều năm). MÉP TRÁI RĂNG CƯA KHỚP ĐÚNG vào gân giấy còn lại ở gáy sổ. Mặt giấy có NÉT MỰC RUN, chữ to thưa, nghiêng xuống cuối dòng (nét người già yếu tay), và MỘT VỆT CHỮ KÝ RIÊNG ở cuối trang nằm thấp hơn hẳn dòng cuối. CHỈ thấy đường kẻ, nếp gấp, vệt mực - tuyệt đối không đọc được chữ, không dấu má, không quốc huy. Chỗ giấu: GẤP TƯ SAU TẤM BÌA LƯNG KHUNG ẢNH THỜ CỦA BỐ.",
-    "tập biên lai viện phí (Tập 3)": "Xấp giấy mỏng khổ nhỏ, GIẤY IN NHIỆT BẠC MÀU, mép trên DẬP GHIM SẮT han nhẹ, đựng trong TÚI NILON ĐỤC đã ngả vàng, dày chừng đốt ngón tay. Khác hẳn tập hoá đơn kẹp sắt của Thắng (nhiều cỡ, mép quăn) và khác hẳn ba tờ giấy ngà.",
-    "thẻ gửi xe nhựa (Tập 3)": "Thẻ nhựa chữ nhật nhỏ, góc tròn MÒN VẸT, mặt nhựa xước mờ, dây chun đỏ đã bạc hồng buộc ở một góc. Chỉ thấy hình khối và vết mòn. Bà bán nước giữ hộ hai năm.",
-    "chìa khoá xe máy + tờ giấy bán xe (Tập 3)": "Chùm chìa khoá có MÓC DA NÂU SỜN TƯỚP MÉP, đặt cạnh một tờ giấy mỏng gấp đôi mép hơi nhàu. Không đọc được chữ. Khang bán cái xe duy nhất lấy bốn mươi triệu đặt cọc giữ nhà (C21).",
-    "DÃY VẠCH PHẤN TRẮNG trên cánh cổng gỗ (Tập 3)": "ĐỒNG HỒ ĐẾM NGƯỢC 15 NGÀY của Tập 3. Vạch phấn trắng thẳng đứng dài chừng một gang tay, kẻ tay nên VẠCH ĐẬM VẠCH NHẠT KHÔNG ĐỀU, xếp thành hàng ngang trên mặt trong cánh cổng gỗ nâu cũ; vạch mới trắng rõ, vạch cũ nhoè bụi. ĐẾM ĐƯỢC BẰNG MẮT trên màn hình 5 inch. Mốc: C02 = 1 vạch, C07 = 3 vạch, C13 = 9 vạch, C19 = 12 vạch, C24 = 14 vạch + một khoảng trống cuối hàng. THAY CHO VIỆC BÓC LỊCH vì luật cấm xé giấy trên hình.",
-    "khung ảnh thờ của bố - thành đạo cụ hành động từ Tập 3": "Khung gỗ chạm tối (đã có từ Tập 1). TẤM BÌA LƯNG màu nâu xám có BỐN NẪY KIM LOẠI DẸT XOAY ĐƯỢC - C14 chỉ cần xoay một nẫy là tấm bìa hé ra chừng một đốt ngón tay, lộ tập giấy ngà gấp tư. KHÔNG ai bẻ, cạy hỏng hay tháo tung khung.",
-    "quyen so tay bia xam cua ong Dung (Tap 4)": "Quyen A6 bia cung mau XAM TRO, bon goc mon tron, MOT DAY CHUN DEN VONG NGANG BIA (dau phan biet bat buoc), ruot ke ngang co net muc bi xanh viet thanh cot ngay-thang. PHAI KHAC HAN ba quyen da co: so tang A5 bia nau dat - so ghi dam A6 bia vai xam-xanh cua ba co - so hui A4 bia nhua do gay lo xo. Chi thay net muc va duong ke, KHONG doc duoc chu. Xuat hien C06, C11, C13 Tap 4.",
-    "chong phong bi giay gui lai (Tap 4)": "Muoi may chiec phong bi giay TRANG NGA va HONG NHAT, xep chong lech nhau, mep hoi nhau, vai chiec con gap nep. CHI thay MAU va hinh khoi; tuyet doi khong doc duoc chu, KHONG mot to bac nao tho ra, KHONG mat nguoi in tren giay bac. Chi o C20 Tap 4 - la 86 trieu tien phung ca ho gui lai de giu nha.",
-    "HANG VACH PHAN THU HAI (Tap 4)": "Doi he dem cua ca bo. Hang tren = 15 vach phan cu da nhoe bui, kin het cho tren mat trong canh cong go (dem LUI de mat nha). Hang duoi = mot vach phan TRANG MOI ke cach hang cu chung mot gang tay (dem TOI de giu nha, du 36 vach = 36 thang hai anh em cung tra). Chi o C24 Tap 4. Moc Tap 4: C01 = vach thu 15 vua ke xong, hang kin het cho; C05 va C14 = 15 vach o nen sau; C24 = 15 vach cu + 1 vach moi hang duoi.",
-    "to giay hai dong ky moi (Tap 4)": "To giay ke ngang kho A4 MO PHANG, CHUA GAP LAN NAO (khac han to giay vay gap tu cua Tap 2), co HAI DONG TRONG cho ky gan cuoi trang; cuoi clip co HAI VET MUC o hai dong khac nhau. Khong doc duoc chu, khong dau ma, khong quoc huy. Chi o C23 Tap 4 - khep vong voi C02 Tap 2."
-  },
-  "cauNhacLaiDoiNghia": {
-    "cụm từ": "\"khách của ai phần người ấy\"",
-    "lan1": "C04 — Khang nói để từ chối đưa sổ. Nghe ra là lẽ làng, không ai cãi được.",
-    "lan2": "C05 — bà cô họ nhắc lại ý đó để bênh Khang. Người ngoài hợp thức hoá cái sai.",
-    "lan3": "C10 — chính bà cô phát hiện tiền nhà mình bị ghi thiếu. Câu 'phần người ấy' quay lại cắn Khang."
-  },
-  "phongCach": {
-    "chung": "Stylized 3D animation, PIXAR-CARTOON style (cartoon ấm, KHÔNG photoreal). BẮT BUỘC ghi nguyên văn ở CUỐI mọi prompt ảnh: \"3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look\".",
-    "khungHinh": "vertical 9:16. Nhân vật chiếm NỬA TRÊN khung, chừa khoảng trống nửa dưới cho phụ đề. Ảnh K tối thiểu 1530x2720, đúng tỉ lệ 9:16.",
-    "cameraLock": "STATIC CAMERA: locked-off shot, no zoom, no camera movement, no cuts (not photorealistic).",
-    "nhieuGiong": "Khi clip có từ 2 nhân vật nói: ONLY <tên người đang nói>'s lips move and visibly open/close; <tên những người kia>'s mouths stay fully closed, no hand gestures. PHẢI GỌI ĐÍCH DANH từng người.",
-    "ngonNgu": "Vietnamese, giọng miền Bắc trung tính (nhà quê đồng bằng Bắc Bộ)",
-    "coCanh": "Bảng cỡ cảnh đã khoá (xem luatBoCuc). Tập 1 có 4 cảnh CẬN MẶT (C02 Thắng, C05 bà cô, C06 Thắng, C10 bà cô + Khang khựng), 2 cảnh CẬN ĐỒ VẬT (C03 cuốn sổ, C11 bàn tay siết sổ). Không 3 cảnh liên tiếp cùng cỡ.",
-    "quyCachCanMat": [
-      "Máy NGANG TẦM MẮT. CẤM góc thấp hếch lên. Góc cao tối đa 25 độ.",
-      "Mặt chiếm 1/3-1/2 khung, ĐÚNG 1 khuôn mặt rõ; người thứ hai chỉ được là vai/gáy ở mép khung và CÂM cả clip.",
-      "Mắt nhân vật đặt ở 1/3 TRÊN khung.",
-      "Bắt buộc có 2 cạnh cứng chạm mép khung (cột hiên, khung cửa, mép thềm, mép bàn) để Gemini có mốc bám.",
-      "Không bokeh, không bắn xuyên mặt kính."
-    ],
-    "anhSangTuoi": [
-      "KHOÁ ĐỘ SÁNG (anh Trương chốt 15/12/2026, ĐÈ mốc cũ 122-127 vì ảnh ra xỉn): độ sáng trung bình ảnh K phải nằm trong 132-140 trên thang 0-255. GHI THẲNG khoảng này vào câu lệnh ChatGPT NGAY TỪ LẦN ĐẦU, không nhắc dần từng lần (ChatGPT sẽ dao động và phí lượt).",
-      "GIẢI MÂU THUẪN SÁNG/ÁC — LUẬT CỨNG: KHÔNG low-key cả khung. Sân gạch và tường vôi giữ sáng 132-140, CHỈ MÌNH KHANG đứng trong dải bóng của mái hiên ngay trong cùng khung đó. Cấm hạ sáng toàn khung để lấy không khí.",
-      "SÁNG BẰNG BỐI CẢNH, KHÔNG BẰNG ĐÈN: mỗi khung phải có một mảng TRẮNG hoặc KEM lớn (tường vôi trắng, vải xô trắng, khăn tang trắng) chiếm ít nhất 20% khung, cộng một mặt sàn nhạt (sân gạch đỏ cam nhạt, nền gạch hoa nhạt).",
-      "Bão hoà đẩy CHỈ Ở MIDTONE: đỏ gạch và vàng rơm bật lên, da người giữ tự nhiên. KHÔNG đẩy bão hoà toàn cục.",
-      "LIFTED BLACKS: nâng điểm đen 5-10, giữ chi tiết trong vùng tối. CẤM bệt đen, CẤM cháy trắng, CẤM ngả vàng cam toàn cục.",
-      "Bão hoà HSV trung bình <= 70 trên thang 0-255. R/B <= 1.3 cho mọi cảnh ban ngày.",
-      "Ít nhất 15-20% khung là vùng sáng sạch (trời, sân nắng, tường vôi, khăn tang trắng), tối đa 10% là vùng gần đen.",
-      "Cảnh đêm C12: đèn vàng trong nhà hắt qua ô cửa sổ + than hồng trong chậu. Tường vôi vẫn đọc được, trời đêm đọc ra XANH NAVY chứ không đen tuyền. Đêm cũng phải đạt độ sáng trung bình 132-140.",
-      "CẤM BỐI CẢNH TỐI: cấm gỗ nâu sẫm làm bề mặt lớn, cấm đồng thau, cấm cả dàn nhân vật mặc màu tối cùng lúc.",
-      "KIỂM TRA BẰNG SỐ TRƯỚC KHI DUYỆT: đo ảnh K bằng PIL/numpy. Đạt = sáng 132-140, bão hoà TB <= 70, %điểm ảnh >200 >= 12%, %điểm ảnh <40 <= 10%, R/B <= 1.3. LUẬT KHÔNG ĐO THÌ KHÔNG CÓ TÁC DỤNG."
-    ],
-    "mauChiaPhe": {
-      "phe Thắng / phe nhà": "ẤM — nâu đất, đỏ gạch, vàng rơm, trắng ngà, kem. Thắng, Hoa, bà cô họ đều nằm trong nhóm này.",
-      "Khang": "LẠNH HẲN — xanh đen (ink blue), xám chì, đen bóng. KHÔNG MỘT MẢNG ẤM NÀO trên người Khang, kể cả phụ kiện. Ngoại lệ duy nhất trong cả tập: ánh than hồng ở C12 hắt lên mặt anh ta từ dưới lên."
-    },
-    "nuCuoi": "Thắng KHÔNG cười một lần nào trong cả tập. Hoa không cười. Bà cô họ được cười hồn nhiên hở răng (C05). KHANG chỉ được cười mỉa / nhếch nửa miệng, nụ cười KHÔNG tới mắt, CẤM cười hở răng.",
-    "bieuCam": "Biểu cảm đẩy mạnh hơn đời thật: lông mày kéo cao, miệng mở to khi quát, mắt ướt vẽ thành ánh nước rõ. Phải đọc được trên điện thoại 5 inch."
-  },
-  "nhanVat": {
-    "Thắng": {
-      "tenPrompt": "Thang",
-      "vaiTro": "Con út, 34 tuổi. NẠN NHÂN. Vay 54 triệu lo trọn đám tang bố, lãi tính từng ngày. Không một lần đòi trả tiền — chỉ nêu sự thật rồi hỏi ngược. Luôn đứng DƯỚI SÂN, thấp hơn Khang.",
-      "hinhKhoi": "KHỐI TRÒN MỀM, không một cạnh nhọn nào trên người. Tả DÁNG TRƯỚC, mặt sau.",
-      "ngoaiHinh": "Vietnamese man, 34 years old. SILHOUETTE FIRST: rounded soft outline, round sloping shoulders drawn inward, thin wiry frame, head carried slightly forward and chin lowered, no sharp edge anywhere on the body. Face: soft round jaw, full cheeks gone slightly hollow from exhaustion, LARGE ROUND EYES OVERSIZED FOR THE FACE with wet glossy irises and a clear bright CATCHLIGHT in each eye, dark circles under the eyes, soft rounded eyebrows, slightly parted lips. Short plain black hair, unkempt, flat at the back from sleeping sitting up. Warm tanned village skin.",
-      "trangPhuc": "creased wrinkled WHITE short-sleeve shirt (visibly rumpled, slept-in, soft worn cotton, collar soft and rounded), a BLACK MOURNING BAND pinned around the LEFT UPPER SLEEVE (slightly crooked), faded pale clay-brown trousers, plain brown plastic sandals. Soft old fabric, faded warm tones, nothing pressed.",
-      "mauChuDao": "TRẮNG NGÀ NHÀU + NÂU ĐẤT NHẠT (warm faded)",
-      "vatDiKem": "tập hoá đơn kẹp sắt trên tay phải; tay trái hay nắm vạt áo",
-      "anhSang": "soft warm key from 40 degrees above-left, low shadow ratio, NO harsh shadow on the face, catchlight always visible in both eyes",
-      "giong": "giọng nam 34 tuổi, khàn vì mất ngủ, nhỏ, không quát, cuối câu hụt hơi",
-      "anhHoSo": []
-    },
-    "Khang": {
-      "tenPrompt": "Khang",
-      "vaiTro": "Anh cả, 45 tuổi. PHẢN DIỆN — PHẢI NHÌN RA NGAY TRONG 3 GIÂY, kể cả khi tô đen thành bóng. Giữ cuốn sổ tang, không đưa cho ai. Không một lần nói mình muốn giữ tiền: anh ta nói về khách, về lễ nghĩa, về bốn chín ngày. Luôn đứng TRÊN THỀM, cao hơn Thắng, và đứng trong DẢI BÓNG MÁI HIÊN trong khi sân vẫn chói nắng.",
-      "hinhKhoi": "KHỐI TAM GIÁC NHỌN 70%. Đưa hình khối nhọn sang CẢ QUẦN ÁO. Tả DÁNG TRƯỚC, mặt sau.",
-      "ngoaiHinh": "Vietnamese man, 45 years old, ANTAGONIST — must read as the villain at first glance, even as a pure black silhouette. SILHOUETTE FIRST: triangular build, POINTED SHOULDERS SLOPING SHARPLY DOWNWARD AND OUTWARD into hard angular points, long neck, torso tapering to a narrow waist, posture closed and bolt upright with the CHIN TILTED UP so he looks DOWN at whoever he speaks to, one hand clasped low over the other. Face: INVERTED-TRIANGLE face (wide forehead, narrow POINTED CHIN), thin HIGH-ARCHED eyebrows slanting sharply upward, NARROW ELONGATED half-lidded cold eyes with the eye sockets falling into shadow, THIN TIGHT LIPS, high flat cheekbones, hair combed flat with a hard straight side part, clean-shaven, pale indoor skin clearly paler than Thang.",
-      "trangPhuc": "INK-BLUE DARK NAVY long-sleeve dress shirt tucked in (sơ vin), SHARP POINTED COLLAR with long pointed tips, HARD ANGULAR SHOULDER SEAMS with a visible crisp edge at each shoulder point, sleeves buttoned at the wrist, thin black belt, pressed charcoal-grey trousers with a crease, dark polished leather shoes. A BLACK MOURNING BAND on the left upper sleeve, pinned perfectly flat and straight. Every garment crisp, pressed, hard-edged. NO warm colour anywhere on him.",
-      "mauChuDao": "XANH ĐEN LẠNH + XÁM CHÌ (ink blue, charcoal) — KHÔNG một mảng ấm nào",
-      "vatDiKem": "cuốn sổ tang cầm tay trái, úp xuống; điện thoại trong túi quần",
-      "anhSang": "stands in the shaded band cast by the verandah roof while the brick yard in front of him stays in full bright sun; key light slightly from above so the eye sockets fall into shadow; a thin COOL rim light separating him from the white wall behind. The frame overall stays bright 132-140 — only Khang is in local shade.",
-      "giong": "giọng nam 45 tuổi, đều, rõ chữ, bình tĩnh, không bao giờ to tiếng — càng bình tĩnh càng độc",
-      "anhHoSo": []
-    },
-    "Hoa": {
-      "tenPrompt": "Hoa",
-      "vaiTro": "Chị giữa, 38 tuổi. Đứng giữa hai phe, can thì bị cả hai gạt ra. Không ngả hẳn bên nào trong Tập 1.",
-      "hinhKhoi": "KHỐI TRÒN, mềm, hơi vuông ở vai áo — trung gian giữa hai phe.",
-      "ngoaiHinh": "Vietnamese woman, 38 years old. SILHOUETTE FIRST: rounded soft outline, round shoulders, slightly stout, head tilted to one side when she speaks, hands held together at her waist. Face: round kind face with soft jaw, tired eyes with visible catchlight, soft eyebrows, hair pulled back in a low bun. Warm tanned skin, no makeup.",
-      "trangPhuc": "clay-brown long-sleeve blouse, faded, soft cotton; a WHITE MOURNING CLOTH tied around her head (khăn tang trắng), plain dark trousers, brown plastic sandals",
-      "mauChuDao": "NÂU ĐẤT + TRẮNG KHĂN TANG (ấm, bạc màu)",
-      "vatDiKem": "cái khăn tay vò trong lòng bàn tay",
-      "luatDung": "HOA KHÔNG BAO GIỜ ĐỨNG GIỮA KHUNG quá 1 nhịp. Ở C08 cô bước vào giữa hai người rồi BỊ DẠT RA MÉP KHUNG, một phần thân bị cột hiên hoặc mép cửa che. Ở mọi cảnh khác cô ở mép khung hoặc ngoài khung.",
-      "giong": "giọng nữ 38 tuổi, nhỏ, run khi tức, hay bỏ lửng câu",
-      "anhHoSo": []
-    },
-    "Bà cô họ": {
-      "tenPrompt": "Ba co ho",
-      "vaiTro": "Người ngoài họ, 62 tuổi. Đếm tiền cho vui mồm, bênh Khang cho phải lẽ làng (C05) — rồi CHÍNH BÀ vô tình lật tẩy ở C10. Không ác ý một giây nào.",
-      "hinhKhoi": "KHỐI TRÒN đậm — tròn vai, tròn má, tròn bụng. Vô hại hoàn toàn.",
-      "ngoaiHinh": "Vietnamese woman about 62. SILHOUETTE FIRST: short and round, round sloping shoulders, plump, standing with feet apart and one hand on her hip. Face: round full face, deep smile lines, round open eyes, short grey-black hair, warm open expression, a few teeth showing when she talks.",
-      "trangPhuc": "pale brown small-floral pyjama-style house set (áo bà ba nâu hoa nhạt), a short WHITE MOURNING CLOTH tied over her hair, brown plastic sandals",
-      "mauChuDao": "NÂU HOA NHẠT (ấm)",
-      "vatDiKem": "quạt nan tre vàng rơm viền vải đỏ, tay phải",
-      "giong": "giọng bà 62, to, hồn nhiên, nói nhanh, không ác ý",
-      "anhHoSo": []
-    },
-    "Ông Dũng": {
-      "tenPrompt": "Ong Dung",
-      "vaiTro": "Chủ nợ chợ huyện, 50 tuổi. XUẤT HIỆN TỪ TẬP 2. KHÔNG phải phản diện, không doạ ai một câu nào — sòng phẳng tới mức lạnh người. Người NGOÀI CUỘC: nhìn silhouette là biết không thuộc phe nhà cũng không phải Khang. Mở Tập 2 bằng câu 'Chú là em út, mà anh cả chú đứng tên.'; đóng Tập 2 bằng 'Mười lăm ngày nữa, tôi lấy cái nhà.'",
-      "hinhKhoi": "KHỐI CHỮ NHẬT VUÔNG VỨC — vai ngang bằng, thân dày, bụng hơi phệ, hai chân mở, trọng tâm thấp. Không nhọn như Khang, không tròn như phe nhà. Tả DÁNG TRƯỚC, mặt sau.",
-      "ngoaiHinh": "Vietnamese man, 50 years old. SILHOUETTE FIRST: BLOCKY RECTANGULAR build, shoulders perfectly LEVEL and square (no slope, no points), thick heavy torso of even width, slight round belly, short neck, standing with feet apart and a LOW CENTRE OF GRAVITY, arms relaxed at his sides. Face: SQUARE BROAD face with a wide heavy JAW, full cheeks, thin straight horizontal eyebrows, small narrow crinkled eyes that look kind but are not smiling, broad flat nose, calm closed mouth. Short neat salt-and-pepper hair, clean-shaven, sun-tanned outdoor skin. READING GLASSES with THIN GOLD METAL FRAMES worn low down the bridge of his nose.",
-      "trangPhuc": "PALE BLUE CHECKED short-sleeve shirt worn LOOSE OUTSIDE the trousers (untucked), light warm-grey dress trousers, BROWN LEATHER SANDALS, a FLAT BLACK LEATHER DOCUMENT CASE tucked under his LEFT ARMPIT, a plain leather-strap wristwatch. No mourning band — he is not family.",
-      "mauChuDao": "XANH NHẠT + NÂU DA — trung tính hơi ấm, không lạnh như Khang, không ấm hẳn như phe nhà",
-      "vatDiKem": "cặp da đen dẹt kẹp nách trái; mũ bảo hiểm đen (C24); xe máy cũ dựng chân chống ngoài cổng",
-      "anhSang": "neutral daylight, key from upper left như cả phim; không rim lạnh, không bóng hắt lên mặt từ dưới",
-      "giong": "giọng nam 50, chậm, rành rọt, rõ từng chữ, KHÔNG BAO GIỜ to tiếng, không một lời đe doạ",
-      "anhHoSo": [
-        "anh/HoSo_OngDung.png"
-      ]
-    },
-    "Bà Hạnh": {
-      "tenPrompt": "Ba Hanh",
-      "vaiTro": "'PHẠM THỊ HẠNH', chủ hụi chợ Nôm, 48 tuổi. XUẤT HIỆN TỪ TẬP 2 — chính là cái tên lạ ở trang cuối sổ tang Tập 1. Không ác, chỉ sòng phẳng kiểu chợ. Đến đám tang để ĐÒI nợ, không phải đi viếng; được Khang trả ngay hôm ấy bằng tiền phúng điếu còn mới.",
-      "hinhKhoi": "TRÒN VAI NGANG — người đậm, vai ngang, hay chống nạnh. Đứng sau sạp nên phần lớn cảnh chỉ thấy từ hông trở lên.",
-      "ngoaiHinh": "Vietnamese woman, 48 years old. SILHOUETTE FIRST: stout rounded build with LEVEL SQUARE SHOULDERS, broad through the middle, one hand often planted on her hip. Face: ROUND FULL face, HIGH CHEEKBONES, strongly drawn dark eyebrows, LARGE bright quick eyes with clear catchlight, full mouth. SHORT PERMED WAVY HAIR DYED REDDISH-BROWN. Small plain GOLD HOOP EARRINGS. Skin lighter and better kept than the village family.",
-      "trangPhuc": "faded OLD PINK small-floral ao-ba-ba blouse, a THIN GREY KNITTED CARDIGAN worn open over it, plain black trousers, plastic sandals. NO white head cloth of any kind — she is not family.",
-      "mauChuDao": "HỒNG CŨ + XÁM LEN — ấm nhưng khác hẳn tông nâu đất của phe nhà, nhìn ra ngay là người lạ",
-      "vatDiKem": "quyển sổ hụi bìa nhựa ĐỎ khổ A4 gáy lò xo; tờ biên nhận hồng nhạt trong kẹp sắt; cân đồng hồ trên sạp",
-      "anhSang": "daylight lọt qua mái tôn, dịu, hơi xanh bạc ở nền sau; mặt vẫn sáng rõ, có catchlight",
-      "giong": "giọng nữ 48, to, nhanh, giọng chợ, thẳng ruột, không ác ý một giây nào",
-      "anhHoSo": [
-        "anh/HoSo_BaHanh.png"
-      ]
-    },
-    "Bà bán nước cổng viện": {
-      "tenPrompt": "Ba ban nuoc",
-      "vaiTro": "Bà bán nước ở cổng bệnh viện huyện, 58 tuổi. XUẤT HIỆN TỪ TẬP 3 (C08, C09, C10). NGƯỜI DƯNG DUY NHẤT CỦA CẢ BỘ — không quen ai trong nhà, không được lợi gì, không có lý do nói dối, vì thế lời bà là lời nặng nhất Tập 3. Chính bà xác nhận Khang nằm ghế đá ngoài cổng viện suốt hai năm, sáng lại vào đóng tiền cho ông cụ; bà còn giữ hộ cái thẻ gửi xe anh ta bỏ quên. KHÔNG thương hại ai, không lên giọng một lần nào.",
-      "hinhKhoi": "KHỐI TRÒN THẤP, LƯNG HƠI CÒNG — vai tròn xuôi, người thấp đậm, ngồi ghế nhựa thấp nên phần lớn cảnh chỉ thấy từ ngang hông trở lên, đầu hơi chúi về trước. Tròn như phe nhà nhưng THẤP HƠN HẲN và CÒNG — nhìn silhouette là ra người lao động ngoài đường.",
-      "ngoaiHinh": "Vietnamese woman, 58 years old. SILHOUETTE FIRST: short stout rounded build, slightly HUNCHED back, round sloping shoulders, head tilted slightly forward, seated on a low plastic stool. Round face with slightly hollow cheeks, sun-darkened weathered skin, deep crow's-feet wrinkles, naturally sparse eyebrows, gentle narrow eyes, salt-and-pepper hair pulled into a LOW BUN at the nape. An old conical palm-leaf hat HANGS ON THE BACK OF HER STOOL (never worn on her head, so it never shadows her face).",
-      "trangPhuc": "faded GRASS-GREEN small-floral long-sleeve shirt with sleeves rolled to the elbows, plain black wide-leg trousers, a CHECKED FACE-TOWEL draped over the LEFT shoulder, off-white foam sandals. NO white head cloth and NO black armband — she is not related to this family.",
-      "mauChuDao": "XANH CỎ ÚA + NÂU DA SẠM — lệch hẳn khỏi cả ba tông của phim (nâu đất phe nhà, xanh đen Khang, xanh nhạt ông Dũng), nhìn phát biết là người hoàn toàn ngoài cuộc",
-      "vatDiKem": "ấm tích ủ trong giỏ cói; ca nhôm móp; lọ kẹo lạc thuỷ tinh; THẺ GỬI XE NHỰA MÒN VẸT cài ở mép bàn nhựa",
-      "anhSang": "soft bright morning daylight from the UPPER LEFT như cả phim, dappled shade from an old bàng tree; mặt vẫn sáng rõ, có catchlight",
-      "giong": "giọng nữ 58, khàn nhẹ, chậm rãi, kể như kể chuyện thường ngày, KHÔNG thương hại ai, không lên giọng một lần nào — chính sự dửng dưng đó làm lời bà đau",
-      "anhHoSo": []
-    }
-  },
-  "nhanVatKhongTen": {
-    "ÔNG TÁM (70)": "Hàng xóm, gầy, áo nâu, khăn rằn vắt vai. Khối TRÒN MỀM, không phải phản diện. Vai trò: người TỪ CHỐI nói vì sợ mất lòng Khang — chính cái sợ của ông tố cáo Khang. Chỉ ở C15.",
-    "BÀ LOAN (55)": "Hàng xóm, áo hoa, tóc búi, mặt thẳng thắn. Người ĐẦU TIÊN dám đứng ra làm chứng: viếng tám triệu. Chỉ ở C16.",
-    "VO THANG (~30) - CHI CO GIONG, TAP 4": "KHONG BAO GIO VAO KHUNG, khong can anh ho so, khong ton mot anh K nao. Chi la giong qua dien thoai o C09 va C10 Tap 4. Giong nu khoang 30, mien Bac, nho, hoi hut hoi, noi nhanh khi hoang, re nhe nhu nghe qua loa dien thoai cu. Goi Thang la 'anh', tu xung 'em', goi Khang la 'bac ca'. Chinh co la nguoi lat ra 180 trieu: 'Bac ca gui ve. Anh biet ma.' va 'Bac dan em dung noi. Em so.'"
-  },
-  "diaDiem": {
-    "Sân gạch - nắng trưa hôm mở cửa mả": {
-      "maDung": "C01, C02, C04, C05, C06",
-      "moTa": "Front yard of a single-storey Vietnamese village house (nhà cấp bốn) on the day of the grave-opening rite: PALE RED-ORANGE BRICK PAVING across the whole yard, LIME-WASHED WHITE house wall at the back-RIGHT with an open dark-wood front door, a RAISED CONCRETE STEP (thềm) about 40 cm high running along the front of the house with two plain square verandah posts holding a brown-tiled verandah roof, a low whitewashed boundary wall at the back-LEFT with a two-leaf WOODEN GATE, two pots of bright green leaves beside the door, a plastic stool at the edge of the step. A strip of WHITE MOURNING CLOTH is still tied to one verandah post, hanging loose. Clear pale blue sky at the top of the 9:16 frame. NO dark wood furniture, no brass, no heavy carving, no well. The yard is ONE single undivided space.",
-      "anhSang": "High midday sun slightly from the UPPER LEFT. The brick yard and the white wall are in FULL BRIGHT SUN. The verandah roof casts ONE CLEAN BAND OF SHADOW that falls exactly across the raised step — Khang stands inside that shadow band, Thang stands in the sunlit yard below. Short shadows angled to the RIGHT. Average brightness 132-140. At least 25% of the frame reads as bright highlight (sky, whitewashed wall, sunlit brick).",
-      "amThanh": "tiếng gà, tiếng xe máy rất xa ngoài ngõ, tiếng gió lùa vải xô",
-      "mangAmRuc": "sân gạch đỏ cam nhạt có nắng + hai chậu lá xanh + quạt nan vàng rơm của bà cô",
-      "anhThamChieu": [],
-      "luuY": "KHOÁ HƯỚNG NẮNG CẢ PHIM: nắng vào từ MÉP TRÁI PHÍA TRÊN, bóng đổ ngắn chếch sang PHẢI. Nhà + thềm + hiên LUÔN ở NỬA PHẢI phía sau khung; cổng gỗ LUÔN ở NỬA TRÁI phía sau. KHÔNG được lật hướng ở bất kỳ cảnh nào."
-    },
-    "Gian nhà chính - bàn thờ và cuốn sổ tang": {
-      "maDung": "C03, C07, C08, C09, C10, C11",
-      "moTa": "The main room of the same house: LIME-WASHED WHITE walls, pale patterned cement floor tiles, an altar table against the back wall with a plain framed portrait of ONE elderly man in a simple light-wood frame, a white-and-blue porcelain incense bowl with three sticks of incense, two red candles in brass-free plain holders, a plate of fruit, a small vase of yellow chrysanthemums, and WHITE MOURNING CLOTH draped along the front edge of the altar. In front of the altar, about a metre out, stands a plain LIGHT-WOOD RECTANGULAR TABLE with four stools — THIS is where the mourning ledger lies. One tall open doorway on the LEFT leads out to the sunlit yard, flooding the left side of the room with bright daylight; one window with a pale blue wooden shutter on the right. No dark heavy furniture, no carved wood, no brass.",
-      "anhSang": "Bright daylight pouring in from the open LEFT doorway as the ONE dominant key light, spilling a bright patch onto the pale floor tiles and the light-wood table. White walls stay bright and readable. Soft shallow shadows. Average brightness 132-140. The lit doorway itself is the brightest clean area in frame.",
-      "amThanh": "tiếng cãi vọng vào từ ngoài sân, tiếng gió lật giấy, tiếng quạt nan",
-      "mangAmRuc": "cúc vàng trên bàn thờ + nến đỏ + mặt bàn gỗ sáng màu mật ong + quạt nan",
-      "anhThamChieu": [],
-      "luuY": "Cửa ra sân LUÔN ở MÉP TRÁI khung, bàn thờ LUÔN ở NỀN SAU chính giữa-phải. Cuốn sổ tang LUÔN nằm trên mặt bàn gỗ sáng màu, không bao giờ trên bàn thờ. Bàn thờ và cuốn sổ phải cùng nằm trong khung ở C09."
-    },
-    "Hiên nhà - ban đêm": {
-      "maDung": "C12",
-      "moTa": "The same verandah at night. Thang sits alone on the edge of the raised concrete step, elbows on knees, phone held to his ear, facing out towards the dark yard, his back to the house. Behind and above his shoulder is the house WINDOW with its pale blue wooden shutter half open; through the lit window pane, INSIDE the house, the silhouette of KHANG is seen crouched over a low aluminium basin of glowing charcoal, dropping loose sheets of paper into it — the sheets curl and their edges catch fire. One bare warm bulb hangs under the verandah roof. The whitewashed wall still reads clearly. The strip of white mourning cloth on the verandah post hangs still.",
-      "anhSang": "Warm bulb light under the verandah plus warm window light plus the glow of the charcoal basin. Night sky reads DEEP NAVY BLUE, never pure black. Lifted blacks — detail kept in all shadow. Average brightness still 132-140. The charcoal glow is the ONLY warm accent that belongs to Khang in the whole episode, and it lights his face from BELOW.",
-      "amThanh": "tiếng dế, tiếng giấy cháy lép bép rất nhỏ, giọng chủ nợ rè trong điện thoại",
-      "mangAmRuc": "bóng đèn sợi đốt dưới hiên + than hồng trong chậu",
-      "anhThamChieu": [],
-      "luuY": "Thắng ở TIỀN CẢNH nửa dưới-trái khung, quay lưng vào nhà, KHÔNG quay lại. Ô cửa sổ có bóng Khang ở NỬA TRÊN-PHẢI khung, nhỏ hơn Thắng nhưng phải nhìn rõ là một người đang thả giấy vào chậu than. Hai thứ cùng một khung, không cắt."
-    },
-    "Chợ Nôm - sạp hàng khô - sáng": {
-      "maDung": "TẬP 2: C10, C11, C12, C13",
-      "moTa": "A DRY-GOODS STALL in a small Vietnamese country market, morning. A long WOODEN PLANK STALL TABLE runs across the frame at waist height, its top worn smooth and pale; on it stand several WIDE SHALLOW WOVEN BAMBOO BASKETS of dried goods (pale rice, green mung beans, brown peanuts, dried red chillies), a few open jute sacks with their mouths rolled down, and an OLD CREAM-COLOURED DIAL SCALE with a round face and a shallow metal pan (the dial face is BLANK - no numbers, no letters). Behind the stall a LIME-WASHED WHITE wall. Overhead a PALE BLUE-SILVER CORRUGATED TIN ROOF on plain square posts; ONE square post stands at the edge of frame as the hard anchor. Further back, the market aisle with a few shoppers seen ONLY AS BACKS AND SHOULDERS, soft and out of focus, NO FACES. Concrete floor, pale and swept. No dark wood, no brass, no carving, no signage, no price boards.",
-      "anhSang": "Soft bright morning daylight coming in from the UPPER LEFT under the tin roof, exactly the same direction as every other scene of the film. The white wall and the stall table read as large clean bright areas. Shadows short, soft, angled to the RIGHT. Average brightness 132-140, no haze, not golden-orange.",
-      "amThanh": "tiếng chợ lao xao xa, tiếng đỗ đổ vào thúng, tiếng cân lách cách",
-      "mangAmRuc": "đỗ xanh và lạc nâu trong thúng + ớt khô đỏ + mặt gỗ sạp sáng màu",
-      "anhThamChieu": [
-        "anh/Boicanh_ChoNom.png"
-      ],
-      "luuY": "BẮT BUỘC: khách chợ ở nền sau CHỈ ĐƯỢC LÀ LƯNG NGƯỜI, tuyệt đối không một khuôn mặt nào lọt vào khung. Cột mái tôn luôn chạm mép khung. Bà Hạnh LUÔN đứng SAU sạp, Thắng LUÔN đứng TRƯỚC sạp quay lưng/nghiêng về máy. Mặt sạp gỗ là nơi đặt quyển sổ hụi đỏ và tờ biên nhận hồng, không bao giờ đặt trên thúng."
-    },
-    "Cổng bệnh viện huyện - sáng": {
-      "maDung": "TẬP 3: C08, C09, C10",
-      "moTa": "A small ROADSIDE TEA STALL right against the boundary wall of a district hospital, morning. Pale yellow lime-washed wall, faded, running across the background with a row of FADED GREEN-GREY IRON RAILINGS; a large iron gate stands HALF-OPEN at the RIGHT edge of frame. The stall: one low pale-blue plastic table, three red plastic stools, a wicker basket holding a tea pot, a glass jar of peanut brittle, a dented aluminium cup. An old bàng tree drops dappled shade onto the cement ground. CẤM TUYỆT ĐỐI trong khung: giường bệnh, băng ca, áo blouse, người bệnh, biển hiệu đọc được chữ.",
-      "anhSang": "Soft bright morning daylight from the UPPER LEFT, exactly the same direction as every other location in the film; short shadows angled to the RIGHT; brightness 132-140.",
-      "amThanh": "tiếng xe máy ngoài đường, tiếng rót nước, tiếng lá bàng, không một tiếng còi cấp cứu nào",
-      "mangAmRuc": "ba ghế nhựa đỏ + lọ kẹo lạc + nắng lốm đốm trên nền xi măng",
-      "anhThamChieu": [],
-      "luuY": "BẮT BUỘC: người qua lại ở nền sau CHỈ ĐƯỢC LÀ LƯNG NGƯỜI, tuyệt đối không một khuôn mặt nào lọt khung. Toàn bộ chuyện bệnh tật kể bằng LỜI và bằng XẤP BIÊN LAI, không bằng hình."
-    }
-  },
-  "luatBoCuc": [
-    "KHÔNG ĐỂ 3 CẢNH LIÊN TIẾP CÙNG CỠ. Bảng cỡ đã khoá Tập 1: C01 trung-rộng · C02 CẬN MẶT · C03 CẬN ĐỒ VẬT · C04 trung theo chiều sâu · C05 CẬN MẶT · C06 CẬN MẶT · C07 trung · C08 RỘNG · C09 trung-cận · C10 CẬN MẶT · C11 ĐẠI CẬN bàn tay · C12 trung-rộng đêm.",
-    "ÍT NHẤT 4 CẢNH CẬN MẶT mỗi tập — khung dọc 9:16 ăn cận cảnh; người đứng xa thì mặt bé, không thấy biểu cảm (anh Trương chê đúng chỗ này 15/12/2026). Tập 1 có 4 cận mặt + 2 cận đồ vật.",
-    "CHỖ ĐỨNG = ĐỊA VỊ, luật cứng cả tập: KHANG đứng TRÊN THỀM (cao hơn, gần máy hơn, to hơn trong khung, nằm trên đường 1/3); THẮNG đứng DƯỚI SÂN (thấp hơn, lùi sau, nhỏ hơn); HOA bị dạt ra MÉP KHUNG, một phần thân bị vật tiền cảnh che. Giữa hai phe chừa khoảng trống âm.",
-    "PHÉP THỬ SILHOUETTE BẮT BUỘC trước khi duyệt mỗi ảnh K có từ 2 người: tô đen toàn bộ nhân vật thành bóng. Nếu không đoán được ai là kẻ ác thì THIẾT KẾ HỎNG — làm lại ảnh, không chữa bằng hậu kỳ.",
-    "2 mặt rõ + 1 mảng vai: mỗi khung tối đa 2 khuôn mặt nhìn rõ; người thứ 3/4 chỉ là mảng vai tiền cảnh, lưng ở nền sau, hoặc dáng người sau cánh cổng.",
-    "Khung ĐƯỢC PHÉP có mảng tường trắng trơn lớn. Chống máy trôi bằng MỘT vật đứng im có cạnh rõ ở mép khung (cột hiên, khung cửa, mép thềm, mép bàn), KHÔNG bằng cách rải đồ đạc kín tiền cảnh.",
-    "Không bokeh, deep focus — nhưng hậu cảnh phải TRỐNG (tường vôi trắng, cửa mở, trời).",
-    "Không cận góc thấp hếch lên; góc cao tối đa 25 độ. Ngoại lệ duy nhất: C12 ánh than hắt từ dưới lên mặt Khang (không phải góc máy thấp, chỉ là hướng đèn).",
-    "Không chạm tay vào tay (bắt tay, giành tay, chặn tay) — luật ẢNH, ChatGPT ra ngón tay dính/thừa.",
-    "CẤM mọi chữ tiếng Việt trong khung: cuốn sổ chỉ thấy nét mực và đường kẻ cột, KHÔNG đọc được chữ; tập hoá đơn chỉ thấy dòng kẻ; tiền chỉ thấy màu, không có mặt người in trên tiền; màn hình điện thoại C12 chỉ có một mảng sáng và nút tròn xanh/đỏ. Chữ hook và phụ đề làm 100% bằng ffmpeg drawtext ở hậu kỳ, trên BẢN SAO.",
-    "CẤM cảnh xô đẩy, đánh nhau, túm áo, giằng sổ — KHANG CHỈ ĐƯỢC CHỈ TAY, cách Thắng ít nhất MỘT SẢI TAY. Lý do: Gemini từ chối cảnh bạo lực.",
-    "Khung dọc 9:16 dễ hỏng ở toàn thân 2 người đứng cạnh nhau -> đặt 2 người SO LE TRƯỚC-SAU, một cao một thấp (Khang trên thềm / Thắng dưới sân là cách giải sẵn).",
-    "Mỗi địa điểm có MỘT ảnh bối cảnh chuẩn dựng trước, duyệt bằng SỐ ĐO, rồi mới dựng cảnh — ảnh đó đính kèm vào mọi prompt sau của địa điểm đó.",
-    "CÂU THOẠI SỐ MỘT bắt buộc chứa từ chỉ vai vế (anh cả / em út / chú / cô / con dâu / bà nội) VÀ phải là lời mắng-đuổi-cấm-tố, không bao giờ là lời sai việc. Đo từ 8 video 100K-739K view ngày 15/12/2026: 5/8 làm đúng thế, 0/8 mở bằng lời sai việc, 0/8 dùng phụ đề cháy hình. C01 phim này: 'Em út mà dám cãi anh cả trước mặt họ hàng!'",
-    "MỖI TẬP XEM LẺ VẪN HIỂU. Người ta lướt trúng tập 3 trước, không ai xem từ tập 1. Tập nào cũng tự giới thiệu lại ai với ai trong 10 giây đầu bằng lời thoại tự nhiên, không bằng lời tóm tắt.",
-    "ĐẢO THẾ phải đảo bằng VỊ TRÍ, không bằng nét mặt. Ai đứng trên thềm là kẻ có quyền — muốn lật thì phải đổi chỗ đứng, không chỉ đổi biểu cảm.",
-    "TỪ TẬP 2 (sửa sau khi Tập 1 bị Gemini từ chối 10 lần): BỎ HẲN cỡ CẬN MẶT. Luật 'ít nhất 4 cảnh cận mặt' nay hiểu là 4 cảnh ĐỌC RÕ BIỂU CẢM, thay bằng TRUNG-CẬN MỘT MẶT (nửa người trên, mặt chiếm ~1/4 khung, máy ngang tầm mắt). Mỗi khung có thoại: số mặt nhìn rõ <= 2, phần lớn cảnh ĐÚNG 1 mặt; người không nói thì quay lưng 3/4, nghiêng, hoặc ra ngoài khung - ghi rõ trong cột Khung của kịch bản.",
-    "TỪ TẬP 2: trong LỆNH ẢNH và LỆNH VIDEO không viết tên hãng phim hay tên phim nào. Khối ép chất hoạt hình dùng nguyên văn: 'smooth matte clay-like skin with no pores, large stylised cartoon eyes, simplified rounded cartoon features, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look'. Mức cách điệu chuẩn = anh/K13.png và anh/K17.png (hai khung đã chạy lọt Gemini). Kéo về gần người thật là hỏng.",
-    "TẬP 3 - ĐẢO THẾ CHỖ ĐỨNG TỪ C19: hai tập đầu Khang luôn đứng TRÊN THỀM trong bóng hiên, Thắng dưới sân. Từ C19 Tập 3 đảo hẳn: KHANG đứng DƯỚI SÂN TRONG NẮNG, THẮNG đứng TRÊN THỀM trong bóng mái hiên. Đọc ra cán cân quyền lực trước khi nghe hết câu đầu.",
-    "TẬP 3 - KHANG KHÔNG ĐƯỢC 'HIỀN ĐI' BẰNG MÀU ÁO: tông vẫn lạnh tuyệt đối (xanh đen + xám chì), không thêm một mảng ấm nào. Chỉ cho phép sơ mi NHÀU HẲN, không còn phẳng phiu. Việc quay xe phải do người khác kể ra và do vật chứng, không do màu sắc.",
-    "TẬP 3 - HOA ĐƯỢC ĐỨNG CHÍNH DIỆN BÀN THỜ ở C13 và C16 (lần đầu cả bộ), nhưng vẫn không đứng giữa khung quá một nhịp."
+ "ma": "SoTang",
+ "ten": "Sổ Tang",
+ "deTai": "Anh em ruột tranh chấp tiền phúng điếu ngay hôm mở cửa mả bố (anh Trương chốt 15/12/2026).",
+ "soTap": 5,
+ "clipMoiTap": "24 cảnh x 10 giây = 230,8 giây/tập sau khi nối xfade 0,4s, tức 3 phút 51 — BẰNG ĐÚNG Tiệm Vàng Cô Bảy. Anh Trương chốt 15/12/2026: tập mới không được ngắn hơn phim cũ. Căn cứ thêm: 8 video AI gia đình ăn khách nhất đo được hôm đó (100K-739K view) đều dài 11-21 phút.",
+ "tomTat": "Thắng (34) con út, vay 54 triệu lo trọn đám tang bố. Hôm mở cửa mả, anh cả Khang (45) giữ cuốn sổ ghi tiền phúng điếu, tuyên bố 'khách của ai phần người ấy' và không đưa sổ cho ai xem. Chị giữa Hoa (38) đứng giữa, can thì bị cả hai gạt ra mép. Bà cô họ (62) bênh Khang cho phải lẽ làng, rồi chính bà vô tình lật tẩy: nhà bà viếng năm triệu mà sổ ghi hai. Khán giả biết từ giây 24 rằng cuốn sổ đã bị xé mất ba trang — Thắng không biết. Đêm đó Thắng ngồi một mình ngoài hiên nhận tin đòi nợ còn ba ngày, sau lưng anh Khang đang đốt mấy tờ giấy trong chậu than.",
+ "ketPhim": "Đêm, hiên nhà. Thắng ngồi quay lưng về phía cửa sổ, điện thoại áp tai. Qua ô cửa sổ sau lưng anh, bóng KHANG đang thả mấy tờ giấy vào chậu than, giấy cong lên cháy. Thắng không quay lại. Cắt đen.",
+ "tenPhim_baNghia": "Sổ Tang — (1) cuốn sổ ghi tiền phúng điếu; (2) cuốn sổ ghi nợ của riêng một nhà (54 triệu Thắng vay); (3) cuốn sổ tang chứng của một tội đã bị xé mất ba trang.",
+ "doVatXuyenSuot": {
+  "cuốn sổ tang": "VẬT CHỨNG CHÍNH. Sổ khổ A5 bìa giấy cứng màu NÂU ĐẤT bạc, gáy khâu chỉ, bốn góc sờn trắng, ruột giấy kẻ ô ngà, có nét mực xanh viết thành cột — TUYỆT ĐỐI KHÔNG đọc được chữ, chỉ thấy nét mực và đường kẻ cột. Đặc điểm BẮT BUỘC: sát gáy sổ còn GÂN GIẤY RĂNG CƯA của BA TRANG ĐÃ BỊ XÉ, mép rách xơ, lệch nhau. Phải nằm rõ và lớn trong khung ở C03 (cận đồ vật, gió lật trang, thấy gân giấy) và C11 (đại cận bàn tay Khang siết sổ, mép giấy xé lòi ra giữa các ngón). Các cảnh khác: trên tay trái Khang, úp xuống.",
+  "tập hoá đơn của Thắng": "Một xấp giấy mỏng nhiều cỡ (giấy than, giấy biên nhận, phiếu viết tay) kẹp bằng cái kẹp sắt, mép quăn, có tờ thò ra ngoài. Màu trắng ngà và hồng nhạt. KHÔNG đọc được chữ, chỉ thấy dòng kẻ và vệt mực. Trên tay phải Thắng ở C01, C02, C06. Đồ vật chứng minh ai bỏ tiền ra, không cần một câu kể công nào.",
+  "hai cọc tiền": "Hai cọc tiền giấy buộc chun, cọc dày và cọc mỏng, đặt trên mặt bàn gỗ trước bàn thờ ở C09. Tiền chỉ thấy MÀU (hồng nhạt, xanh lơ) và kích thước, KHÔNG đọc được mệnh giá, KHÔNG có mặt người in trên tiền.",
+  "quạt nan của bà cô họ": "Quạt nan tre vàng rơm, viền vải đỏ, cầm ở tay phải. Mảng ấm rực của phe nhà. Xuất hiện C05, C10.",
+  "chậu than ngoài cửa sổ": "Chậu nhôm thấp đựng than hồng, chỉ xuất hiện ở C12, nhìn qua ô cửa sổ sau lưng Thắng. Mấy tờ giấy cong lên đang cháy mép, lửa nhỏ ấm — đây là mảng ấm DUY NHẤT của khung đêm, và nó thuộc về Khang như một lời tố cáo.",
+  "sổ ghi đám của bà cô": "Quyển A6 bìa vải xám-xanh bạc màu, gáy vải nứt, có dây chun, GÁY CÒN NGUYÊN không mất trang — khác hẳn sổ tang A5 bìa nâu đất bị xé ba trang, để không ai nhầm hai quyển. Vật chứng đối chứng, xuất hiện C15 và C16. Nhờ nó con số 86 triệu bị lật.",
+  "quyển sổ hụi bìa nhựa ĐỎ (Tập 2)": "Của bà Hạnh. Khổ A4 MỎNG, bìa NHỰA ĐỎ BÓNG, gáy XOẮN LÒ XO kim loại, ruột kẻ ô dày đặc nét mực - KHÔNG đọc được chữ. PHẢI KHÁC HẲN sổ tang A5 bìa nâu đất và sổ ghi đám A6 bìa vải xám: ba quyển ba màu, ba khổ, người xem không được nhầm.",
+  "tờ giấy vay viết tay (Tập 2)": "Một tờ giấy kẻ ngang xé từ quyển vở học trò, GẤP TƯ với nếp gấp hằn rõ, mép hơi quăn, có HAI VỆT MỰC CHỮ KÝ ở hai dòng khác nhau (một dòng trên, một dòng dưới). Chỉ thấy đường kẻ và vệt mực, KHÔNG đọc được chữ.",
+  "tờ biên nhận hụi (Tập 2)": "Giấy mỏng khổ nhỏ màu HỒNG NHẠT, một đường gấp ngang, mép hơi nhàu, chỉ thấy vệt mực.",
+  "tập giấy bìa đỏ-hồng gấp đôi (Tập 2)": "Giấy tờ nhà, nằm trong cặp da đen dẹt của ông Dũng. CHỈ thấy màu đỏ-hồng và nếp gấp; tuyệt đối không đọc được chữ, KHÔNG quốc huy, KHÔNG dấu má.",
+  "BA TỜ GIẤY NGÀ (Tập 3) - vật chứng lớn nhất cả bộ": "Ba tờ ruột kẻ ngang khổ A5, CÙNG LOẠI GIẤY, CÙNG MÀU NGÀ Ố với ruột cuốn sổ nâu đất. GẤP TƯ, nếp gấp hằn sâu và ố vàng theo nếp (dấu bị gấp kín nhiều năm). MÉP TRÁI RĂNG CƯA KHỚP ĐÚNG vào gân giấy còn lại ở gáy sổ. Mặt giấy có NÉT MỰC RUN, chữ to thưa, nghiêng xuống cuối dòng (nét người già yếu tay), và MỘT VỆT CHỮ KÝ RIÊNG ở cuối trang nằm thấp hơn hẳn dòng cuối. CHỈ thấy đường kẻ, nếp gấp, vệt mực - tuyệt đối không đọc được chữ, không dấu má, không quốc huy. Chỗ giấu: GẤP TƯ SAU TẤM BÌA LƯNG KHUNG ẢNH THỜ CỦA BỐ.",
+  "tập biên lai viện phí (Tập 3)": "Xấp giấy mỏng khổ nhỏ, GIẤY IN NHIỆT BẠC MÀU, mép trên DẬP GHIM SẮT han nhẹ, đựng trong TÚI NILON ĐỤC đã ngả vàng, dày chừng đốt ngón tay. Khác hẳn tập hoá đơn kẹp sắt của Thắng (nhiều cỡ, mép quăn) và khác hẳn ba tờ giấy ngà.",
+  "thẻ gửi xe nhựa (Tập 3)": "Thẻ nhựa chữ nhật nhỏ, góc tròn MÒN VẸT, mặt nhựa xước mờ, dây chun đỏ đã bạc hồng buộc ở một góc. Chỉ thấy hình khối và vết mòn. Bà bán nước giữ hộ hai năm.",
+  "chìa khoá xe máy + tờ giấy bán xe (Tập 3)": "Chùm chìa khoá có MÓC DA NÂU SỜN TƯỚP MÉP, đặt cạnh một tờ giấy mỏng gấp đôi mép hơi nhàu. Không đọc được chữ. Khang bán cái xe duy nhất lấy bốn mươi triệu đặt cọc giữ nhà (C21).",
+  "DÃY VẠCH PHẤN TRẮNG trên cánh cổng gỗ (Tập 3)": "ĐỒNG HỒ ĐẾM NGƯỢC 15 NGÀY của Tập 3. Vạch phấn trắng thẳng đứng dài chừng một gang tay, kẻ tay nên VẠCH ĐẬM VẠCH NHẠT KHÔNG ĐỀU, xếp thành hàng ngang trên mặt trong cánh cổng gỗ nâu cũ; vạch mới trắng rõ, vạch cũ nhoè bụi. ĐẾM ĐƯỢC BẰNG MẮT trên màn hình 5 inch. Mốc: C02 = 1 vạch, C07 = 3 vạch, C13 = 9 vạch, C19 = 12 vạch, C24 = 14 vạch + một khoảng trống cuối hàng. THAY CHO VIỆC BÓC LỊCH vì luật cấm xé giấy trên hình.",
+  "khung ảnh thờ của bố - thành đạo cụ hành động từ Tập 3": "Khung gỗ chạm tối (đã có từ Tập 1). TẤM BÌA LƯNG màu nâu xám có BỐN NẪY KIM LOẠI DẸT XOAY ĐƯỢC - C14 chỉ cần xoay một nẫy là tấm bìa hé ra chừng một đốt ngón tay, lộ tập giấy ngà gấp tư. KHÔNG ai bẻ, cạy hỏng hay tháo tung khung.",
+  "quyen so tay bia xam cua ong Dung (Tap 4)": "Quyen A6 bia cung mau XAM TRO, bon goc mon tron, MOT DAY CHUN DEN VONG NGANG BIA (dau phan biet bat buoc), ruot ke ngang co net muc bi xanh viet thanh cot ngay-thang. PHAI KHAC HAN ba quyen da co: so tang A5 bia nau dat - so ghi dam A6 bia vai xam-xanh cua ba co - so hui A4 bia nhua do gay lo xo. Chi thay net muc va duong ke, KHONG doc duoc chu. Xuat hien C06, C11, C13 Tap 4.",
+  "chong phong bi giay gui lai (Tap 4)": "Muoi may chiec phong bi giay TRANG NGA va HONG NHAT, xep chong lech nhau, mep hoi nhau, vai chiec con gap nep. CHI thay MAU va hinh khoi; tuyet doi khong doc duoc chu, KHONG mot to bac nao tho ra, KHONG mat nguoi in tren giay bac. Chi o C20 Tap 4 - la 86 trieu tien phung ca ho gui lai de giu nha.",
+  "HANG VACH PHAN THU HAI (Tap 4)": "Doi he dem cua ca bo. Hang tren = 15 vach phan cu da nhoe bui, kin het cho tren mat trong canh cong go (dem LUI de mat nha). Hang duoi = mot vach phan TRANG MOI ke cach hang cu chung mot gang tay (dem TOI de giu nha, du 36 vach = 36 thang hai anh em cung tra). Chi o C24 Tap 4. Moc Tap 4: C01 = vach thu 15 vua ke xong, hang kin het cho; C05 va C14 = 15 vach o nen sau; C24 = 15 vach cu + 1 vach moi hang duoi.",
+  "to giay hai dong ky moi (Tap 4)": "To giay ke ngang kho A4 MO PHANG, CHUA GAP LAN NAO (khac han to giay vay gap tu cua Tap 2), co HAI DONG TRONG cho ky gan cuoi trang; cuoi clip co HAI VET MUC o hai dong khac nhau. Khong doc duoc chu, khong dau ma, khong quoc huy. Chi o C23 Tap 4 - khep vong voi C02 Tap 2.",
+  "CAY GAY TRE BONG NUOC cua bac truong ho (Tap 5)": "Cây gậy tre già đã lên nước bóng, thẳng, đầu gậy mòn tròn, cao ngang hông người đứng. Đạo cụ NHẬN DẠNG của bác trưởng họ — cảnh nào có ông là có gậy ở tay phải. Dùng để GÕ XUỐNG NỀN GẠCH mỗi lần ông chặn (C04 gõ hai nhịp, C15 hạ mạnh một nhịp làm bụi gạch bốc mỏng), và ở C17 ông chống gậy bằng CẢ HAI TAY. TUYỆT ĐỐI không bao giờ chĩa gậy vào người nào.",
+  "TO GIAY GAP TU DA SON cua ong Tam (Tap 5)": "Tờ giấy trắng ngà đã ố vàng, gấp tư, mép sờn, nhà ông Tám TỰ GHI khoản viếng mười triệu và giữ suốt một năm. C11: đặt xuống bệ cổng gạch đỏ, MỞ RA ĐÚNG MỘT NẾP cho thấy mấy dòng kẻ tay mực đã bạc. Chỉ thấy nếp gấp, sớ giấy, vệt mực — không đọc được chữ, không dấu má.",
+  "PHONG BI GIAY TRANG NGA (Tap 5)": "Phong bì giấy trắng ngà còn mới, DÁN KÍN, bác trưởng họ đặt xuống mặt ghế nhựa đỏ ở C19 rồi vuốt phẳng mép. KHÔNG một tờ bạc nào thò ra, không chữ, không con dấu. Hai mảng màu đỏ (ghế) – trắng ngà (phong bì) là trọng tâm khung C19/K19.",
+  "MANH KHAN VAI TRANG lau vach phan (Tap 5)": "Mảnh khăn vải trắng thô, dùng ở C24 để LAU SẠCH HÀNG VẠCH PHẤN TRÊN (hàng đếm lùi 15 vạch) theo một đường ngang dứt khoát, bụi phấn rơi thành vệt; HÀNG DƯỚI 12 VẠCH CÒN NGUYÊN không động tới. Không làm hỏng gì, không lửa, không nước.",
+  "MAM COM CUNG GIO DAU (Tap 5)": "Mâm cơm cúng giỗ đầu bày trên mặt bàn thờ: bát cơm trắng úp, đĩa xôi vàng, quả trứng luộc, đĩa thịt luộc, chén nước — cạnh bát hương sứ xanh trắng. C06 hai bàn tay cùng MỘT người bê mâm đặt xuống rồi cắm ba nén hương, khói mảnh dựng thẳng trong vệt nắng. C23 mâm đã nguội, ba nén hương còn dở, nắng chiều vàng 3200K hắt ngang.",
+  "HAI HANG VACH PHAN o Tap 5 - DEM CHINH XAC": "Trên mặt TRONG cánh cổng gỗ. HÀNG TRÊN: ĐÚNG 15 vạch phấn đã nhoè bụi, kín hết chỗ (hàng đếm lùi 15 ngày của Tập 3-4, đã xong). Cách MỘT GANG TAY bên dưới là HÀNG DƯỚI: hàng đếm tới 36 tháng trả nợ, ở K01 có 11 vạch rõ + bàn tay đang kẻ VẠCH THỨ 12; từ K14, K22, K24 là ĐÚNG 12 vạch. C24: hàng trên bị lau sạch, hàng dưới giữ nguyên 12 vạch. PHẢI ĐẾM LẠI TRÊN ẢNH ĐÃ VẼ — Tập 4 từng vẽ sai 13 và 16 vạch thay vì 15 làm hai cảnh cổng không khớp nhau."
+ },
+ "cauNhacLaiDoiNghia": {
+  "cụm từ": "\"khách của ai phần người ấy\"",
+  "lan1": "C04 — Khang nói để từ chối đưa sổ. Nghe ra là lẽ làng, không ai cãi được.",
+  "lan2": "C05 — bà cô họ nhắc lại ý đó để bênh Khang. Người ngoài hợp thức hoá cái sai.",
+  "lan3": "C10 — chính bà cô phát hiện tiền nhà mình bị ghi thiếu. Câu 'phần người ấy' quay lại cắn Khang."
+ },
+ "phongCach": {
+  "chung": "Stylized 3D animation, PIXAR-CARTOON style (cartoon ấm, KHÔNG photoreal). BẮT BUỘC ghi nguyên văn ở CUỐI mọi prompt ảnh: \"3D PIXAR-STYLE CARTOON RENDER, rounded stylized cartoon facial features and proportions, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look\".",
+  "khungHinh": "vertical 9:16. Nhân vật chiếm NỬA TRÊN khung, chừa khoảng trống nửa dưới cho phụ đề. Ảnh K tối thiểu 1530x2720, đúng tỉ lệ 9:16.",
+  "cameraLock": "STATIC CAMERA: locked-off shot, no zoom, no camera movement, no cuts (not photorealistic).",
+  "nhieuGiong": "Khi clip có từ 2 nhân vật nói: ONLY <tên người đang nói>'s lips move and visibly open/close; <tên những người kia>'s mouths stay fully closed, no hand gestures. PHẢI GỌI ĐÍCH DANH từng người.",
+  "ngonNgu": "Vietnamese, giọng miền Bắc trung tính (nhà quê đồng bằng Bắc Bộ)",
+  "coCanh": "Bảng cỡ cảnh đã khoá (xem luatBoCuc). Tập 1 có 4 cảnh CẬN MẶT (C02 Thắng, C05 bà cô, C06 Thắng, C10 bà cô + Khang khựng), 2 cảnh CẬN ĐỒ VẬT (C03 cuốn sổ, C11 bàn tay siết sổ). Không 3 cảnh liên tiếp cùng cỡ.",
+  "quyCachCanMat": [
+   "Máy NGANG TẦM MẮT. CẤM góc thấp hếch lên. Góc cao tối đa 25 độ.",
+   "Mặt chiếm 1/3-1/2 khung, ĐÚNG 1 khuôn mặt rõ; người thứ hai chỉ được là vai/gáy ở mép khung và CÂM cả clip.",
+   "Mắt nhân vật đặt ở 1/3 TRÊN khung.",
+   "Bắt buộc có 2 cạnh cứng chạm mép khung (cột hiên, khung cửa, mép thềm, mép bàn) để Gemini có mốc bám.",
+   "Không bokeh, không bắn xuyên mặt kính."
   ],
-  "luatNhip": [
-    "MỖI CẢNH PHẢI CÓ ÍT NHẤT 2 THAY ĐỔI NHÌN THẤY ĐƯỢC, máy vẫn tĩnh. Khung không được chết.",
-    "Hai thay đổi đã khoá cho từng cảnh nằm trong file prompt\\K01.txt ... K12.txt, mục 'HAI THAY ĐỔI'.",
-    "Dạng thay đổi được dùng: người bước vào/ra khung · đồ vật được lật ra / đặt xuống / giơ lên · ai đó đứng lên hoặc ngồi xuống · gió lật trang giấy · tay siết lại.",
-    "Vào thẳng GIỮA CÂU NÓI ở giây 0. CẤM cảnh im lặng mở đầu."
+  "anhSangTuoi": [
+   "KHOÁ ĐỘ SÁNG (anh Trương chốt 15/12/2026, ĐÈ mốc cũ 122-127 vì ảnh ra xỉn): độ sáng trung bình ảnh K phải nằm trong 132-140 trên thang 0-255. GHI THẲNG khoảng này vào câu lệnh ChatGPT NGAY TỪ LẦN ĐẦU, không nhắc dần từng lần (ChatGPT sẽ dao động và phí lượt).",
+   "GIẢI MÂU THUẪN SÁNG/ÁC — LUẬT CỨNG: KHÔNG low-key cả khung. Sân gạch và tường vôi giữ sáng 132-140, CHỈ MÌNH KHANG đứng trong dải bóng của mái hiên ngay trong cùng khung đó. Cấm hạ sáng toàn khung để lấy không khí.",
+   "SÁNG BẰNG BỐI CẢNH, KHÔNG BẰNG ĐÈN: mỗi khung phải có một mảng TRẮNG hoặc KEM lớn (tường vôi trắng, vải xô trắng, khăn tang trắng) chiếm ít nhất 20% khung, cộng một mặt sàn nhạt (sân gạch đỏ cam nhạt, nền gạch hoa nhạt).",
+   "Bão hoà đẩy CHỈ Ở MIDTONE: đỏ gạch và vàng rơm bật lên, da người giữ tự nhiên. KHÔNG đẩy bão hoà toàn cục.",
+   "LIFTED BLACKS: nâng điểm đen 5-10, giữ chi tiết trong vùng tối. CẤM bệt đen, CẤM cháy trắng, CẤM ngả vàng cam toàn cục.",
+   "Bão hoà HSV trung bình <= 70 trên thang 0-255. R/B <= 1.3 cho mọi cảnh ban ngày.",
+   "Ít nhất 15-20% khung là vùng sáng sạch (trời, sân nắng, tường vôi, khăn tang trắng), tối đa 10% là vùng gần đen.",
+   "Cảnh đêm C12: đèn vàng trong nhà hắt qua ô cửa sổ + than hồng trong chậu. Tường vôi vẫn đọc được, trời đêm đọc ra XANH NAVY chứ không đen tuyền. Đêm cũng phải đạt độ sáng trung bình 132-140.",
+   "CẤM BỐI CẢNH TỐI: cấm gỗ nâu sẫm làm bề mặt lớn, cấm đồng thau, cấm cả dàn nhân vật mặc màu tối cùng lúc.",
+   "KIỂM TRA BẰNG SỐ TRƯỚC KHI DUYỆT: đo ảnh K bằng PIL/numpy. Đạt = sáng 132-140, bão hoà TB <= 70, %điểm ảnh >200 >= 12%, %điểm ảnh <40 <= 10%, R/B <= 1.3. LUẬT KHÔNG ĐO THÌ KHÔNG CÓ TÁC DỤNG."
   ],
-  "luatVideo": [
-    "Giọng ngoài khung / qua điện thoại là nguyên nhân làm lại SỐ 1. Tập này có ĐÚNG 2 cảnh dùng (C03 ba giọng ngoài hình, C12 giọng chủ nợ trong điện thoại) vì cả hai đều là cú lật/móc treo. Bắt buộc ghi khung giờ cấm cụ thể: 'từ 1,5s đến 8,0s giọng phát ra từ ngoài khung, KHÔNG nhân vật nào trong khung mở miệng, môi khép kín hoàn toàn'.",
-    "Tối đa 2 giọng/clip, tối đa 2 khuôn mặt rõ. 3 giọng = CẤM. NGOẠI LỆ ĐÃ DUYỆT: C03 không có người trong khung nên 3 câu ngoài hình được phép; C10 có 3 câu nhưng chỉ 2 người nói.",
-    "Gemini TỪ CHỐI thoại đe doạ / bạo lực: làm dịu lời chủ nợ ở C12, thêm 'fictional animated short film' đầu lệnh, cấm cảnh xô đẩy.",
-    "Lệnh phải GỘP THÀNH 1 DÒNG DUY NHẤT trước khi gõ (thay xuống dòng bằng dấu cách), rồi bấm rõ vào nút gửi.",
-    "Không để Gemini vẽ chữ tiếng Việt, không để nó tự chèn phụ đề lên hình.",
-    "Chọn mô hình: 'Phân tích sâu hơn' (Neon) trước; lỗi 2 lượt thì chuyển 'Trợ giúp hằng ngày' (Hydrogen), KHÔNG gửi lại Neon lần thứ 3.",
-    "CẤM TUYỆT ĐỐI trích khung clip trước làm ảnh đầu vào. Mỗi cảnh MỘT ảnh K mới trong anh\\. Mọi ảnh phải qua kiemanh.sh trước khi tải lên Gemini.",
-    "Nhân vật không đi lùi: mô tả hướng đi/quay rõ ràng. Nêu rõ trạng thái đứng/ngồi ở đầu và cuối mỗi hành động.",
-    "CHỐNG MÁY TRÔI: hô 'no zoom' nhiều lần KHÔNG ăn — clip C01 ngày 15/12/2026 vẫn tự phóng vào 12-15%. Phải ra điều kiện ĐO ĐƯỢC: đầu nhân vật chiếm đúng bằng ấy phần trăm chiều cao khung ở giây 0 và giây 10, mọi mép tường/cửa/bậc thềm nằm đúng điểm ảnh cũ.",
-    "TRÁNH CHỮ BỊ GEMINI CHẶN: bỏ hẳn 'pushing, shoving, hitting, violence' khỏi dòng negative prompt — bộ lọc đọc chữ bạo lực mà bỏ qua chữ 'negative' đứng trước, làm C05 bị từ chối 3 lần với lý do sai ('minors in dangerous situations' trong khi ảnh là bà cô 62 tuổi). Cũng tránh chữ 'harm' trong mô tả giọng."
-  ],
-  "nganSachThoai": {
-    "moiClip10Giay": "27-31 chữ mỗi cảnh. ĐÃ ĐO THẬT 15/12/2026 trên clip C01: 30 chữ/10 giây một giọng, Gemini đọc rõ từng chữ, câu cuối dứt ở giây 9,2, còn dư 0,8 giây. Mỗi câu DƯỚI 12 chữ. Trần cứng: thoại phải dứt TRƯỚC GIÂY 9,3 (0,26 giây/chữ + 0,25 giây nghỉ giữa lượt). Tối đa 2 GIỌNG mỗi cảnh nhưng được 4-5 LƯỢT nói.",
-    "imLang": "Không có cảnh im lặng mở đầu. Cả tập chỉ có một nhịp lặng ~1 giây ở C10 (Khang khựng lại trước khi chối).",
-    "luatCung": "KHÔNG AI ĐƯỢC NÓI THẲNG ĐIỀU MÌNH MUỐN. Thắng không một lần đòi trả tiền; anh chỉ nêu sự thật và hỏi ngược. Khang không một lần nói mình muốn giữ tiền; anh nói về khách, về lễ nghĩa, về bốn chín ngày. Hai người NÓI LỆCH NHAU, không ai trả lời thẳng câu của người kia."
+  "mauChiaPhe": {
+   "phe Thắng / phe nhà": "ẤM — nâu đất, đỏ gạch, vàng rơm, trắng ngà, kem. Thắng, Hoa, bà cô họ đều nằm trong nhóm này.",
+   "Khang": "LẠNH HẲN — xanh đen (ink blue), xám chì, đen bóng. KHÔNG MỘT MẢNG ẤM NÀO trên người Khang, kể cả phụ kiện. Ngoại lệ duy nhất trong cả tập: ánh than hồng ở C12 hắt lên mặt anh ta từ dưới lên."
   },
-  "luatThoai": {
-    "nguon": "KichBan_Tap1.md là nguồn chuẩn DUY NHẤT của thoại. Không agent nào được tự đổi lời.",
-    "1_cau_dau": "Câu đầu phim là lời buộc tội của Khang ở giây 0, vào thẳng giữa câu — biết ngay là anh em ruột giành tiền phúng điếu.",
-    "2_do_dai": "Mỗi câu dưới 12 chữ. Cắt hết chữ đệm.",
-    "3_nguoi_nghe_thu_ba": "Câu đau nhất luôn được nói khi có người thứ ba nghe thấy (người làng ngoài cổng, bà cô họ, chị Hoa).",
-    "4_do_vat_thay_loi": "Cuốn sổ, tập hoá đơn, hai cọc tiền, chậu than nói thay lời. Thấy là hiểu, không cần giải thích.",
-    "5_cam_ke_lai": "Cấm nhân vật kể lại cho nhau nghe thứ cả hai đã biết.",
-    "6_ket_phim": "Giây cuối là một NGUY CƠ MỚI, không phải câu hỏi lửng: ba ngày nữa siết nợ, và kẻ ác đang phi tang ngay sau lưng mà Thắng không thấy.",
-    "7_xung_ho": "Khang gọi Thắng là 'chú', gọi Hoa là 'cô'. Thắng gọi Khang là 'anh', tự xưng 'em'. Bà cô họ gọi 'thằng Khang', 'nhà tôi'."
+  "nuCuoi": "Thắng KHÔNG cười một lần nào trong cả tập. Hoa không cười. Bà cô họ được cười hồn nhiên hở răng (C05). KHANG chỉ được cười mỉa / nhếch nửa miệng, nụ cười KHÔNG tới mắt, CẤM cười hở răng.",
+  "bieuCam": "Biểu cảm đẩy mạnh hơn đời thật: lông mày kéo cao, miệng mở to khi quát, mắt ướt vẽ thành ánh nước rõ. Phải đọc được trên điện thoại 5 inch."
+ },
+ "nhanVat": {
+  "Thắng": {
+   "tenPrompt": "Thang",
+   "vaiTro": "Con út, 34 tuổi. NẠN NHÂN. Vay 54 triệu lo trọn đám tang bố, lãi tính từng ngày. Không một lần đòi trả tiền — chỉ nêu sự thật rồi hỏi ngược. Luôn đứng DƯỚI SÂN, thấp hơn Khang.",
+   "hinhKhoi": "KHỐI TRÒN MỀM, không một cạnh nhọn nào trên người. Tả DÁNG TRƯỚC, mặt sau.",
+   "ngoaiHinh": "Vietnamese man, 34 years old. SILHOUETTE FIRST: rounded soft outline, round sloping shoulders drawn inward, thin wiry frame, head carried slightly forward and chin lowered, no sharp edge anywhere on the body. Face: soft round jaw, full cheeks gone slightly hollow from exhaustion, LARGE ROUND EYES OVERSIZED FOR THE FACE with wet glossy irises and a clear bright CATCHLIGHT in each eye, dark circles under the eyes, soft rounded eyebrows, slightly parted lips. Short plain black hair, unkempt, flat at the back from sleeping sitting up. Warm tanned village skin.",
+   "trangPhuc": "creased wrinkled WHITE short-sleeve shirt (visibly rumpled, slept-in, soft worn cotton, collar soft and rounded), a BLACK MOURNING BAND pinned around the LEFT UPPER SLEEVE (slightly crooked), faded pale clay-brown trousers, plain brown plastic sandals. Soft old fabric, faded warm tones, nothing pressed.",
+   "mauChuDao": "TRẮNG NGÀ NHÀU + NÂU ĐẤT NHẠT (warm faded)",
+   "vatDiKem": "tập hoá đơn kẹp sắt trên tay phải; tay trái hay nắm vạt áo",
+   "anhSang": "soft warm key from 40 degrees above-left, low shadow ratio, NO harsh shadow on the face, catchlight always visible in both eyes",
+   "giong": "giọng nam 34 tuổi, khàn vì mất ngủ, nhỏ, không quát, cuối câu hụt hơi",
+   "anhHoSo": []
   },
-  "cuLat": {
-    "cuLat1": {
-      "o_dau": "C03, giây 24",
-      "khan_gia_dang_chac_chan": "Đây chỉ là chuyện hai anh em cãi nhau ai phải ai trái về tiền viếng.",
-      "su_that": "Cuốn sổ đã bị xé mất BA TRANG. Khán giả nhìn thấy gân giấy răng cưa; Thắng không biết.",
-      "lat_cai_gi": "Lật toàn bộ quan hệ giữa khán giả và phim (Hitchcock): từ giây 24, mỗi câu Khang nói là một bằng chứng chống lại chính anh ta. Hồi hộp kéo dài hết tập thay vì bất ngờ 15 giây.",
-      "gat_o_canh": "C11 — đại cận bàn tay Khang siết sổ, mép giấy xé lòi ra giữa các ngón."
-    },
-    "mieng_ha_he": {
-      "o_dau": "C10, giây 90-100",
-      "noi_dung": "Bà cô họ đang soi sổ, bỗng ngẩng lên: nhà bà viếng năm triệu mà sổ ghi hai. Khang khựng lại, chối 'bà nhớ nhầm', bà đốp lại 'tiền nhà tôi mà'.",
-      "vi_sao_bat_buoc": "Tiệm Vàng và Người Ngoài nén từ đầu tới cuối, không trả miếng nào — đó là lý do người xem rụng giữa chừng. Trước nén sau bung: tập nào cũng phải có ít nhất một miếng hả hê."
-    },
-    "moc_treo": {
-      "o_dau": "C20, 10 giây cuối — hai nguy cơ mới: một cái tên lạ trong sổ (không phải người đi viếng) và chủ nợ đã tới cổng. KHÔNG phải câu hỏi lửng.",
-      "noi_dung": "NGUY CƠ MỚI, không phải câu hỏi lửng: ba ngày nữa chủ nợ cho người xuống · và Khang đang đốt giấy ngay sau lưng Thắng mà anh không thấy."
-    },
-    "dinh_va_duoi_tap": "ĐỈNH + ĐUÔI của tập 1 ở C19: Khang ném sổ, Hoa nhặt lên, ba trang xé lộ ra trước mặt cả họ. Mỗi tập PHẢI đóng được một việc, không chỉ treo — không thì bị chê 'không đầu không đuôi' như Tiệm Vàng.",
-    "cuLat_Tap3": {
-      "o_dau": "C16, giây 155",
-      "khan_gia_dang_chac_chan": "Khang lén đem nhà hương hoả đi thế chấp sau lưng bố, trong lúc bố đang hấp hối.",
-      "su_that": "CHÍNH BỐ bảo Khang đem nhà đi cắm để lấy tiền mổ, và BỐ KÝ TÊN ngay dưới dòng ấy. Ba trang bị xé là ba trang BỐ TỰ VIẾT; Khang xé để cả làng đừng bao giờ biết ông Tư đã bán nhà thờ tổ lấy tiền thuốc - anh ta chịu tiếng ác thay bố.",
-      "lat_cai_gi": "Lật phe của khán giả: từ C09 (lời bà bán nước) tới C21 (bán xe đặt cọc giữ nhà), người xem quay xe về phía Khang mà KHÔNG phải nghe anh ta tự bào chữa một câu nào.",
-      "gat_o_canh": "C03 (cuốn sổ hoá ra là sổ của BỐ) và C13-C14 (ba tờ giấy nằm sau tấm bìa lưng khung ảnh thờ, trên bàn thờ, suốt hai tập).",
-      "chong_quay_xe_qua_da": "C18 - ba tờ giấy ngà nằm cạnh tờ biên nhận hụi hồng của Tập 2: Khang vẫn có tội lấy tiền phúng điếu trả nợ hụi riêng.",
-      "cau_hoi_duy_nhat_cho_tap_4": "Giấy cắm nhà ghi BA TRĂM triệu, viện phí của bố hết MỘT TRĂM HAI - một trăm tám mươi triệu còn lại đi đâu? Khang không chối, chỉ xin khất tới sau đám giỗ bố (C22, C23, C24)."
-    },
-    "cuLat_Tap4": {
-      "o_dau": "C10, giay 93",
-      "khan_gia_dang_chac_chan": "Mot tram tam muoi trieu con lai Khang da tieu rieng, hoac dem tra mot mon no nao do cua anh ta.",
-      "su_that": "180 trieu la tien KHANG GUI VE CUU DUA CON NHO CUA CHINH THANG, thang tu nam ngoai, luc Thang con di lam xa chua kip ve. Bo bao Khang gui; Khang dan vo Thang dung noi. Thang di doi le phai suot muoi lam ngay tu chinh nguoi da cuu con minh.",
-      "vi_sao_Khang_im_ba_tap": "Noi ra la ke cong voi em ruot (C15: 'Bo bao toi gui. Toi gui thoi.'), va noi ra la ca lang biet ong Tu da ban nha tho to - cai tieng anh ta xe ba trang de giu cho bo. Hai ly do chong len nhau, khong can bia them cai thu ba.",
-      "chong_quay_xe_qua_da": "C13 - to bien nhan hui hong bi KEO RIENG RA KHOI HANG tren mat bo tuong gach. Toi lay 86 trieu tien phung tra no hui rieng KHONG duoc tha: C16 Khang nhan dung mot chu 'sai', C17 bi xu bang ban an lang (ghi lai tung nha vao chinh cuon so nau dat va doc ten truoc ca ho ngay gio bo), C19 ba co ho la nguoi dau tien bo tien ra, C20 ca ho gui lai du 86 trieu.",
-      "doi_mat_that": "C14-C18, giua san, giua trua, cach nhau ca cai san, khong ai tien ve phia ai. Thang khong cam on mot cau nao ve 180 trieu; Khang khong xin loi mot cau nao. Hoa giai xay ra o C23 (hai chu ky) va C24 (hang vach phan thu hai), khong o mot loi noi nao.",
-      "ket": "CAN NHA GIU DUOC va cai gia ro rang: 300 = 40 (Khang ban xe dat coc) + 86 (ca ho gui lai tien phung) + 174 duoc ong Dung gian BA NAM voi dung mot dieu kien - HAI ANH EM CUNG DUNG TEN, thieu mot nguoi la lay nha. Dong ho 15 ngay chay het trong tap: C01 vach thu 15, C24 mot vach moi mo hang duoi 36 vach. KHONG treo them mot cau hoi nao - day la tap cuoi."
-    }
+  "Khang": {
+   "tenPrompt": "Khang",
+   "vaiTro": "Anh cả, 45 tuổi. PHẢN DIỆN — PHẢI NHÌN RA NGAY TRONG 3 GIÂY, kể cả khi tô đen thành bóng. Giữ cuốn sổ tang, không đưa cho ai. Không một lần nói mình muốn giữ tiền: anh ta nói về khách, về lễ nghĩa, về bốn chín ngày. Luôn đứng TRÊN THỀM, cao hơn Thắng, và đứng trong DẢI BÓNG MÁI HIÊN trong khi sân vẫn chói nắng.",
+   "hinhKhoi": "KHỐI TAM GIÁC NHỌN 70%. Đưa hình khối nhọn sang CẢ QUẦN ÁO. Tả DÁNG TRƯỚC, mặt sau.",
+   "ngoaiHinh": "Vietnamese man, 45 years old, ANTAGONIST — must read as the villain at first glance, even as a pure black silhouette. SILHOUETTE FIRST: triangular build, POINTED SHOULDERS SLOPING SHARPLY DOWNWARD AND OUTWARD into hard angular points, long neck, torso tapering to a narrow waist, posture closed and bolt upright with the CHIN TILTED UP so he looks DOWN at whoever he speaks to, one hand clasped low over the other. Face: INVERTED-TRIANGLE face (wide forehead, narrow POINTED CHIN), thin HIGH-ARCHED eyebrows slanting sharply upward, NARROW ELONGATED half-lidded cold eyes with the eye sockets falling into shadow, THIN TIGHT LIPS, high flat cheekbones, hair combed flat with a hard straight side part, clean-shaven, pale indoor skin clearly paler than Thang.",
+   "trangPhuc": "INK-BLUE DARK NAVY long-sleeve dress shirt tucked in (sơ vin), SHARP POINTED COLLAR with long pointed tips, HARD ANGULAR SHOULDER SEAMS with a visible crisp edge at each shoulder point, sleeves buttoned at the wrist, thin black belt, pressed charcoal-grey trousers with a crease, dark polished leather shoes. A BLACK MOURNING BAND on the left upper sleeve, pinned perfectly flat and straight. Every garment crisp, pressed, hard-edged. NO warm colour anywhere on him.",
+   "mauChuDao": "XANH ĐEN LẠNH + XÁM CHÌ (ink blue, charcoal) — KHÔNG một mảng ấm nào",
+   "vatDiKem": "cuốn sổ tang cầm tay trái, úp xuống; điện thoại trong túi quần",
+   "anhSang": "stands in the shaded band cast by the verandah roof while the brick yard in front of him stays in full bright sun; key light slightly from above so the eye sockets fall into shadow; a thin COOL rim light separating him from the white wall behind. The frame overall stays bright 132-140 — only Khang is in local shade.",
+   "giong": "giọng nam 45 tuổi, đều, rõ chữ, bình tĩnh, không bao giờ to tiếng — càng bình tĩnh càng độc",
+   "anhHoSo": []
   },
-  "chuTrenManHinh": {
-    "quyetDinh": "Có chữ hook + phụ đề, làm 100% ở hậu kỳ bằng ffmpeg drawtext, trên BẢN SAO, không bao giờ trên bản gốc.",
-    "vungCam": "Không đặt chữ đè lên mặt nhân vật. Phụ đề nằm ở nửa dưới khung — vì thế mọi ảnh K phải chừa nửa dưới tương đối trống.",
-    "font": "font không chân, đậm, viền đen mảnh, chữ trắng."
+  "Hoa": {
+   "tenPrompt": "Hoa",
+   "vaiTro": "Chị giữa, 38 tuổi. Đứng giữa hai phe, can thì bị cả hai gạt ra. Không ngả hẳn bên nào trong Tập 1.",
+   "hinhKhoi": "KHỐI TRÒN, mềm, hơi vuông ở vai áo — trung gian giữa hai phe.",
+   "ngoaiHinh": "Vietnamese woman, 38 years old. SILHOUETTE FIRST: rounded soft outline, round shoulders, slightly stout, head tilted to one side when she speaks, hands held together at her waist. Face: round kind face with soft jaw, tired eyes with visible catchlight, soft eyebrows, hair pulled back in a low bun. Warm tanned skin, no makeup.",
+   "trangPhuc": "clay-brown long-sleeve blouse, faded, soft cotton; a WHITE MOURNING CLOTH tied around her head (khăn tang trắng), plain dark trousers, brown plastic sandals",
+   "mauChuDao": "NÂU ĐẤT + TRẮNG KHĂN TANG (ấm, bạc màu)",
+   "vatDiKem": "cái khăn tay vò trong lòng bàn tay",
+   "luatDung": "HOA KHÔNG BAO GIỜ ĐỨNG GIỮA KHUNG quá 1 nhịp. Ở C08 cô bước vào giữa hai người rồi BỊ DẠT RA MÉP KHUNG, một phần thân bị cột hiên hoặc mép cửa che. Ở mọi cảnh khác cô ở mép khung hoặc ngoài khung.",
+   "giong": "giọng nữ 38 tuổi, nhỏ, run khi tức, hay bỏ lửng câu",
+   "anhHoSo": []
   },
-  "ghep": {
-    "xfade": 0.4,
-    "fade": 0.6,
-    "catLogo": "scale=822:1460,crop=720:1280:51:0 (bỏ logo Gemini bằng crop + phóng lại, KHÔNG dùng delogo)"
+  "Bà cô họ": {
+   "tenPrompt": "Ba co ho",
+   "vaiTro": "Người ngoài họ, 62 tuổi. Đếm tiền cho vui mồm, bênh Khang cho phải lẽ làng (C05) — rồi CHÍNH BÀ vô tình lật tẩy ở C10. Không ác ý một giây nào.",
+   "hinhKhoi": "KHỐI TRÒN đậm — tròn vai, tròn má, tròn bụng. Vô hại hoàn toàn.",
+   "ngoaiHinh": "Vietnamese woman about 62. SILHOUETTE FIRST: short and round, round sloping shoulders, plump, standing with feet apart and one hand on her hip. Face: round full face, deep smile lines, round open eyes, short grey-black hair, warm open expression, a few teeth showing when she talks.",
+   "trangPhuc": "pale brown small-floral pyjama-style house set (áo bà ba nâu hoa nhạt), a short WHITE MOURNING CLOTH tied over her hair, brown plastic sandals",
+   "mauChuDao": "NÂU HOA NHẠT (ấm)",
+   "vatDiKem": "quạt nan tre vàng rơm viền vải đỏ, tay phải",
+   "giong": "giọng bà 62, to, hồn nhiên, nói nhanh, không ác ý",
+   "anhHoSo": []
   },
-  "sanXuat": {
-    "tongCanh": 24,
-    "clipPhaiChay": 24,
-    "ghiChu": "Ảnh K01-K20 làm trước, đo đạt hết rồi mới trình. KHÔNG tự sang bước video khi ảnh chưa duyệt. Model: anh Trương đồng ý chạy Hydrogen 15/12/2026 khi tài khoản Pro có Neon bị lỗi.",
-    "ghiChu_Tap3": "Tập 3 'BA TỜ SAU ẢNH THỜ' - kịch bản 24/24 cảnh viết 17/12/2026, nguồn chuẩn thoại: KichBan_Tap3.md. 0 cảnh cận mặt, 10 cảnh cận đồ vật không mặt (C02 C04 C07 C10 C11 C14 C15 C18 C21 C23), 2 cảnh TRUNG-CẬN MỘT MẶT (C12 Hoa, C20 Khang). Chờ anh Trương quyết 3 việc ghi cuối KichBan_Tap3.md trước khi soạn lệnh ảnh.",
-    "ghiChu_Tap4": "Tap 4 (TAP KET) 'BA MUOI SAU VACH PHAN' - kich ban 24/24 canh viet 18/12/2026, nguon chuan thoai: KichBan_Tap4.md. 0 canh can mat; 11 canh KHONG mot khuon mat nao (C01 C03 C06 C09 C11 C13 C16 C18 C20 C23 C24 - ca canh mo va canh dong deu 0 mat); 2 canh TRUNG-CAN MOT MAT (C04 Khang, C10 Thang). Toi da 2 nguoi trong khung o 24/24 canh. 0 NHAN VAT MOI co mat trong khung (vo Thang chi la giong dien thoai), 0 BOI CANH MOI - dung lai 100% sau boi canh da co. Ca tap goi trong MOT buoi sang: tinh mo -> nang som -> nang sang -> gan trua -> trua dung bong; khong canh chieu muon, khong canh dem. Giu nguyen the dao cua Tap 3: Khang duoi san trong nang, Thang tren them trong bong mai hien (C14 C15 C17). Tong 676 tu, cau dai nhat ca tap 8 tu."
+  "Ông Dũng": {
+   "tenPrompt": "Ong Dung",
+   "vaiTro": "Chủ nợ chợ huyện, 50 tuổi. XUẤT HIỆN TỪ TẬP 2. KHÔNG phải phản diện, không doạ ai một câu nào — sòng phẳng tới mức lạnh người. Người NGOÀI CUỘC: nhìn silhouette là biết không thuộc phe nhà cũng không phải Khang. Mở Tập 2 bằng câu 'Chú là em út, mà anh cả chú đứng tên.'; đóng Tập 2 bằng 'Mười lăm ngày nữa, tôi lấy cái nhà.'",
+   "hinhKhoi": "KHỐI CHỮ NHẬT VUÔNG VỨC — vai ngang bằng, thân dày, bụng hơi phệ, hai chân mở, trọng tâm thấp. Không nhọn như Khang, không tròn như phe nhà. Tả DÁNG TRƯỚC, mặt sau.",
+   "ngoaiHinh": "Vietnamese man, 50 years old. SILHOUETTE FIRST: BLOCKY RECTANGULAR build, shoulders perfectly LEVEL and square (no slope, no points), thick heavy torso of even width, slight round belly, short neck, standing with feet apart and a LOW CENTRE OF GRAVITY, arms relaxed at his sides. Face: SQUARE BROAD face with a wide heavy JAW, full cheeks, thin straight horizontal eyebrows, small narrow crinkled eyes that look kind but are not smiling, broad flat nose, calm closed mouth. Short neat salt-and-pepper hair, clean-shaven, sun-tanned outdoor skin. READING GLASSES with THIN GOLD METAL FRAMES worn low down the bridge of his nose.",
+   "trangPhuc": "PALE BLUE CHECKED short-sleeve shirt worn LOOSE OUTSIDE the trousers (untucked), light warm-grey dress trousers, BROWN LEATHER SANDALS, a FLAT BLACK LEATHER DOCUMENT CASE tucked under his LEFT ARMPIT, a plain leather-strap wristwatch. No mourning band — he is not family.",
+   "mauChuDao": "XANH NHẠT + NÂU DA — trung tính hơi ấm, không lạnh như Khang, không ấm hẳn như phe nhà",
+   "vatDiKem": "cặp da đen dẹt kẹp nách trái; mũ bảo hiểm đen (C24); xe máy cũ dựng chân chống ngoài cổng",
+   "anhSang": "neutral daylight, key from upper left như cả phim; không rim lạnh, không bóng hắt lên mặt từ dưới",
+   "giong": "giọng nam 50, chậm, rành rọt, rõ từng chữ, KHÔNG BAO GIỜ to tiếng, không một lời đe doạ",
+   "anhHoSo": [
+    "anh/HoSo_OngDung.png"
+   ]
   },
-  "trangThaiDuyet": "Bible viết 15/12/2026 bởi phim-anh, theo khuôn bible.json của BoConNghe, nội dung mới hoàn toàn. Khoá cứng: 4 nhân vật, hình khối tam giác nhọn cho Khang (cả quần áo), mắt to có catchlight cho Thắng, màu chia phe ấm/lạnh, độ sáng 132-140, lifted blacks, staging thềm/sân/mép khung, phép thử silhouette, cuốn sổ tang xé ba trang hiện rõ ở C03 và C11."
+  "Bà Hạnh": {
+   "tenPrompt": "Ba Hanh",
+   "vaiTro": "'PHẠM THỊ HẠNH', chủ hụi chợ Nôm, 48 tuổi. XUẤT HIỆN TỪ TẬP 2 — chính là cái tên lạ ở trang cuối sổ tang Tập 1. Không ác, chỉ sòng phẳng kiểu chợ. Đến đám tang để ĐÒI nợ, không phải đi viếng; được Khang trả ngay hôm ấy bằng tiền phúng điếu còn mới.",
+   "hinhKhoi": "TRÒN VAI NGANG — người đậm, vai ngang, hay chống nạnh. Đứng sau sạp nên phần lớn cảnh chỉ thấy từ hông trở lên.",
+   "ngoaiHinh": "Vietnamese woman, 48 years old. SILHOUETTE FIRST: stout rounded build with LEVEL SQUARE SHOULDERS, broad through the middle, one hand often planted on her hip. Face: ROUND FULL face, HIGH CHEEKBONES, strongly drawn dark eyebrows, LARGE bright quick eyes with clear catchlight, full mouth. SHORT PERMED WAVY HAIR DYED REDDISH-BROWN. Small plain GOLD HOOP EARRINGS. Skin lighter and better kept than the village family.",
+   "trangPhuc": "faded OLD PINK small-floral ao-ba-ba blouse, a THIN GREY KNITTED CARDIGAN worn open over it, plain black trousers, plastic sandals. NO white head cloth of any kind — she is not family.",
+   "mauChuDao": "HỒNG CŨ + XÁM LEN — ấm nhưng khác hẳn tông nâu đất của phe nhà, nhìn ra ngay là người lạ",
+   "vatDiKem": "quyển sổ hụi bìa nhựa ĐỎ khổ A4 gáy lò xo; tờ biên nhận hồng nhạt trong kẹp sắt; cân đồng hồ trên sạp",
+   "anhSang": "daylight lọt qua mái tôn, dịu, hơi xanh bạc ở nền sau; mặt vẫn sáng rõ, có catchlight",
+   "giong": "giọng nữ 48, to, nhanh, giọng chợ, thẳng ruột, không ác ý một giây nào",
+   "anhHoSo": [
+    "anh/HoSo_BaHanh.png"
+   ]
+  },
+  "Bà bán nước cổng viện": {
+   "tenPrompt": "Ba ban nuoc",
+   "vaiTro": "Bà bán nước ở cổng bệnh viện huyện, 58 tuổi. XUẤT HIỆN TỪ TẬP 3 (C08, C09, C10). NGƯỜI DƯNG DUY NHẤT CỦA CẢ BỘ — không quen ai trong nhà, không được lợi gì, không có lý do nói dối, vì thế lời bà là lời nặng nhất Tập 3. Chính bà xác nhận Khang nằm ghế đá ngoài cổng viện suốt hai năm, sáng lại vào đóng tiền cho ông cụ; bà còn giữ hộ cái thẻ gửi xe anh ta bỏ quên. KHÔNG thương hại ai, không lên giọng một lần nào.",
+   "hinhKhoi": "KHỐI TRÒN THẤP, LƯNG HƠI CÒNG — vai tròn xuôi, người thấp đậm, ngồi ghế nhựa thấp nên phần lớn cảnh chỉ thấy từ ngang hông trở lên, đầu hơi chúi về trước. Tròn như phe nhà nhưng THẤP HƠN HẲN và CÒNG — nhìn silhouette là ra người lao động ngoài đường.",
+   "ngoaiHinh": "Vietnamese woman, 58 years old. SILHOUETTE FIRST: short stout rounded build, slightly HUNCHED back, round sloping shoulders, head tilted slightly forward, seated on a low plastic stool. Round face with slightly hollow cheeks, sun-darkened weathered skin, deep crow's-feet wrinkles, naturally sparse eyebrows, gentle narrow eyes, salt-and-pepper hair pulled into a LOW BUN at the nape. An old conical palm-leaf hat HANGS ON THE BACK OF HER STOOL (never worn on her head, so it never shadows her face).",
+   "trangPhuc": "faded GRASS-GREEN small-floral long-sleeve shirt with sleeves rolled to the elbows, plain black wide-leg trousers, a CHECKED FACE-TOWEL draped over the LEFT shoulder, off-white foam sandals. NO white head cloth and NO black armband — she is not related to this family.",
+   "mauChuDao": "XANH CỎ ÚA + NÂU DA SẠM — lệch hẳn khỏi cả ba tông của phim (nâu đất phe nhà, xanh đen Khang, xanh nhạt ông Dũng), nhìn phát biết là người hoàn toàn ngoài cuộc",
+   "vatDiKem": "ấm tích ủ trong giỏ cói; ca nhôm móp; lọ kẹo lạc thuỷ tinh; THẺ GỬI XE NHỰA MÒN VẸT cài ở mép bàn nhựa",
+   "anhSang": "soft bright morning daylight from the UPPER LEFT như cả phim, dappled shade from an old bàng tree; mặt vẫn sáng rõ, có catchlight",
+   "giong": "giọng nữ 58, khàn nhẹ, chậm rãi, kể như kể chuyện thường ngày, KHÔNG thương hại ai, không lên giọng một lần nào — chính sự dửng dưng đó làm lời bà đau",
+   "anhHoSo": []
+  },
+  "Bác trưởng họ": {
+   "tenPrompt": "Bac truong ho",
+   "vaiTro": "Trưởng họ, 68 tuổi. XUẤT HIỆN TỪ TẬP 5. NHÂN VẬT PHỤ, KHÔNG phải nhân vật chính, KHÔNG phải phản diện, không ác một giây nào. Vai trò: người CẤM — lấy danh dự cả họ ra chặn việc đọc tên, chặn tới cùng, rồi vỡ ra ở C16 vì chính dòng nhà mình ghi hai trăm nghìn, ít nhất trong ba mươi sáu nhà. Kết tập là người NGỒI MÂM ĐẦU, không bỏ về. Câu nặng nhất: 'Đọc một dòng là tôi về luôn.' Gọi Khang là 'anh', gọi Thắng là 'chú'.",
+   "hinhKhoi": "KHỐI THANG ĐỨNG — vai ngang nhưng HẸP, thân dong dỏng, lưng thẳng tới mức cứng, trọng tâm dồn vào CÂY GẬY TRE ở tay phải. Không nhọn như Khang, không tròn như phe nhà, không vuông dày như ông Dũng — nhìn silhouette là ra người của lệ làng. Tả DÁNG TRƯỚC, mặt sau.",
+   "ngoaiHinh": "Vietnamese man, 68 years old. SILHOUETTE FIRST: upright NARROW TRAPEZOID build, shoulders level but NARROW, long straight back held stiffly upright, body weight leaning onto a POLISHED BAMBOO CANE held in his RIGHT hand. Face: LONG THIN face, high flat cheekbones, deep vertical lines beside the mouth, THIN WHITE eyebrows, short WHITE hair cropped close to the skull, small steady eyes with a clear catchlight, NO SMILE. Weathered sun-browned skin.",
+   "trangPhuc": "A DARK INDIGO-BLACK traditional Vietnamese long tunic (ao dai the tham) worn open over an IVORY-WHITE collarless shirt, IVORY-WHITE loose cloth trousers, BROWN PLASTIC SANDALS. A CONICAL PALM-LEAF HAT carried in his LEFT hand. THE POLISHED BAMBOO CANE IN HIS RIGHT HAND IS HIS IDENTIFYING PROP AND MUST APPEAR IN EVERY SHOT. No mourning band — the first death anniversary has passed.",
+   "mauChuDao": "CHÀM ĐEN + TRẮNG NGÀ — áo the thâm tối, sơ mi và quần trắng ngà làm mảng sáng; tông trung tính hơi lạnh nhưng KHÁC Khang (Khang xanh đen + xám chì, bác trưởng họ chàm đen + trắng ngà)",
+   "vatDiKem": "cây gậy tre bóng nước (tay phải, cảnh nào cũng có); nón lá (tay trái, bỏ ra cầm ngang đùi ở C17); phong bì giấy trắng ngà còn mới dán kín (C19)",
+   "anhSang": "neutral daylight, key from upper left như cả phim; không rim lạnh, không bóng hắt lên mặt từ dưới",
+   "giong": "giọng nam 68, đều đều, rành rọt, KHÔNG quát, KHÔNG chỉ tay vào mặt ai; gậy gõ xuống nền gạch thay cho việc to tiếng",
+   "coMatOCanh": "C04, C05, C12, C15, C16, C17, C18, C19 (Tập 5)",
+   "anhHoSo": [
+    "anh/HoSo_BacTruongHo.png"
+   ]
+  }
+ },
+ "nhanVatKhongTen": {
+  "ÔNG TÁM (70)": "Hàng xóm, gầy, áo nâu, khăn rằn vắt vai. Khối TRÒN MỀM, không phải phản diện. Vai trò: người TỪ CHỐI nói vì sợ mất lòng Khang — chính cái sợ của ông tố cáo Khang. Chỉ ở C15.",
+  "BÀ LOAN (55)": "Hàng xóm, áo hoa, tóc búi, mặt thẳng thắn. Người ĐẦU TIÊN dám đứng ra làm chứng: viếng tám triệu. Chỉ ở C16.",
+  "VO THANG (~30) - CHI CO GIONG, TAP 4": "KHONG BAO GIO VAO KHUNG, khong can anh ho so, khong ton mot anh K nao. Chi la giong qua dien thoai o C09 va C10 Tap 4. Giong nu khoang 30, mien Bac, nho, hoi hut hoi, noi nhanh khi hoang, re nhe nhu nghe qua loa dien thoai cu. Goi Thang la 'anh', tu xung 'em', goi Khang la 'bac ca'. Chinh co la nguoi lat ra 180 trieu: 'Bac ca gui ve. Anh biet ma.' va 'Bac dan em dung noi. Em so.'"
+ },
+ "diaDiem": {
+  "Sân gạch - nắng trưa hôm mở cửa mả": {
+   "maDung": "C01, C02, C04, C05, C06",
+   "moTa": "Front yard of a single-storey Vietnamese village house (nhà cấp bốn) on the day of the grave-opening rite: PALE RED-ORANGE BRICK PAVING across the whole yard, LIME-WASHED WHITE house wall at the back-RIGHT with an open dark-wood front door, a RAISED CONCRETE STEP (thềm) about 40 cm high running along the front of the house with two plain square verandah posts holding a brown-tiled verandah roof, a low whitewashed boundary wall at the back-LEFT with a two-leaf WOODEN GATE, two pots of bright green leaves beside the door, a plastic stool at the edge of the step. A strip of WHITE MOURNING CLOTH is still tied to one verandah post, hanging loose. Clear pale blue sky at the top of the 9:16 frame. NO dark wood furniture, no brass, no heavy carving, no well. The yard is ONE single undivided space.",
+   "anhSang": "High midday sun slightly from the UPPER LEFT. The brick yard and the white wall are in FULL BRIGHT SUN. The verandah roof casts ONE CLEAN BAND OF SHADOW that falls exactly across the raised step — Khang stands inside that shadow band, Thang stands in the sunlit yard below. Short shadows angled to the RIGHT. Average brightness 132-140. At least 25% of the frame reads as bright highlight (sky, whitewashed wall, sunlit brick).",
+   "amThanh": "tiếng gà, tiếng xe máy rất xa ngoài ngõ, tiếng gió lùa vải xô",
+   "mangAmRuc": "sân gạch đỏ cam nhạt có nắng + hai chậu lá xanh + quạt nan vàng rơm của bà cô",
+   "anhThamChieu": [],
+   "luuY": "KHOÁ HƯỚNG NẮNG CẢ PHIM: nắng vào từ MÉP TRÁI PHÍA TRÊN, bóng đổ ngắn chếch sang PHẢI. Nhà + thềm + hiên LUÔN ở NỬA PHẢI phía sau khung; cổng gỗ LUÔN ở NỬA TRÁI phía sau. KHÔNG được lật hướng ở bất kỳ cảnh nào."
+  },
+  "Gian nhà chính - bàn thờ và cuốn sổ tang": {
+   "maDung": "C03, C07, C08, C09, C10, C11",
+   "moTa": "The main room of the same house: LIME-WASHED WHITE walls, pale patterned cement floor tiles, an altar table against the back wall with a plain framed portrait of ONE elderly man in a simple light-wood frame, a white-and-blue porcelain incense bowl with three sticks of incense, two red candles in brass-free plain holders, a plate of fruit, a small vase of yellow chrysanthemums, and WHITE MOURNING CLOTH draped along the front edge of the altar. In front of the altar, about a metre out, stands a plain LIGHT-WOOD RECTANGULAR TABLE with four stools — THIS is where the mourning ledger lies. One tall open doorway on the LEFT leads out to the sunlit yard, flooding the left side of the room with bright daylight; one window with a pale blue wooden shutter on the right. No dark heavy furniture, no carved wood, no brass.",
+   "anhSang": "Bright daylight pouring in from the open LEFT doorway as the ONE dominant key light, spilling a bright patch onto the pale floor tiles and the light-wood table. White walls stay bright and readable. Soft shallow shadows. Average brightness 132-140. The lit doorway itself is the brightest clean area in frame.",
+   "amThanh": "tiếng cãi vọng vào từ ngoài sân, tiếng gió lật giấy, tiếng quạt nan",
+   "mangAmRuc": "cúc vàng trên bàn thờ + nến đỏ + mặt bàn gỗ sáng màu mật ong + quạt nan",
+   "anhThamChieu": [],
+   "luuY": "Cửa ra sân LUÔN ở MÉP TRÁI khung, bàn thờ LUÔN ở NỀN SAU chính giữa-phải. Cuốn sổ tang LUÔN nằm trên mặt bàn gỗ sáng màu, không bao giờ trên bàn thờ. Bàn thờ và cuốn sổ phải cùng nằm trong khung ở C09."
+  },
+  "Hiên nhà - ban đêm": {
+   "maDung": "C12",
+   "moTa": "The same verandah at night. Thang sits alone on the edge of the raised concrete step, elbows on knees, phone held to his ear, facing out towards the dark yard, his back to the house. Behind and above his shoulder is the house WINDOW with its pale blue wooden shutter half open; through the lit window pane, INSIDE the house, the silhouette of KHANG is seen crouched over a low aluminium basin of glowing charcoal, dropping loose sheets of paper into it — the sheets curl and their edges catch fire. One bare warm bulb hangs under the verandah roof. The whitewashed wall still reads clearly. The strip of white mourning cloth on the verandah post hangs still.",
+   "anhSang": "Warm bulb light under the verandah plus warm window light plus the glow of the charcoal basin. Night sky reads DEEP NAVY BLUE, never pure black. Lifted blacks — detail kept in all shadow. Average brightness still 132-140. The charcoal glow is the ONLY warm accent that belongs to Khang in the whole episode, and it lights his face from BELOW.",
+   "amThanh": "tiếng dế, tiếng giấy cháy lép bép rất nhỏ, giọng chủ nợ rè trong điện thoại",
+   "mangAmRuc": "bóng đèn sợi đốt dưới hiên + than hồng trong chậu",
+   "anhThamChieu": [],
+   "luuY": "Thắng ở TIỀN CẢNH nửa dưới-trái khung, quay lưng vào nhà, KHÔNG quay lại. Ô cửa sổ có bóng Khang ở NỬA TRÊN-PHẢI khung, nhỏ hơn Thắng nhưng phải nhìn rõ là một người đang thả giấy vào chậu than. Hai thứ cùng một khung, không cắt."
+  },
+  "Chợ Nôm - sạp hàng khô - sáng": {
+   "maDung": "TẬP 2: C10, C11, C12, C13",
+   "moTa": "A DRY-GOODS STALL in a small Vietnamese country market, morning. A long WOODEN PLANK STALL TABLE runs across the frame at waist height, its top worn smooth and pale; on it stand several WIDE SHALLOW WOVEN BAMBOO BASKETS of dried goods (pale rice, green mung beans, brown peanuts, dried red chillies), a few open jute sacks with their mouths rolled down, and an OLD CREAM-COLOURED DIAL SCALE with a round face and a shallow metal pan (the dial face is BLANK - no numbers, no letters). Behind the stall a LIME-WASHED WHITE wall. Overhead a PALE BLUE-SILVER CORRUGATED TIN ROOF on plain square posts; ONE square post stands at the edge of frame as the hard anchor. Further back, the market aisle with a few shoppers seen ONLY AS BACKS AND SHOULDERS, soft and out of focus, NO FACES. Concrete floor, pale and swept. No dark wood, no brass, no carving, no signage, no price boards.",
+   "anhSang": "Soft bright morning daylight coming in from the UPPER LEFT under the tin roof, exactly the same direction as every other scene of the film. The white wall and the stall table read as large clean bright areas. Shadows short, soft, angled to the RIGHT. Average brightness 132-140, no haze, not golden-orange.",
+   "amThanh": "tiếng chợ lao xao xa, tiếng đỗ đổ vào thúng, tiếng cân lách cách",
+   "mangAmRuc": "đỗ xanh và lạc nâu trong thúng + ớt khô đỏ + mặt gỗ sạp sáng màu",
+   "anhThamChieu": [
+    "anh/Boicanh_ChoNom.png"
+   ],
+   "luuY": "BẮT BUỘC: khách chợ ở nền sau CHỈ ĐƯỢC LÀ LƯNG NGƯỜI, tuyệt đối không một khuôn mặt nào lọt vào khung. Cột mái tôn luôn chạm mép khung. Bà Hạnh LUÔN đứng SAU sạp, Thắng LUÔN đứng TRƯỚC sạp quay lưng/nghiêng về máy. Mặt sạp gỗ là nơi đặt quyển sổ hụi đỏ và tờ biên nhận hồng, không bao giờ đặt trên thúng."
+  },
+  "Cổng bệnh viện huyện - sáng": {
+   "maDung": "TẬP 3: C08, C09, C10",
+   "moTa": "A small ROADSIDE TEA STALL right against the boundary wall of a district hospital, morning. Pale yellow lime-washed wall, faded, running across the background with a row of FADED GREEN-GREY IRON RAILINGS; a large iron gate stands HALF-OPEN at the RIGHT edge of frame. The stall: one low pale-blue plastic table, three red plastic stools, a wicker basket holding a tea pot, a glass jar of peanut brittle, a dented aluminium cup. An old bàng tree drops dappled shade onto the cement ground. CẤM TUYỆT ĐỐI trong khung: giường bệnh, băng ca, áo blouse, người bệnh, biển hiệu đọc được chữ.",
+   "anhSang": "Soft bright morning daylight from the UPPER LEFT, exactly the same direction as every other location in the film; short shadows angled to the RIGHT; brightness 132-140.",
+   "amThanh": "tiếng xe máy ngoài đường, tiếng rót nước, tiếng lá bàng, không một tiếng còi cấp cứu nào",
+   "mangAmRuc": "ba ghế nhựa đỏ + lọ kẹo lạc + nắng lốm đốm trên nền xi măng",
+   "anhThamChieu": [],
+   "luuY": "BẮT BUỘC: người qua lại ở nền sau CHỈ ĐƯỢC LÀ LƯNG NGƯỜI, tuyệt đối không một khuôn mặt nào lọt khung. Toàn bộ chuyện bệnh tật kể bằng LỜI và bằng XẤP BIÊN LAI, không bằng hình."
+  }
+ },
+ "luatBoCuc": [
+  "KHÔNG ĐỂ 3 CẢNH LIÊN TIẾP CÙNG CỠ. Bảng cỡ đã khoá Tập 1: C01 trung-rộng · C02 CẬN MẶT · C03 CẬN ĐỒ VẬT · C04 trung theo chiều sâu · C05 CẬN MẶT · C06 CẬN MẶT · C07 trung · C08 RỘNG · C09 trung-cận · C10 CẬN MẶT · C11 ĐẠI CẬN bàn tay · C12 trung-rộng đêm.",
+  "ÍT NHẤT 4 CẢNH CẬN MẶT mỗi tập — khung dọc 9:16 ăn cận cảnh; người đứng xa thì mặt bé, không thấy biểu cảm (anh Trương chê đúng chỗ này 15/12/2026). Tập 1 có 4 cận mặt + 2 cận đồ vật.",
+  "CHỖ ĐỨNG = ĐỊA VỊ, luật cứng cả tập: KHANG đứng TRÊN THỀM (cao hơn, gần máy hơn, to hơn trong khung, nằm trên đường 1/3); THẮNG đứng DƯỚI SÂN (thấp hơn, lùi sau, nhỏ hơn); HOA bị dạt ra MÉP KHUNG, một phần thân bị vật tiền cảnh che. Giữa hai phe chừa khoảng trống âm.",
+  "PHÉP THỬ SILHOUETTE BẮT BUỘC trước khi duyệt mỗi ảnh K có từ 2 người: tô đen toàn bộ nhân vật thành bóng. Nếu không đoán được ai là kẻ ác thì THIẾT KẾ HỎNG — làm lại ảnh, không chữa bằng hậu kỳ.",
+  "2 mặt rõ + 1 mảng vai: mỗi khung tối đa 2 khuôn mặt nhìn rõ; người thứ 3/4 chỉ là mảng vai tiền cảnh, lưng ở nền sau, hoặc dáng người sau cánh cổng.",
+  "Khung ĐƯỢC PHÉP có mảng tường trắng trơn lớn. Chống máy trôi bằng MỘT vật đứng im có cạnh rõ ở mép khung (cột hiên, khung cửa, mép thềm, mép bàn), KHÔNG bằng cách rải đồ đạc kín tiền cảnh.",
+  "Không bokeh, deep focus — nhưng hậu cảnh phải TRỐNG (tường vôi trắng, cửa mở, trời).",
+  "Không cận góc thấp hếch lên; góc cao tối đa 25 độ. Ngoại lệ duy nhất: C12 ánh than hắt từ dưới lên mặt Khang (không phải góc máy thấp, chỉ là hướng đèn).",
+  "Không chạm tay vào tay (bắt tay, giành tay, chặn tay) — luật ẢNH, ChatGPT ra ngón tay dính/thừa.",
+  "CẤM mọi chữ tiếng Việt trong khung: cuốn sổ chỉ thấy nét mực và đường kẻ cột, KHÔNG đọc được chữ; tập hoá đơn chỉ thấy dòng kẻ; tiền chỉ thấy màu, không có mặt người in trên tiền; màn hình điện thoại C12 chỉ có một mảng sáng và nút tròn xanh/đỏ. Chữ hook và phụ đề làm 100% bằng ffmpeg drawtext ở hậu kỳ, trên BẢN SAO.",
+  "CẤM cảnh xô đẩy, đánh nhau, túm áo, giằng sổ — KHANG CHỈ ĐƯỢC CHỈ TAY, cách Thắng ít nhất MỘT SẢI TAY. Lý do: Gemini từ chối cảnh bạo lực.",
+  "Khung dọc 9:16 dễ hỏng ở toàn thân 2 người đứng cạnh nhau -> đặt 2 người SO LE TRƯỚC-SAU, một cao một thấp (Khang trên thềm / Thắng dưới sân là cách giải sẵn).",
+  "Mỗi địa điểm có MỘT ảnh bối cảnh chuẩn dựng trước, duyệt bằng SỐ ĐO, rồi mới dựng cảnh — ảnh đó đính kèm vào mọi prompt sau của địa điểm đó.",
+  "CÂU THOẠI SỐ MỘT bắt buộc chứa từ chỉ vai vế (anh cả / em út / chú / cô / con dâu / bà nội) VÀ phải là lời mắng-đuổi-cấm-tố, không bao giờ là lời sai việc. Đo từ 8 video 100K-739K view ngày 15/12/2026: 5/8 làm đúng thế, 0/8 mở bằng lời sai việc, 0/8 dùng phụ đề cháy hình. C01 phim này: 'Em út mà dám cãi anh cả trước mặt họ hàng!'",
+  "MỖI TẬP XEM LẺ VẪN HIỂU. Người ta lướt trúng tập 3 trước, không ai xem từ tập 1. Tập nào cũng tự giới thiệu lại ai với ai trong 10 giây đầu bằng lời thoại tự nhiên, không bằng lời tóm tắt.",
+  "ĐẢO THẾ phải đảo bằng VỊ TRÍ, không bằng nét mặt. Ai đứng trên thềm là kẻ có quyền — muốn lật thì phải đổi chỗ đứng, không chỉ đổi biểu cảm.",
+  "TỪ TẬP 2 (sửa sau khi Tập 1 bị Gemini từ chối 10 lần): BỎ HẲN cỡ CẬN MẶT. Luật 'ít nhất 4 cảnh cận mặt' nay hiểu là 4 cảnh ĐỌC RÕ BIỂU CẢM, thay bằng TRUNG-CẬN MỘT MẶT (nửa người trên, mặt chiếm ~1/4 khung, máy ngang tầm mắt). Mỗi khung có thoại: số mặt nhìn rõ <= 2, phần lớn cảnh ĐÚNG 1 mặt; người không nói thì quay lưng 3/4, nghiêng, hoặc ra ngoài khung - ghi rõ trong cột Khung của kịch bản.",
+  "TỪ TẬP 2: trong LỆNH ẢNH và LỆNH VIDEO không viết tên hãng phim hay tên phim nào. Khối ép chất hoạt hình dùng nguyên văn: 'smooth matte clay-like skin with no pores, large stylised cartoon eyes, simplified rounded cartoon features, soft cel-like cartoon shading, NOT photorealistic, NOT realistic skin texture, animated movie look'. Mức cách điệu chuẩn = anh/K13.png và anh/K17.png (hai khung đã chạy lọt Gemini). Kéo về gần người thật là hỏng.",
+  "TẬP 3 - ĐẢO THẾ CHỖ ĐỨNG TỪ C19: hai tập đầu Khang luôn đứng TRÊN THỀM trong bóng hiên, Thắng dưới sân. Từ C19 Tập 3 đảo hẳn: KHANG đứng DƯỚI SÂN TRONG NẮNG, THẮNG đứng TRÊN THỀM trong bóng mái hiên. Đọc ra cán cân quyền lực trước khi nghe hết câu đầu.",
+  "TẬP 3 - KHANG KHÔNG ĐƯỢC 'HIỀN ĐI' BẰNG MÀU ÁO: tông vẫn lạnh tuyệt đối (xanh đen + xám chì), không thêm một mảng ấm nào. Chỉ cho phép sơ mi NHÀU HẲN, không còn phẳng phiu. Việc quay xe phải do người khác kể ra và do vật chứng, không do màu sắc.",
+  "TẬP 3 - HOA ĐƯỢC ĐỨNG CHÍNH DIỆN BÀN THỜ ở C13 và C16 (lần đầu cả bộ), nhưng vẫn không đứng giữa khung quá một nhịp."
+ ],
+ "luatNhip": [
+  "MỖI CẢNH PHẢI CÓ ÍT NHẤT 2 THAY ĐỔI NHÌN THẤY ĐƯỢC, máy vẫn tĩnh. Khung không được chết.",
+  "Hai thay đổi đã khoá cho từng cảnh nằm trong file prompt\\K01.txt ... K12.txt, mục 'HAI THAY ĐỔI'.",
+  "Dạng thay đổi được dùng: người bước vào/ra khung · đồ vật được lật ra / đặt xuống / giơ lên · ai đó đứng lên hoặc ngồi xuống · gió lật trang giấy · tay siết lại.",
+  "Vào thẳng GIỮA CÂU NÓI ở giây 0. CẤM cảnh im lặng mở đầu."
+ ],
+ "luatVideo": [
+  "Giọng ngoài khung / qua điện thoại là nguyên nhân làm lại SỐ 1. Tập này có ĐÚNG 2 cảnh dùng (C03 ba giọng ngoài hình, C12 giọng chủ nợ trong điện thoại) vì cả hai đều là cú lật/móc treo. Bắt buộc ghi khung giờ cấm cụ thể: 'từ 1,5s đến 8,0s giọng phát ra từ ngoài khung, KHÔNG nhân vật nào trong khung mở miệng, môi khép kín hoàn toàn'.",
+  "Tối đa 2 giọng/clip, tối đa 2 khuôn mặt rõ. 3 giọng = CẤM. NGOẠI LỆ ĐÃ DUYỆT: C03 không có người trong khung nên 3 câu ngoài hình được phép; C10 có 3 câu nhưng chỉ 2 người nói.",
+  "Gemini TỪ CHỐI thoại đe doạ / bạo lực: làm dịu lời chủ nợ ở C12, thêm 'fictional animated short film' đầu lệnh, cấm cảnh xô đẩy.",
+  "Lệnh phải GỘP THÀNH 1 DÒNG DUY NHẤT trước khi gõ (thay xuống dòng bằng dấu cách), rồi bấm rõ vào nút gửi.",
+  "Không để Gemini vẽ chữ tiếng Việt, không để nó tự chèn phụ đề lên hình.",
+  "Chọn mô hình: 'Phân tích sâu hơn' (Neon) trước; lỗi 2 lượt thì chuyển 'Trợ giúp hằng ngày' (Hydrogen), KHÔNG gửi lại Neon lần thứ 3.",
+  "CẤM TUYỆT ĐỐI trích khung clip trước làm ảnh đầu vào. Mỗi cảnh MỘT ảnh K mới trong anh\\. Mọi ảnh phải qua kiemanh.sh trước khi tải lên Gemini.",
+  "Nhân vật không đi lùi: mô tả hướng đi/quay rõ ràng. Nêu rõ trạng thái đứng/ngồi ở đầu và cuối mỗi hành động.",
+  "CHỐNG MÁY TRÔI: hô 'no zoom' nhiều lần KHÔNG ăn — clip C01 ngày 15/12/2026 vẫn tự phóng vào 12-15%. Phải ra điều kiện ĐO ĐƯỢC: đầu nhân vật chiếm đúng bằng ấy phần trăm chiều cao khung ở giây 0 và giây 10, mọi mép tường/cửa/bậc thềm nằm đúng điểm ảnh cũ.",
+  "TRÁNH CHỮ BỊ GEMINI CHẶN: bỏ hẳn 'pushing, shoving, hitting, violence' khỏi dòng negative prompt — bộ lọc đọc chữ bạo lực mà bỏ qua chữ 'negative' đứng trước, làm C05 bị từ chối 3 lần với lý do sai ('minors in dangerous situations' trong khi ảnh là bà cô 62 tuổi). Cũng tránh chữ 'harm' trong mô tả giọng."
+ ],
+ "nganSachThoai": {
+  "moiClip10Giay": "27-31 chữ mỗi cảnh. ĐÃ ĐO THẬT 15/12/2026 trên clip C01: 30 chữ/10 giây một giọng, Gemini đọc rõ từng chữ, câu cuối dứt ở giây 9,2, còn dư 0,8 giây. Mỗi câu DƯỚI 12 chữ. Trần cứng: thoại phải dứt TRƯỚC GIÂY 9,3 (0,26 giây/chữ + 0,25 giây nghỉ giữa lượt). Tối đa 2 GIỌNG mỗi cảnh nhưng được 4-5 LƯỢT nói.",
+  "imLang": "Không có cảnh im lặng mở đầu. Cả tập chỉ có một nhịp lặng ~1 giây ở C10 (Khang khựng lại trước khi chối).",
+  "luatCung": "KHÔNG AI ĐƯỢC NÓI THẲNG ĐIỀU MÌNH MUỐN. Thắng không một lần đòi trả tiền; anh chỉ nêu sự thật và hỏi ngược. Khang không một lần nói mình muốn giữ tiền; anh nói về khách, về lễ nghĩa, về bốn chín ngày. Hai người NÓI LỆCH NHAU, không ai trả lời thẳng câu của người kia."
+ },
+ "luatThoai": {
+  "nguon": "KichBan_Tap1.md là nguồn chuẩn DUY NHẤT của thoại. Không agent nào được tự đổi lời.",
+  "1_cau_dau": "Câu đầu phim là lời buộc tội của Khang ở giây 0, vào thẳng giữa câu — biết ngay là anh em ruột giành tiền phúng điếu.",
+  "2_do_dai": "Mỗi câu dưới 12 chữ. Cắt hết chữ đệm.",
+  "3_nguoi_nghe_thu_ba": "Câu đau nhất luôn được nói khi có người thứ ba nghe thấy (người làng ngoài cổng, bà cô họ, chị Hoa).",
+  "4_do_vat_thay_loi": "Cuốn sổ, tập hoá đơn, hai cọc tiền, chậu than nói thay lời. Thấy là hiểu, không cần giải thích.",
+  "5_cam_ke_lai": "Cấm nhân vật kể lại cho nhau nghe thứ cả hai đã biết.",
+  "6_ket_phim": "Giây cuối là một NGUY CƠ MỚI, không phải câu hỏi lửng: ba ngày nữa siết nợ, và kẻ ác đang phi tang ngay sau lưng mà Thắng không thấy.",
+  "7_xung_ho": "Khang gọi Thắng là 'chú', gọi Hoa là 'cô'. Thắng gọi Khang là 'anh', tự xưng 'em'. Bà cô họ gọi 'thằng Khang', 'nhà tôi'."
+ },
+ "cuLat": {
+  "cuLat1": {
+   "o_dau": "C03, giây 24",
+   "khan_gia_dang_chac_chan": "Đây chỉ là chuyện hai anh em cãi nhau ai phải ai trái về tiền viếng.",
+   "su_that": "Cuốn sổ đã bị xé mất BA TRANG. Khán giả nhìn thấy gân giấy răng cưa; Thắng không biết.",
+   "lat_cai_gi": "Lật toàn bộ quan hệ giữa khán giả và phim (Hitchcock): từ giây 24, mỗi câu Khang nói là một bằng chứng chống lại chính anh ta. Hồi hộp kéo dài hết tập thay vì bất ngờ 15 giây.",
+   "gat_o_canh": "C11 — đại cận bàn tay Khang siết sổ, mép giấy xé lòi ra giữa các ngón."
+  },
+  "mieng_ha_he": {
+   "o_dau": "C10, giây 90-100",
+   "noi_dung": "Bà cô họ đang soi sổ, bỗng ngẩng lên: nhà bà viếng năm triệu mà sổ ghi hai. Khang khựng lại, chối 'bà nhớ nhầm', bà đốp lại 'tiền nhà tôi mà'.",
+   "vi_sao_bat_buoc": "Tiệm Vàng và Người Ngoài nén từ đầu tới cuối, không trả miếng nào — đó là lý do người xem rụng giữa chừng. Trước nén sau bung: tập nào cũng phải có ít nhất một miếng hả hê."
+  },
+  "moc_treo": {
+   "o_dau": "C20, 10 giây cuối — hai nguy cơ mới: một cái tên lạ trong sổ (không phải người đi viếng) và chủ nợ đã tới cổng. KHÔNG phải câu hỏi lửng.",
+   "noi_dung": "NGUY CƠ MỚI, không phải câu hỏi lửng: ba ngày nữa chủ nợ cho người xuống · và Khang đang đốt giấy ngay sau lưng Thắng mà anh không thấy."
+  },
+  "dinh_va_duoi_tap": "ĐỈNH + ĐUÔI của tập 1 ở C19: Khang ném sổ, Hoa nhặt lên, ba trang xé lộ ra trước mặt cả họ. Mỗi tập PHẢI đóng được một việc, không chỉ treo — không thì bị chê 'không đầu không đuôi' như Tiệm Vàng.",
+  "cuLat_Tap3": {
+   "o_dau": "C16, giây 155",
+   "khan_gia_dang_chac_chan": "Khang lén đem nhà hương hoả đi thế chấp sau lưng bố, trong lúc bố đang hấp hối.",
+   "su_that": "CHÍNH BỐ bảo Khang đem nhà đi cắm để lấy tiền mổ, và BỐ KÝ TÊN ngay dưới dòng ấy. Ba trang bị xé là ba trang BỐ TỰ VIẾT; Khang xé để cả làng đừng bao giờ biết ông Tư đã bán nhà thờ tổ lấy tiền thuốc - anh ta chịu tiếng ác thay bố.",
+   "lat_cai_gi": "Lật phe của khán giả: từ C09 (lời bà bán nước) tới C21 (bán xe đặt cọc giữ nhà), người xem quay xe về phía Khang mà KHÔNG phải nghe anh ta tự bào chữa một câu nào.",
+   "gat_o_canh": "C03 (cuốn sổ hoá ra là sổ của BỐ) và C13-C14 (ba tờ giấy nằm sau tấm bìa lưng khung ảnh thờ, trên bàn thờ, suốt hai tập).",
+   "chong_quay_xe_qua_da": "C18 - ba tờ giấy ngà nằm cạnh tờ biên nhận hụi hồng của Tập 2: Khang vẫn có tội lấy tiền phúng điếu trả nợ hụi riêng.",
+   "cau_hoi_duy_nhat_cho_tap_4": "Giấy cắm nhà ghi BA TRĂM triệu, viện phí của bố hết MỘT TRĂM HAI - một trăm tám mươi triệu còn lại đi đâu? Khang không chối, chỉ xin khất tới sau đám giỗ bố (C22, C23, C24)."
+  },
+  "cuLat_Tap4": {
+   "o_dau": "C10, giay 93",
+   "khan_gia_dang_chac_chan": "Mot tram tam muoi trieu con lai Khang da tieu rieng, hoac dem tra mot mon no nao do cua anh ta.",
+   "su_that": "180 trieu la tien KHANG GUI VE CUU DUA CON NHO CUA CHINH THANG, thang tu nam ngoai, luc Thang con di lam xa chua kip ve. Bo bao Khang gui; Khang dan vo Thang dung noi. Thang di doi le phai suot muoi lam ngay tu chinh nguoi da cuu con minh.",
+   "vi_sao_Khang_im_ba_tap": "Noi ra la ke cong voi em ruot (C15: 'Bo bao toi gui. Toi gui thoi.'), va noi ra la ca lang biet ong Tu da ban nha tho to - cai tieng anh ta xe ba trang de giu cho bo. Hai ly do chong len nhau, khong can bia them cai thu ba.",
+   "chong_quay_xe_qua_da": "C13 - to bien nhan hui hong bi KEO RIENG RA KHOI HANG tren mat bo tuong gach. Toi lay 86 trieu tien phung tra no hui rieng KHONG duoc tha: C16 Khang nhan dung mot chu 'sai', C17 bi xu bang ban an lang (ghi lai tung nha vao chinh cuon so nau dat va doc ten truoc ca ho ngay gio bo), C19 ba co ho la nguoi dau tien bo tien ra, C20 ca ho gui lai du 86 trieu.",
+   "doi_mat_that": "C14-C18, giua san, giua trua, cach nhau ca cai san, khong ai tien ve phia ai. Thang khong cam on mot cau nao ve 180 trieu; Khang khong xin loi mot cau nao. Hoa giai xay ra o C23 (hai chu ky) va C24 (hang vach phan thu hai), khong o mot loi noi nao.",
+   "ket": "CAN NHA GIU DUOC va cai gia ro rang: 300 = 40 (Khang ban xe dat coc) + 86 (ca ho gui lai tien phung) + 174 duoc ong Dung gian BA NAM voi dung mot dieu kien - HAI ANH EM CUNG DUNG TEN, thieu mot nguoi la lay nha. Dong ho 15 ngay chay het trong tap: C01 vach thu 15, C24 mot vach moi mo hang duoi 36 vach. KHONG treo them mot cau hoi nao - day la tap cuoi."
+  },
+  "cuLat_Tap5": {
+   "o_dau": "C16, giay 150 — va no nam trong mot khung KHONG CO MAT NGUOI",
+   "khan_gia_dang_chac_chan": "Bac truong ho cam doc ten vi danh du ca ho, hoac vi muon che cho mot nha nao do trong ho.",
+   "su_that": "Dong nha BAC TRUONG HO ghi HAI TRAM NGHIN - it nhat trong ba muoi sau nha. Nguoi giu the dien cho ca ho lai la nguoi so the dien cua chinh minh. KHONG MOT BI MAT MOI NAO BI BIA RA - con so ay da nam trong cuon so tu Tap 1.",
+   "cach_hinh_noi_truoc_loi": "K16/C16: tren trang giay moi dong ke tay deu keo dai gan het be ngang - RIENG MOT DONG NGAN HON HAN, hut di mot quang trong thay. Nguoi xem doc ra truoc khi nghe con so. Khong doc duoc mot chu nao.",
+   "nut_that_that_su": "C12 - mon no Khang nhan doi anh ta tra bang dung thu anh ta da giu bon tap: tieng cua bo (ba to giay nga). Ly do anh ta chiu doc KHONG PHAI VI MINH: 'Giu nua thi em chau mang tieng.'",
+   "dinh_cam_xuc": "C21 - chi gom HAI BAN TAY voi MOT CUON SO. Khang tat tieng o dong cuoi; Thang cam so len doc ho dung chu trong so: 'Khang, bon muoi trieu, ban xe may.' Khong cam on, khong xin loi, KHONG AI CHAM VAO AI - suot ca tap hai ban tay khong bao gio o trong khung cung mot luc.",
+   "ket": "C24 - cung canh cong, cung cay phan, nhung lan nay la CAI KHAN LAU: hang dem lui 15 vach bi xoa han, hang dem toi 12 vach con nguyen. Bang moi CAN HAN ve 0 - day la tap chot bo, khong treo mot cau hoi nao."
+  }
+ },
+ "chuTrenManHinh": {
+  "quyetDinh": "Có chữ hook + phụ đề, làm 100% ở hậu kỳ bằng ffmpeg drawtext, trên BẢN SAO, không bao giờ trên bản gốc.",
+  "vungCam": "Không đặt chữ đè lên mặt nhân vật. Phụ đề nằm ở nửa dưới khung — vì thế mọi ảnh K phải chừa nửa dưới tương đối trống.",
+  "font": "font không chân, đậm, viền đen mảnh, chữ trắng."
+ },
+ "ghep": {
+  "xfade": 0.4,
+  "fade": 0.6,
+  "catLogo": "scale=822:1460,crop=720:1280:51:0 (bỏ logo Gemini bằng crop + phóng lại, KHÔNG dùng delogo)"
+ },
+ "sanXuat": {
+  "tongCanh": 24,
+  "clipPhaiChay": 24,
+  "ghiChu": "Ảnh K01-K20 làm trước, đo đạt hết rồi mới trình. KHÔNG tự sang bước video khi ảnh chưa duyệt. Model: anh Trương đồng ý chạy Hydrogen 15/12/2026 khi tài khoản Pro có Neon bị lỗi.",
+  "ghiChu_Tap3": "Tập 3 'BA TỜ SAU ẢNH THỜ' - kịch bản 24/24 cảnh viết 17/12/2026, nguồn chuẩn thoại: KichBan_Tap3.md. 0 cảnh cận mặt, 10 cảnh cận đồ vật không mặt (C02 C04 C07 C10 C11 C14 C15 C18 C21 C23), 2 cảnh TRUNG-CẬN MỘT MẶT (C12 Hoa, C20 Khang). Chờ anh Trương quyết 3 việc ghi cuối KichBan_Tap3.md trước khi soạn lệnh ảnh.",
+  "ghiChu_Tap4": "Tap 4 (TAP KET) 'BA MUOI SAU VACH PHAN' - kich ban 24/24 canh viet 18/12/2026, nguon chuan thoai: KichBan_Tap4.md. 0 canh can mat; 11 canh KHONG mot khuon mat nao (C01 C03 C06 C09 C11 C13 C16 C18 C20 C23 C24 - ca canh mo va canh dong deu 0 mat); 2 canh TRUNG-CAN MOT MAT (C04 Khang, C10 Thang). Toi da 2 nguoi trong khung o 24/24 canh. 0 NHAN VAT MOI co mat trong khung (vo Thang chi la giong dien thoai), 0 BOI CANH MOI - dung lai 100% sau boi canh da co. Ca tap goi trong MOT buoi sang: tinh mo -> nang som -> nang sang -> gan trua -> trua dung bong; khong canh chieu muon, khong canh dem. Giu nguyen the dao cua Tap 3: Khang duoi san trong nang, Thang tren them trong bong mai hien (C14 C15 C17). Tong 676 tu, cau dai nhat ca tap 8 tu.",
+  "ghiChu_Tap5": "Tap 5 - DOC TEN, tap chot bo. 24 canh, gon trong dung MOT NGAY gio dau cua bo, tu tinh mo toi chieu vang. Them DUNG MOT nhan vat phu: BAC TRUONG HO (68) - co ho so rieng anh/HoSo_BacTruongHo.png, co mat o 8 canh. KHONG them boi canh moi: dung lai 5 cho da co (san gach, gian nha chinh, them+hien, cong go, duong lang ngoai cong); BO HAN cho Nom. 11/24 canh KHONG CO MOT KHUON MAT NAO. Toi da 2 mat moi khung, 3 canh over-shoulder. Gio trong ngay: tinh mo 1 (C01) - nang som 4 (C02-C05) - nang sang 6 (C06-C11) - gan trua 2 (C12-C13) - trua dung bong 9 (C14-C22) - chieu vang 2 (C23-C24). KHONG mot canh dem. TRUA GAT CHIEM 9/24 - vuot muc 1/4 cua LuatBoCuc_Tap4.md, anh Truong da duyet, ly do: nghi thuc doc ten phai dien ra luc ca ho tap trung truoc mam co trua. BU LAI BAT BUOC: it nhat 3 trong 9 canh trua phai dat DUOI MAI HIEN hoac TRONG BONG RAM, do sang thap hon han canh trua ngoai san - C05 (bac truong ho tren them trong dai bong hien), C14 (Thang tren them trong bong hien), C18 (Thang dung hẳn trong bong mai hien, san nang choi loa o nen sau). Trua ngoai nang va trua trong bong ram phai NHIN RA LA HAI THU KHAC NHAU ve so do. Bo luat ky thuat chep nguyen tu Tap 4. Moi canh MOT anh K moi trong anh/tap5/, toi thieu 1530x2720, CAM trich khung tu clip lam anh dau vao."
+ },
+ "trangThaiDuyet": "Bible viết 15/12/2026 bởi phim-anh, theo khuôn bible.json của BoConNghe, nội dung mới hoàn toàn. Khoá cứng: 4 nhân vật, hình khối tam giác nhọn cho Khang (cả quần áo), mắt to có catchlight cho Thắng, màu chia phe ấm/lạnh, độ sáng 132-140, lifted blacks, staging thềm/sân/mép khung, phép thử silhouette, cuốn sổ tang xé ba trang hiện rõ ở C03 và C11."
 }

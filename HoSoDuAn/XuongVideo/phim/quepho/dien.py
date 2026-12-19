@@ -208,7 +208,9 @@ def dao_cu(kieu, x, y_chan, cao, p=0.0, huong=1):
     cui = t.get('cui', 0)
     s = cao / 500.0
     h = huong
-    nc = max(2.4, N_CHINH * s * 1.5)
+    # San net phai HA theo co nguoi: nguoi trong dam dong chi cao ~80px,
+    # de san 2,4 thi net nuot het mau ao va mat -> ca dam den thui.
+    nc = max(0.85 if s < 0.42 else 2.4, N_CHINH * s * 1.5)
 
     def tay(ben):
         g = t.get('tay_P' if ben == 'P' else 'tay_T', (16, 12))

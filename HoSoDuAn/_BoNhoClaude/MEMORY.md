@@ -1,13 +1,10 @@
 - [Anh Trương](user-anh-truong.md) — Vietnamese, CLI beginner, never ask for tokens in chat
 - [No extra cost](feedback-no-extra-cost.md) — free local options only, flag anything paid
-- [n8n Xưởng Video](project-n8n-xuong-video.md) — ĐÃ GỠ 05/12/2026, thay bằng web Xưởng Video + 2 phòng agent
 - [Token: anh tự dán](feedback-token-self-entry.md) — never enter the bot token, never import:credentials on real n8n
 - [Tự cải thiện](feedback-tu-cai-thien.md) — log lessons after each review, update bot, draft skill snippets
 - [Video research role](feedback-video-research-role.md) — Code tab owns video research/analysis (skill watch); claude.ai project just gets reports
-- [Nhật Ký AI](project-nhat-ky-ai.md) — VX-5 TikTok channel, character Mi (muse.ai), deadline 30/11/2026, separate "em Huy" gold project
 - [Google Flow](project-google-flow.md) — created 28/11/2026, personal channel only
 - [Nhật ký 2 luồng](project-nhat-ky-2-luong.md) — Pictures\NhatKy, personal-AI + work logs, daily push to private GitHub
-- [Phim Bát Đũa Chờ Con](project-phim-bat-dua-cho-con.md) — phim đang làm, tiến độ trong Phim_VeNhaLaCoTet\TienDo.md
 - [Đọc quy trình GitHub trước](feedback-doc-quy-trinh-github-truoc.md) — làm phim: đọc quy trình chuẩn + hồ sơ phim + bìa bộ cũ trước khi làm
 - [VINEX lịch đăng](project-vinex-lich-dang.md) — 3-6 ảnh/bài, xen kẽ bộ-lẻ, 3 bài/ngày 13:35/16:45/19:55
 - [Không tự lên lịch đăng](feedback-khong-tu-len-lich-dang.md) — "làm hết" khi đang bàn ảnh = làm ảnh, không phải lên lịch
@@ -38,6 +35,6 @@
 - [Khoá Facebook Chuyện Làng Việt](project-facebook-chuyen-lang-viet.md) — khoá vĩnh viễn ở XuongVideo\facebook\khoa.json, lấy 14/12/2026
 - [YouTube doi tron bo](feedback-youtube-doi-tron-bo.md) — xong het cac tap moi dang 1 video tron bo, TikTok van dang tung tap
 - [FB Chuyện Làng Việt](project-fb-chuyen-lang-viet-an-bai.md) — đăng qua API không có view, phải đăng tay; đang làm hồ sơ kiếm tiền
-- [Dịch video nước ngoài](project-dich-video-nuoc-ngoai.md) — việc vặt tạm, tải video về lồng phụ đề Việt, KHÔNG phải dự án, không dính kênh Kỹ Sư Lười
 - [Không tự đăng page](feedback-khong-tu-dang-page.md) — anh Trương tự đăng hết, Claude chỉ giao file + cap
 - [Web xưởng phim AI](project-web-lam-phim.md) — WebLamPhim cổng 7801, khách tự gắn khoá Kie.ai, đang chờ gắn miền phim.veltrixpro.io.vn
+- [Kênh YouTube Chuyện Làng Việt](project-kenh-youtube-chuyen-lang-viet.md) — kênh YouTube riêng cho phim, tạo 18/12, @ChuyenLangVietTV, ở tài khoản vangnhatminh96

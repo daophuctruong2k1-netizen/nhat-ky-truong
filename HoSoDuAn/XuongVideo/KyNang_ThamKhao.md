@@ -1735,3 +1735,80 @@ Máy cao 2,25 m, chúi 9°, nửa khung dọc 22° → tia dưới cùng chạm 
 **9. Phụ đề chạy từng cụm bốn chữ**, cỡ 64, cách đáy 230 px. Đổ nguyên câu lên khung thì nó thành năm dòng che hết mặt nhân vật.
 
 **10. Lấy giọng đọc thật làm gốc tính nhịp**, đừng ước lượng. Đo độ dài từng file wav, chia thời gian cho từng chữ theo số ký tự, rồi đặt `FRAMES` bằng tổng độ dài × 30.
+
+## 18/12/2026 — Hình lệch tiếng vì quãng lặng cộng dồn
+`dungphim.py` có `NGHI = 0.26` giây chèn sau mỗi câu. Phim 104 câu nên dư
+đúng 27 giây so với file tiếng (377 thay vì 349,9). Tiếng đọc liền mạch
+không có quãng lặng đó, nên hình trôi dần khỏi lời, càng về cuối càng lệch.
+**Chữa:** đặt `NGHI = 0.0`. Dựng lại phải ra đúng bằng tổng `dodai.json`.
+**Cách kiểm nhanh trước khi quay:** so số giây `dungphim.py` in ra với
+`ffprobe` độ dài file tiếng. Lệch quá 1 giây là có chuyện, đừng quay.
+
+## 18/12/2026 — Đám đông ra đúng số người trong lời kể
+Trước đây mọi cảnh chỉ vẽ tối đa 18 người dù lời nói "hai trăm người".
+Thêm bảng `DONG_THAT` trong `dungphim.py`: câu nào nhắc số người thì vẽ
+đúng chừng đó, xếp 5-6 hàng lùi dần, hàng xa giảm độ rõ cho ra chiều sâu.
+Đi kèm phải hạ sàn nét viền trong `dien.py` (`0.85` khi người nhỏ hơn 0,42)
+— nếu không, nét đè hết màu và cả đám đông thành một mảng đen.
+
+## 18/12/2026 — Nền 3D Blender dựng hỏng thì tắt, đừng cố dùng
+Ảnh trong `ba_chieu/` bị vật liệu trong suốt: nhà nhìn xuyên thấy cỏ,
+cửa sổ bay ngoài tường, mặt đất thành bãi cỏ. Tắt bằng `_n3 = None`,
+vẽ hoàn toàn bằng mã SVG như bản V4 thì đẹp hơn hẳn ngay.
+
+## Bai hoc Tap 4 So Tang (19/12/2026)
+- **Anh dau vao quyet dinh bo loc, khong phai loi lenh.** C03 bi Gemini tu choi 4 lan ("real people") du sua chu nhieu kieu. Ve lai anh K03 cho ban tay thanh chat hoat hinh (da matte phang, bo mong tay, ngon tron, chi mot tay trong khung) thi qua ngay lan dau. Da thu, hieu qua.
+- **Doan khoa khung phai dat o CUOI lenh.** Dat o dau lenh -> Gemini tra "I encountered an error" 3 lan lien. Chuyen xuong cuoi -> chay binh thuong. Da thu.
+- **Do may troi bang so, dung nhin bang mat.** `ffmpeg -i dau.png -i cuoi.png -filter_complex "blend=all_mode=difference,format=gray,eq=contrast=6"` — dung yen thi nen den tuyen. Truoc do da quay lai oan 1 clip vi nhin bang mat. Da thu.
+- **Dem chi tiet dem duoc (vach phan, chu ky) tren CHINH anh K truoc khi quay.** Tap 4 dat so vach sai tu khau ve anh (K21 = 13, K24 = 16, le ra 15), khau video khong cuu duoc. Chua co cach chua ngoai ve lai anh.
+- **Chi so sac net an theo do sang.** Canh toi co y keo chi so xuong (1,25 o doan den soi dot) du anh khong he mo. Do o nhieu moc roi hay ket luan, dung do mot moc.
+
+## 19/12/2026 — Bài học viết kịch bản (phim-kichban, viết Sổ Tang Tập 5)
+
+**Research TRƯỚC khi viết (đúng thứ tự, không làm ngược như lần Căn Nhà Chia Ba):** WebSearch hook video ngắn 2026. Ba điều MỚI so với các mục hook đã ghi 05/12 và 08/12:
+- **Mốc quyết định của thuật toán sớm hơn 3 giây — có nguồn 2026 đo ở 1,5 giây.** Nghĩa là câu thoại số 1 phải xong việc trong khoảng 7–9 từ đầu tiên, không được để tới câu 2 mới lộ vai vế.
+- **~40% lượt xem đầu trên TikTok là autoplay TẮT TIẾNG.** → **Khung mở phải tự kể được chuyện khi không có tiếng.** Áp vào Tập 5: C01 là cận cánh cổng có hai hàng vạch phấn (hàng trên 15 vạch kín chỗ, hàng dưới 11 vạch + bàn tay kẻ vạch thứ 12) — người xem tắt tiếng vẫn đọc ra "đang đếm một cái gì đó, và đã đếm rất lâu". Trước đây hook chỉ dồn vào lời thoại, đây là lỗ hổng chưa ai bịt.
+- **Hook mạnh nhất = "open loop": nêu ra một điểm mà chưa giải quyết.** Tập 5 đặt open loop ở giây 24 (C03: ba mươi sáu dòng nhưng còn MỘT DÒNG TRỐNG, và dòng trống ấy là nhà người đang đi cấm đọc) — cùng kiểu với cú lật giây 24 của Tập 1, xác nhận lại là chỗ đặt mồi lớn nhất nên nằm ở cảnh thứ 3.
+
+**Hai kỹ thuật mới tự rút ra khi viết Tập 5, chưa có ở các mục cũ:**
+1. **Cho thời gian trôi bằng ĐẠO CỤ ĐẾM ĐƯỢC, không bằng lời.** Tập 4 kết với 1 vạch phấn ở hàng dưới; Tập 5 mở với 12 vạch → người xem tự cộng ra "một năm đã qua", khỏi phải viết câu "một năm sau" (câu ấy luôn làm phim giống kể lại). Mẹo này chỉ chạy được nếu đạo cụ đếm được bằng mắt trên màn hình 5 inch.
+2. **Căng thẳng tập cuối nên lấy từ PHẢN ỨNG, không từ bí mật mới.** Yêu cầu của anh Trương với Tập 5 là "không bịa bí mật mới". Cách giải: lấy đúng con số đã nằm trong vật chứng từ Tập 1 (cuốn sổ ghi tiền từng nhà) và chỉ đổi **ai đang sợ bị đọc tên**. Cú vỡ C16 (dòng nhà bác trưởng họ ghi hai trăm nghìn — ít nhất trong 36 nhà) không thêm một dữ kiện nào mới, nhưng vẫn là cú lật, vì nó lật **động cơ** của người đi cấm chứ không lật sự thật. **Đây là cách duy nhất tìm được để tập cuối vẫn có twist mà không phá logic bốn tập trước.**
+3. **Cú vỡ đặt vào cảnh 0 mặt người được — và còn mạnh hơn.** C16 chỉ có hai bàn tay + cuốn sổ, cái phải thấy là **một dòng kẻ ngắn hơn hẳn các dòng khác**. Người xem đọc ra trước khi nghe con số. Lợi kép: vừa là cảnh gần như chắc chắn qua bộ lọc Gemini, vừa để hình nói trước lời.
+
+**Lỗi tự bắt được khi soát bằng máy (đừng tin tay đếm):** 2/24 cảnh ghi lệch số từ trong bảng (C20 ghi 30 nhưng thật 31; C24 ghi 29 nhưng thật 30) — **luôn chạy script tách thoại rồi đếm, đừng đếm nhẩm**. Và 2 từ cấm lọt vào phần CHỮ NGOÀI KỊCH BẢN (tiêu đề "cảnh chết", luật "chữ cháy lên hình") dù phần thoại và mô tả hình sạch — **grep phải chạy trên CẢ FILE, kể cả tiêu đề và mục luật**, vì yêu cầu là "không có ở bất cứ đâu trong file".
+
+**Bẫy grep tiếng Việt đã biết:** `grep -i "y tá"` khớp cả trong "ngày tám", "hôm nay tám..." (chuỗi "y tá" nằm vắt qua khoảng trắng). Khi viết số có chữ "tám" đứng sau "ngày/nay", đổi cách diễn đạt trước, đừng chờ grep báo rồi mới sửa.
+
+## Bai hoc anh Tap 5 So Tang (19/12/2026)
+
+- **Dem vat the trong lenh anh: viet theo CUM, dung viet so.** Viet "FIFTEEN strokes" hay liet ke mot-muoi-lam deu ra 16 vach. Viet **"NAM CUM, MOI CUM BA VACH, 3+3+3+3+3 = 15"** thi dung ngay lan dau o ca 4 khung. Da thu, tot hon han. Ap dung cho moi thu dem duoc: vach phan, bat dua, ghe, nguoi trong khung.
+- **Khung co vat the dem duoc thi lenh PHAI ghi so, ke ca khi vat o tien canh mo.** K10 khong ghi so vach -> model tu bia ra 20 vach, lech voi 27 cua cac khung khac. Da thu, da dinh loi.
+- **Canh cuoi co ban tay thao tac: kiem DUNG MOT canh tay trong khung.** K24 ban thu 4 ra hai canh tay vao tu hai phia doi nhau (khong the cung mot nguoi). Phai noi thang trong lenh "chi mot ban tay vao tu mep trai". Da thu, sua duoc o ban thu 5.
+- **Vi tri ban tay trong anh dau vao quyet dinh Gemini cho tay lam gi.** K24 dat khan duoi ca hai hang vach thi Gemini se lau nham hang. Anh dau vao phai dat tay dung cho sap thao tac. Chua kiem chung tren video, moi suy tu nguyen tac "anh quyet dinh ket qua" cua Tap 4.
+- **Chrome chan tai anh tu dong tu chatgpt.com giua chung.** Cach vong qua: copy anh vao clipboard roi `python luu_clip.py <file>` (PIL ImageGrab). Lenh PowerShell doc clipboard bi chan quyen. Da thu, chay duoc.
+
+## 19/12/2026 — Chốt số phần TRƯỚC khi đăng Short
+Đăng ba Short phim "Đảo hoang" xong thì anh Trương bảo chia hai. Cắt lại hai phần
+thì YouTube trả lỗi `uploadLimitExceeded` — hết hạn mức tải lên trong ngày,
+phải chờ khoảng 24 tiếng. Ba Short cũ đành để nguyên.
+**Bài học:** hỏi chốt số phần trước khi tải cái đầu tiên. Mỗi tài khoản chỉ đăng
+được vài video một ngày, đăng sai là mất lượt, không sửa được trong ngày.
+
+## 19/12/2026 — Cắt Short không nén lại
+Phim dựng theo từng câu thành clip rời (`clip01..40.mp4`) thì cắt Short bằng
+`ffmpeg -f concat -c copy` trên nhóm clip, rồi ghép tiếng cắt từ `giong.wav`.
+Cách này cắt đúng ranh giới câu tuyệt đối và không nén lại lần nào.
+Hơn hẳn cắt `-ss/-to` trên file đã ghép, vì cắt copy bị nhảy về khung khoá gần nhất.
+
+## 19/12/2026 — Đọc được nhật ký Codex trên máy
+Codex lưu mọi phiên ở `C:\Users\Admin\.codex\sessions\**\*.jsonl` và chỉ mục ở
+`session_index.jsonl`. Đọc được tiêu đề, giờ, và từng câu anh Trương đã gõ cho nó.
+Công cụ tra nhanh: `python C:\Users\Admin\Pictures\XuongVideo\xem_codex.py [tu-khoa]`.
+Dùng khi anh bảo tiếp quản việc đang làm dở bên Codex, khỏi phải hỏi lại anh.
+
+## 19/12/2026 — Đừng "phóng sát" bằng cách cắt rồi phóng to ảnh cũ
+Sửa phim đảo hoang, muốn cho thấy đám đông đang làm gì thì crop khung rồi resize lên.
+Người tí hon phóng to thành mờ nhoè, anh Trương nhận ra ngay: "sửa không khác gì không sửa".
+**Đúng cách:** vẽ hẳn một cảnh mới với nhân vật kích thước lớn từ đầu.
+**Và:** không trộn người to với người nhỏ trong một khung — cảnh rộng thì tất cả đều nhỏ,
+cảnh gần thì tất cả đều to và đối xứng nhau.

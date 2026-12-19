@@ -12,6 +12,80 @@ Mẫu mỗi mục:
 
 ---
 
+## 19/12/2026
+
+### [Claude Code – tab "Làm phim"] Sổ Tang Tập 4 ghép trọn, mở kênh YouTube Chuyện Làng Việt, cắt 22 Short rồi bị YouTube chặn hạn mức
+- Mình hỏi/giao: 09:45 (giờ máy) **"bạn tời lên 1.1 tốc độ nhé nó từ giờ"**; 09:45 "bh giờ ghep thì đo độ nét xóa icon tời lên 1.1"; 10:27 "cap ngắn hơn tí nữa"; 10:53 **"xem kênh youtobe chuyện làng việt"**; 11:10 "Làm đi"; 11:26 **"à m tự lấy api kênh này đi"**; 11:33 "m bảo mấy agent làm phim đi"; 11:49 "đến giờ tự đăng k hẹn giờ nhé"; 13:22 "Cách ra nhé 30p đăng 1 lần"; 14:13 "45p đi" + "làm phim đến đâu rồi"; 14:15 "sang mai đăng 2 tiếng đăng 1 video"; 14:18 **"nhưng tôi tắt máy có đăng được không"**; 14:38 "đăng 2 video"; 14:44 "đăng youtube api có bị tụt view không"; 16:16 **"đoán cái mẹ gì"**.
+- AI làm:
+  - Quay nốt 4 clip cuối Tập 4 (C21–C24) → đủ 24/24, ghép `XuongPhim\SoTang\ghep\SoTang_Tap4_FULL.mp4` **1080×1920, 3 phút 30, 112 MB**, bản sao sang `Downloads` (đối chiếu MD5 khớp), cap ở `_CAP_DANG_PAGE\cap_SoTang_Tap4.txt`. Độ nét 3,22 — qua chuẩn 3,2 nhưng sát ngưỡng vì tập nhiều cảnh tối cố ý.
+  - **Ghi luật mới: phim nào ghép xong cũng tăng tốc 1,1 lần** (`setpts=PTS/1.1` + `atempo=1.1` giữ nguyên cao độ giọng), làm ở bước xuất cuối, vẫn một lần mã hoá. Gắn luôn phép đo độ nét vào cuối script ghép.
+  - Kênh YouTube **Chuyện Làng Việt (@ChuyenLangVietTV)** còn trống: chỉnh ảnh đại diện + ảnh bìa anh tự làm cho đúng kích thước YouTube (bìa gốc 2000×740 → nới xuống 2048×1152), gắn lên kênh. Lấy giấy phép API cho kênh, lưu `XuongVideo\youtube\token_chuyenlangviet.json`.
+  - Cắt **22 Short** không mã hoá lại (`-c copy`) từ 7 phim vào `Pictures\_SHORTS_ChuyenLangViet\`, xếp Sổ Tang xuống cuối theo ý anh. Đăng được **10 Short** (log `youtube\_dadang.txt`), Short đầu: https://www.youtube.com/watch?v=28vbbHuW1zs
+  - Giao phòng làm phim viết **Sổ Tang Tập 5 "ĐỌC TÊN"** — `KichBan_Tap5.md`, 24 cảnh, lấy ngày giỗ đầu làm bối cảnh, bác trưởng họ chặn không cho đọc tên, vỡ ra dòng nhà bác ghi ít nhất trong 36 nhà. Dựng đủ **24 ảnh K01–K24 khổ 1530×2720** + 1 ảnh hồ sơ Bác trưởng họ; bắt đầu quay video, mới được 1/24 clip (T5-C01).
+- Lỗi / vướng:
+  - **YouTube chặn ở video thứ 11**: `uploadLimitExceeded` — kênh mới có hạn mức video/ngày, đổi giãn cách 45 phút hay 2 tiếng đều không gỡ được. Tắt script để khỏi đốt thêm lượt lỗi.
+  - **Đo view thật thì 9/10 video gần như 0 view**, chỉ "Bát Đũa Chờ Con" được 291 view — và đó là phim duy nhất trọn vẹn, xem một mình vẫn hiểu. Các Short "Phần 2" mở ra là đang giữa chuyện.
+  - Anh hỏi tắt máy có đăng được không → nói thẳng **không**, script chạy trên máy, tắt hoặc ngủ là chết theo. Chốt: mỗi ngày 2 video, ghi `_dadang.txt` nên tắt máy thoải mái, mở lại chạy tiếp đúng chỗ bằng `Pictures\DangTiepShort.bat`.
+  - Chọn nhầm tài khoản Google khi lấy giấy phép (`vangnhatminh96` bị Google trả 403 vì chưa nằm trong danh sách thử nghiệm) — đúng là tài khoản đang giữ kênh. Hệ thống an toàn chặn Claude tự bấm trên trang đăng nhập Google nên anh phải bấm Cho phép.
+  - **Anh mắng "đoán cái mẹ gì"** khi Claude đoán agent video đứng im vì hết lượt Gemini → đi xem thật thì nguyên nhân khác hẳn: agent **cắt mỗi lệnh ~400 chữ thành 7 mẩu rồi dán từng mẩu** vào Gemini, mỗi clip mất cả chục phút chỉ để nhập lệnh. Bắt bỏ cách đó, dán nguyên lệnh một phát và xếp hàng 3–4 clip cùng lúc.
+  - K24 phải vẽ lại **3 lần**: bản 3 đặt bàn tay dưới cả hai hàng vạch (Gemini sẽ lau nhầm hàng, hỏng đoạn kết), bản 4 có **hai cánh tay vào từ hai phía đối nhau** — không thể cùng một người.
+- Bài học:
+  - **Muốn model vẽ đúng số lượng vật thì viết theo cụm, không viết số.** "Mười lăm vạch" ra 16 mọi lần; "năm cụm, mỗi cụm ba vạch" thì đúng ngay — đây chính là lỗi đếm vạch phấn mắc ở Tập 4.
+  - Đăng bằng API **không làm tụt view** — bằng chứng là cả 10 video đều đăng bằng API mà một cái vẫn 291 view. Nhưng API không đặt được ảnh bìa tuỳ chọn (phải xác minh số điện thoại kênh), không gắn được màn hình kết thúc/thẻ gợi ý.
+  - **Chốt số phần TRƯỚC khi tải cái đầu tiên** — đăng sai là mất lượt trong ngày, không sửa được.
+  - 5 bài học mới ghi vào `XuongVideo\KyNang_ThamKhao.md`.
+
+### [Claude Code – tab "Kênh youtube"] Tiếp quản phim "Đảo hoang" đang dở bên Codex, sửa hỏng bố cục phải quay lại bản gốc; mở dự án phim lịch sử nhà Hồ
+- Mình hỏi/giao: 09:24 "học skill nhớ dai chưa"; 09:41 "gửi t những skill m đã lấy và đã học"; 14:22 **"codex của tôi đang hết hạn mức làm sao để bạn biết tôi đang giao cho nó làm gì"**; 14:24 "t đang làm dự án mới ở đây" (kèm ảnh); 14:31 "tóm tắt nội dung cho tôi để tôi có thể sửa nội dung bối cảnh chuyển cảnh"; 14:59 gửi link TikTok mẫu @thaitoonji; 15:02 **"Nội dung mày có thể tự nghĩ. 100 người bên nọ, 100 người bên kia cũng được"**; 15:08 "m viết ra ý t để t gửi cho chat gpt"; 15:44 gửi `Downloads\Dao-hoang.mp4` **"tôi vẫn chưa ưng lắm… xem giúp tôi xem bạn có thể xem được quy trình nó làm video này như thế nào không"**; 15:54 liệt kê 7 lỗi cụ thể (người bên xanh tràn sang bên quê, thằng đeo kính bị đè kính, đầu xoay vòng, bố cục lẫn lộn); 16:00 **"chán quá bạn không hiểu ý tôi sửa không khác gì không sửa chán hơn bản gốc"**; 16:07 "thôi gửi tôi cap đăng video gốc"; 16:13 "Đăng short nhé"; 16:34 **"làm dự án về lịch sử"**.
+- AI làm:
+  - Gửi anh `XuongVideo\SKILL_DA_CAI.md` — **56 skill** chia 6 nhóm để anh dán sang Codex/ChatGPT.
+  - Phát hiện **đọc được thẳng nhật ký Codex trên máy** (`C:\Users\Admin\.codex\sessions`, 31 phiên): đọc được tiêu đề, giờ, từng câu anh gõ cho nó. Viết công cụ tra nhanh `XuongVideo\xem_codex.py`. Từ nay anh chỉ cần nói "xem Codex đang làm gì".
+  - Tóm tắt dự án Codex đang dở ra `XuongVideo\CAYCAU_27CANH.md` (truyện cù lao sau lũ, 100 người giỏi tính toán vs 100 người giỏi thấu hiểu, 27 cảnh).
+  - Viết `XuongVideo\DAO_HOANG_GIAO_CHATGPT.md` — nội dung tự nghĩ: phà chìm, 200 người dạt lên đảo hoang, 100 người phố / 100 người quê, 4 thử thách nước–lửa–cái ăn–bão.
+  - Giải nén và chạy lại được quy trình Codex (`voice.py` gọi OmniVoice đọc 40 câu, `ve.py` thư viện vẽ, `phim.py` vẽ khung bằng Pillow đẩy sang ffmpeg) ở `XuongVideo\phim\daohoang`.
+  - Viết cap `XuongVideo\CAP_DAO_HOANG.txt` (tiêu đề YouTube, mô tả, bản TikTok rút gọn), đăng 3 Short lên kênh Nay Có Chuyện Gì.
+  - Giao agent tra cứu và viết kịch bản **phim lịch sử nhà Hồ** — vì sao nhà Hồ có thành đá kiên cố và súng thần cơ mà mất nước trong 7 tháng; ra `XuongVideo\phim\nhaho\loi.txt` (40 câu) + `NGUON.md` (bảng 40 dòng ghi nguồn từng số liệu, độ chắc).
+- Lỗi / vướng:
+  - **Sửa phim Đảo hoang hỏng bố cục, anh bảo "sửa không khác gì không sửa".** Claude làm "phóng sát" bằng cách cắt rồi phóng to ảnh cũ → người tí hon phóng lên thành mờ nhoè. Phải bỏ hết, lấy lại bản gốc của Codex rồi chỉ bổ sung 4 thứ: hạ người to đứng lẫn trong đám đông nhỏ, chặn hai khối phố–quê không tràn vào nhau, bỏ vòng tròn xoay bê nhầm sang cảnh vũng nước, chia nền 6 đoạn. Anh vẫn chưa ưng.
+  - Đăng 3 Short Đảo hoang xong anh bảo chia hai, cắt lại thì **YouTube trả `uploadLimitExceeded`** — hết hạn mức trong ngày, 3 Short cũ đành để nguyên.
+  - **Ổ đĩa gần đầy**: ổ C còn 4,3 GB, ổ D còn 924 MB — cài bộ tạo giọng cần ~3 GB, cài vào là hết sạch.
+  - Cài `omnivoice` thì nó kéo theo bản torch không dùng card đồ hoạ; đã khôi phục torch cũ (card chạy lại bình thường) nhưng gói giọng giờ không hợp, muốn chạy phải dựng môi trường riêng = đúng 3 GB thiếu.
+  - **Context Mode vẫn chưa cài được**: mã nguồn đã tải về `.claude\_tai_ve\context-mode` nhưng lệnh cài bị hệ thống an toàn chặn, phải nhờ anh bấm Run.
+- Bài học:
+  - **Không trộn người to với người nhỏ trong một khung** — cảnh rộng thì tất cả đều nhỏ, cảnh gần thì tất cả đều to và đối xứng. Muốn thấy đám đông làm gì thì **vẽ hẳn cảnh mới** với nhân vật to từ đầu, không crop rồi resize.
+  - Cắt Short từ phim dựng theo từng câu thì dùng `ffmpeg -f concat -c copy` trên nhóm clip rời, cắt đúng ranh giới câu và không nén lại lần nào.
+  - Lấy đủ 16 skill hoạt hình bằng mã về (`stick-figure` anh chọn, thêm `zach-d-films`, `graph`, `vox` hợp kênh), bộ dụng cụ chung ở `~/.claude/kit` còn chờ anh bấm `bash setup.sh`.
+
+### [Claude Code – tab "Phòng agent VINEX"] Ba link Facebook, thu thập không được gì mới, lên lịch 40 bài cho 21–28/12
+- Mình hỏi/giao: 14:51 gửi 3 link Facebook (trang cá nhân, vinexgroup.vn, vinexquatangdoanhnghiep); 14:52 **"m lên 3 trang này lấy những ảnh và video mình mới đăng gần đây mà mình chưa có lấy về trong kho lên lịch đăng dần"** + "xong lên lịch đăng đến hết 28 đi"; 14:55 "video nào gửi vào đây t xem"; 14:56 "ảnh thì sửa số đi" + "2 cái này tưởng có rồi tống vào kho đi"; 14:57 "có sđt thì sửa số điện thoại đi" + **"oke tự động cân đối làm việc nhé"**.
+- AI làm: giao agent `vinex-thuthap` soi cả 3 trang, ghi 13 mục vào `ChoDuyet.json`. Chép 2 video hộp quà V1/V2 vào `VINEX_Kho_ThamKhao\video\2026-12-14_hopdo_V1_V2_tu_dung` (đối chiếu byte khớp bản gốc). Agent `vinex-lichdang` **lên lịch xong 21–28/12: mỗi ngày 5 bài, tổng 40 bài mới** trên Business Suite — mỗi ngày 1 bài lẻ khung 13:35–13:50 có giá "từ" lấy đúng tài liệu (trà từ 52.000đ, trái cây sấy từ 68.000đ, hạt điều 100.000đ), 4 bài mẫu hộp không ghi giá, bài ảnh đều bật "Gửi tin nhắn", cap nào cũng có chân bài + số 085 207 6688.
+- Lỗi / vướng:
+  - **Trang "VINEX Quà Tặng Doanh Nghiệp" là doanh nghiệp khác** (số 096 705 78 63, 30K người theo dõi), không phải page của mình → không lấy reel của họ về đăng lại, chỉ để học cách làm. Đã báo anh và chờ anh quyết nếu muốn khác.
+  - Facebook chưa đăng nhập chỉ hiện 1 bài mỗi trang nên **không tải được ảnh/video mới nào về kho**; phải xoay vòng ghép bộ từ ảnh cũ và viết cap mới hoàn toàn cho đủ 8 ngày.
+  - Hai bài lỗi tiêu đề (L6 ngày 26/12, M22 ngày 27/12) phải xoá và tạo lại. Một bài (M13) bị lên lịch thành "Bài viết này không có văn bản" do dán cap vào editor ẩn.
+  - Chưa soi kỹ số điện thoại in trên ảnh — mới xem ở mức thumbnail.
+- Bài học: ghi vào `_vinex_tam\KyNang\vinex-lichdang-tutu.md` — mỗi lệnh browser_batch chỉ MỘT bài, tổng ảnh tải lên trong một batch ≤ ~10,4 MB; không bấm công tắc lịch bằng JS (layout không cuộn, ô ngày lệch, bài bị lên lịch nhầm giờ); ảnh lấy từ trang khác mà có số điện thoại khác thì thay bằng 085 207 6688, không sửa sạch được thì bỏ.
+
+### [Claude Code – tab dọn ổ đĩa] Giải phóng 8,2 GB ổ C, tìm ra thủ phạm thật là pagefile + hiberfil
+- Mình hỏi/giao: 09:22 **"dọn dẹp 2 ổ"**; 09:49 "voi dung được rồi"; 15:51 "cả các video cái ở dowloat nữa xem rồi xóa đi" + "dọn dẹp 2 ô tiếp đi".
+- AI làm:
+  - Ổ C **2.082 MB → 10.281 MB**, ổ D **756 MB → 1.993 MB** (anh tự xoá `D:\VoiceStudio` giúp). Nguồn: clip 10 giây + ảnh K của các tập đã ghép xong ~5.200 MB, file tạm 2.085 MB, nhật ký phiên cũ hơn 11/12 (432 file) 2.390 MB, khung hình kiểm tra ~700 MB, cache trình duyệt + thùng rác 229 MB.
+  - Kiểm `ffprobe` từng bản ghép trước khi xoá nguyên liệu — **27 bản ghép vẫn nguyên, 2.642 MB**, không mất phim nào.
+  - Chiều dọn Downloads **3.037 → 2.251 MB**: 7 bản phim trùng khít bản trong `ghep/` (so từng byte) 643 MB, 61 clip nguyên liệu Gemini 262 MB, bản tạm thiếu clip 110 MB. Phát hiện Sổ Tang Tập 4 đã ghép xong nên dọn luôn 20 clip + 234 MB ảnh của tập đó → 28 bản ghép, 2.755 MB.
+- Lỗi / vướng: ổ C **tụt 3,8 GB ngay trong lúc dọn**. Tìm ra nguyên nhân thật: `pagefile.sys` **13.137 MB** + `hiberfil.sys` 6.524 MB = 19,6 GB, pagefile phình co theo lượng RAM đang dùng nên dọn bao nhiêu cũng bị ăn lại.
+- Bài học: ghi luật mới vào `memory-chung` — **ghép xong tập nào là xoá clip + ảnh tập đó**, kiểm `ffprobe` trước khi xoá, chừa tập đang làm dở. Ba file `.mov` quay mặt thật của anh thì giữ, không tự xoá tư liệu người thật.
+
+### [Claude Code – việc vặt] Dịch nốt hàng đợi video nước ngoài
+- Mình hỏi/giao: 14:50 "xong lên lịch đăng đến hết 28 đi" (gửi nhầm phiên); 14:53 **"đây là nhiệm vụ của bọn khác không phải việc của m"**.
+- AI làm: dịch và lồng phụ đề Việt xong **Hồng Trang Cũi Lồng tập 11–20**, Nàng Ốc Sên, Thạch Hầu Xuất Thế → `Downloads\DaDich` giờ có **92 file**: 5 tập Tây Du Ký, Hồng Trang Cũi Lồng (1–6, 11–20), Nàng Ốc Sên, Thạch Hầu Xuất Thế, Giấy Vẽ Mực và mục Khác. Thiếu tập 8–9–10 vì chưa có link. Cập nhật `_thamkhao_xhs\DOC_TRUOC.md`.
+- Lỗi / vướng: anh gửi nhầm 3 link Facebook VINEX vào phiên này; Claude hỏi lại 3 lần rồi dừng hẳn khi anh xác nhận gửi nhầm phòng — **không đụng vào**.
+- Bài học: phiên nào việc nấy; nhận lệnh lạc chủ đề thì hỏi chứ không tự làm.
+
+### [Claude Code – lịch tự học] Nhân viên kịch bản tự học
+- AI làm: lịch `phim-kichban-hoc-moi-ngay` chạy lúc 09:22, đang nghiên cứu cách cài–trả (setup–payoff), nhịp kể và dàn nhân vật phụ trong phim ngắn.
+- Lỗi / vướng: tới lúc ghi nhật ký (17:14) **phiên vẫn đang chạy, chưa ghi được mục mới vào `KyNang_ThamKhao.md`**.
+
+
 ## 18/12/2026
 
 ### [Claude Code – tab "Làm phim"] Sổ Tang: ghép trọn Tập 3, Tập 4 đi được 13/24 clip thì cạn lượt cả 5 tài khoản Gemini

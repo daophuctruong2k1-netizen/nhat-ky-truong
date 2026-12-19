@@ -33,7 +33,7 @@ try:
     DAI = json.load(io.open('dodai.json', encoding='utf-8'))
 except FileNotFoundError:
     DAI = {}
-NGHI = 0.26                      # khoang lang giua hai cau
+NGHI = 0.0                       # khoang lang giua hai cau
 
 # ---------------------------------------------------------------- bo cuc
 # dao cu ve TRUOC nguoi (nam sau lung): bang den, cua cuon, tam son, xe may, ban
@@ -130,22 +130,33 @@ DANG_DAM = [
 ]
 
 
+# SO NGUOI THAT theo loi ke. Cau nao noi bao nhieu nguoi thi tren hinh bay nhieu.
+# Hoc tu video mau: boi canh THU NHO lai, nguoi rai khap chieu sau, gan to xa nho.
+DONG_THAT = {6: 200, 7: 100, 8: 100, 12: 120, 35: 120, 67: 120,
+             70: 100, 71: 60, 74: 174, 75: 174, 78: 90, 102: 200, 104: 60}
+
+
 def quan_chung(x_tam, rong, y, c, n, seed, hang=3, ten_canh='lang_que',
-               mt='thuong'):
-    """Dam dong GOM CUM (khong dan deu), hang sau nho hon va cao hon."""
+               mt='thuong', thu=1.0, mo_xa=False):
+    """Dam dong GOM CUM (khong dan deu), hang sau nho hon va cao hon.
+       thu: thu nho ca dam de lot duoc nhieu nguoi (hoc tu video mau rung rong).
+       mo_xa: hang cang sau cang mo di, cho cam giac sau nhu suong trong rung."""
     random.seed(seed)
     g, moi = '', max(1, n // hang)
     for h in range(hang - 1, -1, -1):
         if EP3D:
             yy = y - h * c * 0.40          # lui han ra sau, khong dung sat nhau
-            cc = co_sau(ten_canh, yy, 0.78)
+            cc = co_sau(ten_canh, yy, 0.78 * thu)
         else:
             tren, duoi = canh.DAT_DUNG[ten_canh]
             yy = max(tren + 2, min(duoi - 2, y - h * c * 0.19))
             t = max(0.0, min(1.0, (yy - tren) / max(1.0, duoi - tren)))
-            cc = (H * 0.17 + (H * 0.40 - H * 0.17) * t) * 0.78
+            cc = (H * 0.17 + (H * 0.40 - H * 0.17) * t) * 0.78 * thu
         buoc = rong / max(1, moi)
         x0 = x_tam - rong / 2 + (buoc * .5 if h % 2 else 0)
+        # hang cang sau cang mo: dung cach video mau tao chieu sau bang suong
+        if mo_xa and h:
+            g += f'<g opacity="{max(0.42, 1.0 - h * 0.11):.2f}">'
         for i in range(moi):
             g += dat_nguoi(x0 + i * buoc + random.randint(-14, 14), yy, cc,
                 j=h * 10 + i,
@@ -156,6 +167,8 @@ def quan_chung(x_tam, rong, y, c, n, seed, hang=3, ten_canh='lang_que',
                 mat=random.choice(MAT_DAM.get(mt, ['thuong', 'thuong', 'cuoi'])),
                 hoa_van=random.choice(['','','soc','cham']),
                 **random.choice(DANG_DAM))
+        if mo_xa and h:
+            g += '</g>'
     return g
 
 # cao do chan theo tung canh (lay tu DAT_DUNG, chua le)
@@ -192,8 +205,16 @@ def _mot_mang(c, k, bc, ds, dam, cho_dai=False, y_ep=None):
     mt = thoigian.bieu_cam(c['chu'])
     ten_co_mat = []
 
+    dong = DONG_THAT.get(c['so'])          # loi ke co noi so nguoi khong
+
     if not ds:
-        if dam:
+        if dong:
+            # CANH DONG NGUOI: thu nho boi canh, rai nguoi khap chieu sau.
+            y = chan(bc, 0.30)
+            n = min(dong, 72)              # 72 hinh da doc ra la "rat dong" ma van ro mat
+            g += quan_chung(W*.50, W*1.16, y, co_sau(bc, y), n, 800+k, 6, bc,
+                            mt=thoigian.bieu_cam(c['chu']), thu=0.66, mo_xa=True)
+        elif dam:
             y = chan(bc, 0.36)
             g += quan_chung(W*.50, W*.92, y, co_sau(bc, y), max(dam, 6), 800+k, 3, bc,
                             mt=thoigian.bieu_cam(c['chu']))
@@ -201,7 +222,12 @@ def _mot_mang(c, k, bc, ds, dam, cho_dai=False, y_ep=None):
             g += thoigian.tien_canh(bc, seed=c['so'])
         return g, ten_co_mat, int(W*.5), chan(bc, 0.36)
 
-    if dam >= 6 and not cho_dai:
+    if dong and not cho_dai:
+        # co nhan vat chinh dien O TRUOC, dam dong thu nho rai phia sau
+        yq = chan(bc, 0.20)
+        g += quan_chung(W*.50, W*1.14, yq, co_sau(bc, yq), min(dong, 60), 500+k, 5, bc,
+                        mt=mt, thu=0.60, mo_xa=True)
+    elif dam >= 6 and not cho_dai:
         yq = chan(bc, 0.24)
         g += quan_chung(W*.52, W*.86, yq, co_sau(bc, yq), min(dam, 18), 500+k, 3, bc,
                         mt=mt)
@@ -368,7 +394,9 @@ for k, c in enumerate(KB):
     dc = DAI.get(i, max(1.5, len(c['chu'].split()) * 0.30))
     # cau nay co nen 3D khong? Co thi dat nguoi theo chinh may quay cua goc do.
     _bc0 = hanhdong.HD.get(c['so'], ('lang_que', []))[0]
-    _n3 = nen_3d(c['so'], _bc0)
+    # TAT nen 3D: bo anh Blender dung do bi hong (nha trong suot, cua so bay
+    # ra ngoai tuong, mat dat la co). Ve lai hoan toan bang ma SVG nhu ban V4.
+    _n3 = None
     EP3D = (_n3[1], _n3[2]) if _n3 else None
     svg, co, tam, bc = dung_canh(c, k)
     if _n3:

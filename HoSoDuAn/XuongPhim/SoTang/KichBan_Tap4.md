@@ -239,3 +239,13 @@ Mồi dồn dày tới C10 rồi **rút đều tới số 0 ở C24**. Ba tập 
 - `bible.json` đã cập nhật: `soTap = 4`, thêm 4 đạo cụ mới, thêm giọng vợ Thắng, thêm `cuLat_Tap4` và `ghiChu_Tap4`. Bản cũ sao lưu ở `_qa\bible_truoc_tap4.json`.
 - Việc tiếp: soạn lệnh ảnh K01–K24 cho Tập 4 (dùng lại ảnh bối cảnh chuẩn sẵn có, không phải dựng bối cảnh mới).
 - **Không có việc nào cần anh Trương quyết** — phòng đã tự chốt theo uỷ quyền: 180 triệu đi đâu · căn nhà giữ được · 0 nhân vật mới · 0 bối cảnh mới.
+
+## Tien do chot 19/12/2026
+- Du 24/24 clip trong `video/tap4/` (720x1280, 10.026667s moi clip, da soi may troi bang anh hieu so khung dau/cuoi).
+- Ghep: `ghep/SoTang_Tap4_FULL.mp4` — 1080x1920, 209.83s, 48 kHz stereo, 117,8 MB.
+- **Tang toc 1,1 lan** (luat moi anh Truong chot 19/12: setpts=PTS/1.1 + atempo=1.1 o buoc xuat cuoi).
+- Do sac net tai moc 60s = **3,22** (chuan >= 3,2). Cac moc khac thap hon (30s = 1,25; 90s = 3,72; 150s = 2,74) vi tap nay co nhieu canh toi co y (tinh mo, den soi dot) — chi so nay an theo do sang, khong phai anh bi mo.
+- C23 quay lai 1 lan (ban dau mat chu ky thu nhat). C17 quay lai 1 lan (Gemini tu ve them mat cho Thang).
+- Vach phan KHONG khop: C21 co 13 vach, C24 co 16 — loi tu anh goc K21/K24 chu khong phai khau video. Chap nhan, khong quay lai.
+- Cap: `Pictures\_CAP_DANG_PAGE\cap_SoTang_Tap4.txt`. Ban goc da chep sang `Downloads\SoTang_Tap4_FULL.mp4` (MD5 trung khop).
+- **CHUA dang len bat cu nen tang nao.**

@@ -18,11 +18,11 @@ Mẫu mỗi việc:
 | Phim "Tiệm Vàng Cô Bảy" — dự án mới, bắt đầu 08/12/2026 | Phim drama gia đình nhiều tập × 24 clip (cô Bảy cầm cố vàng mổ tim cho cháu Tôm) | 🟢 đang chạy | Tập 1 đã đăng TikTok 10/12; Tập 2 ghép xong full + bìa + cap (12/12); Tập 3: 24/24 ảnh, video 19/24 (14/12), đợi Gemini hồi lượt | 14/12/2026 |
 | Kênh "Chuyện Làng Việt" (FB) + "Kỹ Sư Lười" (YouTube) — dự án mới, bắt đầu 09/12/2026 | Đăng lại 5 phim lên kênh mới, cách nhau 1h30 | 🟡 làm hồ sơ kiếm tiền, chờ phép thử đăng tay | 17/12: hướng dẫn anh đăng ký bật kiếm tiền + soạn đoạn giới thiệu kênh; viết cap cho 8 video (`_CAP_DANG_PAGE`); can anh chưa lập page mới, đăng tay 1 tập xem view 24 giờ trước | 17/12/2026 |
 | Phim "Người Ngoài" — dự án mới, bắt đầu 14/12/2026 | Phim tranh chấp đất bố mẹ để lại (học kênh "Chồng ơi là chồng") | 🟡 Tập 1 xong bản tạm, anh chê nhân vật/thoại → gác lại | Đủ 18 clip + ghép full (92 MB) + cap TikTok; chỉ đăng tạm TikTok, không YouTube | 15/12/2026 |
-| Phim "Sổ Tang" — dự án mới, bắt đầu 15/12/2026 | Phim drama gia đình (anh cả giữ sổ tiền phúng điếu của em út) | 🟢 đang chạy | Tập 3 đủ 24/24 clip → ghép full `SoTang_Tap3_FULL.mp4` 128 MB (18/12) kèm cap; Tập 4 có kịch bản 24 cảnh + luật bố cục + 24 ảnh + 24 lệnh + 13/24 clip, dừng vì cạn lượt cả 5 tài khoản Gemini | 18/12/2026 |
-| Kênh "Nay Có Chuyện Gì" (kể chuyện tin chính thống) — dự án mới, bắt đầu 15/12/2026 | Kênh TikTok + YouTube kể chuyện đa chủ đề, giọng OmniVoice nam miền Bắc | 🟢 đang chạy | Video quê–phố: xong nền 3 chiều 8 bối cảnh + bản `QUEPHO_FULL` 6p13 (540×960), nhưng bị chê dựng thiếu người (bảng 104 câu có 9 nhân vật / 41 hành động, 41 câu số liệu không lên hình) → đóng gói nhờ ChatGPT dựng lại phần hình, chia việc với Codex trong `hoathinh3d\CHUNG` | 18/12/2026 |
+| Phim "Sổ Tang" — dự án mới, bắt đầu 15/12/2026 | Phim drama gia đình (anh cả giữ sổ tiền phúng điếu của em út) | 🟢 đang chạy | Tập 4 đủ 24/24 clip → ghép full `SoTang_Tap4_FULL.mp4` 112 MB, 3 phút 30, độ nét 3,22 (19/12) kèm cap; Tập 5 "ĐỌC TÊN" (tập chốt bộ) có kịch bản 24 cảnh + 24 ảnh 1530×2720 + 24 lệnh, mới quay 1/24 clip | 19/12/2026 |
+| Kênh "Nay Có Chuyện Gì" (kể chuyện tin chính thống) — dự án mới, bắt đầu 15/12/2026 | Kênh TikTok + YouTube kể chuyện đa chủ đề, giọng OmniVoice nam miền Bắc | 🟢 đang chạy | Tiếp quản phim "Đảo hoang" đang dở bên Codex (đọc được nhật ký Codex, công cụ `xem_codex.py`), sửa phần hình nhưng anh chê hỏng bố cục → quay lại bản gốc; đăng 3 Short + cap; mở dự án phim lịch sử nhà Hồ (40 câu + `NGUON.md`) | 19/12/2026 |
 | Kho Web — dự án mới, bắt đầu 15/12/2026 | Cất các trang web đã làm để sau mở lại hoặc sửa thành web khác | ✅ dùng được | `Pictures\KhoWeb` + `MoWeb.bat`; trang 1: Cà Phê Mộc 9 trang chạy thật | 15/12/2026 |
 | Phim "Gói Bánh Chưng Đầu Tiên" | Phim ngắn, Phần 4 | ⏸ chờ anh duyệt kịch bản | – | – |
-| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Trực page nhiều lượt trong ngày, chưa có tin khách mới; kế hoạch 3 bài doanh nghiệp mới soạn (`_vinex_tam\KeHoach\2026-12-08_3bai-doanh-nghiep.md`); gom thêm 1 video tham khảo trang khác | 09/12/2026 |
+| VINEX — bán quà Tết Ocean Park trên Facebook | Chốt đơn quà Tết doanh nghiệp trước 06/02/2027 | 🟢 đang chạy | Lên lịch xong 21–28/12 trên Business Suite: 40 bài mới, mỗi ngày 5 bài (1 bài lẻ khung giữa có giá "từ"), đều bật "Gửi tin nhắn"; soi 3 trang Facebook nhưng không tải được ảnh/video mới nào | 19/12/2026 |
 | Phòng agent VINEX (app điện thoại) | Điều khiển agent VINEX từ điện thoại qua 3G | 🟢 chạy, đang tái cơ cấu thêm lớp Master | Kiểm kê lại phát hiện 3 phòng agent chồng chéo trên máy; thêm `vinex-master` (opus, tool Agent) nhận mục tiêu tự chia việc; thêm trần an toàn `settings.json` + sổ bài học `_vinex_tam\KyNang\`; dựng thêm văn phòng 3D "Truyền thông" cho các agent mới | 08/12/2026 |
 | VINEX — chuyển phòng agent sang máy chủ chạy 24/24 — dự án mới, bắt đầu 05/12/2026 | Tắt máy nhà vẫn dùng được app điện thoại VINEX | 🟡 đã viết công cụ, chờ anh thực hiện | Viết bộ đóng gói + cài máy chủ (`_ChuyenSangMayChu\`) và 3 điểm dễ sập cần kiểm trước | 05/12/2026 |
 | Phòng agent Làm Phim (app điện thoại) | Clone kiến trúc Phòng agent VINEX cho mọi phim | 🟢 đang dùng, thêm nhân viên mới | Thêm agent `phim-dangfb`, `phim-dangyoutube` (đăng FB/YouTube riêng sau khi đã đăng TikTok) + `phim-xuhuong` (chờ dán vào `.claude\agents`); thêm toà nhà "Văn phòng Truyền thông" + hệ sao/cấp bậc `CapBac.json` cho văn phòng 3D; toà nhà đang bị lệch ra ngoài hàng rào, đang sửa | 08/12/2026 |
@@ -36,11 +36,21 @@ Mẫu mỗi việc:
 | Veltrix — video "hậu trường dựng web" cho khách (kênh TikTok "LƯỜI") — dự án mới, bắt đầu 05/12/2026 | Video kiểu @hieulab3 quảng bá dịch vụ làm web Veltrix | 🟢 đang chạy | Bản v17 cho Thuận Thiên Shop đã đăng lên TikTok, cap mời khách nhắn tin làm web | 07/12/2026 |
 | Danh mục công cụ Veltrix (GitHub `veltrix-technology/veltrix-tool-catalog`) — dự án mới, bắt đầu 04/12/2026 | Công ty Veltrix Technology theo dõi danh mục công cụ nội bộ | ✅ PR #2 đã merge | Thêm `QUYTRINH.md` + 3 công cụ nội bộ + Video Studio/Flow/Nhật Ký AI vào `PRODUCTS.md` | 04/12/2026 |
 | Video "dựng web cà phê" kênh Kỹ Sư Lười/LƯỜI — dự án mới, bắt đầu 14/12/2026 | Video quảng bá dịch vụ làm web | 🟡 xong video, chờ anh xem/đăng | Video 1:49 + bìa + bản Desktop | 14/12/2026 |
-| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi đủ ngày 18/12/2026 cho cả 2 luồng (6 phiên/tab), gom hồ sơ dự án và đẩy GitHub | 18/12/2026 |
+| Nhật ký 2 luồng → GitHub | Lưu trữ nhật ký cá nhân + công việc hằng ngày | 🟢 đang chạy | Ghi đủ ngày 19/12/2026 cho cả 2 luồng (6 phiên/tab), gom hồ sơ dự án và đẩy GitHub | 19/12/2026 |
 | Tái cơ cấu 3 phòng agent (VELTRIX) — dự án mới, bắt đầu 08/12/2026 | Kiểm kê + dọn chồng chéo giữa 3 phòng agent trên máy (A 22 vai trò chưa chạy, B VINEX+Làm Phim đang chạy thật, C film-ai-studio chưa rõ) theo đề xuất từ báo cáo Codex/ChatGPT | 🟡 đang làm, mới xong phòng B | Kiểm kê xong cả 3 phòng, vạch ra báo cáo Codex sai 2 điểm; làm 4 việc cho phòng B (vinex-master, trần an toàn, sổ bài học, sao lưu); phòng A/C chưa quyết hướng | 08/12/2026 |
+| Kênh YouTube "Chuyện Làng Việt" — dự án mới, bắt đầu 18/12/2026 | Kênh YouTube riêng cho phim hoạt hình, cắt phim cũ thành Short đăng dần | 🟢 đang chạy | Gắn ảnh đại diện + ảnh bìa, lấy giấy phép API, cắt 22 Short (`_SHORTS_ChuyenLangViet`), đăng 10 cái rồi bị YouTube chặn hạn mức ngày; chốt nhịp 2 Short/ngày, không hẹn giờ | 19/12/2026 |
+| Dịch video nước ngoài sang tiếng Việt (việc vặt) — bắt đầu 15/12/2026, ghi bổ sung 19/12 | Dịch + lồng phụ đề video tham khảo để học cách dựng | ✅ xong hàng đợi | 92 file trong `Downloads\DaDich`: 5 tập Tây Du Ký, Hồng Trang Cũi Lồng 1–6 và 11–20, Nàng Ốc Sên, Thạch Hầu Xuất Thế, Giấy Vẽ Mực | 19/12/2026 |
 
-## Việc đang mở (cập nhật 18/12/2026, 17:00)
-| Phim "Sổ Tang" Tập 4 — quay C03 (ảnh K03 đã vẽ lại) rồi C15→C24, ghép full + cap | – | 🟡 13/24 clip, chờ Gemini hồi lượt |
+## Việc đang mở (cập nhật 19/12/2026, 17:00)
+| Phim "Sổ Tang" Tập 5 — quay C02→C24, ghép full + đo nét + cap | – | 🟡 1/24 clip |
+| Phim "Sổ Tang" Tập 4 — đã ghép full 112 MB (3 phút 30) + cap, chờ anh đăng TikTok | – | 🟡 chờ anh đăng |
+| Kênh YouTube Chuyện Làng Việt — còn 12 Short trong hàng đợi, mỗi ngày 2 cái; bấm `Pictures\DangTiepShort.bat` sau khi mở máy | – | 🟡 |
+| Kênh YouTube Chuyện Làng Việt — xác minh số điện thoại kênh để đặt được ảnh bìa tuỳ chọn; nghĩ lại cách chia phần vì Short cắt đôi gần như 0 view | – | 🟡 |
+| Phim "Đảo hoang" (Nay Có Chuyện Gì) — anh chưa ưng bản sửa; phải vẽ hẳn cảnh mới với nhân vật to từ đầu thay vì phóng to người tí hon | – | 🟡 |
+| Phim lịch sử nhà Hồ — có 40 câu lời kể + nguồn, chờ dựng hình và giọng đọc | – | 🟡 |
+| Máy đọc giọng OmniVoice — cần dựng môi trường riêng ~3 GB, chưa có chỗ trên ổ C/D | – | ⛔ kẹt ổ đĩa |
+| VINEX — soi lại số điện thoại in trên từng ảnh ở mức ảnh gốc (mới xem thumbnail); anh quyết có lấy reel trang "VINEX Quà Tặng Doanh Nghiệp" không | – | 🟡 |
+| Context Mode — mã nguồn đã tải, chờ anh bấm Run 2 lệnh cài trong `.claude\_tai_ve\context-mode`; bộ dụng cụ hoạt hình chờ `bash setup.sh` trong `.claude\kit` | – | 🟡 chờ anh làm |
 | Phim "Sổ Tang" Tập 3 — đã ghép full 128 MB + cap, chờ anh đăng TikTok | – | 🟡 chờ anh đăng |
 | Phim "Sổ Tang" Tập 2 — đã ghép full 134 MB, độ nét 4,55; chờ anh đăng TikTok (file trên máy, quá 30 MB không gửi qua điện thoại) | – | 🟡 chờ anh đăng |
 | Page Chuyện Làng Việt — anh đăng TAY một tập rồi xem view sau 24 giờ, xong mới quyết lập page mới hay không | – | 🟡 chờ anh làm |
@@ -49,7 +59,7 @@ Mẫu mỗi việc:
 | Video quê–phố — chờ anh cho biết Codex chạy thẳng trên máy này hay anh chuyển file bằng tay | – | 🟡 chờ anh trả lời |
 | Web "Làm Phim AI tự động" — chờ anh quyết có nạp ít tiền chạy thử 1 clip để đo giá API thật không (APIMart công bố 3 giá chênh 3 lần) | – | 🟡 chờ anh quyết |
 | Web "Xưởng Phim AI" — dev thêm bản ghi A `phim` + block nginx cho `phim.veltrix.vn`; bản chạy thật còn thiếu phần đăng nhập | – | 🟡 chờ dev |
-| Ổ C/D — anh bấm Empty Recycle Bin (5,6 GB) + xoá `D:\VoiceStudio` (1,2 GB); rồi chọn 1 trong 4 chỗ lớn (Riot Games 58 GB / điểm khôi phục ~46 GB / pagefile+hiberfil 18,9 GB) | – | ⛔ Claude bị chặn, cần anh |
+| Ổ C/D — đã dọn 8,2 GB ngày 19/12 nhưng ổ C lại tụt còn ~4,3 GB: thủ phạm là `pagefile.sys` 13.137 MB + `hiberfil.sys` 6.524 MB; anh chọn xử lý chỗ nào (pagefile/hiberfil, Riot Games, điểm khôi phục) | – | ⛔ Claude bị chặn, cần anh |
 | Ổ C/D — chờ anh quyết: có xoá 432 file nhật ký phiên cũ hơn 11/12 (2.390 MB) không; `D:\Zalo Data` 6,6 GB thì anh tự xoá vì lệnh xoá bị hệ thống an toàn chặn (hiện ổ C 6,89 GB, ổ D 0,84 GB) | – | 🟡 chờ anh quyết |
 | Facebook Chuyện Làng Việt — tìm đường đăng video (API lỗi ProcessingFailedError), kiểm bài bằng nick ngoài | – | 🟡 vướng |
 | Phim "Người Ngoài" Tập 1 — anh đăng tạm TikTok; làm lại tạo hình nhân vật khi quay lại truyện này | – | 🟡 gác lại 15/12 |
@@ -105,6 +115,64 @@ Mẫu mỗi việc:
 | 7 dự án claude.ai của tài khoản cũ chưa tạo lại trong tài khoản mới | – | ⏸ làm khi cần |
 
 ---
+
+## 19/12/2026
+
+### Phim "Sổ Tang" — Tập 4 ghép trọn, mở thẳng Tập 5  [🟢 đang chạy]
+- Kế hoạch: quay nốt 4 clip cuối Tập 4 → ghép full + đo nét + viết cap; xong thì mở Tập 5.
+- Kết quả (hôm nay làm thêm được gì):
+  - Tập 4 đủ **24/24 clip** → `XuongPhim\SoTang\ghep\SoTang_Tap4_FULL.mp4` **1080×1920, 3 phút 30, 112 MB**, bản sao sang `Downloads` đã đối chiếu MD5. Cap ở `_CAP_DANG_PAGE\cap_SoTang_Tap4.txt` (anh bảo rút ngắn, đã sửa). Độ nét **3,22** — qua chuẩn 3,2 nhưng sát ngưỡng vì tập nhiều cảnh tối cố ý (tinh mơ sương, đèn sợi đốt).
+  - **Luật mới anh chốt: phim nào ghép xong cũng tăng tốc 1,1 lần** — `setpts=PTS/1.1` + `atempo=1.1` (giữ nguyên cao độ giọng), làm ở bước xuất cuối, vẫn một lần mã hoá. Đã gộp cả 3 việc vào một lệnh ghép: xoá logo Gemini → nối → nâng 1080×1920 → cân âm lượng → tăng 1,1 → tự in độ nét.
+  - Tập 5 **"ĐỌC TÊN"** (tập chốt bộ): `KichBan_Tap5.md` 24 cảnh — giỗ đầu bố, Khang ghi đủ 36 nhà vào sổ nâu, bác trưởng họ chặn không cho đọc tên, vỡ ra dòng nhà bác ghi hai trăm nghìn, ít nhất trong 36 nhà. Đủ **24 ảnh K01–K24 khổ 1530×2720** + 1 ảnh hồ sơ Bác trưởng họ. Soạn xong **24 lệnh video**, quay được **1/24 clip** (T5-C01, 10,03 giây).
+- Đang vướng: agent video chạy chậm bất thường — soi ra nó **cắt mỗi lệnh ~400 chữ thành 7 mẩu rồi dán từng mẩu** vào Gemini, mỗi clip mất cả chục phút chỉ để nhập; đã bắt bỏ cách đó, dán nguyên lệnh và xếp hàng 3–4 clip cùng lúc. K24 phải vẽ lại 3 lần (đặt tay sai hàng vạch; rồi hai cánh tay vào từ hai phía đối nhau).
+- Việc tiếp: quay nốt C02→C24 Tập 5, ghép full, đo nét, viết cap. Tập 2, Tập 3, Tập 4 chờ anh đăng TikTok.
+
+### Kênh YouTube "Chuyện Làng Việt" — mở kênh thật, cắt 22 Short, đăng được 10 rồi bị chặn hạn mức  [🟢 đang chạy]
+- Kế hoạch: dựng nhận diện kênh, lấy giấy phép API, cắt phim cũ thành Short đăng dần.
+- Kết quả:
+  - Chỉnh ảnh đại diện + ảnh bìa anh tự làm cho đúng kích thước YouTube (bìa 2000×740 → 2048×1152), gắn lên kênh **@ChuyenLangVietTV**. Lấy xong giấy phép API: `XuongVideo\youtube\token_chuyenlangviet.json` + `xacthuc_chuyenlangviet.py`.
+  - Cắt **22 Short** bằng `-c copy` (không mã hoá lại) từ 7 phim vào `Pictures\_SHORTS_ChuyenLangViet\`, xếp Sổ Tang xuống cuối theo ý anh. **Đăng 10 Short** (log `youtube\_dadang.txt`), Short đầu https://www.youtube.com/watch?v=28vbbHuW1zs
+  - Công cụ đo view `youtube\_xemview.py` + `_view.txt`, công cụ kiểm kênh `_kiemkenh.py`.
+  - Chốt nhịp đăng: **mỗi ngày 2 Short, không hẹn giờ**; script nhớ việc trong `_dadang.txt` nên tắt máy thoải mái, mở lại bấm `Pictures\DangTiepShort.bat` là chạy tiếp đúng chỗ, một ngày chỉ ra đúng 2 video dù bấm mấy lần.
+- Đang vướng: **YouTube chặn ở video thứ 11** (`uploadLimitExceeded`) — kênh mới có hạn mức video/ngày, không gỡ được bằng cách giãn giờ. **Đo view thật: 9/10 video gần như 0 view**, chỉ "Bát Đũa Chờ Con" được 291 view, và đó là phim duy nhất trọn vẹn — các Short "Phần 2" mở ra là đang giữa chuyện. Kênh chưa xác minh số điện thoại nên API không đặt được ảnh bìa tuỳ chọn.
+- Việc tiếp: mai đăng tiếp 2 Short (còn 12 cái trong hàng đợi); phim mới làm xong cũng tách Short xếp vào hàng đợi y như vậy. Cần nghĩ lại cách chia phần vì Short cắt đôi không có người xem.
+
+### Kênh "Nay Có Chuyện Gì" — tiếp quản phim "Đảo hoang" từ Codex, mở dự án phim lịch sử nhà Hồ  [🟢 đang chạy]
+- Kế hoạch: anh hết hạn mức Codex giữa chừng → Claude tiếp quản dự án đang dở, sửa phần hình rồi đăng.
+- Kết quả:
+  - Phát hiện **đọc được thẳng nhật ký Codex trên máy** (`C:\Users\Admin\.codex\sessions`, 31 phiên) → viết công cụ tra nhanh `XuongVideo\xem_codex.py`. Từ nay khỏi phải hỏi anh đã giao gì cho Codex.
+  - Tóm tắt dự án dở thành `XuongVideo\CAYCAU_27CANH.md` (27 cảnh, 1 phút 36) để anh sửa nội dung/bối cảnh rồi gửi ChatGPT.
+  - Viết `XuongVideo\DAO_HOANG_GIAO_CHATGPT.md` — nội dung Claude tự nghĩ: phà chìm, 200 người dạt lên đảo hoang, 100 phố / 100 quê, 4 thử thách nước–lửa–cái ăn–bão.
+  - Giải nén và chạy lại được quy trình Codex ở `XuongVideo\phim\daohoang` (`voice.py` gọi OmniVoice đọc 40 câu, `ve.py`, `phim.py` vẽ khung bằng Pillow đẩy sang ffmpeg).
+  - Viết cap `XuongVideo\CAP_DAO_HOANG.txt` (tiêu đề YouTube + mô tả + bản TikTok rút gọn, anh bảo rút ngắn và bỏ mốc phút giây). **Đăng 3 Short** phim Đảo hoang.
+  - Giao agent tra cứu + viết **kịch bản phim lịch sử nhà Hồ** (vì sao có thành đá kiên cố và súng thần cơ mà mất nước trong 7 tháng; câu chốt của Hồ Nguyên Trừng "chỉ sợ lòng dân không theo") → `XuongVideo\phim\nhaho\loi.txt` 40 câu + `NGUON.md` ghi nguồn và độ chắc từng số liệu.
+- Đang vướng:
+  - **Sửa phim Đảo hoang hỏng bố cục** — anh nói thẳng "sửa không khác gì không sửa, chán hơn bản gốc". Đã bỏ hết, quay lại bản gốc Codex rồi chỉ bổ sung 4 thứ (hạ người to đứng lẫn đám đông nhỏ, chặn hai khối phố–quê không tràn nhau, bỏ vòng tròn xoay bê nhầm, chia nền 6 đoạn). Anh vẫn chưa ưng.
+  - Cắt lại Short chia hai thì YouTube báo hết hạn mức ngày, 3 Short cũ đành để nguyên.
+  - **Máy đọc giọng chưa chạy được**: cài `omnivoice` kéo theo bản torch không dùng card đồ hoạ; đã khôi phục torch cũ nên card chạy lại bình thường, nhưng gói giọng giờ không hợp, muốn chạy phải dựng môi trường riêng ~3 GB — mà ổ C chỉ còn 4,3 GB, ổ D 924 MB.
+- Việc tiếp: dọn thêm chỗ rồi dựng môi trường giọng riêng; dựng hình 40 cảnh phim nhà Hồ. Phim Đảo hoang: muốn thấy đám đông làm gì thì phải vẽ hẳn cảnh mới với nhân vật to từ đầu, không crop rồi phóng to.
+
+### VINEX — lên lịch 40 bài cho 21–28/12  [🟢 đang chạy]
+- Kế hoạch: anh gửi 3 link Facebook, bảo lấy ảnh/video mới chưa có về kho rồi lên lịch đăng dần đến hết 28/12.
+- Kết quả: agent `vinex-thuthap` soi cả 3 trang, ghi 13 mục vào `VINEX_Kho_ThamKhao\ChoDuyet.json`; chép 2 video hộp quà V1/V2 vào kho (đối chiếu byte khớp bản gốc). Agent `vinex-lichdang` **lên lịch xong 21–28/12 trên Business Suite: mỗi ngày 5 bài, tổng 40 bài mới** — mỗi ngày 1 bài lẻ khung 13:35–13:50 có giá "từ" lấy đúng tài liệu (trà từ 52.000đ, trái cây sấy từ 68.000đ, hạt điều 100.000đ), 4 bài mẫu hộp không ghi giá, bài ảnh đều bật "Gửi tin nhắn", cap nào cũng có chân bài + số 085 207 6688. Danh sách lịch hiện 47 bài (19/12 ×2, 20/12 ×5 có sẵn, 40 bài đợt này).
+- Đang vướng: **trang "VINEX Quà Tặng Doanh Nghiệp" là doanh nghiệp khác** (số 096 705 78 63, 30K người theo dõi) → không lấy reel của họ đăng lại, chỉ để học. Facebook chưa đăng nhập chỉ hiện 1 bài mỗi trang nên **không tải được ảnh/video mới nào**, phải xoay vòng ghép bộ từ ảnh cũ. Hai bài lỗi tiêu đề (L6 ngày 26/12, M22 ngày 27/12) đã xoá làm lại; một bài bị lên lịch thành "không có văn bản" do dán cap vào editor ẩn. Chưa soi kỹ số điện thoại in trên ảnh (mới xem mức thumbnail).
+- Việc tiếp: soi lại SĐT trên từng ảnh ở mức ảnh gốc; anh quyết có lấy reel của trang kia không. Bài học quy trình Business Suite đã ghi vào `_vinex_tam\KyNang\vinex-lichdang-tutu.md`.
+
+### Dọn ổ đĩa — giải phóng 8,2 GB ổ C, tìm ra thủ phạm thật  [🟡 còn chờ anh]
+- Kế hoạch: anh bảo "dọn dẹp 2 ổ"; cần chỗ cho render và cài máy đọc giọng.
+- Kết quả: ổ C **2.082 → 10.281 MB**, ổ D **756 → 1.993 MB**. Nguồn: clip + ảnh K của các tập đã ghép ~5.200 MB, file tạm 2.085 MB, nhật ký phiên cũ hơn 11/12 (432 file) 2.390 MB, khung hình kiểm tra ~700 MB, cache + thùng rác 229 MB. Chiều dọn Downloads **3.037 → 2.251 MB** (7 bản phim trùng khít bản trong `ghep/` so từng byte 643 MB, 61 clip nguyên liệu Gemini 262 MB, bản tạm 110 MB). Kiểm `ffprobe` từng bản ghép trước khi xoá nguyên liệu — **28 bản ghép nguyên vẹn, 2.755 MB**, không mất phim nào.
+- Đang vướng: ổ C **tụt 3,8 GB ngay trong lúc dọn** — nguyên nhân thật là `pagefile.sys` **13.137 MB** + `hiberfil.sys` 6.524 MB = 19,6 GB, pagefile phình co theo RAM đang dùng. Cuối phiên ổ C lại chỉ còn ~4,3 GB.
+- Việc tiếp: anh quyết chỗ lớn nào xử lý (pagefile + hiberfil 19,6 GB, Riot Games, điểm khôi phục). Luật mới đã ghi vào `memory-chung`: ghép xong tập nào là xoá clip + ảnh tập đó, kiểm `ffprobe` trước khi xoá, chừa tập đang dở.
+
+### Dịch video nước ngoài (việc vặt) — xong hàng đợi  [✅ xong trong ngày]
+- Kết quả: dịch và lồng phụ đề Việt xong **Hồng Trang Cũi Lồng tập 11–20**, Nàng Ốc Sên, Thạch Hầu Xuất Thế. `Downloads\DaDich` giờ có **92 file**: 5 tập Tây Du Ký, Hồng Trang Cũi Lồng (1–6, 11–20), Nàng Ốc Sên, Thạch Hầu Xuất Thế, Giấy Vẽ Mực, mục Khác. Cập nhật `_thamkhao_xhs\DOC_TRUOC.md`.
+- Đang vướng: thiếu tập 8, 9, 10 Hồng Trang Cũi Lồng vì chưa có link.
+- Việc tiếp: anh gửi nốt 3 link đó nếu còn cần.
+
+### Nhật ký 2 luồng → GitHub  [🟢 đang chạy]
+- Kết quả: ghi đủ ngày 19/12/2026 cho cả 2 luồng (quét 6 phiên/tab còn tồn tại), cập nhật bảng dự án, gom hồ sơ và đẩy GitHub.
+- Việc tiếp: chạy tiếp 17:00 ngày mai.
+
 
 ## 18/12/2026
 

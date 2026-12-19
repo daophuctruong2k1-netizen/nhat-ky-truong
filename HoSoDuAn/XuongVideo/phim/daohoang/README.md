@@ -1,0 +1,1 @@
+Đảo hoang. Giải nén vào một thư mục trên Windows có Python, Pillow, FFmpeg và font Segoe UI. Chạy python phim.py để dựng bản đầy đủ từ 40 tệp tiếng đã kèm theo. Chạy python phim.py xem để xem bảng ảnh. Giọng được tạo bằng OmniVoice từ một đoạn sạch của mẫu kênh.
