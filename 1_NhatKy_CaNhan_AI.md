@@ -12,6 +12,42 @@ Mẫu mỗi mục:
 
 ---
 
+## 20/12/2026
+
+### [Claude Code – tab "Làm phim"] Sổ Tang Tập 5 xong trọn tập: gỡ được vì sao Gemini chặn 2 clip, và phát hiện chuẩn "độ nét 3,2" lâu nay đo sai
+- Mình hỏi/giao: 08:27 **"Alo"**; 08:32 **"Tôi đang k dùng điện thoại bạn kết nối lại giúp t"**; 08:33 "Uh làm phim đi"; 08:36 "làm phim tiếp đi". (giờ UTC trong bản ghi, tức 15:27–16:36 giờ máy)
+- AI làm:
+  - Máy tắt qua đêm làm chết cả agent quay phim lẫn script đăng Short. Mở lại cả hai: agent quay 5 clip cuối Tập 5 (C11, C14, C22, C23, C24), script đăng Short tải tiếp cái thứ 11.
+  - Bật lại Remote Control cho 3 phiên anh xem trên điện thoại (**Làm phim**, **Kênh youtube**, **Omini voi**). "Omini voi" đã tắt hẳn từ hôm trước nên phải gửi một tin vào cho nó sống lại rồi mới bật được.
+  - **Quay đủ 24/24 clip** rồi ghép `XuongPhim\SoTang\ghep\SoTang_Tap5_FULL.mp4` — **3 phút 30, 1080×1920, 24 hình/giây, 153 MB**, bản chuẩn không nén. Bài ghép `ghep_tap5.sh` dựng sẵn từ lúc còn chờ clip, nên clip cuối về là ghép được ngay.
+  - Tự đo lại cả 19 clip hôm trước chỉ nghe agent báo — viền khung lệch 1,0–4,5, máy đứng yên hết.
+  - Dọn thứ agent để lại: tắt máy chủ rác nó quên ở cổng 8765, xoá file tải nhầm trong Downloads.
+- Lỗi / vướng:
+  - **C11 và C14 bị Gemini từ chối, nói "người thật".** Agent đổ cho ảnh. Thay vì đoán, làm **hai phép thử tách bạch**: (1) giữ ảnh K11 cũ + thay thoại bằng mấy câu vu vơ về thời tiết → nhận ngay; (2) đổi sang ảnh K16 đã quay trót lọt + giữ thoại gốc → vẫn bị chặn. Kết luận chắc: **lỗi ở lời thoại, ảnh vô can**.
+  - Đoán đầu tiên của chính mình cũng sai: tưởng tại mấy chữ "giường, cáng, áo blouse, khăn tang" nằm trong câu "đừng hiện X". Soi lại thì mấy chữ đó có trong **cả 24 lệnh**, kể cả 19 clip chạy ngon → không phải thủ phạm. Rồi tưởng tại nhắc tiền, nhưng C08, C18, C21 đều nhắc tiền, C18 còn nhắc nợ "vay năm tư triệu", vẫn chạy. Thủ phạm thật: chữ **"sợ"** ở C11 (cả 24 lệnh chỉ mình nó có) và **thoại kiểu danh sách trần trụi** ở C14 ("Nhà bà cô họ, năm triệu." / "Nhà bác Tám, mười triệu.") không có lời đối đáp bao quanh — nghe như xướng sổ nợ người thật. Sửa đúng hai chỗ đó, giữ nguyên mạch truyện → cả hai clip đạt.
+  - **Tự nhận sai giữa chừng về C24**: viền lệch 33, mới nhìn dải trên nên bảo "cổng không hề mở, agent giải thích sai". Đo lại chỗ không có diễn biến thì cổng xê dịch thật, và đọc lại lệnh thì **chính kịch bản cho cổng hé rộng thêm ở giây thứ 8** — agent báo đúng, mình kết luận vội.
+  - **Phát hiện chuẩn "độ nét ≥ 3,2" của anh lâu nay đo sai thứ.** Ghép xong đo được 1,94 → thêm `unsharp=5:5:0.8:5:5:0.0` sau `scale=1080:1920` thì lên 4,21, nhưng đo chỗ khác lại ra 2,35. Đo rải 5 mốc mới vỡ ra: phép đo cũ chỉ lấy 20 khung ở giây 60 nên nó đo **độ chi tiết của cảnh** chứ không phải độ nét. Tập 5 đo 5 mốc: 5,22 / 2,35 / 2,46 / 3,03 / 2,76 (trung bình **3,16**); Tập 4 đo 3 mốc: 1,76 / 3,22 / 1,91 (trung bình 2,30). Tập 5 nét hơn Tập 4 khoảng 37% trên cả phim — con số "3,2" ngày trước chỉ là Tập 4 đo đúng một điểm rơi trúng cảnh nhiều chi tiết.
+  - File 153 MB **không gửi lên điện thoại được** (Remote Control chỉ cho 30 MB). Không tạo bản nén nhẹ vì anh đã cấm.
+- Bài học: đã ghi vào `XuongVideo\KyNang_ThamKhao.md` — phép thử tách bạch ảnh/thoại khi Gemini chặn; bộ lọc Gemini chạy không đều (cùng lệnh lần trước chặn lần sau nhận, nên gửi lại y nguyên ở cuộc trò chuyện mới tối đa 3 lần rồi mới sửa chữ); dán nguyên cả lệnh một lần bằng `insertText` thay vì cắt mẩu (1,5 tiếng được 1 clip → 7 clip trong 90 phút); từ nay đo độ nét ít nhất 5 mốc rồi lấy trung bình; khung cuối lệch nhiều chưa chắc là máy trôi, phải đọc lại lệnh trước khi kết luận.
+- Cảm nhận: đây là lần đầu không chịu tin lời agent lẫn con số đo, và cả ba chỗ "chắc chắn" ban đầu đều sai — chữ cấm, tiền bạc, cổng không mở. Cái chuẩn độ nét theo suốt mấy tập hoá ra cũng chỉ là một con số đo hú hoạ.
+
+### [Claude Code – tab "Omini voi"] Dọn 2 ổ đĩa, xoá ảnh/video Zalo
+- Mình hỏi/giao: 08:36 (UTC) **"Dọn dẹp 2 ổ cho t"**; 09:10 **"Xoá zalo data"**.
+- AI làm:
+  - Ổ C **9.392 → 10.430 MB**: file tạm cũ 526 MB (Temp 725 → 199 MB), nhật ký Codex cũ hơn 11/12 (30 file) 216 MB, 2 bản thử nghiệm trong `SoTang\ghep` (`_9clip`, `_thu_22clip`) 178 MB, nhật ký Claude cũ hơn 13/12 (22 file) 112 MB.
+  - Kiểm `Pictures` **không còn thư mục khung hình nào** — luật ghi hôm 16/12 vẫn đang chặn đúng chỗ. Giữ nguyên Sổ Tang Tập 5 đang làm (100 MB clip + 195 MB ảnh) và Căn Nhà Chia Ba Tập 3.
+  - Ổ D ban đầu chỉ còn 993 MB, soi ra chỗ chiếm: Riot Games 54.878 MB, cache Hugging Face 5.814 MB, **Zalo Data 5.720 MB**. Anh bảo xoá Zalo Data → ổ D **993 → 5.956 MB** (giải phóng 4.963 MB: ảnh/video trong tin nhắn 4.628 MB, gói cập nhật Zalo cũ 339 MB).
+- Lỗi / vướng: không có lỗi; Zalo đang chạy mà xoá vẫn trót lọt. Có nói rõ với anh: **giữ nguyên `message\` 756 MB** (lịch sử tin nhắn chữ), chỉ ảnh/video mất khỏi máy, mở lại cuộc trò chuyện thì Zalo tự tải về, ảnh quá cũ máy chủ đã dọn thì không lấy lại được.
+- Bài học: trước khi xoá dữ liệu ứng dụng phải tách rõ phần nào tải lại được, phần nào mất hẳn, rồi mới nói "xoá được".
+
+### [Claude Code – lịch "Kịch bản phim - học mỗi ngày"] Chạy trễ 6 tiếng rưỡi
+- Hẹn 08:00 nhưng máy tắt qua đêm nên tới **14:31** mới nổ, và tới lúc ghi nhật ký vẫn đang chạy dở, chưa ra báo cáo.
+- Bài học: lịch nào cũng chết theo lúc tắt máy — giống hệt agent quay phim và script đăng Short sáng nay.
+
+### [Claude Code – script đăng Short] Đăng tiếp Short thứ 11 lên Chuyện Làng Việt
+- Hôm qua bị YouTube chặn hạn mức ở cái thứ 11, hôm nay 15:28 chạy lại thì đăng được: `10_TiemVangCoBay_Tap3_P2.mp4` (85,4 MB) → https://www.youtube.com/watch?v=B7xBqV3_8eY
+- Script đang chờ 5 tiếng để đăng cái thứ 2 trong ngày. Còn 11 cái trong hàng đợi.
+
 ## 19/12/2026
 
 ### [Claude Code – tab "Làm phim"] Sổ Tang Tập 4 ghép trọn, mở kênh YouTube Chuyện Làng Việt, cắt 22 Short rồi bị YouTube chặn hạn mức

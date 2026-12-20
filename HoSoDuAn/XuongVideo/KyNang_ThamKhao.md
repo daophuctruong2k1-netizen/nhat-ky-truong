@@ -1812,3 +1812,13 @@ Người tí hon phóng to thành mờ nhoè, anh Trương nhận ra ngay: "sử
 **Đúng cách:** vẽ hẳn một cảnh mới với nhân vật kích thước lớn từ đầu.
 **Và:** không trộn người to với người nhỏ trong một khung — cảnh rộng thì tất cả đều nhỏ,
 cảnh gần thì tất cả đều to và đối xứng nhau.
+
+## Bai hoc video Tap 5 So Tang (20/12/2026)
+
+- **Gemini tu choi "real people in situations like that" la loi LOI THOAI, khong phai anh.** Chung minh bang 2 phep thu tach bach: (1) giu anh cu + thay thoai bang cau vu vo -> NHAN; (2) doi sang anh da tung quay trot lot + giu thoai goc -> VAN TU CHOI. Cach nay re va dut diem hon doan mo.
+- Tien bac KHONG phai tu cam: C08, C18, C21 deu nhac "trieu", C18 con nhac no "vay nam tu trieu", van chay. Hai cho that su gay chan: chu **"so"** (C11: "Nam nay bac het so") va **thoai kieu danh sach tran trui** (C14: "Nha ba co ho, nam trieu." / "Nha bac Tam, muoi trieu.") khong co loi doi dap bao quanh -> nghe nhu xuong so no nguoi that. Them mot ve cau doi dap la qua.
+- **Bo loc Gemini chay khong deu**: cung mot lenh lan truoc chan lan sau nhan. Bi tu choi thi gui lai y nguyen o cuoc tro chuyen moi truoc, toi da 3 lan, roi moi sua chu.
+- **Dan nguyen ca lenh MOT LAN** bang document.execCommand('insertText'). Cat lenh thanh nhieu mau roi dan tung mau lam moi clip mat ca chuc phut: 1,5 tieng duoc 1 clip, bo cach do thi 7 clip trong 90 phut. Va **xep hang 3-4 clip song song**, dung ngoi doi tung clip render xong.
+- **Chuan "do sac net >= 3,2" dang do sai thu.** Phep do chi lay 20 khung tai giay 60, nen no do do CHI TIET CUA CANH nhieu hon do net. Tap 4 do nhieu moc ra 1,76 / 3,22 / 1,91 (trung binh 2,30); Tap 5 ra 5,22 / 2,35 / 2,46 / 3,03 / 2,76 (trung binh 3,16). Tu nay do it nhat 5 moc roi lay trung binh, dung tin mot diem.
+- Ghep xong bi mat net do buoc phong 720 -> 1080. Them `unsharp=5:5:0.8:5:5:0.0` ngay sau `scale=1080:1920` la du; muc 1,6 nhay len 5,35 nhung de sinh vien trang quanh nguoi.
+- Khung cuoi lech nhieu chua chac la may troi: C24 lech 33 la do kich ban cho canh cong he rong them o giay 8. Phai doc lai lenh truoc khi ket luan, va do rieng dai vien nơi khong co dien bien.
